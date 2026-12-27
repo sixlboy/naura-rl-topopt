@@ -1,0 +1,162 @@
+{
+  "schema": "naura.s3_action_probe/1",
+  "probes": {
+    "rbf": {
+      "action_dim": 16,
+      "n_actions": 3,
+      "n_legal": 3,
+      "n_unique_hashes": 3,
+      "unique_hash_fraction": 1.0,
+      "n_repaired": 2,
+      "n_shortcut_flags": 2,
+      "R_direction_up": 3,
+      "R_direction_down": 0,
+      "mean_R_Ohm": 4.584616266070434e-05,
+      "mean_pde_seconds": 1.8653484333772212,
+      "note": "low-dimensional collapse is measured as unique geometry hashes / legal actions; R is SCREEN_ONLY on a guarded 0.2 mm mesh",
+      "rows": [
+        {
+          "action_dim": 16,
+          "status": "OK",
+          "hash_after": "sha256:839f6a38fa237e69bbdb8ea19cde2efb",
+          "connectivity_ok": true,
+          "n_repairs": 2,
+          "shortcut_flag": "SHORTCUT_INTRODUCED",
+          "seconds": 0.0,
+          "R_medium_Ohm": 4.726840155182707e-05,
+          "pde_seconds": 1.8747870998922735,
+          "medium_rankable": true,
+          "cells_changed": 82696
+        },
+        {
+          "action_dim": 16,
+          "status": "OK",
+          "hash_after": "sha256:11d967b28c773ded31cadec21f1b6526",
+          "connectivity_ok": true,
+          "n_repairs": 2,
+          "shortcut_flag": "NONE",
+          "seconds": 0.0,
+          "R_medium_Ohm": 4.455281758748221e-05,
+          "pde_seconds": 1.8682199001777917,
+          "medium_rankable": true,
+          "cells_changed": 46928
+        },
+        {
+          "action_dim": 16,
+          "status": "OK",
+          "hash_after": "sha256:3de5ecbc4d4392a45c536d45e391c8c5",
+          "connectivity_ok": true,
+          "n_repairs": 1,
+          "shortcut_flag": "SHORTCUT_INTRODUCED",
+          "seconds": 0.0,
+          "R_medium_Ohm": 4.571726884280373e-05,
+          "pde_seconds": 1.8530383000615984,
+          "medium_rankable": true,
+          "cells_changed": 67726
+        }
+      ]
+    },
+    "local": {
+      "action_dim": 36,
+      "n_actions": 3,
+      "n_legal": 3,
+      "n_unique_hashes": 3,
+      "unique_hash_fraction": 1.0,
+      "n_repaired": 2,
+      "n_shortcut_flags": 2,
+      "R_direction_up": 3,
+      "R_direction_down": 0,
+      "mean_R_Ohm": 0.00016118632686239423,
+      "mean_pde_seconds": 1.7141516332825024,
+      "note": "low-dimensional collapse is measured as unique geometry hashes / legal actions; R is SCREEN_ONLY on a guarded 0.2 mm mesh",
+      "rows": [
+        {
+          "action_dim": 36,
+          "status": "OK",
+          "hash_after": "sha256:7e0d0bcf3e92495ff9b4116702258203",
+          "connectivity_ok": true,
+          "n_repairs": 1,
+          "shortcut_flag": "SHORTCUT_INTRODUCED",
+          "seconds": 0.0,
+          "R_medium_Ohm": 0.00023823637915414408,
+          "pde_seconds": 1.886343999998644,
+          "medium_rankable": true,
+          "cells_changed": 357656
+        },
+        {
+          "action_dim": 36,
+          "status": "OK",
+          "hash_after": "sha256:08e85e66268ec326814933c374abaf36",
+          "connectivity_ok": true,
+          "n_repairs": 2,
+          "shortcut_flag": "NONE",
+          "seconds": 0.0,
+          "R_medium_Ohm": 0.00010663197817729089,
+          "pde_seconds": 1.3599929998163134,
+          "medium_rankable": true,
+          "cells_changed": 331578
+        },
+        {
+          "action_dim": 36,
+          "status": "OK",
+          "hash_after": "sha256:93acbaea2c15253414b964106984dae8",
+          "connectivity_ok": true,
+          "n_repairs": 2,
+          "shortcut_flag": "SHORTCUT_INTRODUCED",
+          "seconds": 0.0,
+          "R_medium_Ohm": 0.00013869062325574775,
+          "pde_seconds": 1.89611790003255,
+          "medium_rankable": true,
+          "cells_changed": 353246
+        }
+      ]
+    },
+    "neural": {
+      "action_dim": 8,
+      "n_actions": 3,
+      "n_legal": 1,
+      "n_unique_hashes": 1,
+      "unique_hash_fraction": 1.0,
+      "n_repaired": 0,
+      "n_shortcut_flags": 0,
+      "R_direction_up": 1,
+      "R_direction_down": 0,
+      "mean_R_Ohm": 5.293780735432832e-05,
+      "mean_pde_seconds": 2.6145652001723647,
+      "note": "low-dimensional collapse is measured as unique geometry hashes / legal actions; R is SCREEN_ONLY on a guarded 0.2 mm mesh",
+      "rows": [
+        {
+          "action_dim": 8,
+          "status": "FINAL_INVARIANT_FAILED",
+          "hash_after": null,
+          "connectivity_ok": null,
+          "n_repairs": 0,
+          "shortcut_flag": null,
+          "seconds": 0.0
+        },
+        {
+          "action_dim": 8,
+          "status": "OK",
+          "hash_after": "sha256:0baeeb7152a3d4fb910ecfbbf76ca882",
+          "connectivity_ok": true,
+          "n_repairs": 1,
+          "shortcut_flag": "NONE",
+          "seconds": 0.0,
+          "R_medium_Ohm": 5.293780735432832e-05,
+          "pde_seconds": 2.6145652001723647,
+          "medium_rankable": true,
+          "cells_changed": 367266
+        },
+        {
+          "action_dim": 8,
+          "status": "FINAL_INVARIANT_FAILED",
+          "hash_after": null,
+          "connectivity_ok": null,
+          "n_repairs": 0,
+          "shortcut_flag": null,
+          "seconds": 0.0
+        }
+      ]
+    }
+  }
+}

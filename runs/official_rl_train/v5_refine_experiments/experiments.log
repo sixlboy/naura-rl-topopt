@@ -1,0 +1,6 @@
+[2026-11-27 09:08:06] START v5_refine_s1_s0 method=local_search seed=0 steps=100 stages={'A_geometry_capability': 25, 'B_electric_topology': 25, 'C_thermal_constraint': 25, 'D_multi_physics': 25}
+[2026-11-27 09:08:06] START v5_refine_branch_s1 method=local_search seed=1 steps=100 stages={'A_geometry_capability': 25, 'B_electric_topology': 25, 'C_thermal_constraint': 25, 'D_multi_physics': 25}
+[2026-11-27 09:12:20] DONE v5_refine_branch_s1 status=TRAINED stop=None steps=100 bestR=4.616450276962084 official_evals=5 official_feasible=1 wall=253.9s
+[2026-11-27 09:12:20] COMPARISON written for 1 runs (equal budget 100)
+[2026-11-27 09:17:43] DONE v5_refine_s1_s0 status=TRAINED stop=None steps=100 bestR=5.1514892075584395 official_evals=5 official_feasible=1 wall=576.9s
+[2026-11-27 09:17:43] COMPARISON written for 2 runs (equal budget 100)

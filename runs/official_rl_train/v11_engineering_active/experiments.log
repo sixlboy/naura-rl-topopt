@@ -1,0 +1,25 @@
+[2026-12-03 14:50:44] START v11_active_new_sac_s0 method=sac_engineering seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:50:44] START v11_active_old_sac_s0 method=sac_b2_v3 seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:50:44] START v11_active_random_s0 method=random seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:50:44] START v11_active_cmaes_s0 method=cmaes seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:57:42] DONE v11_active_random_s0 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=1 official_feasible=1 wall=418.0s
+[2026-12-03 14:57:42] START v11_active_random_s1 method=random seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:57:55] DONE v11_active_cmaes_s0 status=TRAINED stop=None steps=180 bestR=4.125035138872833 official_evals=1 official_feasible=1 wall=430.7s
+[2026-12-03 14:57:55] START v11_active_cmaes_s1 method=cmaes seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:59:28] DONE v11_active_old_sac_s0 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=3 official_feasible=3 wall=524.6s
+[2026-12-03 14:59:28] START v11_active_old_sac_s1 method=sac_b2_v3 seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:59:33] DONE v11_active_new_sac_s0 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=3 official_feasible=3 wall=529.8s
+[2026-12-03 14:59:33] START v11_active_new_sac_s1 method=sac_engineering seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 15:04:17] DONE v11_active_random_s1 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=1 official_feasible=1 wall=395.5s
+[2026-12-03 15:04:17] START v11_active_random_s2 method=random seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 15:05:21] DONE v11_active_cmaes_s1 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=1 official_feasible=1 wall=446.0s
+[2026-12-03 15:05:21] START v11_active_cmaes_s2 method=cmaes seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 15:08:07] DONE v11_active_old_sac_s1 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=3 official_feasible=3 wall=518.6s
+[2026-12-03 15:08:07] START v11_active_old_sac_s2 method=sac_b2_v3 seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 15:08:16] DONE v11_active_new_sac_s1 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=3 official_feasible=3 wall=522.8s
+[2026-12-03 15:08:16] START v11_active_new_sac_s2 method=sac_engineering seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 15:11:09] DONE v11_active_random_s2 status=TRAINED stop=None steps=180 bestR=3.8184445098939714 official_evals=1 official_feasible=1 wall=411.4s
+[2026-12-03 15:12:31] DONE v11_active_cmaes_s2 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=1 official_feasible=1 wall=430.1s
+[2026-12-03 15:16:36] DONE v11_active_old_sac_s2 status=TRAINED stop=None steps=180 bestR=3.8184445098939714 official_evals=3 official_feasible=3 wall=508.7s
+[2026-12-03 15:16:49] DONE v11_active_new_sac_s2 status=TRAINED stop=None steps=180 bestR=3.8184445098939714 official_evals=3 official_feasible=3 wall=513.0s
+[2026-12-03 15:17:15] COMPARISON rebuilt from 12 existing runs (equal budget 180); no experiment executed

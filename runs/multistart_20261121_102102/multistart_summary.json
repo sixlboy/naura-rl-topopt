@@ -1,0 +1,329 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "algorithm": "Phase5 Multi-Start Volume-Cap Discrete Search (thermal adjoint)",
+  "volume_mode": "fixed",
+  "volume_cap": 0.45,
+  "n_iter": 8,
+  "per_iter": 3,
+  "starts": {
+    "Original": {
+      "start_name": "Original",
+      "initial_objective_K": 62.09211034056856,
+      "best_objective_K": 62.09211034056856,
+      "initial_volume": 0.10597140454163162,
+      "best_volume": 0.10597140454163162,
+      "binary_initial_K": 62.09211034056856,
+      "binary_best_K": 62.09211034056856,
+      "feasible": true,
+      "pde_calls": 2,
+      "wall_time_s": 0.1635874998755753,
+      "iterations": 0,
+      "history": []
+    },
+    "SIMP-Binary": {
+      "start_name": "SIMP-Binary",
+      "initial_objective_K": 61.70062207469564,
+      "best_objective_K": 61.60116545454046,
+      "initial_volume": 0.15895710681244743,
+      "best_volume": 0.15895710681244743,
+      "binary_initial_K": 61.70062207469564,
+      "binary_best_K": 61.60116545454046,
+      "feasible": true,
+      "pde_calls": 33,
+      "wall_time_s": 0.897043599979952,
+      "iterations": 8,
+      "history": [
+        {
+          "iter": 0,
+          "J": 61.6209498640088,
+          "best_J": 61.6209498640088,
+          "volume": 0.15895710681244743,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.11377549986355007
+        },
+        {
+          "iter": 1,
+          "J": 61.609758488927824,
+          "best_J": 61.609758488927824,
+          "volume": 0.15895710681244743,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.2119886998552829
+        },
+        {
+          "iter": 2,
+          "J": 61.60453187847352,
+          "best_J": 61.60453187847352,
+          "volume": 0.15895710681244743,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.3162370999343693
+        },
+        {
+          "iter": 3,
+          "J": 61.602109669039905,
+          "best_J": 61.602109669039905,
+          "volume": 0.15895710681244743,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.4109544998500496
+        },
+        {
+          "iter": 4,
+          "J": 61.601355918176885,
+          "best_J": 61.601355918176885,
+          "volume": 0.15895710681244743,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.5109794999007136
+        },
+        {
+          "iter": 5,
+          "J": 61.60116545454046,
+          "best_J": 61.60116545454046,
+          "volume": 0.15895710681244743,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.6049900997895747
+        },
+        {
+          "iter": 6,
+          "J": 61.60116545454046,
+          "best_J": 61.60116545454046,
+          "volume": 0.15895710681244743,
+          "stall": 1,
+          "connected": true,
+          "elapsed_s": 0.7039748998358846
+        },
+        {
+          "iter": 7,
+          "J": 61.60116545454046,
+          "best_J": 61.60116545454046,
+          "volume": 0.15895710681244743,
+          "stall": 2,
+          "connected": true,
+          "elapsed_s": 0.8015465999487787
+        }
+      ]
+    },
+    "Random-50%": {
+      "start_name": "Random-50%",
+      "initial_objective_K": 62.2148378210973,
+      "best_objective_K": 62.017787215134746,
+      "initial_volume": 0.3027754415475189,
+      "best_volume": 0.3027754415475189,
+      "binary_initial_K": 62.2148378210973,
+      "binary_best_K": 62.017787215134746,
+      "feasible": true,
+      "pde_calls": 33,
+      "wall_time_s": 0.8954564000014216,
+      "iterations": 8,
+      "history": [
+        {
+          "iter": 0,
+          "J": 62.13846155117708,
+          "best_J": 62.13846155117708,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.11680139997042716
+        },
+        {
+          "iter": 1,
+          "J": 62.06771329599106,
+          "best_J": 62.06771329599106,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.21501269983127713
+        },
+        {
+          "iter": 2,
+          "J": 62.05746358617617,
+          "best_J": 62.05746358617617,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.31468389998190105
+        },
+        {
+          "iter": 3,
+          "J": 62.05159986930561,
+          "best_J": 62.05159986930561,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.4067839998751879
+        },
+        {
+          "iter": 4,
+          "J": 62.04925835271585,
+          "best_J": 62.04925835271585,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.5000939997844398
+        },
+        {
+          "iter": 5,
+          "J": 62.045368325708196,
+          "best_J": 62.045368325708196,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.5965283999685198
+        },
+        {
+          "iter": 6,
+          "J": 62.04148279763467,
+          "best_J": 62.04148279763467,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.6926123998127878
+        },
+        {
+          "iter": 7,
+          "J": 62.017787215134746,
+          "best_J": 62.017787215134746,
+          "volume": 0.3027754415475189,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.7921017999760807
+        }
+      ]
+    },
+    "Random-25%": {
+      "start_name": "Random-25%",
+      "initial_objective_K": 62.02032312909582,
+      "best_objective_K": 62.01749237479234,
+      "initial_volume": 0.14970563498738435,
+      "best_volume": 0.14970563498738435,
+      "binary_initial_K": 62.02032312909582,
+      "binary_best_K": 62.01749237479234,
+      "feasible": true,
+      "pde_calls": 11,
+      "wall_time_s": 0.6319118000101298,
+      "iterations": 6,
+      "history": [
+        {
+          "iter": 0,
+          "J": 62.01852266661325,
+          "best_J": 62.01852266661325,
+          "volume": 0.14970563498738435,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.140774599974975
+        },
+        {
+          "iter": 1,
+          "J": 62.01793210020377,
+          "best_J": 62.01793210020377,
+          "volume": 0.14970563498738435,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.21888280007988214
+        },
+        {
+          "iter": 2,
+          "J": 62.01749237479234,
+          "best_J": 62.01749237479234,
+          "volume": 0.14970563498738435,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.3093167000915855
+        },
+        {
+          "iter": 3,
+          "J": 62.01749237479234,
+          "best_J": 62.01749237479234,
+          "volume": 0.14970563498738435,
+          "stall": 1,
+          "connected": true,
+          "elapsed_s": 0.37166499998420477
+        },
+        {
+          "iter": 4,
+          "J": 62.01749237479234,
+          "best_J": 62.01749237479234,
+          "volume": 0.14970563498738435,
+          "stall": 2,
+          "connected": true,
+          "elapsed_s": 0.4381769001483917
+        },
+        {
+          "iter": 5,
+          "J": 62.01749237479234,
+          "best_J": 62.01749237479234,
+          "volume": 0.14970563498738435,
+          "stall": 3,
+          "connected": true,
+          "elapsed_s": 0.5015298000071198
+        }
+      ]
+    },
+    "HeatPath": {
+      "start_name": "HeatPath",
+      "initial_objective_K": 62.62302655163974,
+      "best_objective_K": 62.035267071932914,
+      "initial_volume": 0.12195121951219512,
+      "best_volume": 0.12195121951219512,
+      "binary_initial_K": 62.62302655163974,
+      "binary_best_K": 62.035267071932914,
+      "feasible": true,
+      "pde_calls": 8,
+      "wall_time_s": 0.4699556000996381,
+      "iterations": 4,
+      "history": [
+        {
+          "iter": 0,
+          "J": 62.035267071932914,
+          "best_J": 62.035267071932914,
+          "volume": 0.12195121951219512,
+          "stall": 0,
+          "connected": true,
+          "elapsed_s": 0.15633520018309355
+        },
+        {
+          "iter": 1,
+          "J": 62.035267071932914,
+          "best_J": 62.035267071932914,
+          "volume": 0.12195121951219512,
+          "stall": 1,
+          "connected": true,
+          "elapsed_s": 0.21468020020984113
+        },
+        {
+          "iter": 2,
+          "J": 62.035267071932914,
+          "best_J": 62.035267071932914,
+          "volume": 0.12195121951219512,
+          "stall": 2,
+          "connected": true,
+          "elapsed_s": 0.27572829998098314
+        },
+        {
+          "iter": 3,
+          "J": 62.035267071932914,
+          "best_J": 62.035267071932914,
+          "volume": 0.12195121951219512,
+          "stall": 3,
+          "connected": true,
+          "elapsed_s": 0.33810960012488067
+        }
+      ]
+    }
+  },
+  "n_starts": 5,
+  "n_feasible": 5,
+  "success_rate": 1.0,
+  "best_feasible_start": "SIMP-Binary",
+  "best_feasible_binary_K": 61.60116545454046,
+  "original_initial_binary_K": 62.09211034056856,
+  "original_best_binary_K": 62.09211034056856,
+  "improvement_vs_original_K": 0.49094488602810316,
+  "total_pde_calls": 87,
+  "total_wall_time_s": 3.0579548999667168,
+  "note": "Multi-start gain vs algorithm gain: compare each start's initial->best delta (algorithm) with best-across-starts minus best-initial (start selection). All final designs use the unified binary PDE re-evaluation. DEMO / NOT OFFICIAL."
+}

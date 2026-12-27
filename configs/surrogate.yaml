@@ -1,0 +1,16 @@
+# Neural surrogate model (formal training launched by USER only)
+surrogate:
+  hidden: [128, 128]
+  lr: 0.001
+  weight_decay: 0.00001
+  batch_size: 64
+  max_epochs: 200
+  patience: 20
+  n_ensemble: 3
+  group_fraction: [0.7, 0.15, 0.15]
+  device: auto
+  seed: 0
+geometry:
+  nx: 31
+  ny: 23
+provenance: "DEMO / NOT OFFICIAL"

@@ -1,0 +1,197 @@
+{
+  "schema": "official_rl.formula_audit/1",
+  "checks": {
+    "formula_code_map": {
+      "schema": "official_rl.formula_code_map/1",
+      "items": [
+        {
+          "equation": "div[sigma(T) grad phi] = 0",
+          "code": "official3d.electric.solve_electric (FV harmonic face conductance)",
+          "units": "phi in V, sigma in S/m",
+          "fidelity": "L1 SCREEN_ONLY isothermal / L3 coupled sigma(T)"
+        },
+        {
+          "equation": "J = -sigma grad phi",
+          "code": "official3d.electric.solve_electric (face flux g*dV, pad_current)",
+          "units": "A/m^2 (face integral gives A)",
+          "fidelity": "same solve as phi"
+        },
+        {
+          "equation": "q_J = sigma |grad phi|^2",
+          "code": "official3d.electric.solve_electric (q per cell, face split)",
+          "units": "W per cell; q_volumetric() -> W/m^3",
+          "fidelity": "same solve; unit tag W_PER_CELL vs W_PER_M3 is enforced"
+        },
+        {
+          "equation": "P_in = integral q_J dV = U I = U^2/R",
+          "code": "ElectricSolution.power_imbalance / joule_integral_W",
+          "units": "W",
+          "fidelity": "exact discrete identity ~1e-14"
+        },
+        {
+          "equation": "rho cp dT/dt = div(k grad T) + q_J",
+          "code": "official3d.thermal.solve_transient (backward Euler)",
+          "units": "W/m^3 source, K state",
+          "fidelity": "L3 / DIAGNOSTIC_300W_NOT_OFFICIAL"
+        },
+        {
+          "equation": "steady: -div(k grad T) = q_J - radiative/electrode loss",
+          "code": "official3d.thermal.solve_steady + radiation.RadiationModel.solve",
+          "units": "W/m^3, W",
+          "fidelity": "300 W prescribed power is DIAGNOSTIC; 100 V has no steady state"
+        },
+        {
+          "equation": "F(0-3um,T) = blackbody Planck band fraction",
+          "code": "official3d.materials.planck_band_fraction",
+          "units": "dimensionless",
+          "fidelity": "blackbody spectrum only; NOT tungsten effective output"
+        },
+        {
+          "equation": "V_analytic = pi (D/2)^2 H",
+          "code": "OfficialSpec.volume_m3",
+          "units": "m^3 -> mm^3",
+          "fidelity": "analytic 294.5243 mm^3"
+        },
+        {
+          "equation": "V_design = n_cells * (0.1mm)^3",
+          "code": "official3d.multires3d.design_grid / VoxelGrid.volume",
+          "units": "mm^3",
+          "fidelity": "296400 cells = 296.400 mm^3 (integer equality constraint)"
+        }
+      ],
+      "integrity": {
+        "official_voltage_modified": false,
+        "temperature_limit_modified": false,
+        "material_properties_modified": false,
+        "volume_constraint_modified": false,
+        "formal_reward_produced": false
+      }
+    },
+    "power_identity": {
+      "schema": "official_rl.power_identity/1",
+      "voltage_V": 100.0,
+      "note": "identity test only; the four R values are NOT the same temperature and are NOT a physical performance claim",
+      "rows": [
+        {
+          "R_Ohm": 0.008038,
+          "basis": "SCREEN_ONLY 300 K",
+          "P_from_identity_W": 1244090.5698,
+          "P_expected_W": 1244090.0,
+          "relative_error": 4.6e-07,
+          "current_A": 12440.905698,
+          "P_checks_U_I": true,
+          "pass": true
+        },
+        {
+          "R_Ohm": 0.009402,
+          "basis": "SCREEN_ONLY 300 K",
+          "P_from_identity_W": 1063603.4886,
+          "P_expected_W": 1063600.0,
+          "relative_error": 3.28e-06,
+          "current_A": 10636.034886,
+          "P_checks_U_I": true,
+          "pass": true
+        },
+        {
+          "R_Ohm": 3.774,
+          "basis": "0-D feasibility estimate",
+          "P_from_identity_W": 2649.7085,
+          "P_expected_W": 2649.71,
+          "relative_error": 5.5e-07,
+          "current_A": 26.497085,
+          "P_checks_U_I": true,
+          "pass": true
+        },
+        {
+          "R_Ohm": 3.034,
+          "basis": "0.5 mm field estimate",
+          "P_from_identity_W": 3295.9789,
+          "P_expected_W": 3295.98,
+          "relative_error": 3.3e-07,
+          "current_A": 32.959789,
+          "P_checks_U_I": true,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "blackbody_fraction": {
+      "schema": "official_rl.blackbody_fraction/1",
+      "rows": [
+        {
+          "T_K": 2500.0,
+          "F_0_3um": 0.834367,
+          "expected": 0.8344,
+          "abs_error": 3.3e-05,
+          "pass": true
+        },
+        {
+          "T_K": 3000.0,
+          "F_0_3um": 0.889989,
+          "expected": 0.89,
+          "abs_error": 1.1e-05,
+          "pass": true
+        },
+        {
+          "T_K": 3273.15,
+          "F_0_3um": 0.910345,
+          "expected": 0.9103,
+          "abs_error": 4.5e-05,
+          "pass": true
+        }
+      ],
+      "monotone_in_T": true,
+      "note": "blackbody spectral fraction only; NOT tungsten effective 0-3 um output, which needs emissivity/self-occlusion/re-radiation",
+      "pass": true
+    },
+    "volume_conventions": {
+      "schema": "official_rl.volume_conventions/1",
+      "analytic_billet_mm3": 294.524311,
+      "analytic_expected_mm3": 294.5243112740431,
+      "design_lattice_cells": 296400,
+      "design_lattice_mm3": 296.4,
+      "solve_lattice_0p5mm_mm3": 300.0,
+      "design_vs_analytic_pct": 0.636854,
+      "envelope_diameter_cells": 80,
+      "note": "the integer equal-volume constraint is enforced on the 0.1 mm DESIGN lattice; analytic and solve-lattice volumes are reported separately, never substituted",
+      "pass": true
+    },
+    "electric_power_conservation": {
+      "schema": "official_rl.electric_conservation/1",
+      "solve_mesh_hash": "sha256:60587d464545d045486464b8ce1d6169",
+      "n_cells": 2400,
+      "R_Ohm": 4.060000000000066e-05,
+      "P_integral_W": 246305418.71921182,
+      "P_UI_W": 246305418.71920782,
+      "P_U2R_W": 246305418.71920782,
+      "P_from_volumetric_W": 246305418.71921185,
+      "relative_errors": {
+        "integral_vs_UI_rel": 0.0,
+        "integral_vs_U2R_rel": 0.0,
+        "volumetric_vs_cell_rel": 0.0
+      },
+      "current_imbalance": 0.0,
+      "pass": true
+    },
+    "thermal_transient": {
+      "equation": "rho cp dT/dt = div(k grad T) + q_J",
+      "code": "official3d.thermal.solve_transient",
+      "right_censoring": "finite horizon without hitting 3273.15 K is RIGHT_CENSORED, not a steady-state PASS",
+      "no_steady_state_at_100V": true,
+      "official_T_max_K": null
+    }
+  },
+  "summary": {
+    "power_identity": true,
+    "blackbody_fraction": true,
+    "volume_conventions": true,
+    "electric_power_conservation": true
+  },
+  "pass": true,
+  "integrity": {
+    "official_voltage_modified": false,
+    "temperature_limit_modified": false,
+    "material_properties_modified": false,
+    "volume_constraint_modified": false
+  }
+}

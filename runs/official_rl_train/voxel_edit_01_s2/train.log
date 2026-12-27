@@ -1,0 +1,16 @@
+[19:54:59] START method=sac_engineering seed=2 total_steps=180 device=auto
+[19:54:59] INIT strategy=feasible candidate=v6best_start grading=UNVERIFIED
+[19:56:00] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1674.4512477086841, "P_rad_band1_W": 240.92287991429546}
+[19:56:00] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[19:56:00] step 0/180 stage=A_geometry_capability reward=-0.050 bestR=None updates=0 critic=None dt=0.30s
+[19:56:56] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[19:57:04] step 50/180 stage=B_electric_topology reward=0.129 bestR=4.155390379793314 updates=28 critic=0.15219604969024658 dt=1.60s
+[19:57:16] EVENT CHECKPOINT: {}
+[19:57:58] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[19:59:25] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1688.892642244178, "P_rad_band1_W": 240.83792537158982}
+[19:59:38] step 100/180 stage=C_thermal_constraint reward=0.038 bestR=4.15707155819311 updates=78 critic=0.08570533990859985 dt=1.37s
+[20:00:56] EVENT CHECKPOINT: {}
+[20:01:13] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[20:02:19] step 150/180 stage=D_multi_physics reward=-0.387 bestR=4.159311591517653 updates=128 critic=0.08922319114208221 dt=1.75s
+[20:03:53] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1686.043898780648, "P_rad_band1_W": 240.69989997535706}
+[20:03:55] DONE status=TRAINED steps=180 stop_reason=None bestR=4.159311591517653 history=None

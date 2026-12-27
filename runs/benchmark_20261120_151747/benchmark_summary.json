@@ -1,0 +1,7 @@
+{
+  "backend": "FAST-DEMO",
+  "n_seeds": 1,
+  "n_results": 4,
+  "provenance": "DEMO / NOT OFFICIAL",
+  "note": "No cross-precision ranking. Stress unavailable in fast solver."
+}

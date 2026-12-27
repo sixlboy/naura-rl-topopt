@@ -1,0 +1,25 @@
+# Fair benchmark configuration
+benchmark:
+  methods: ["Full Solid", "Volume-Matched Baseline", "Original", "SIMP-MMA", "MultiStart-MMA", "SIMP+Binary", "RobustSIMP", "BESO", "CMA-ES", "Random Search", "RandomSearch+Local", "SAC", "SAC+Local", "SAC+MMA"]
+  n_seeds: 3
+  cma_es_max_evals: 80
+  rl_max_evals: 80
+  mma_local_iter: 15
+  robust_delta: 0.10
+  robust_iter: 12
+  beso_iter: 12
+  beso_exchanges: 4
+  backend: fast
+  heat_load_cases: [1.0, 0.7, 1.4]
+  train_case_factor: 1.0
+  sac_checkpoint: ""
+  evaluate_binary: true
+  include_unseen_position: true
+  unseen_position_window: [0.45, 0.85, 0.05, 0.20]
+  include_unseen_convection: true
+  unseen_h_factor: 0.6
+  amortization_tasks: [1, 5, 20]
+geometry:
+  nx: 41
+  ny: 29
+provenance: "DEMO / NOT OFFICIAL"

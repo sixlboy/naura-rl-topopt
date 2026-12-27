@@ -1,0 +1,31 @@
+{
+  "step": 600,
+  "tag": "step_00600",
+  "voltage_V": 100.0,
+  "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+  "status": "OK",
+  "T_max_K": 3134.9347836201464,
+  "T_limit_K": 3273.15,
+  "R_Ohm": 12.829290705063885,
+  "P_W": 779.4663189214677,
+  "P_rad_all_W": 779.4376046594405,
+  "P_rad_band1_W": 693.4964090642775,
+  "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+  "energy_imbalance": 3.68383614920145e-05,
+  "safety_margin_K": 138.2152163798537,
+  "temperature_uniformity": 0.2019287696295713,
+  "coarse_mesh_hash": "sha256:7377cf078575cd7fe992a7aa7c9f288b",
+  "design_geometry_hash": "sha256:b917002c7731842f74811a6ad7b2413d",
+  "checks": {
+    "steady_converged": true,
+    "T_below_official_limit": true,
+    "equal_volume_design_lattice": true,
+    "single_connectivity": true,
+    "coarse_guard_rankable": true
+  },
+  "feasible": true,
+  "seconds": 52.7083,
+  "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+  "formal_objective": null,
+  "n_feasible_rechecks": 7
+}

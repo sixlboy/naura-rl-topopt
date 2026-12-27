@@ -1,0 +1,273 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "bench_version": "phase6_v2_bench_v2",
+  "physical_model": "heat_fv_v2_area_weighted + thermoelastic_cst_v1 (no convection, top cold plate, area-weighted 0.137 W)",
+  "grid": {
+    "nx": 61,
+    "ny": 43,
+    "nodes": 2623
+  },
+  "objective": "mean",
+  "objective_definition": "mean temperature of the chip top face; excess = mean - 300 K = R_th * Q",
+  "volume_cap_design": 0.15,
+  "volume_cap_full_field": 0.22367518109035459,
+  "budget": {
+    "n_iter": 8,
+    "per_iter": 4,
+    "simp_iter": 10,
+    "seed": 0
+  },
+  "rows": [
+    {
+      "method": "Original",
+      "state": "binary",
+      "objective_K": 365.31358418913436,
+      "chip_mean_K": 365.31358418913436,
+      "excess_K": 65.31358418913436,
+      "std_K": 0.011252431533740753,
+      "max_K": 365.32601835127275,
+      "design_fill": 0.0,
+      "full_vf": 0.15974075486084635,
+      "stress_MPa": 0.8236808326611453,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "pde_calls": 0,
+      "role": "reference: design domain empty",
+      "improvement_vs_original_K": 0.0,
+      "improvement_pct": 0.0
+    },
+    {
+      "method": "Uniform-Grey",
+      "state": "continuous",
+      "objective_K": 320.23079997154,
+      "chip_mean_K": 320.23079997154,
+      "excess_K": 20.230799971540023,
+      "std_K": 0.009199158110427801,
+      "max_K": 320.24082650351465,
+      "design_fill": 0.15,
+      "full_vf": 0.22367518109035459,
+      "stress_MPa": 0.6148020442150977,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "pde_calls": 0,
+      "role": "same material, spread evenly, no topology (continuous density, not a solid)",
+      "improvement_vs_original_K": 45.08278421759434,
+      "improvement_pct": 12.340845281639885
+    },
+    {
+      "method": "Fins-4",
+      "state": "binary",
+      "objective_K": 300.9868381325827,
+      "chip_mean_K": 300.9868381325827,
+      "excess_K": 0.9868381325827045,
+      "std_K": 0.01252077318069728,
+      "max_K": 301.0016100460489,
+      "design_fill": 0.09302325581395349,
+      "full_vf": 0.19939001143728555,
+      "stress_MPa": 0.04675850773637223,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "pde_calls": 0,
+      "role": "heuristic reference: 4 straight fins",
+      "improvement_vs_original_K": 64.32674605655166,
+      "improvement_pct": 17.608637849954047
+    },
+    {
+      "method": "SIMP-MMA",
+      "state": "binary",
+      "objective_K": 334.6883507833118,
+      "chip_mean_K": 334.6883507833118,
+      "excess_K": 34.68835078331182,
+      "std_K": 0.026753912809908735,
+      "max_K": 334.7155062613244,
+      "design_fill": 0.14937388193202147,
+      "full_vf": 0.22340831109416698,
+      "stress_MPa": 1.5856843770234725,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "pde_calls": 27,
+      "role": "density optimisation + volume-preserving cut",
+      "improvement_vs_original_K": 30.62523340582254,
+      "improvement_pct": 8.383272544819164
+    },
+    {
+      "method": "BESO-from-SIMP",
+      "state": "binary",
+      "objective_K": 363.31117581524455,
+      "chip_mean_K": 363.31117581524455,
+      "excess_K": 63.31117581524455,
+      "std_K": 0.011281000727099132,
+      "max_K": 363.32364712417905,
+      "design_fill": 0.0259391771019678,
+      "full_vf": 0.17079679756004576,
+      "stress_MPa": 0.8270249155974486,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "pde_calls": 9,
+      "role": "paired exchange from the SIMP binary",
+      "improvement_vs_original_K": 2.002408373889807,
+      "improvement_pct": 0.5481341128702997
+    },
+    {
+      "method": "BESO-from-Fins",
+      "state": "binary",
+      "objective_K": 301.99181009143354,
+      "chip_mean_K": 301.99181009143354,
+      "excess_K": 1.9918100914335355,
+      "std_K": 0.036948546919187614,
+      "max_K": 302.0263368447141,
+      "design_fill": 0.046511627906976744,
+      "full_vf": 0.17956538314906595,
+      "stress_MPa": 0.09633451837383779,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "pde_calls": 41,
+      "role": "paired exchange from a connected fin layout",
+      "improvement_vs_original_K": 63.321774097700825,
+      "improvement_pct": 17.33353941333787
+    },
+    {
+      "method": "MultiStart",
+      "state": "binary",
+      "objective_K": 300.9862455028051,
+      "chip_mean_K": 300.9862455028051,
+      "excess_K": 0.9862455028051045,
+      "std_K": 0.012509029441564977,
+      "max_K": 301.001004210052,
+      "design_fill": 0.12164579606440072,
+      "full_vf": 0.21158978269157452,
+      "stress_MPa": 0.04775881552436333,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "pde_calls": 85,
+      "role": "uniform budget, best of 4 starts",
+      "improvement_vs_original_K": 64.32733868632926,
+      "improvement_pct": 17.608800074903584
+    },
+    {
+      "method": "VolMatched-Random",
+      "state": "binary",
+      "objective_K": 355.5038675012945,
+      "chip_mean_K": 355.5038675012945,
+      "excess_K": 55.50386750129451,
+      "std_K": 0.010605951510736619,
+      "max_K": 355.51522408412944,
+      "design_fill": 0.12164579606440072,
+      "full_vf": 0.21158978269157452,
+      "stress_MPa": 1.9874911123820325,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "FAIL",
+      "feasible": "FAIL",
+      "pde_calls": 3,
+      "role": "random 0/1 at the best design volume",
+      "improvement_vs_original_K": 9.809716687839853,
+      "improvement_pct": 2.685286590043981
+    }
+  ],
+  "best_binary_method": "MultiStart",
+  "best_binary_objective_K": 300.9862455028051,
+  "best_design_fill": 0.12164579606440072,
+  "grid_refinement": {
+    "fine_grid": {
+      "nx": 121,
+      "ny": 85
+    },
+    "rows": [
+      {
+        "method": "Original",
+        "objective_K_2x": 365.6810098214842,
+        "design_fill_2x": 0.011098779134295227,
+        "full_vf_2x": 0.1491492464754497
+      },
+      {
+        "method": "Uniform-Grey",
+        "objective_K_2x": null,
+        "design_fill_2x": null,
+        "full_vf_2x": null,
+        "note": "grey field: not comparable on the refined binary grid"
+      },
+      {
+        "method": "Fins-4",
+        "objective_K_2x": 300.97808787984906,
+        "design_fill_2x": 0.10344062153163153,
+        "full_vf_2x": 0.18959649975692758
+      },
+      {
+        "method": "SIMP-MMA",
+        "objective_K_2x": 333.9130560028988,
+        "design_fill_2x": 0.15937846836847946,
+        "full_vf_2x": 0.21409820126397666
+      },
+      {
+        "method": "BESO-from-SIMP",
+        "objective_K_2x": 363.5782913129805,
+        "design_fill_2x": 0.036847946725860156,
+        "full_vf_2x": 0.16042780748663102
+      },
+      {
+        "method": "BESO-from-Fins",
+        "objective_K_2x": 301.9837494726118,
+        "design_fill_2x": 0.05726970033296337,
+        "full_vf_2x": 0.16937287311618862
+      },
+      {
+        "method": "MultiStart",
+        "objective_K_2x": 300.95875266552105,
+        "design_fill_2x": 0.1318534961154273,
+        "full_vf_2x": 0.20204180845892075
+      },
+      {
+        "method": "VolMatched-Random",
+        "objective_K_2x": 353.78781310042035,
+        "design_fill_2x": 0.12963374028856825,
+        "full_vf_2x": 0.20106951871657755
+      }
+    ],
+    "ranking_coarse": [
+      "MultiStart",
+      "Fins-4",
+      "BESO-from-Fins",
+      "Uniform-Grey",
+      "SIMP-MMA",
+      "VolMatched-Random",
+      "BESO-from-SIMP",
+      "Original"
+    ],
+    "ranking_fine": [
+      "MultiStart",
+      "Fins-4",
+      "BESO-from-Fins",
+      "SIMP-MMA",
+      "VolMatched-Random",
+      "BESO-from-SIMP",
+      "Original"
+    ],
+    "best_by_fine_grid": "MultiStart",
+    "delta_K_fine_minus_coarse": {
+      "Original": -0.3674256323498639,
+      "Fins-4": 0.008750252733648267,
+      "SIMP-MMA": 0.7752947804129917,
+      "BESO-from-SIMP": -0.267115497735972,
+      "BESO-from-Fins": 0.008060618821730259,
+      "MultiStart": 0.027492837284057714,
+      "VolMatched-Random": 1.7160544008741567
+    }
+  },
+  "wall_time_s": 71.46896880003624,
+  "note": "Every binary row is a real re-solve through UnifiedEvaluator at p_eval=3.0; the grey row is labelled 'continuous'. DEMO / NOT OFFICIAL."
+}

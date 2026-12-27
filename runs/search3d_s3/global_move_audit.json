@@ -1,0 +1,86 @@
+{
+  "schema": "naura.s3_global_move_audit/1",
+  "basis": "each inherited 9s2 move applied once, block-upscaled to the 0.1 mm design lattice and verified there; R from a guarded 0.2 mm real electric PDE (SCREEN_ONLY)",
+  "initial_R_medium_Ohm": 4.14e-05,
+  "geometric_independence": {
+    "n_unique_hashes": 4,
+    "n_actions": 6
+  },
+  "rows": {
+    "region_redistribute": {
+      "status": "OK",
+      "cells_moved": 14125,
+      "fraction_of_billet_moved_pct": 4.708333333333333,
+      "geodesic_min_cells": 149.0,
+      "tortuosity": 1.0,
+      "min_cross_section_cells": 1300,
+      "min_xy_branches": 1,
+      "R_medium_Ohm": 4.457638084332227e-05,
+      "gain_vs_initial": 1.0767241749594754,
+      "connectivity_ok": true,
+      "min_gap_cells": 3.0,
+      "shortcut_flag": "SHORTCUT_REDUCED",
+      "phantom_edges": 0,
+      "medium_rankable": true,
+      "hash_after": "sha256:ff3d0f45af5285e51a9160e11f41570a"
+    },
+    "path_extend": {
+      "status": "OK",
+      "cells_moved": 9125,
+      "fraction_of_billet_moved_pct": 3.041666666666667,
+      "geodesic_min_cells": 149.0,
+      "tortuosity": 1.0,
+      "min_cross_section_cells": 1475,
+      "min_xy_branches": 1,
+      "R_medium_Ohm": 4.236487076684938e-05,
+      "gain_vs_initial": 1.023306057170275,
+      "connectivity_ok": true,
+      "min_gap_cells": 3.0,
+      "shortcut_flag": "SHORTCUT_REDUCED",
+      "phantom_edges": 0,
+      "medium_rankable": true,
+      "hash_after": "sha256:67fc5097d63fc68cab16e5ebf3048370"
+    },
+    "curve_reroute": {
+      "status": "OK",
+      "cells_moved": 250,
+      "fraction_of_billet_moved_pct": 0.08333333333333334,
+      "geodesic_min_cells": 149.0,
+      "tortuosity": 1.0,
+      "min_cross_section_cells": 1950,
+      "min_xy_branches": 1,
+      "R_medium_Ohm": 3.987013493451102e-05,
+      "gain_vs_initial": 0.9630467375485755,
+      "connectivity_ok": true,
+      "min_gap_cells": 3.0,
+      "shortcut_flag": "SHORTCUT_REDUCED",
+      "phantom_edges": 0,
+      "medium_rankable": true,
+      "hash_after": "sha256:3ae3cb06a3c3212b436e1001c5ddab7b"
+    },
+    "cross_section_change": {
+      "status": "OK",
+      "cells_moved": 375,
+      "fraction_of_billet_moved_pct": 0.125,
+      "geodesic_min_cells": 149.0,
+      "tortuosity": 1.0,
+      "min_cross_section_cells": 1925,
+      "min_xy_branches": 1,
+      "R_medium_Ohm": 4.0012939838524316e-05,
+      "gain_vs_initial": 0.9664961313653218,
+      "connectivity_ok": true,
+      "min_gap_cells": 3.0,
+      "shortcut_flag": "SHORTCUT_REDUCED",
+      "phantom_edges": 0,
+      "medium_rankable": true,
+      "hash_after": "sha256:c02a3b798ff112afdd84b9d0b5b57dfd"
+    },
+    "multiscale_update": {
+      "status": "ILLEGAL_ON_REVALIDATION",
+      "reason": "global move violates fixed pads, volume or connectivity"
+    },
+    "implicit_field_update": {
+      "status": "NO_LEGAL_PROPOSAL"
+    }
+  }
+}

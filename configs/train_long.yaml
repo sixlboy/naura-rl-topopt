@@ -1,0 +1,98 @@
+# =============================================================================
+# Long-budget continuation / replication of the REAL 3-D SAC training
+#
+# Use with E:\Apps\Python312\python.exe (torch 2.11.0+cu128, RTX 5070 Ti).
+# Physics parameters are NOT touched: 100 V / 3000 degC / tungsten properties /
+# 296400-cell equal volume stay frozen (AGENTS #55/#68/#87).
+#
+# Stage weights 1:1:1:9 put the first 30% of the budget into A/B/C and the
+# remaining 70% into D.  With total_steps=20000 the first three stages end at
+# step 6000, so a run RESUMED from the completed 6000-step checkpoint goes
+# straight into the multi-physics stage instead of replaying A/B/C.
+# =============================================================================
+schema: official_rl.experiments/1
+
+experiments_dir: runs/official_rl_train/experiments
+
+compute:
+  root: runs
+  device: cuda
+  lr: 0.0003
+  batch_size: 64
+  updates_per_step: 1
+  warmup_steps: 48
+  tau: 0.005
+  gamma: 0.99
+  aux_weight: 0.05
+  checkpoint_every: 250
+  thermal_period: 20
+  official_eval_period: 100
+  official_eval_n_rays: 16
+  stagnation_window: 400
+  stagnation_min_new_structures: 4
+  repeat_window: 120
+  max_pde_error_rate: 0.90
+  curriculum_mode: fractional
+
+  # ---- integrated real-time monitoring (this SAME training loop) ----------
+  # Rich terminal table (N/A when a metric genuinely does not exist).
+  monitor_enabled: true
+  terminal_monitor: true
+  terminal_refresh_s: 1.0
+  # Six TensorBoard groups: rollout/eval/train/exploration/physics/system.
+  tensorboard: true
+  monitor_log_every: 100          # aggregate CSV/JSONL write cadence
+  monitor_window: 100
+  # Fixed, isolated evaluation: no gradient update, no replay write, no
+  # normaliser update; uses a SEPARATE environment and a fresh signal.
+  eval_period: 5000
+  eval_steps: 16
+  eval_stage: B_electric_topology
+  eval_seed_offset: 10000
+  eval_deterministic: true
+  record_best_solution: true
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 9
+
+equal_budget_steps: 20000
+
+runs:
+  # ---- PATH A: continue from the finished 6000-step checkpoint -------------
+  # Before using this, copy the checkpoint directory:
+  #   cp -r runs/official_rl_train/sac_full_s0_6000 \
+  #         runs/official_rl_train/sac_full_s0_20000_resume
+  # Then run with --resume --only sac_full_s0_20000_resume
+  - name: sac_full_s0_20000_resume
+    method: sac_full
+    seed: 0
+    total_steps: 20000
+    history_stride: 40
+    record_history: true
+
+  # ---- PATH B: fresh long run (do NOT copy/run with --resume) --------------
+  - name: sac_full_s0_20000
+    method: sac_full
+    seed: 0
+    total_steps: 20000
+    history_stride: 40
+    record_history: true
+
+  # ---- second seed, only if you want stability at the long budget ---------
+  - name: sac_full_s1_20000
+    method: sac_full
+    seed: 1
+    total_steps: 20000
+    history_stride: 40
+    record_history: true
+
+  # ---- same-budget baseline: without this, a longer SAC run is not evidence
+  - name: random_s0_20000
+    method: random
+    seed: 0
+    total_steps: 20000
+    history_stride: 0
+    record_history: false

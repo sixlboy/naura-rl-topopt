@@ -1,0 +1,83 @@
+{
+  "schema": "official_rl.comparison/1",
+  "equal_budget_steps": 500,
+  "fairness": {
+    "same_action_space": true,
+    "same_physics_evaluator": true,
+    "same_curriculum_proportions": true,
+    "same_total_budget": true,
+    "note": "all methods use the same 12-D hierarchical action space, the same L1 SCREEN_ONLY isothermal PDE and the same 300 W diagnostic / official 100 V re-checks; the equal-budget table contains only runs whose PLANNED length equals the budget, so curriculum exposure is identical"
+  },
+  "equal_budget": [
+    {
+      "run": "v9_probe_sac",
+      "method": "sac_b2_v3",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 500,
+      "best_screen_R_Ohm": 4.154714272833465,
+      "screen_R_median_Ohm": 2.661616036605578,
+      "valid_action_ratio": 0.096,
+      "n_gradient_updates": 493,
+      "n_official_100v_evals": 6,
+      "n_official_feasible": 6,
+      "official_statuses": [
+        "OK"
+      ],
+      "pde_calls": 500,
+      "screen_pde_calls": 500,
+      "selection_pde_calls": 0,
+      "pde_calls_panel_legacy": 500,
+      "pde_by_fidelity": {
+        "screen_l1_solves": 500,
+        "diagnostic_300w_solves": 12,
+        "official_100v_solves": 6,
+        "official_100v_seconds": 343.634,
+        "diagnostic_300w_seconds": 560.331
+      },
+      "high_fidelity_100v_solves": 6,
+      "corrected": {
+        "method": "sac_b2_v3",
+        "pbrs_enabled": false,
+        "pbrs_reward_version": null,
+        "pbrs_noop_shaping_suppressed": 0,
+        "constraint_critic_enabled": false,
+        "constraint_cost_valid_rate": null,
+        "physics_aux_enabled": false,
+        "n_transient_solves": 0,
+        "transient_seconds": 0.0,
+        "final_lambda": null
+      },
+      "wall_seconds_to_budget": 1402.776,
+      "n_distinct_geometry_candidates": 48,
+      "device": "cuda",
+      "physics_cost": {
+        "official_100v_solves": 6,
+        "official_100v_seconds": 343.634,
+        "diagnostic_300w_solves": 12,
+        "diagnostic_300w_seconds": 560.331,
+        "candidate_selection_solves": 0,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 500,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics. candidate_selection_solves are the real coarse electric PDEs spent ranking several proposals per step (non-zero only for global_search) and are included in the ledger pde_calls"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:10aa130a60aab9c687982699b6ace5e3",
+        "n_cells": 296400,
+        "mask_npy": "runs\\official_rl_train\\v9_probe_sac\\best_design.npy"
+      },
+      "trained_weights": "runs\\official_rl_train\\v9_probe_sac\\checkpoints\\final.pt"
+    }
+  ],
+  "extended": [],
+  "ranking_equal_budget_best_screen_R": [
+    "v9_probe_sac"
+  ],
+  "ranking_equal_budget_valid_action_ratio": [
+    "v9_probe_sac"
+  ],
+  "official_feasible_structures_total": 6,
+  "caveat": "best_screen_R is a SCREEN_ONLY coarse-lattice quantity, not an official performance metric. No official score is produced while radiation / lifetime are UNVERIFIED and no 100 V candidate converges below the 3000 degC limit.",
+  "generated_at": "2026-12-02 11:10:07"
+}

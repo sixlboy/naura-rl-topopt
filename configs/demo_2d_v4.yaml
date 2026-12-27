@@ -1,0 +1,123 @@
+# Phase-8 model v4 — three switchable dies on a plate cooled from BOTH ends.
+# DEMO / NOT OFFICIAL.  Every constant is a documented placeholder; none of it
+# is an official competition value.  See reports/phase8_physical_cases.md for
+# the justification of each choice, and reports/phase8_topology_variation.md for
+# the measured discretisation error.
+#
+# Differences vs configs/demo_2d_v3.yaml (phase 7, FROZEN — never edited):
+#   * THREE identical dies at x = 28 / 60 / 92 mm  -> load POSITION is a variable
+#   * TWO real liquid-cooled end walls (Robin)     -> cold-source switching is a
+#                                                    boundary parameter, not a
+#                                                    Dirichlet pin on a surface
+#                                                    with no cold plate behind it
+#   * cooling strength h_eq is an explicit parameter (contact + convection)
+#   * die-to-die isolation gaps SUBTRACTED from the carrier (v3 defect fixed)
+#   * condition table: 15 conditions in 3 families + frozen train/val/test split
+geometry:
+  kind: rectangle
+  length: 0.12
+  width: 0.08
+  nx: 61                 # working grid (2 mm cells -> 61 x 41)
+  ny: 41
+  thickness: 0.005       # out-of-plane thickness, m
+  # the v4 builder uses phase8 node ranges; these stay for schema compatibility
+  design_window: [0.0667, 0.9333, 0.2, 0.95]
+  fixed_solid_border: 0.0
+  eval_window: [0.15, 0.85, 0.10, 0.15]
+  source_window: [0.15, 0.85, 0.10, 0.15]
+  clamp_window: [0.0, 1.0, 0.0, 0.025]
+physics:
+  k_solid: 180.0         # W/(m K)  DEMO aluminium-like spreader
+  k_void: 0.2            # W/(m K)  still air at 1 atm (NOT vacuum)
+  volumetric_heat: 1.5625e6  # W/m^3  reference: 1.5 W over 3 x 64 mm^2 x 5 mm
+  dirichlet_T: 300.0     # K       coolant inlet temperature
+  dirichlet_window: [0.0, 1.0, 0.0, 0.0]   # unused: cooling is Robin on the walls
+  convection_h: 12.0     # W/(m^2 K) natural convection, DISABLED below
+  ambient_T: 300.0
+  convection_enabled: false
+  target_T: 300.0        # == coolant temperature, so RMSE is a rise norm
+  solver: spsolve
+  rtol: 1.0e-10
+  max_iter: 5000
+  source_area_weighting: false   # per-node weights are computed by the builder
+  # thermo-structural (DEMO, unverified against COMSOL)
+  E_solid: 170.0e9
+  E_void: 2.0e8
+  poisson: 0.28
+  alpha: 2.3e-5
+  T_ref: 300.0
+  structural_plane: stress
+simp:
+  p_k: 3.0
+  p_e: 3.0
+  volume_fraction: 0.15  # design-domain fill fraction, UPPER BOUND
+  filter_radius: 2.0
+  projection_beta: 4.0
+  projection_eta: 0.5
+  continuation: true
+  penalty_steps: [1.0, 2.0, 3.0]
+  beta_steps: [1.0, 2.0, 4.0]
+  max_iter: 40
+  move_limit: 0.20
+  mma_asymptote: 0.60
+  objective: hotspot     # max(T_working_surface) - T_coolant
+  min_feature_cells: 2
+rl:
+  n_basis: 24
+  basis_kind: gaussian_rbf
+  episode_length: 20
+  action_scale: 0.15
+  stress_limit: 250.0e6
+  volume_tol: 0.01
+phase8:
+  lattice_cells: [30, 20]        # 4 mm design lattice -> 31 x 21 nodes
+  # -- cooling interfaces (outer face is where the cold plate acts) --------
+  cold_left_i: [0, 1]
+  cold_right_i: [29, 30]
+  # -- fixed solid -------------------------------------------------------
+  base_i: [0, 30]
+  base_j: [0, 1]
+  device_i: [2, 28]
+  device_j: [2, 3]
+  # -- three 16 x 4 mm die slots at x = 24-40 / 52-68 / 80-96 mm --------
+  source_slots: [[6, 10], [13, 17], [20, 24]]
+  # -- design domain + obstacles ----------------------------------------
+  design_i: [2, 28]
+  design_j: [4, 19]
+  # mirror-symmetric obstacles (i -> 30-i): two clamping bosses above the two
+  # die-to-die isolation gaps + one central cable lead-through
+  obstacles: [[10, 12, 8, 12], [18, 20, 8, 12], [14, 16, 15, 19]]
+  # -- thermal boundary parameters --------------------------------------
+  T_coolant_K: 300.0
+  total_power_W: 1.5             # 3 x 0.5 W nominal
+  wall_area_m2: 4.0e-4           # 80 mm x 5 mm outer face per wall
+  sink_nominal_h: 4000.0         # W/(m^2 K) equivalent (1/6000 + 5e-5)
+  sink_weak_h: 1200.0
+  sink_strong_h: 8000.0
+  # -- objectives / constraints ------------------------------------------
+  objective: hotspot
+  uniformity_limit_K: 12.0
+  displacement_limit_m: 2.0e-4
+  stress_limit_Pa: 250.0e6
+  # -- experiments -------------------------------------------------------
+  volume_cap_design: 0.15
+  fixed_volume_design: 0.15
+  mesh_cells: [30, 60, 120, 240]
+  working_cells: 60
+  verify_cells: 120
+  finest_cells: 240
+  simp_iter: 40
+  beso_iter: 20
+  per_iter: 4
+  cmaes_evals: 160
+  multistart_starts: 2
+  seed: 0
+  # -- admission thresholds (phase-8 revision, see rl/admission_v4.py) ----
+  c1_ratio_min: 5.0
+  c2_relative_gain_min: 0.05
+  c3_sensitive_fraction_min: 0.30
+  c4_penalty_min_K: 2.0
+  c4_relative_penalty_min: 0.02
+  c5_seconds_min: 1.0
+  c5_budget_min: 1000.0
+provenance: "DEMO / NOT OFFICIAL"

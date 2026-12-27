@@ -1,0 +1,16 @@
+# 低成本基准配置（用于快速验证；非全量实验）
+geometry:
+  nx: 21
+  ny: 15
+benchmark:
+  methods: ["Original", "SIMP-MMA", "MultiStart-MMA", "CMA-ES", "Random Search", "SAC", "SAC+MMA"]
+  n_seeds: 1
+  cma_es_max_evals: 12
+  rl_max_evals: 12
+  mma_local_iter: 5
+  backend: fast
+  heat_load_cases: [1.0, 1.4]
+  train_case_factor: 1.0
+  sac_checkpoint: ""
+  evaluate_binary: true
+provenance: "DEMO / NOT OFFICIAL"

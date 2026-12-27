@@ -1,0 +1,19 @@
+{
+  "image": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\final_shape.png",
+  "mask": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\best_feasible_mask.npy",
+  "geometry_hash_sha256": "4187e8d75b1e71d1681a",
+  "shape": [
+    80,
+    80,
+    150
+  ],
+  "cells": 296400,
+  "camera": {
+    "elev": 35.264,
+    "azim": -45.0
+  },
+  "source": "hierarchical_rl seed 1 | 0.2 mm edit voxel",
+  "feasibility": "SCREEN_ONLY",
+  "renderer": "visualization/field_views.py::render_geometry (Phase 9v)",
+  "selection": "BEST_100V_LIFETIME_RISK_SCREEN"
+}

@@ -1,0 +1,302 @@
+{
+  "schema": "official_rl.aux_ablation/1",
+  "generated_at": "2026-11-25 14:16:31",
+  "run_dir": "runs\\official_rl_train\\sac_physics_s0_2000",
+  "checkpoint": "runs\\official_rl_train\\sac_physics_s0_2000\\checkpoints\\step_01750.pt",
+  "telemetry": {
+    "source": "monitor_metrics.csv",
+    "available": true,
+    "n_steps_with_aux_trained": 20,
+    "aux_loss_samples": 20,
+    "aux_loss_mean": 1452879.8497622,
+    "aux_loss_last": 2374867.5,
+    "fallback_reason": "telemetry.jsonl has no aux_loss samples (field added after this run); the integrated monitor CSV records the same losses dict."
+  },
+  "aux_head_checkpoint_inspection": {
+    "status": "OK",
+    "n_aux_tensors": 36,
+    "all_finite": true,
+    "note": "weight scale only; NOT compared to a fresh random network (that would not prove a gradient step happened)",
+    "per_tensor": {
+      "heads.resistance_power.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.15197131037712097,
+        "finite": true
+      },
+      "heads.resistance_power.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.11895286291837692,
+        "finite": true
+      },
+      "heads.resistance_power.2.weight": {
+        "shape": [
+          2,
+          64
+        ],
+        "absmax": 0.15577305853366852,
+        "finite": true
+      },
+      "heads.resistance_power.2.bias": {
+        "shape": [
+          2
+        ],
+        "absmax": 0.09247967600822449,
+        "finite": true
+      },
+      "heads.current_density_field.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.088383249938488,
+        "finite": true
+      },
+      "heads.current_density_field.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.08813101798295975,
+        "finite": true
+      },
+      "heads.current_density_field.2.weight": {
+        "shape": [
+          8,
+          64
+        ],
+        "absmax": 0.12445083260536194,
+        "finite": true
+      },
+      "heads.current_density_field.2.bias": {
+        "shape": [
+          8
+        ],
+        "absmax": 0.09843401610851288,
+        "finite": true
+      },
+      "heads.diagnostic_temperature.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.36646610498428345,
+        "finite": true
+      },
+      "heads.diagnostic_temperature.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.30410221219062805,
+        "finite": true
+      },
+      "heads.diagnostic_temperature.2.weight": {
+        "shape": [
+          3,
+          64
+        ],
+        "absmax": 0.3810650706291199,
+        "finite": true
+      },
+      "heads.diagnostic_temperature.2.bias": {
+        "shape": [
+          3
+        ],
+        "absmax": 0.09459920972585678,
+        "finite": true
+      },
+      "heads.overtemp_risk.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.13374720513820648,
+        "finite": true
+      },
+      "heads.overtemp_risk.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.09631184488534927,
+        "finite": true
+      },
+      "heads.overtemp_risk.2.weight": {
+        "shape": [
+          1,
+          64
+        ],
+        "absmax": 0.14970219135284424,
+        "finite": true
+      },
+      "heads.overtemp_risk.2.bias": {
+        "shape": [
+          1
+        ],
+        "absmax": 0.06721965223550797,
+        "finite": true
+      },
+      "heads.action_validity.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.11367877572774887,
+        "finite": true
+      },
+      "heads.action_validity.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.089445561170578,
+        "finite": true
+      },
+      "heads.action_validity.2.weight": {
+        "shape": [
+          1,
+          64
+        ],
+        "absmax": 0.12319613993167877,
+        "finite": true
+      },
+      "heads.action_validity.2.bias": {
+        "shape": [
+          1
+        ],
+        "absmax": 0.058977242559194565,
+        "finite": true
+      },
+      "heads.improvement_probability.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.121271051466465,
+        "finite": true
+      },
+      "heads.improvement_probability.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.08796635270118713,
+        "finite": true
+      },
+      "heads.improvement_probability.2.weight": {
+        "shape": [
+          1,
+          64
+        ],
+        "absmax": 0.11767327040433884,
+        "finite": true
+      },
+      "heads.improvement_probability.2.bias": {
+        "shape": [
+          1
+        ],
+        "absmax": 0.053094424307346344,
+        "finite": true
+      },
+      "heads.self_occlusion_risk.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.08837898820638657,
+        "finite": true
+      },
+      "heads.self_occlusion_risk.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.0872274711728096,
+        "finite": true
+      },
+      "heads.self_occlusion_risk.2.weight": {
+        "shape": [
+          1,
+          64
+        ],
+        "absmax": 0.12479571998119354,
+        "finite": true
+      },
+      "heads.self_occlusion_risk.2.bias": {
+        "shape": [
+          1
+        ],
+        "absmax": 0.06402720510959625,
+        "finite": true
+      },
+      "heads.fidelity_error.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.08837170153856277,
+        "finite": true
+      },
+      "heads.fidelity_error.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.0831427350640297,
+        "finite": true
+      },
+      "heads.fidelity_error.2.weight": {
+        "shape": [
+          1,
+          64
+        ],
+        "absmax": 0.12488813698291779,
+        "finite": true
+      },
+      "heads.fidelity_error.2.bias": {
+        "shape": [
+          1
+        ],
+        "absmax": 0.061310186982154846,
+        "finite": true
+      },
+      "heads.compute_cost.0.weight": {
+        "shape": [
+          64,
+          128
+        ],
+        "absmax": 0.29735130071640015,
+        "finite": true
+      },
+      "heads.compute_cost.0.bias": {
+        "shape": [
+          64
+        ],
+        "absmax": 0.15530499815940857,
+        "finite": true
+      },
+      "heads.compute_cost.2.weight": {
+        "shape": [
+          2,
+          64
+        ],
+        "absmax": 0.21129772067070007,
+        "finite": true
+      },
+      "heads.compute_cost.2.bias": {
+        "shape": [
+          2
+        ],
+        "absmax": 0.1696919947862625,
+        "finite": true
+      }
+    }
+  },
+  "independent_geometry_heldout": {
+    "status": "HELD_OUT_NOT_AVAILABLE",
+    "reason": "no independent-geometry labelled evaluation set was produced by this campaign; the replay buffer is not persisted, so a held-out tensor comparison cannot be run honestly. No gain is claimed."
+  },
+  "verdict": {
+    "prediction_gain_claimed": false,
+    "aux_training_evidence": "real nonzero masked aux loss on 20 steps",
+    "reason": "aux heads were trained on real masked labels, but no independent geometry test set exists, so no prediction improvement can be claimed (task §7)."
+  }
+}

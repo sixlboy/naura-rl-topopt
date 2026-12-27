@@ -1,0 +1,14 @@
+[shard 0] s1_series_box:radiation_sensitive:fin step0 band1=204.18 feasible=True (62.34s)
+[shard 0] s1_series_box:radiation_sensitive:fin step1 band1=204.18 feasible=True (61.54s)
+[shard 0] s1_series_box:radiation_sensitive:fin step0 band1=204.18 feasible=True (63.42s)
+[shard 0] s1_series_box:radiation_sensitive:fin step1 band1=204.18 feasible=True (57.35s)
+[shard 0] s1_series_box:topology_safe:swap step0 band1=204.18 feasible=True (49.51s)
+[shard 0] s1_series_box:topology_safe:swap step1 band1=204.11 feasible=True (52.19s)
+[shard 0] s1_series_box:topology_safe:swap step0 band1=204.15 feasible=True (51.1s)
+[shard 0] s1_series_box:topology_safe:swap step1 band1=204.08 feasible=True (50.65s)
+[shard 0] branch_stubs:topology_safe:swap step0 band1=221.45 feasible=True (13.03s)
+[shard 0] branch_stubs:topology_safe:swap step1 band1=221.39 feasible=True (12.26s)
+[shard 0] branch_stubs:topology_safe:swap step0 band1=221.39 feasible=True (11.83s)
+[shard 0] branch_stubs:topology_safe:swap step1 band1=221.28 feasible=True (12.46s)
+[shard 0] wrote 12 samples to .\data\radiation_dataset\shard_0.jsonl in 581s
+.\data\radiation_dataset\shard_0.jsonl

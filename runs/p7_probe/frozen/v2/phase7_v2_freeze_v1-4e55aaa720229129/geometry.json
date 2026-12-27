@@ -1,0 +1,30 @@
+{
+  "nx": 41,
+  "ny": 29,
+  "n_nodes": 1189,
+  "length_m": 0.12,
+  "width_m": 0.08,
+  "source_nodes": 85,
+  "cold_nodes": 123,
+  "design_nodes": 493,
+  "fixed_solid_nodes": 208,
+  "fixed_void_nodes": 488,
+  "eval_surface_nodes": 17,
+  "meta": {
+    "geometry_version": "demo_2d_v2_physical",
+    "source_rect_m": "(0.036000000000000004, 0.084, 0.011428571428571429, 0.022857142857142857)",
+    "design_x_m": "(0.018000000000000002, 0.10200000000000001)",
+    "cold_band_m": 0.005714285714285714,
+    "iy_source_top": 8,
+    "iy_cold_first": 26,
+    "n_design_rows": 17,
+    "source_top_y_m": 0.022857142857142857,
+    "cold_first_y_m": 0.07428571428571429,
+    "design_gap_m": 0.051428571428571435,
+    "source_is_solid": true,
+    "eval_surface_role": "chip_top_face (attached to design domain)",
+    "sink_role": "cold plate top band, Dirichlet",
+    "convection_role": "disabled (all heat crosses the design domain)"
+  },
+  "mask_hash": "4e55aaa720229129"
+}

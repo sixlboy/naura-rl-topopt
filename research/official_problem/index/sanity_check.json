@@ -1,0 +1,43 @@
+{
+  "geometry": {
+    "diameter_mm": 5.0,
+    "height_mm": 15.0,
+    "aspect_ratio_h_over_d": 3.0,
+    "volume_mm3": 294.5243,
+    "cross_section_mm2": 19.635,
+    "side_area_mm2": 235.6194,
+    "total_area_mm2": 274.8894,
+    "mass_g_at_19350": 5.699
+  },
+  "discretisation_at_0p1mm": {
+    "bbox_voxels": 375000,
+    "inside_cylinder_approx": 294524,
+    "note": "1 voxel = 0.1 mm cube; official text fixes resolution, not the scheme"
+  },
+  "ohmic_check": {
+    "assumed_rho_e_3000K_ohm_m": 8.5e-07,
+    "resistance_ohm": 0.00064935,
+    "power_at_100V_W": 15399964.0,
+    "radiated_power_at_3273K_W": 626.2,
+    "ratio_dissipation_over_radiation": 24593.4,
+    "equilibrium_T_for_100V_K": 40989.0,
+    "voltage_for_3273K_equilibrium_V": 0.638,
+    "verdict": "INCONSISTENT_BY_ORDERS_OF_MAGNITUDE"
+  },
+  "evaporation_check": {
+    "gamma_e_at_2000K_g_cm2_s": "2.382e-14",
+    "gamma_e_at_2500K_g_cm2_s": "6.603e-10",
+    "gamma_e_at_3000K_g_cm2_s": "6.048e-07",
+    "mass_loss_rate_2500K_g_s": "1.815e-09",
+    "mass_loss_rate_3000K_g_s": "1.663e-06",
+    "hours_to_36pct_mass_loss_2500K": "3.140e+05",
+    "hours_to_36pct_mass_loss_3000K": "3.428e+02",
+    "failure_definition": "official: any characteristic scale change >= 20 %; 5 mm diameter shrinking 20 % means 0.5 mm radial recession, i.e. ~36 % volume loss"
+  },
+  "assumptions": [
+    "rho_e values are literature estimates, not official data",
+    "emissivity taken as the printed 0-3 um band value 0.35 everywhere",
+    "radiation to the enclosing sphere treated as black-body exchange, no self-shadowing",
+    "evaporation taken uniform over the whole surface (real problem has local hot spots)"
+  ]
+}

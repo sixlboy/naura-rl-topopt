@@ -1,0 +1,60 @@
+# Short plumbing smoke for the corrected-model driver (NOT evidence).
+# 8 steps/run; validates config -> TrainConfig -> runner -> comparison JSON.
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/_corrected_smoke
+
+compute:
+  root: runs/official_rl_train
+  device: cuda
+  lr: 0.0003
+  batch_size: 8
+  updates_per_step: 1
+  warmup_steps: 4
+  checkpoint_every: 4
+  thermal_period: 4
+  official_eval_period: 8
+  official_eval_n_rays: 8
+  curriculum_mode: fractional
+  monitor_enabled: false
+  terminal_monitor: false
+  tensorboard: false
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 8
+
+runs:
+  - name: _smoke_model_b
+    method: sac_pbrs
+    seed: 0
+    total_steps: 8
+    history_stride: 0
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: false
+    use_physics_aux: false
+    transient_period: 2
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8
+
+  - name: _smoke_model_c
+    method: sac_physics
+    seed: 0
+    total_steps: 8
+    history_stride: 0
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: true
+    constraint_eta: 0.02
+    constraint_d: 0.0
+    use_physics_aux: true
+    transient_period: 2
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8

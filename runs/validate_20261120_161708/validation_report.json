@@ -1,0 +1,64 @@
+{
+  "n_checks": 11,
+  "n_pass": 11,
+  "n_fail": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "thermal_analytic_slab",
+      "status": "PASS",
+      "detail": "max discrete Laplacian residual=0.00e+00"
+    },
+    {
+      "name": "thermal_heat_balance",
+      "status": "PASS",
+      "detail": "net residual=-5.231e-12"
+    },
+    {
+      "name": "thermal_units_K",
+      "status": "PASS",
+      "detail": "mean=300.14 K, all finite=True"
+    },
+    {
+      "name": "thermal_grid_refinement",
+      "status": "PASS",
+      "detail": "mean temps across refine: [300.2365, 300.1427, 300.1358]"
+    },
+    {
+      "name": "topology_volume_fraction",
+      "status": "PASS",
+      "detail": "volume_fraction=0.400000"
+    },
+    {
+      "name": "topology_fixed_regions",
+      "status": "PASS",
+      "detail": "fixed solid/void masks applied in design_to_field"
+    },
+    {
+      "name": "topology_filter_mass",
+      "status": "PASS",
+      "detail": "filter preserves constants: max err=2.22e-16"
+    },
+    {
+      "name": "topology_projection_gradient",
+      "status": "PASS",
+      "detail": "H(0)=0.0000 H(1)=1.0000 grad_err=9.17e-11"
+    },
+    {
+      "name": "topology_filter_chain_rule",
+      "status": "PASS",
+      "detail": "chain-rule relative error=3.62e-13"
+    },
+    {
+      "name": "topology_adjoint_gradient_vs_fd",
+      "status": "PASS",
+      "detail": "adjoint vs FD max rel error=2.928e-03 (J=19.598)"
+    },
+    {
+      "name": "optimization_invalid_rejected",
+      "status": "PASS",
+      "detail": "solver_failed design rejected as infeasible"
+    }
+  ],
+  "provenance": "DEMO / NOT OFFICIAL"
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "v10.algorithm_comparison/1",
+  "budget_steps": 900,
+  "action_mode": "v9 (multi-scale thicken/widen/open), identical for both methods",
+  "noise_floor_pct": 0.024,
+  "fixed_electrode": "GLOBAL_ELECTRODE_PAD_1MM shared by all runs",
+  "SAC": {
+    "n_runs": 3,
+    "best_band1_W_per_seed": [
+      612.35,
+      693.5,
+      649.7
+    ],
+    "mean_best_band1_W": 651.85,
+    "std_best_band1_W": 40.62,
+    "gain_vs_v6best_pct": [
+      154.17,
+      187.85,
+      169.67
+    ],
+    "mean_gain_pct": 170.56,
+    "n_credible_discoveries": 6,
+    "n_runs_beating_v6best": 3,
+    "official_eval_per_run": 10,
+    "official_feasible_per_run": 7
+  },
+  "local_search": {
+    "n_runs": 3,
+    "best_band1_W_per_seed": [
+      240.92,
+      240.92,
+      240.92
+    ],
+    "mean_best_band1_W": 240.92,
+    "std_best_band1_W": 0.0,
+    "gain_vs_v6best_pct": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_gain_pct": 0.0,
+    "n_credible_discoveries": 0,
+    "n_runs_beating_v6best": 0,
+    "official_eval_per_run": 1,
+    "official_feasible_per_run": 1
+  },
+  "distinction": {
+    "performance": "SAC dominates: mean +170.56% vs 0%; all 3 SAC seeds beat v6-best, all 3 local seeds stall at start",
+    "topology": "SAC best is LOCAL_REFINEMENT_OF_V6BEST (2480 voxels, 0.84% material) — performance breakthrough is real, but no NEW topology family was discovered"
+  },
+  "conclusion": "SAC shows genuine learned search advantage over same-budget random local search; topological novelty is limited to local refinement"
+}

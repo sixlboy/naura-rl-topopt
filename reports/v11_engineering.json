@@ -1,0 +1,137 @@
+{
+  "schema": "v11.engineering/1",
+  "candidate": "v9_sac_s2",
+  "fine_steady": {
+    "solve_h_m": 0.0001,
+    "n_solve_cells": 296400,
+    "R_Ohm": 14.345677816233191,
+    "P_in_W": 697.0740682241208,
+    "T_max_K": 3123.935579722602,
+    "band1_W": 623.2535923692865,
+    "P_rad_all_W": 697.0423222918203,
+    "status": "OK",
+    "outer_iterations": 9,
+    "wall_seconds": 277.3
+  },
+  "fine_transient": {
+    "solve_h_m": 0.0002,
+    "design_h_m": 0.0001,
+    "coarsen_k": 2,
+    "dt_s": 0.002,
+    "horizon_s": 1.0,
+    "n_steps": 500,
+    "peak_T_K": 3142.7881977435045,
+    "t_at_peak_s": 0.6960000000000005,
+    "final_T_max_K": 3125.8745619829915,
+    "final_t_s": 1.0000000000000007,
+    "steady_reached": false,
+    "energy_imbalance_all_bands": 0.18557397744971071,
+    "P_in_W": 779.8857947402455,
+    "P_rad_all_W": 635.1592858537695,
+    "wall_seconds": 345.7
+  },
+  "temperature_uniformity_split": {
+    "emissive_surface": {
+      "n_cells": 296084,
+      "T_mean_K": 1540.3785856008249,
+      "T_std_K": 682.1232160755446,
+      "CV_T": 0.4428282906889947,
+      "T_P95_K": 2874.629270287144,
+      "T_P99_K": 3017.4149823184157,
+      "T_max_K": 3123.935579722602,
+      "T_min_K": 563.1593430780606
+    },
+    "electrode_region": {
+      "n_cells": 316,
+      "T_mean_K": 1260.042110144154,
+      "T_std_K": 295.1966567160711,
+      "CV_T": 0.2342752312319938,
+      "T_P95_K": 2063.0766047092566,
+      "T_P99_K": 2181.541345571749,
+      "T_max_K": 2223.685110180125,
+      "T_min_K": 900.7223614483825
+    }
+  },
+  "real_thermoelastic": {
+    "status": "SOLVED",
+    "max_displacement_m": 6.073088845864815e-05,
+    "max_stress_Pa": 2830161576.237603,
+    "mean_stress_Pa": 2605702.383753654,
+    "n_solid_nodes": 125082,
+    "n_elements": 37252,
+    "cg_info": 0,
+    "cg_residual": 9.988064712302773e-07,
+    "small_strain_valid": false,
+    "gravity": true,
+    "fix_both_ends": true,
+    "material_note": "E/nu/alpha from literature (NOT official)",
+    "mount_note": "electrode faces fixed (PROJECT_ASSUMPTION); official mechanical mount undefined"
+  },
+  "geometry_features": {
+    "min_wall_thickness_m": 0.0004,
+    "min_wall_thickness_cells": 2.0,
+    "min_gap_m": 0.0002,
+    "min_gap_cells": 1.0,
+    "note": "Euclidean-distance-transform estimates; a voxel is a single cell so single-cell walls read ~0.2 mm.",
+    "bottom_neck_cells": 14,
+    "top_neck_cells": 19,
+    "bottom_neck_area_m2": 5.6e-07,
+    "top_neck_area_m2": 7.6e-07,
+    "T_bottom_neck_max_K": 2321.7782194076676,
+    "T_top_neck_max_K": 1460.2682700964676
+  },
+  "evaporation_risk": {
+    "mass_loss_rate_kg_s": 1.1774396392652929e-09,
+    "max_flux_kg_m2_s": 2.339678905029228e-05,
+    "mean_flux_kg_m2_s": 3.2066240024740026e-07,
+    "max_recession_speed_m_s": 1.2091363850280248e-09,
+    "area_m2": 0.003671898040920496,
+    "variant": "physical_sign",
+    "status": "RELATIVE (EVAP_SIGN_UNRESOLVED)",
+    "note": "Absolute life is not declared: the official evaporation sign conflict is unresolved (see materials.evaporation_rate_*)."
+  },
+  "creep_risk": {
+    "creep_rate_max_1_s": 4362878977169.48,
+    "creep_rate_mean_1_s": 117020441594.05263,
+    "D_creep_max_1h": 1.5706364317810128e+16,
+    "A_creep": 1e-07,
+    "n": 4.0,
+    "Q_J_mol": 500000.0,
+    "status": "RELATIVE / Norton-Arrhenius, NOT_VERIFIED",
+    "note": "A, n, Q are literature-plausible, not official; the number is a relative creep-risk indicator only."
+  },
+  "fine_transient_0p1mm_short": {
+    "solve_h_m": 0.0001,
+    "design_h_m": 0.0001,
+    "coarsen_k": 1,
+    "dt_s": 0.002,
+    "horizon_s": 0.1,
+    "n_steps": 50,
+    "peak_T_K": 2371.130647594989,
+    "t_at_peak_s": 0.09600000000000007,
+    "final_T_max_K": 2396.732713150322,
+    "final_t_s": 0.10000000000000007,
+    "steady_reached": false,
+    "energy_imbalance_all_bands": 0.946139549239006,
+    "P_in_W": 1246.3298847789106,
+    "P_rad_all_W": 67.12788939108984,
+    "wall_seconds": 402.5
+  },
+  "transient_summary": {
+    "fine_0p1mm_short": {
+      "h_mm": 0.1,
+      "horizon_s": 0.1,
+      "peak_T_K": 2371.130647594989,
+      "steady_reached": false,
+      "energy_imbalance": 0.946139549239006
+    },
+    "extended_0p2mm": {
+      "h_mm": 0.2,
+      "horizon_s": 1.0,
+      "peak_T_K": 3142.7881977435045,
+      "steady_reached": false,
+      "energy_imbalance": 0.18557397744971071
+    },
+    "note": "0.1 mm full-horizon transient is computationally prohibitive; the 0.2 mm extended solve supplies the long-time overshoot check and is labelled separately."
+  }
+}

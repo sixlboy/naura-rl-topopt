@@ -1,0 +1,75 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/v8_smoke
+compute:
+  root: runs
+  device: cpu
+  lr: 0.0003
+  batch_size: 2
+  updates_per_step: 1
+  warmup_steps: 1
+  tau: 0.005
+  gamma: 0.99
+  aux_weight: 0.05
+  checkpoint_every: 100
+  thermal_period: 1000
+  official_eval_period: 1
+  official_eval_n_rays: 16
+  official_eval_n_outer: 10
+  official_eval_tol_K: 0.5
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: false
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: false
+  output_level: minimal
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 2
+runs:
+- name: v8_fixed_smoke_sac
+  method: sac_b2_v3
+  seed: 0
+  total_steps: 2
+  init_strategy: feasible
+  init_candidate_ids:
+  - s1_series_box
+  feasible_library: data/feasible_library
+  objective_mode: constraint_first
+  band1_objective_verified: true
+  action_mode: radiation_sensitive
+  allow_topology_change: false
+  bridge_thresh: 8
+  v6_objective: true
+  w_v6_band1: 2.0
+  w_v6_direction: 0.15
+  v6_margin_guard_K: 150
+  v6_use_heat_prior: true
+  v6_band1_scale_pct: 3.0
+  use_pbrs: true
+  pbrs_config: configs/pbrs_calibration_physics.json
+  fixed_electrode: true
+- name: v8_fixed_smoke_local
+  method: local_search
+  seed: 0
+  total_steps: 2
+  init_strategy: feasible
+  init_candidate_ids:
+  - s1_series_box
+  feasible_library: data/feasible_library
+  objective_mode: constraint_first
+  band1_objective_verified: true
+  action_mode: radiation_sensitive
+  allow_topology_change: false
+  bridge_thresh: 8
+  v6_objective: true
+  w_v6_band1: 2.0
+  w_v6_direction: 0.15
+  v6_margin_guard_K: 150
+  v6_use_heat_prior: true
+  v6_band1_scale_pct: 3.0
+  fixed_electrode: true

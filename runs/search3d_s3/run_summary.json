@@ -1,0 +1,293 @@
+{
+  "schema": "naura.s3_run/1",
+  "volume": {
+    "analytic_cylinder_mm3": 294.5243112740431,
+    "design_raster_cells": 296400,
+    "design_raster_mm3": 296.4000000000001,
+    "official_cell_count": 296400,
+    "equal_volume_design_lattice": true,
+    "analytic_vs_design_pct": -0.6328234568006019,
+    "coarse_lattice": {
+      "pitch_mm": 0.5,
+      "cells": 2400,
+      "volume_mm3": 300.0,
+      "design_volume_in_coarse_cells": 2371.2000000000007,
+      "integer_representable": false,
+      "note": "a match on this lattice is NOT an official equal-volume verdict; the official constraint is on the 0.1 mm lattice"
+    },
+    "basis": "analytic D5xH15 cylinder vs 0.1 mm rasterised billet vs 0.5 mm rasterised billet; three distinct quantities"
+  },
+  "series_gain": 16.683631307742086,
+  "series_r_medium_Ohm": 0.0006913696813928771,
+  "series_coarse_status": "OK",
+  "global_move_audit": {
+    "schema": "naura.s3_global_move_audit/1",
+    "basis": "each inherited 9s2 move applied once, block-upscaled to the 0.1 mm design lattice and verified there; R from a guarded 0.2 mm real electric PDE (SCREEN_ONLY)",
+    "initial_R_medium_Ohm": 4.14e-05,
+    "geometric_independence": {
+      "n_unique_hashes": 4,
+      "n_actions": 6
+    },
+    "rows": {
+      "region_redistribute": {
+        "status": "OK",
+        "cells_moved": 14125,
+        "fraction_of_billet_moved_pct": 4.708333333333333,
+        "geodesic_min_cells": 149.0,
+        "tortuosity": 1.0,
+        "min_cross_section_cells": 1300,
+        "min_xy_branches": 1,
+        "R_medium_Ohm": 4.457638084332227e-05,
+        "gain_vs_initial": 1.0767241749594754,
+        "connectivity_ok": true,
+        "min_gap_cells": 3.0,
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "phantom_edges": 0,
+        "medium_rankable": true,
+        "hash_after": "sha256:ff3d0f45af5285e51a9160e11f41570a"
+      },
+      "path_extend": {
+        "status": "OK",
+        "cells_moved": 9125,
+        "fraction_of_billet_moved_pct": 3.041666666666667,
+        "geodesic_min_cells": 149.0,
+        "tortuosity": 1.0,
+        "min_cross_section_cells": 1475,
+        "min_xy_branches": 1,
+        "R_medium_Ohm": 4.236487076684938e-05,
+        "gain_vs_initial": 1.023306057170275,
+        "connectivity_ok": true,
+        "min_gap_cells": 3.0,
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "phantom_edges": 0,
+        "medium_rankable": true,
+        "hash_after": "sha256:67fc5097d63fc68cab16e5ebf3048370"
+      },
+      "curve_reroute": {
+        "status": "OK",
+        "cells_moved": 250,
+        "fraction_of_billet_moved_pct": 0.08333333333333334,
+        "geodesic_min_cells": 149.0,
+        "tortuosity": 1.0,
+        "min_cross_section_cells": 1950,
+        "min_xy_branches": 1,
+        "R_medium_Ohm": 3.987013493451102e-05,
+        "gain_vs_initial": 0.9630467375485755,
+        "connectivity_ok": true,
+        "min_gap_cells": 3.0,
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "phantom_edges": 0,
+        "medium_rankable": true,
+        "hash_after": "sha256:3ae3cb06a3c3212b436e1001c5ddab7b"
+      },
+      "cross_section_change": {
+        "status": "OK",
+        "cells_moved": 375,
+        "fraction_of_billet_moved_pct": 0.125,
+        "geodesic_min_cells": 149.0,
+        "tortuosity": 1.0,
+        "min_cross_section_cells": 1925,
+        "min_xy_branches": 1,
+        "R_medium_Ohm": 4.0012939838524316e-05,
+        "gain_vs_initial": 0.9664961313653218,
+        "connectivity_ok": true,
+        "min_gap_cells": 3.0,
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "phantom_edges": 0,
+        "medium_rankable": true,
+        "hash_after": "sha256:c02a3b798ff112afdd84b9d0b5b57dfd"
+      },
+      "multiscale_update": {
+        "status": "ILLEGAL_ON_REVALIDATION",
+        "reason": "global move violates fixed pads, volume or connectivity"
+      },
+      "implicit_field_update": {
+        "status": "NO_LEGAL_PROPOSAL"
+      }
+    }
+  },
+  "action_probe": {
+    "schema": "naura.s3_action_probe/1",
+    "probes": {
+      "rbf": {
+        "action_dim": 16,
+        "n_actions": 3,
+        "n_legal": 3,
+        "n_unique_hashes": 3,
+        "unique_hash_fraction": 1.0,
+        "n_repaired": 2,
+        "n_shortcut_flags": 2,
+        "R_direction_up": 3,
+        "R_direction_down": 0,
+        "mean_R_Ohm": 4.584616266070434e-05,
+        "mean_pde_seconds": 1.8653484333772212,
+        "note": "low-dimensional collapse is measured as unique geometry hashes / legal actions; R is SCREEN_ONLY on a guarded 0.2 mm mesh",
+        "rows": [
+          {
+            "action_dim": 16,
+            "status": "OK",
+            "hash_after": "sha256:839f6a38fa237e69bbdb8ea19cde2efb",
+            "connectivity_ok": true,
+            "n_repairs": 2,
+            "shortcut_flag": "SHORTCUT_INTRODUCED",
+            "seconds": 0.0,
+            "R_medium_Ohm": 4.726840155182707e-05,
+            "pde_seconds": 1.8747870998922735,
+            "medium_rankable": true,
+            "cells_changed": 82696
+          },
+          {
+            "action_dim": 16,
+            "status": "OK",
+            "hash_after": "sha256:11d967b28c773ded31cadec21f1b6526",
+            "connectivity_ok": true,
+            "n_repairs": 2,
+            "shortcut_flag": "NONE",
+            "seconds": 0.0,
+            "R_medium_Ohm": 4.455281758748221e-05,
+            "pde_seconds": 1.8682199001777917,
+            "medium_rankable": true,
+            "cells_changed": 46928
+          },
+          {
+            "action_dim": 16,
+            "status": "OK",
+            "hash_after": "sha256:3de5ecbc4d4392a45c536d45e391c8c5",
+            "connectivity_ok": true,
+            "n_repairs": 1,
+            "shortcut_flag": "SHORTCUT_INTRODUCED",
+            "seconds": 0.0,
+            "R_medium_Ohm": 4.571726884280373e-05,
+            "pde_seconds": 1.8530383000615984,
+            "medium_rankable": true,
+            "cells_changed": 67726
+          }
+        ]
+      },
+      "local": {
+        "action_dim": 36,
+        "n_actions": 3,
+        "n_legal": 3,
+        "n_unique_hashes": 3,
+        "unique_hash_fraction": 1.0,
+        "n_repaired": 2,
+        "n_shortcut_flags": 2,
+        "R_direction_up": 3,
+        "R_direction_down": 0,
+        "mean_R_Ohm": 0.00016118632686239423,
+        "mean_pde_seconds": 1.7141516332825024,
+        "note": "low-dimensional collapse is measured as unique geometry hashes / legal actions; R is SCREEN_ONLY on a guarded 0.2 mm mesh",
+        "rows": [
+          {
+            "action_dim": 36,
+            "status": "OK",
+            "hash_after": "sha256:7e0d0bcf3e92495ff9b4116702258203",
+            "connectivity_ok": true,
+            "n_repairs": 1,
+            "shortcut_flag": "SHORTCUT_INTRODUCED",
+            "seconds": 0.0,
+            "R_medium_Ohm": 0.00023823637915414408,
+            "pde_seconds": 1.886343999998644,
+            "medium_rankable": true,
+            "cells_changed": 357656
+          },
+          {
+            "action_dim": 36,
+            "status": "OK",
+            "hash_after": "sha256:08e85e66268ec326814933c374abaf36",
+            "connectivity_ok": true,
+            "n_repairs": 2,
+            "shortcut_flag": "NONE",
+            "seconds": 0.0,
+            "R_medium_Ohm": 0.00010663197817729089,
+            "pde_seconds": 1.3599929998163134,
+            "medium_rankable": true,
+            "cells_changed": 331578
+          },
+          {
+            "action_dim": 36,
+            "status": "OK",
+            "hash_after": "sha256:93acbaea2c15253414b964106984dae8",
+            "connectivity_ok": true,
+            "n_repairs": 2,
+            "shortcut_flag": "SHORTCUT_INTRODUCED",
+            "seconds": 0.0,
+            "R_medium_Ohm": 0.00013869062325574775,
+            "pde_seconds": 1.89611790003255,
+            "medium_rankable": true,
+            "cells_changed": 353246
+          }
+        ]
+      },
+      "neural": {
+        "action_dim": 8,
+        "n_actions": 3,
+        "n_legal": 1,
+        "n_unique_hashes": 1,
+        "unique_hash_fraction": 1.0,
+        "n_repaired": 0,
+        "n_shortcut_flags": 0,
+        "R_direction_up": 1,
+        "R_direction_down": 0,
+        "mean_R_Ohm": 5.293780735432832e-05,
+        "mean_pde_seconds": 2.6145652001723647,
+        "note": "low-dimensional collapse is measured as unique geometry hashes / legal actions; R is SCREEN_ONLY on a guarded 0.2 mm mesh",
+        "rows": [
+          {
+            "action_dim": 8,
+            "status": "FINAL_INVARIANT_FAILED",
+            "hash_after": null,
+            "connectivity_ok": null,
+            "n_repairs": 0,
+            "shortcut_flag": null,
+            "seconds": 0.0
+          },
+          {
+            "action_dim": 8,
+            "status": "OK",
+            "hash_after": "sha256:0baeeb7152a3d4fb910ecfbbf76ca882",
+            "connectivity_ok": true,
+            "n_repairs": 1,
+            "shortcut_flag": "NONE",
+            "seconds": 0.0,
+            "R_medium_Ohm": 5.293780735432832e-05,
+            "pde_seconds": 2.6145652001723647,
+            "medium_rankable": true,
+            "cells_changed": 367266
+          },
+          {
+            "action_dim": 8,
+            "status": "FINAL_INVARIANT_FAILED",
+            "hash_after": null,
+            "connectivity_ok": null,
+            "n_repairs": 0,
+            "shortcut_flag": null,
+            "seconds": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "search_totals": {
+    "n_steps": 7,
+    "n_accepted": 2,
+    "n_rejected": 5,
+    "n_pde_calls": 25,
+    "cumulative_cost_s": 99.57430709968321,
+    "wall_clock_s": 109.8492552000098,
+    "n_feasible_found": 0,
+    "shortcuts_introduced": 0,
+    "coarse_topology_vetoes": 1
+  },
+  "best_screen": {
+    "step": 2,
+    "hash": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+    "R_screen_Ohm": 0.0028041445275291477
+  },
+  "best_feasible": null,
+  "paths": {
+    "result": "runs\\search3d_s3\\search_result.json",
+    "history": "runs\\search3d_s3\\history.json"
+  },
+  "seconds": 176.01173169980757
+}

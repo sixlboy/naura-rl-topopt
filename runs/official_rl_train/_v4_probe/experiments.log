@@ -1,0 +1,1 @@
+[2026-11-26 10:45:46] START probe_v4_feasible method=sac_b2_v3 seed=1 steps=30 stages={'A_geometry_capability': 8, 'B_electric_topology': 8, 'C_thermal_constraint': 7, 'D_multi_physics': 7}

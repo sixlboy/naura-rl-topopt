@@ -1,0 +1,175 @@
+# =============================================================================
+# Model B/C v2 -- corrected curriculum + conditioned auxiliary labels
+#
+# WHY THIS CONFIG EXISTS (task §10 allows hyper-parameter changes provided the
+# original configuration, the reason and the result are all preserved):
+#
+# Two defects were found in the v1 runs (sac_pbrs_s*_2000 /
+# sac_physics_s*_2000, kept untouched in corrected_experiments/):
+#
+# 1) CURRICULUM BUG (fairness).  The dense learning signal only advanced its
+#    stage weights for method == "sac_full".  The corrected models therefore
+#    ran ALL 2000 steps with the A_geometry_capability weights, i.e.
+#    screen_R = 0.0 and thermal = 0.0 -- no electric and no thermal term in
+#    the base task reward at all, while Model A walked the full
+#    A->B->C->D curriculum.  The A/B/C comparison was therefore NOT
+#    equal-curriculum.  Fix: signal.set_stage(stage, STAGE_WEIGHTS[stage])
+#    for every is_rl method (Model A is numerically unchanged, because
+#    set_stage(stage) already defaulted to STAGE_WEIGHTS[stage]).
+#
+# 2) AUXILIARY LABEL CONDITIONING (supervision utilisation).  The
+#    diagnostic-temperature auxiliary head regressed raw kelvin.  Measured on
+#    real telemetry: T_max ~ 2236 K with a design-dependent variance of only
+#    ~1.9e2 K^2 -> offset-to-signal ratio ~2.6e4, so ~99.99% of the gradient
+#    went into "predict the mean temperature" instead of the design-dependent
+#    deviation.  Fix: a frozen, affine, invertible label scale
+#    T_norm = (T_K - 300 K) / 1000 K for absolute temperatures and
+#    T_std / 1000 K for the spread.  This changes only the regression
+#    conditioning of an internal auxiliary head: no physics, no official
+#    100 V, no 3273.15 K limit, no material property, no volume constraint
+#    and no formal reward is touched.
+#
+# Everything else is byte-identical to the v1 config: same 12-D action space,
+# same L1 screen PDE, same 300 W diagnostic, same 100 V coupled re-check,
+# same fractional curriculum, same 2000-step budget, same frozen PBRS
+# calibration (pbrs-v1-23e52d8dbc), same seeds.
+# =============================================================================
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/corrected_experiments_v2
+
+compute:
+  root: runs
+  device: cuda
+  lr: 0.0003
+  batch_size: 64
+  updates_per_step: 1
+  warmup_steps: 48
+  tau: 0.005
+  gamma: 0.99
+  aux_weight: 0.05
+  checkpoint_every: 250
+  thermal_period: 20
+  official_eval_period: 100
+  official_eval_n_rays: 16
+  stagnation_window: 400
+  stagnation_min_new_structures: 4
+  repeat_window: 120
+  max_pde_error_rate: 0.90
+  curriculum_mode: fractional
+  monitor_enabled: true
+  terminal_monitor: false
+  tensorboard: true
+  monitor_log_every: 100
+  monitor_window: 100
+  eval_period: 2000
+  eval_steps: 16
+  eval_stage: B_electric_topology
+  eval_seed_offset: 10000
+  eval_deterministic: true
+  record_best_solution: true
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 2000
+
+runs:
+  # ---------------- Model B v2: SAC-PBRS, 3 seeds ------------------------
+  - name: sac_pbrs_v2_s0_2000
+    method: sac_pbrs_v2
+    seed: 0
+    total_steps: 2000
+    history_stride: 20
+    record_history: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: false
+    use_physics_aux: false
+    transient_period: 100
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8
+
+  - name: sac_pbrs_v2_s1_2000
+    method: sac_pbrs_v2
+    seed: 1
+    total_steps: 2000
+    history_stride: 0
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: false
+    use_physics_aux: false
+    transient_period: 100
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8
+
+  - name: sac_pbrs_v2_s2_2000
+    method: sac_pbrs_v2
+    seed: 2
+    total_steps: 2000
+    history_stride: 0
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: false
+    use_physics_aux: false
+    transient_period: 100
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8
+
+  # ---------------- Model C v2: SAC-Physics, 3 seeds ---------------------
+  - name: sac_physics_v2_s0_2000
+    method: sac_physics_v2
+    seed: 0
+    total_steps: 2000
+    history_stride: 20
+    record_history: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: true
+    constraint_eta: 0.02
+    constraint_d: 0.0
+    use_physics_aux: true
+    transient_period: 100
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8
+
+  - name: sac_physics_v2_s1_2000
+    method: sac_physics_v2
+    seed: 1
+    total_steps: 2000
+    history_stride: 0
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: true
+    constraint_eta: 0.02
+    constraint_d: 0.0
+    use_physics_aux: true
+    transient_period: 100
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8
+
+  - name: sac_physics_v2_s2_2000
+    method: sac_physics_v2
+    seed: 2
+    total_steps: 2000
+    history_stride: 0
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: true
+    constraint_eta: 0.02
+    constraint_d: 0.0
+    use_physics_aux: true
+    transient_period: 100
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 8

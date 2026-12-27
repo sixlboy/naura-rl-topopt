@@ -1,0 +1,44 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "phase": 5,
+  "n_checks": 7,
+  "n_pass": 7,
+  "checks": [
+    {
+      "check": "start_from_original",
+      "status": "PASS",
+      "detail": "design_solids=0 vf=0.1111"
+    },
+    {
+      "check": "obs_has_binary_objective",
+      "status": "PASS",
+      "detail": "obs_dim=38, scalar J slot present"
+    },
+    {
+      "check": "reward_reference_true_original",
+      "status": "PASS",
+      "detail": "J_reference=38.743K (true Original binary, not 43K continuous)"
+    },
+    {
+      "check": "variable_volume",
+      "status": "PASS",
+      "detail": "target_fill=0.2 -> design_solids=23 vf=0.1841"
+    },
+    {
+      "check": "no_reward_farming",
+      "status": "PASS",
+      "detail": "first_reward=-0.010 repeat_reward=-0.010 repeated=True"
+    },
+    {
+      "check": "train_unseen_no_leak",
+      "status": "PASS",
+      "detail": "train=4 val=2 unseen=2 overlap=0"
+    },
+    {
+      "check": "best_feasible_retained",
+      "status": "PASS",
+      "detail": "feasible=True best_J=38.402934702534004"
+    }
+  ],
+  "note": "Interface acceptance only. NO SAC training performed. torch/SB3 status must be checked separately via verify_rl_readiness.py."
+}

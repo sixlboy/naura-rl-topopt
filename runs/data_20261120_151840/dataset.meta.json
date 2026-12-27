@@ -1,0 +1,102 @@
+{
+  "n": 8,
+  "provenance": "DEMO / NOT OFFICIAL",
+  "meta": [
+    {
+      "i": 0,
+      "family": 0,
+      "load": 1.0692310668887524,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.013056700001470745,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    },
+    {
+      "i": 1,
+      "family": 0,
+      "load": 1.1995864885920386,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.018583000055514276,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    },
+    {
+      "i": 2,
+      "family": 1,
+      "load": 0.9999374882125882,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.018567900056950748,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    },
+    {
+      "i": 3,
+      "family": 1,
+      "load": 1.1934242965258424,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.01873179990798235,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    },
+    {
+      "i": 4,
+      "family": 2,
+      "load": 0.8553187559025593,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.018352799932472408,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    },
+    {
+      "i": 5,
+      "family": 2,
+      "load": 1.1978823911668617,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.012370500015094876,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    },
+    {
+      "i": 6,
+      "family": 3,
+      "load": 1.2280588727824417,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.01904599997214973,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    },
+    {
+      "i": 7,
+      "family": 3,
+      "load": 1.0539220169925703,
+      "status": "ok",
+      "solver": "fast_fv_v1",
+      "data_validity": "demo_fast_solver",
+      "elapsed_s": 0.01902220002375543,
+      "source": "python_fast_solver",
+      "seed": 0,
+      "provenance": "DEMO / NOT OFFICIAL"
+    }
+  ]
+}

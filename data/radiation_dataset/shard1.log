@@ -1,0 +1,10 @@
+[shard 1] s1_series_box:radiation_sensitive:open step0 band1=204.17 feasible=True (67.2s)
+[shard 1] s1_series_box:radiation_sensitive:open step1 band1=204.11 feasible=True (65.96s)
+[shard 1] s1_series_box:radiation_sensitive:open step0 band1=204.18 feasible=True (62.94s)
+[shard 1] s1_series_box:radiation_sensitive:open step1 band1=204.15 feasible=True (54.31s)
+[shard 1] branch_stubs:radiation_sensitive:fin step0 band1=221.42 feasible=True (12.88s)
+[shard 1] branch_stubs:radiation_sensitive:fin step1 band1=221.36 feasible=True (13.89s)
+[shard 1] branch_stubs:radiation_sensitive:fin step0 band1=221.39 feasible=True (13.83s)
+[shard 1] branch_stubs:radiation_sensitive:fin step1 band1=221.46 feasible=True (12.07s)
+[shard 1] wrote 8 samples to .\data\radiation_dataset\shard_1.jsonl in 386s
+.\data\radiation_dataset\shard_1.jsonl

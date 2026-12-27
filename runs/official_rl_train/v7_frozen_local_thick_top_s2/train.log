@@ -1,0 +1,20 @@
+[16:29:12] START method=sac_b2_v3 seed=2 total_steps=200 device=auto
+[16:29:12] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[16:29:13] [FROZEN POLICY] loaded .\runs\current\best_model.pt -> LOADED n_updates=54; deterministic=True
+[16:29:13] INIT strategy=feasible candidate=local_thick_top grading=UNVERIFIED
+[16:29:30] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[16:29:30] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[16:29:39] EVENT INDEPENDENT_EVAL: {"reward_mean": -0.6493609924670847, "success_rate": 0.0625, "physics_feasible_rate": 1.0}
+[16:29:39] step 0/200 stage=A_geometry_capability reward=-2.050 bestR=None updates=54 critic=None dt=0.42s
+[16:29:50] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[16:30:07] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[16:30:07] step 50/200 stage=B_electric_topology reward=-2.250 bestR=None updates=54 critic=None dt=16.77s
+[16:30:19] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[16:30:35] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[16:30:35] EVENT CHECKPOINT: {}
+[16:30:35] step 100/200 stage=C_thermal_constraint reward=-2.250 bestR=None updates=54 critic=None dt=16.63s
+[16:30:47] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[16:31:04] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[16:31:04] step 150/200 stage=D_multi_physics reward=-2.250 bestR=None updates=54 critic=None dt=16.71s
+[16:31:32] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[16:31:32] DONE status=TRAINED steps=200 stop_reason=None bestR=None history=None

@@ -1,0 +1,261 @@
+{
+  "schema": "official_rl.v5_topology_probe/1",
+  "start": "s1_series_box",
+  "n_actions_checked": 3,
+  "n_proposals_tried": 4,
+  "wall_seconds": 189.59,
+  "physics_basis": "REAL_100V_COUPLED; n_rays=4 far_field=4 h=0.2mm",
+  "rows": [
+    {
+      "action": null,
+      "physics": {
+        "tag": "s1_baseline",
+        "status": "OK",
+        "feasible": true,
+        "T_max_K": 1654.5768136297559,
+        "safety_margin_K": 1618.5731863702442,
+        "R_Ohm": 35.58741288010053,
+        "P_W": 280.9982291807165,
+        "P_rad_band1_W": 204.18194512722482,
+        "energy_imbalance": -4.9695252590576674e-05,
+        "checks": {
+          "volume": true,
+          "connectivity": true,
+          "coarse_guard": true
+        },
+        "seconds": 45.51
+      }
+    },
+    {
+      "action": {
+        "step": 1,
+        "layer": "global",
+        "style": "swap",
+        "raw_action": [
+          -0.74286,
+          -0.001444,
+          0.202997,
+          0.9,
+          -0.704148,
+          0.856422,
+          -0.859159,
+          -0.740452,
+          0.896657,
+          0.243767,
+          -0.262014,
+          0.02278
+        ],
+        "projected_action": [
+          -0.74286,
+          -0.001444,
+          0.202997,
+          0.9,
+          -0.704148,
+          0.856422,
+          -0.859159,
+          -0.740452,
+          0.896657,
+          0.243767,
+          -0.262014,
+          0.02278
+        ],
+        "status": "OK",
+        "hash_before": "sha256:9e4b54faff3668f211738f0f67264b3c",
+        "hash_after": "sha256:bd52e2c6ac5b7f224ff0e2fc4e760e46",
+        "n_cells_before": 296400,
+        "n_cells_after": 296400,
+        "cells_moved": 722,
+        "repair_fraction": 0.0,
+        "shortcut_flag": "UNCHANGED",
+        "description": "topology-safe swap (361 pairs)",
+        "seconds": 0.4535,
+        "action_params": {
+          "added_cells": 361,
+          "removed_cells": 361,
+          "allow_topology_change": false,
+          "added_in_identified_gap": 0,
+          "max_bridge_hop_span": 0,
+          "min_separation_cells": 1,
+          "new_narrow_gap_cells": 373,
+          "narrow_gaps_spanning_old_path": 0,
+          "layer": 0,
+          "style": "swap",
+          "n_pairs": 361,
+          "proposal": "topology_safe"
+        },
+        "rejection_reason": ""
+      },
+      "physics": {
+        "tag": "safe_01",
+        "status": "OK",
+        "feasible": true,
+        "T_max_K": 1655.6237795138884,
+        "safety_margin_K": 1617.5262204861117,
+        "R_Ohm": 35.591086515773746,
+        "P_W": 280.9692251203266,
+        "P_rad_band1_W": 204.15579365523297,
+        "energy_imbalance": -4.931370866474987e-05,
+        "checks": {
+          "volume": true,
+          "connectivity": true,
+          "coarse_guard": true
+        },
+        "seconds": 46.73
+      }
+    },
+    {
+      "action": {
+        "step": 3,
+        "layer": "meso",
+        "style": "path",
+        "raw_action": [
+          0.160336,
+          0.181078,
+          0.644018,
+          0.9,
+          -0.222196,
+          -0.841414,
+          -0.162464,
+          -0.842412,
+          -0.867311,
+          -0.791495,
+          -0.220222,
+          0.526207
+        ],
+        "projected_action": [
+          0.160336,
+          0.181078,
+          0.644018,
+          0.9,
+          -0.222196,
+          -0.841414,
+          -0.162464,
+          -0.842412,
+          -0.867311,
+          -0.791495,
+          -0.220222,
+          0.526207
+        ],
+        "status": "OK",
+        "hash_before": "sha256:9e4b54faff3668f211738f0f67264b3c",
+        "hash_after": "sha256:596d7eba064f514e30b3cd87f6a067c1",
+        "n_cells_before": 296400,
+        "n_cells_after": 296400,
+        "cells_moved": 722,
+        "repair_fraction": 0.0,
+        "shortcut_flag": "UNCHANGED",
+        "description": "topology-safe path (361 pairs)",
+        "seconds": 0.841,
+        "action_params": {
+          "added_cells": 361,
+          "removed_cells": 361,
+          "allow_topology_change": false,
+          "added_in_identified_gap": 0,
+          "max_bridge_hop_span": 0,
+          "min_separation_cells": 1,
+          "new_narrow_gap_cells": 373,
+          "narrow_gaps_spanning_old_path": 0,
+          "layer": 1,
+          "style": "path",
+          "n_pairs": 361,
+          "proposal": "topology_safe"
+        },
+        "rejection_reason": ""
+      },
+      "physics": {
+        "tag": "safe_02",
+        "status": "OK",
+        "feasible": true,
+        "T_max_K": 1654.7298585345898,
+        "safety_margin_K": 1618.4201414654103,
+        "R_Ohm": 35.59778253762746,
+        "P_W": 280.9163741876985,
+        "P_rad_band1_W": 204.11852485038378,
+        "energy_imbalance": -4.9645632230758004e-05,
+        "checks": {
+          "volume": true,
+          "connectivity": true,
+          "coarse_guard": true
+        },
+        "seconds": 49.69
+      }
+    },
+    {
+      "action": {
+        "step": 4,
+        "layer": "global",
+        "style": "swap",
+        "raw_action": [
+          -0.4,
+          -0.983749,
+          0.658415,
+          0.9,
+          0.433012,
+          -0.751612,
+          -0.58767,
+          0.250867,
+          0.494329,
+          0.322299,
+          0.19199,
+          0.309579
+        ],
+        "projected_action": [
+          -0.4,
+          -0.983749,
+          0.658415,
+          0.9,
+          0.433012,
+          -0.751612,
+          -0.58767,
+          0.250867,
+          0.494329,
+          0.322299,
+          0.19199,
+          0.309579
+        ],
+        "status": "OK",
+        "hash_before": "sha256:9e4b54faff3668f211738f0f67264b3c",
+        "hash_after": "sha256:d391bd1db4732525cda735581b864db6",
+        "n_cells_before": 296400,
+        "n_cells_after": 296400,
+        "cells_moved": 722,
+        "repair_fraction": 0.0,
+        "shortcut_flag": "UNCHANGED",
+        "description": "topology-safe swap (361 pairs)",
+        "seconds": 0.444,
+        "action_params": {
+          "added_cells": 361,
+          "removed_cells": 361,
+          "allow_topology_change": false,
+          "added_in_identified_gap": 0,
+          "max_bridge_hop_span": 0,
+          "min_separation_cells": 1,
+          "new_narrow_gap_cells": 378,
+          "narrow_gaps_spanning_old_path": 0,
+          "layer": 0,
+          "style": "swap",
+          "n_pairs": 361,
+          "proposal": "topology_safe"
+        },
+        "rejection_reason": ""
+      },
+      "physics": {
+        "tag": "safe_03",
+        "status": "OK",
+        "feasible": true,
+        "T_max_K": 1656.4470985059036,
+        "safety_margin_K": 1616.7029014940965,
+        "R_Ohm": 35.58863119520829,
+        "P_W": 280.9886096950802,
+        "P_rad_band1_W": 204.1723916052116,
+        "energy_imbalance": -4.939880275846726e-05,
+        "checks": {
+          "volume": true,
+          "connectivity": true,
+          "coarse_guard": true
+        },
+        "seconds": 45.75
+      }
+    }
+  ]
+}

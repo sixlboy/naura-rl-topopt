@@ -1,0 +1,22 @@
+{
+  "n_iterations": 2,
+  "thresholds": {
+    "eroded": 0.6,
+    "intermediate": 0.5,
+    "dilated": 0.4
+  },
+  "final_branch_objectives_K": {
+    "eroded": 48.96323672336733,
+    "intermediate": 31.44098032018152,
+    "dilated": 15.399320081240806
+  },
+  "final_robust_objective_K": 48.96323672336733,
+  "final_branch_volumes": {
+    "eroded": 0.16340299715265455,
+    "intermediate": 0.24357243632078926,
+    "dilated": 0.3518449619650729
+  },
+  "gradient_max_rel_error": 0.00041616806825409006,
+  "binary_objective_K": 54.673757194397325,
+  "provenance": "DEMO / NOT OFFICIAL"
+}

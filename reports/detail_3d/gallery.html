@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最终结构 v9_sac_s2 — 细节 3D 图集</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --fg:#e6edf3; --dim:#8b949e; --accent:#f0883e; }
+  * { box-sizing: border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--fg); font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif; padding:24px; max-width:1100px; margin:0 auto; }
+  h1 { font-size:22px; margin-bottom:6px; }
+  .sub { color:var(--dim); font-size:13px; margin-bottom:20px; }
+  .sub b { color:var(--accent); }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:18px; margin-bottom:22px; }
+  .card h2 { font-size:16px; margin-bottom:6px; }
+  .card p { color:var(--dim); font-size:13px; line-height:1.7; margin-bottom:12px; }
+  .card img { width:100%; border-radius:8px; border:1px solid var(--border); display:block; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .tag { display:inline-block; background:rgba(240,136,62,0.15); color:var(--accent); border:1px solid rgba(240,136,62,0.4); border-radius:20px; padding:2px 10px; font-size:11px; margin-right:6px; }
+  .cta { display:inline-block; background:var(--accent); color:#0d1117; text-decoration:none; font-weight:600; padding:10px 18px; border-radius:8px; margin-top:6px; }
+</style>
+</head>
+<body>
+  <h1>最终结构 v9_sac_s2 · 细节 3D 图集</h1>
+  <div class="sub">
+    拓扑优化目标：最大化 <b>band1 (0–3 μm) 净辐射功率</b>，100 V / 固定电极 / 钨物性。<br>
+    结果：稳态 <b>649.70 W</b>（细网格 623.14 W）· 瞬态峰值 <b>3142.8 K</b>（裕量 40 K，合格）。
+  </div>
+
+  <div class="card">
+    <h2>① 整体等轴视图 <span class="tag">isometric</span></h2>
+    <p>整个 8×8×15 mm 钨结构的表面网格。可见外轮廓近似长方体，但表面由周期性翅片脊条与方孔格栅构成——这是拓扑优化为「最大化辐射面积、最小化电流路径电阻」收敛出的特征。</p>
+    <img src="final_iso.png" alt="整体等轴视图">
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>② 局部放大（内部）</h2>
+      <p>截取中段 24×24×24 体素（2.4×2.4×2.4 mm）。清晰可见多层平行长翅片交错堆叠，层间留出空气辐射通道，端部错位搭接（staggered）形成层间支撑。</p>
+      <img src="local1.png" alt="局部放大">
+    </div>
+    <div class="card">
+      <h2>③ 单周期拆解</h2>
+      <p>一个完整周期：密集平行翅片（主体，橙色）+ 少量离散支撑柱（蓝色高亮）。翅片提供辐射面，柱子在 z 方向撑起并传导电流/热量。</p>
+      <img src="period1.png" alt="单周期拆解">
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>④ 横截面剖面（梳齿翅片）</h2>
+    <p>沿 z 轴某处切片，展示 x-y 平面的梳齿/格栅图案：细密平行脊槽交替，中部更均匀、两侧散布方形缺口。这种几何最大化侧向辐射表面积。</p>
+    <img src="slab1.png" alt="横截面剖面">
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <h2>⑤ 交互式 3D（可旋转 / 缩放 / 剖切）</h2>
+    <p>30 万体素 GPU 实例化渲染，支持整体、剖面、横截面、周期拆解四种模式，鼠标拖动旋转。</p>
+    <a class="cta" href="interactive_3d.html">打开交互式 3D →</a>
+  </div>
+</body>
+</html>

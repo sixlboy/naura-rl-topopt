@@ -1,0 +1,196 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "power_W": 300.0,
+  "label": "DIAGNOSTIC_NOT_OFFICIAL",
+  "rows": [
+    {
+      "h_m": 0.0005,
+      "name": "billet",
+      "status": "OK",
+      "n_cells": 2400,
+      "n_facets": 1200,
+      "area_m2": 0.00022990783327259123,
+      "resistance_Ohm": 0.0005827104606209868,
+      "T_max_K": 2913.748734921638,
+      "P_band1_W": 283.5820360045839,
+      "occlusion_loss_fraction": 0.00359493998238242,
+      "seconds": 0.05833219992928207
+    },
+    {
+      "h_m": 0.0005,
+      "name": "barrel_a+0.50",
+      "status": "OK",
+      "n_cells": 2400,
+      "n_facets": 1416,
+      "area_m2": 0.0002479773829691112,
+      "resistance_Ohm": 0.0007155329251635271,
+      "T_max_K": 2868.3428301900863,
+      "P_band1_W": 282.8351732680178,
+      "occlusion_loss_fraction": 0.004922259981766042,
+      "seconds": 0.056912200059741735
+    },
+    {
+      "h_m": 0.0005,
+      "name": "barrel_a-0.50",
+      "status": "OK",
+      "n_cells": 2400,
+      "n_facets": 1416,
+      "area_m2": 0.0002421788958599791,
+      "resistance_Ohm": 0.0007100724615024118,
+      "T_max_K": 2894.622906057936,
+      "P_band1_W": 283.0736038192404,
+      "occlusion_loss_fraction": 0.009847362118350486,
+      "seconds": 0.06292940001003444
+    },
+    {
+      "h_m": 0.0005,
+      "name": "barrel_a+0.80",
+      "status": "OK",
+      "n_cells": 2400,
+      "n_facets": 1536,
+      "area_m2": 0.00025577639462426305,
+      "resistance_Ohm": 0.0011907628296986363,
+      "T_max_K": 2851.9638897088635,
+      "P_band1_W": 282.5215211919095,
+      "occlusion_loss_fraction": 0.007376139173653363,
+      "seconds": 0.059848399832844734
+    },
+    {
+      "h_m": 0.00025,
+      "name": "billet",
+      "status": "OK",
+      "n_cells": 18960,
+      "n_facets": 4800,
+      "area_m2": 0.00023215427063405514,
+      "resistance_Ohm": 0.0005991554327346094,
+      "T_max_K": 2908.681780950537,
+      "P_band1_W": 283.48779402952255,
+      "occlusion_loss_fraction": 0.004167188123572123,
+      "seconds": 1.48426130018197
+    },
+    {
+      "h_m": 0.00025,
+      "name": "barrel_a+0.50",
+      "status": "OK",
+      "n_cells": 18960,
+      "n_facets": 5632,
+      "area_m2": 0.00024723823298700154,
+      "resistance_Ohm": 0.0007276284785079013,
+      "T_max_K": 2871.86142859164,
+      "P_band1_W": 282.8654736091258,
+      "occlusion_loss_fraction": 0.00579005858394705,
+      "seconds": 1.2489173000212759
+    },
+    {
+      "h_m": 0.00025,
+      "name": "barrel_a-0.50",
+      "status": "OK",
+      "n_cells": 18960,
+      "n_facets": 5636,
+      "area_m2": 0.0002413413894828409,
+      "resistance_Ohm": 0.00072370570772491,
+      "T_max_K": 2903.3380587008237,
+      "P_band1_W": 283.12191046049776,
+      "occlusion_loss_fraction": 0.017245877891083394,
+      "seconds": 2.505062600132078
+    },
+    {
+      "h_m": 0.00025,
+      "name": "barrel_a+0.80",
+      "status": "OK",
+      "n_cells": 18960,
+      "n_facets": 6016,
+      "area_m2": 0.0002561270957812667,
+      "resistance_Ohm": 0.0011115907606615097,
+      "T_max_K": 2851.786616254521,
+      "P_band1_W": 282.5072282402339,
+      "occlusion_loss_fraction": 0.006969204735851079,
+      "seconds": 1.2584279000293463
+    },
+    {
+      "h_m": 0.0002,
+      "name": "billet",
+      "status": "OK",
+      "n_cells": 36300,
+      "n_facets": 7200,
+      "area_m2": 0.00023155937378760427,
+      "resistance_Ohm": 0.0006135107776644802,
+      "T_max_K": 2909.6937374514523,
+      "P_band1_W": 283.5124860678141,
+      "occlusion_loss_fraction": 0.002788857679422686,
+      "seconds": 6.308975400170311
+    },
+    {
+      "h_m": 0.0002,
+      "name": "barrel_a+0.50",
+      "status": "OK",
+      "n_cells": 36300,
+      "n_facets": 8784,
+      "area_m2": 0.0002452955232001841,
+      "resistance_Ohm": 0.0007391699148025511,
+      "T_max_K": 2877.7799467904324,
+      "P_band1_W": 282.9447335470764,
+      "occlusion_loss_fraction": 0.006094086390389479,
+      "seconds": 5.600057499948889
+    },
+    {
+      "h_m": 0.0002,
+      "name": "barrel_a-0.50",
+      "status": "OK",
+      "n_cells": 36300,
+      "n_facets": 8776,
+      "area_m2": 0.0002394747280050069,
+      "resistance_Ohm": 0.0007341554123034991,
+      "T_max_K": 2909.7638599602874,
+      "P_band1_W": 283.1993841025609,
+      "occlusion_loss_fraction": 0.01775867843821963,
+      "seconds": 10.102486599935219
+    },
+    {
+      "h_m": 0.0002,
+      "name": "barrel_a+0.80",
+      "status": "FAILED: 9488 radiating facets exceeds the dense radiosity limit (9000). Use a coarser radiation mesh: the view factor matrix is O(N^2) and a dense solve is the honest choice below this limit. (The official 0.1 mm is the DESIGN resolution, not necessarily the radiation mesh.) For a validated sparse model pass far_field_cells>0."
+    }
+  ],
+  "rankings": {
+    "P_band1_W": {
+      "0.50 mm": [
+        "billet",
+        "barrel_a-0.50",
+        "barrel_a+0.50",
+        "barrel_a+0.80"
+      ],
+      "0.25 mm": [
+        "billet",
+        "barrel_a-0.50",
+        "barrel_a+0.50",
+        "barrel_a+0.80"
+      ],
+      "0.20 mm": [
+        "billet",
+        "barrel_a-0.50",
+        "barrel_a+0.50"
+      ]
+    },
+    "T_max_K": {
+      "0.50 mm": [
+        "billet",
+        "barrel_a-0.50",
+        "barrel_a+0.50",
+        "barrel_a+0.80"
+      ],
+      "0.25 mm": [
+        "billet",
+        "barrel_a-0.50",
+        "barrel_a+0.50",
+        "barrel_a+0.80"
+      ],
+      "0.20 mm": [
+        "barrel_a-0.50",
+        "billet",
+        "barrel_a+0.50"
+      ]
+    }
+  },
+  "note": "if the order changes between resolutions, the coarse grid is not a valid cheap evaluator for that quantity"
+}

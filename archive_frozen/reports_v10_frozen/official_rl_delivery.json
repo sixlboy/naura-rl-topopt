@@ -1,0 +1,514 @@
+{
+  "version": "official_rl_delivery/1",
+  "matrix": [
+    {
+      "requirement": "official problem spec (single config)",
+      "status": "READY+VERIFIED",
+      "where": "official_rl/problem_spec.py",
+      "note": "28 frozen fields with provenance + 9 open questions"
+    },
+    {
+      "requirement": "OfficialEvaluation (hard constraints + performance)",
+      "status": "READY",
+      "where": "official_rl/evaluation.py",
+      "note": "L0 real; L3/L4 attach on demand; UNDEFINED_BASELINE semantics"
+    },
+    {
+      "requirement": "OfficialScoreEvaluator (45/20/15/10/5/5)",
+      "status": "READY+GATED",
+      "where": "official_rl/scoring.py",
+      "note": "versioned SCORING_VERSION_UNVERIFIED; refuses unverified inputs"
+    },
+    {
+      "requirement": "volume conservation voxel/grid/CAD mapping",
+      "status": "READY+PARTIAL",
+      "where": "official_rl/evaluation.py::volume_conservation",
+      "note": "three bases separated; CAD equality BLOCKED (no B-rep kernel)"
+    },
+    {
+      "requirement": "temperature-dependent electric solver",
+      "status": "READY+VERIFIED",
+      "where": "official3d/electric.py+materials.py",
+      "note": "real PDE; energy closure checked in phase 9b"
+    },
+    {
+      "requirement": "3-D steady+transient conduction with radiation BC",
+      "status": "READY",
+      "where": "official3d/thermal.py+coupled.py",
+      "note": "real; 100 V solves currently OVER_TEMPERATURE (as reported)"
+    },
+    {
+      "requirement": "spectral 0-3 um radiation with occlusion",
+      "status": "READY+UNVERIFIED",
+      "where": "official3d/radiation.py",
+      "note": "11% area-model spread; L4 status masked"
+    },
+    {
+      "requirement": "evaporation + lifetime interfaces",
+      "status": "READY+UNVERIFIED",
+      "where": "official3d/evaporate.py+materials.py",
+      "note": "two variants kept; sign conflict unresolved"
+    },
+    {
+      "requirement": "PDE performance (0.1 mm affordable solver)",
+      "status": "BLOCKED",
+      "where": "official3d/multires3d.py",
+      "note": "0.1 mm direct LU >300 s; CG/AMG upgrade listed as open work"
+    },
+    {
+      "requirement": "hierarchical 3-D action space",
+      "status": "READY",
+      "where": "official_rl/actions.py",
+      "note": "global/meso/local + projection; 108/36/8 continuous baselines"
+    },
+    {
+      "requirement": "multi-physics learning signals (unified contract)",
+      "status": "READY",
+      "where": "official_rl/signals.py+contracts.py",
+      "note": "28 signals with source/fidelity/validity/mask"
+    },
+    {
+      "requirement": "constrained SAC (hierarchical, continuous)",
+      "status": "READY+BLOCKED_TORCH",
+      "where": "official_rl/policy.py+networks.py",
+      "note": "definitions delivered; torch not installed here"
+    },
+    {
+      "requirement": "3-D CNN encoder + 9 auxiliary heads + masked loss",
+      "status": "READY",
+      "where": "official_rl/networks.py",
+      "note": "numpy interface probe passes; torch instantiation pending"
+    },
+    {
+      "requirement": "multi-fidelity scheduler L0-L4 + active sampling",
+      "status": "READY",
+      "where": "official_rl/fidelity.py",
+      "note": "high-fidelity labels always win; bias bookkeeping"
+    },
+    {
+      "requirement": "curriculum A-F with launch gates",
+      "status": "READY",
+      "where": "official_rl/curriculum.py",
+      "note": "A/B/F available; C/D/E blocked by unverified physics"
+    },
+    {
+      "requirement": "offline experience from real 9s/9s2/9s3 histories",
+      "status": "READY+VERIFIED",
+      "where": "official_rl/curriculum.py::build_offline_experience",
+      "note": "35 real steps, family-isolated splits, leak audit passed"
+    },
+    {
+      "requirement": "fair baselines + 7 ablations",
+      "status": "READY",
+      "where": "official_rl/baselines.py",
+      "note": "8 baselines; identical BudgetLedger semantics"
+    },
+    {
+      "requirement": "budget accounting (7 counting bases)",
+      "status": "READY",
+      "where": "official_rl/budget.py",
+      "note": "never equated with the official <=500 iterations"
+    },
+    {
+      "requirement": "surface instability scenario (200/500 um)",
+      "status": "READY",
+      "where": "official_rl/instability.py",
+      "note": "real unit-cell study; absolute fluxes masked"
+    },
+    {
+      "requirement": "Gym environment + real history recording",
+      "status": "READY+VERIFIED",
+      "where": "official_rl/env.py",
+      "note": "real moves + real L1 PDE per step; naura.history/2"
+    },
+    {
+      "requirement": "training orchestration + checkpoint + monitoring",
+      "status": "READY",
+      "where": "official_rl/trainer.py",
+      "note": "dry-run validated; launch is user-only"
+    },
+    {
+      "requirement": "STL export",
+      "status": "READY",
+      "where": "official3d/export3d.py",
+      "note": "binary STL, zero 3-D deps"
+    },
+    {
+      "requirement": "STEP export",
+      "status": "BLOCKED",
+      "where": "official3d/export3d.py",
+      "note": "needs a B-rep kernel (pythonocc); CadKernelMissing today"
+    },
+    {
+      "requirement": "COMSOL cross-verification interface",
+      "status": "READY+BLOCKED",
+      "where": "comsol/",
+      "note": "independent channel; not required to run the system"
+    },
+    {
+      "requirement": "formal SAC training",
+      "status": "NOT STARTED",
+      "where": "user PowerShell launch",
+      "note": "no training has been run by this repo, ever"
+    }
+  ],
+  "signals": [
+    {
+      "key": "volume_error_cells",
+      "family": "geometry",
+      "unit": "cells",
+      "source": "DERIVED",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "OFFICIAL_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "n_components",
+      "family": "geometry",
+      "unit": "count",
+      "source": "DERIVED",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "OFFICIAL_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "tortuosity",
+      "family": "geometry",
+      "unit": "-",
+      "source": "DERIVED",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "OFFICIAL_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "min_conductor_width_cells",
+      "family": "geometry",
+      "unit": "cells",
+      "source": "DERIVED",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "OFFICIAL_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "min_gap_cells",
+      "family": "geometry",
+      "unit": "cells",
+      "source": "DERIVED",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "OFFICIAL_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "min_xy_branches",
+      "family": "geometry",
+      "unit": "count",
+      "source": "DERIVED",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "OFFICIAL_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "repair_fraction",
+      "family": "geometry",
+      "unit": "-",
+      "source": "RL_LEARNING_SIGNAL",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "novelty_hash",
+      "family": "geometry",
+      "unit": "-",
+      "source": "RL_LEARNING_SIGNAL",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "False",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "R_cold_screen_Ohm",
+      "family": "electric",
+      "unit": "Ohm",
+      "source": "SCREEN_ONLY",
+      "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+      "reliability": "REAL_PDE_SCREEN_ONLY",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "power_imbalance",
+      "family": "electric",
+      "unit": "fraction",
+      "source": "REAL_PDE",
+      "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+      "reliability": "REAL_PDE_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "three_d_excess",
+      "family": "electric",
+      "unit": "-",
+      "source": "REAL_PDE",
+      "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+      "reliability": "REAL_PDE_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "current_density_p95",
+      "family": "electric",
+      "unit": "A/m2",
+      "source": "REAL_PDE",
+      "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+      "reliability": "REAL_PDE_SCREEN_ONLY",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "joule_hotspot_fraction",
+      "family": "electric",
+      "unit": "-",
+      "source": "REAL_PDE",
+      "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+      "reliability": "REAL_PDE_SCREEN_ONLY",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "T_steady_max_K",
+      "family": "thermal",
+      "unit": "K",
+      "source": "REAL_PDE",
+      "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+      "reliability": "REAL_PDE_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "True",
+      "missing_reason": "100 V operating point unresolved (V100_CIRCUIT); every converged solve so far is OVER_TEMPERATURE"
+    },
+    {
+      "key": "T_transient_max_K",
+      "family": "thermal",
+      "unit": "K",
+      "source": "REAL_PDE",
+      "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+      "reliability": "REAL_PDE_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "True",
+      "missing_reason": "transient not run until a steady state exists"
+    },
+    {
+      "key": "T_diag_max_K",
+      "family": "thermal",
+      "unit": "K",
+      "source": "DIAGNOSTIC_NOT_OFFICIAL",
+      "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+      "reliability": "DIAGNOSTIC_300W",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "hotspot_volume_fraction",
+      "family": "thermal",
+      "unit": "-",
+      "source": "REAL_PDE",
+      "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+      "reliability": "REAL_PDE_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "T_std_K",
+      "family": "thermal",
+      "unit": "K",
+      "source": "REAL_PDE",
+      "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+      "reliability": "REAL_PDE_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "True",
+      "missing_reason": "-"
+    },
+    {
+      "key": "safety_margin_K",
+      "family": "thermal",
+      "unit": "K",
+      "source": "REAL_PDE",
+      "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+      "reliability": "REAL_PDE_VERIFIED",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "P_net_band1_W",
+      "family": "radiation",
+      "unit": "W",
+      "source": "REAL_PDE",
+      "fidelity": "L4_HIGH_PRECISION_SPECTRAL_RADIATION_LIFETIME",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "True",
+      "official_scoring_input": "True",
+      "missing_reason": "surface sampling sensitivity ~11% (area model), self-occlusion validated only partially; never substitute total radiation"
+    },
+    {
+      "key": "occlusion_loss_fraction",
+      "family": "radiation",
+      "unit": "-",
+      "source": "REAL_PDE",
+      "fidelity": "L4_HIGH_PRECISION_SPECTRAL_RADIATION_LIFETIME",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "same L4 gating"
+    },
+    {
+      "key": "effective_area_m2",
+      "family": "radiation",
+      "unit": "m2",
+      "source": "REAL_PDE",
+      "fidelity": "L4_HIGH_PRECISION_SPECTRAL_RADIATION_LIFETIME",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "True",
+      "official_scoring_input": "False",
+      "missing_reason": "same L4 gating"
+    },
+    {
+      "key": "evaporation_rate_kg_s",
+      "family": "lifetime",
+      "unit": "kg/s",
+      "source": "REAL_PDE",
+      "fidelity": "L4_HIGH_PRECISION_SPECTRAL_RADIATION_LIFETIME",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "True",
+      "official_scoring_input": "True",
+      "missing_reason": "EVAP_SIGN unresolved (1e30 magnitude swing)"
+    },
+    {
+      "key": "lifetime_h",
+      "family": "lifetime",
+      "unit": "h",
+      "source": "REAL_PDE",
+      "fidelity": "L4_HIGH_PRECISION_SPECTRAL_RADIATION_LIFETIME",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "True",
+      "official_scoring_input": "True",
+      "missing_reason": "LIFETIME_DEFINITION ambiguous; interval only, never a point value"
+    },
+    {
+      "key": "pde_calls",
+      "family": "training",
+      "unit": "count",
+      "source": "RL_LEARNING_SIGNAL",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "False",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "n_invalid_actions",
+      "family": "training",
+      "unit": "count",
+      "source": "RL_LEARNING_SIGNAL",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "False",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "new_structure_rate",
+      "family": "training",
+      "unit": "-",
+      "source": "RL_LEARNING_SIGNAL",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "MASKED_NO_TRUST",
+      "supervisable": "False",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    },
+    {
+      "key": "surrogate_uncertainty",
+      "family": "training",
+      "unit": "-",
+      "source": "SURROGATE_PREDICTION",
+      "fidelity": "L0_GEOMETRY_TOPOLOGY",
+      "reliability": "SURROGATE_UNVERIFIED",
+      "supervisable": "False",
+      "official_scoring_input": "False",
+      "missing_reason": "-"
+    }
+  ],
+  "four_questions": {
+    "1_current_system_able_to_train_real_3d_rl": "代码、环境、数据契约与训练编排已完整交付且接口验证通过：Gym 环境每步执行真实分层动作+真实 L1 等温 PDE 并写入 naura.history/2 真实历史；但本机未安装 torch（BLOCKED_NO_TORCH），且任何正式训练从未被启动（UNTRAINED）。因此：接口层'能'，正式训练'尚未'，官方意义上的优化策略目前不存在。",
+    "2_which_verified_physics_signals_usable": "已验证可用：几何族信号（体积离散等式、六邻域连通、迂曲度、最小宽度/间隙、并联支路数，全部来自 0.1 mm 设计格真实计算）；电学 SCREEN_ONLY信号（0.5/0.2 mm 真实等温 PDE 的冷态电阻、功率闭合、电流密度、三维过剩度）。诊断 300W 热场是真实 PDE 但永远不是官方工况。100 V 稳态/瞬态温度、0–3 μm 有效辐射、蒸发与寿命全部 UNVERIFIED——对应信号保留接口和掩码，不参与任何正式评分或可行性判定。",
+    "3_when_switch_from_electric_assist_to_full_official_objective": "切换条件（全部满足才允许）：(a) 官方澄清 100 V 电路条件（限流/端电压/笔误，当前量级差 2.5e4）；(b) 出现至少一类通过真实 100 V 温度约束的候选（目前全部 OVER_TEMPERATURE）；(c) 0–3 μm 光谱辐射通过曲面取样收敛与自遮挡验证（当前 11% 敏感性）；(d) 蒸发符号与寿命定义核准。在此之前，RL 只允许在课程 A/B/F（几何+电学辅助）上训练，其结果只能标注为辅助搜索，不得称为官方目标优化。",
+    "4_objective_rl_vs_classical_comparison": "框架已经具备：所有方法共用同一 BudgetLedger（梯度更新/交互步/几何候选/外循环/分保真 PDE/高保真/墙钟七口径）与同一物理配置 hash，比较是预算公平的。但今天还不能给出客观结论：没有任何方法拥有经验证的可行候选类（100 V 全部过温）、L4 辐射目标未验证、官方迭代口径未定义。当前可客观比较的只有 L2 筛选电阻改进/PDE 调用、结构多样性与首约束削减成本，均已标注 SCREEN_ONLY。物理闸门打开后，同一框架即可输出正式对比。"
+  },
+  "offline": {
+    "n_samples": 35,
+    "splits": {
+      "train": 12,
+      "validation": 16,
+      "test": 7
+    },
+    "leak_audit": {
+      "n_cross_split_geometry_hashes": 0,
+      "leaked": [],
+      "passed": true
+    }
+  },
+  "powershell": [
+    "# 0) 环境自检（torch 缺失会如实报告 BLOCKED_NO_TORCH）",
+    "python -m naura_topopt orl-spec --output runs",
+    "python -m naura_topopt orl-check --output runs",
+    "",
+    "# 1) 完整 dry-run（全部课程/基准/消融配置校验，无昂贵计算）",
+    "python -m naura_topopt orl-dryrun --output runs",
+    "",
+    "# 2) 离线经验集（从 9s/9s2/9s3 真实历史构建）",
+    "python -m naura_topopt orl-offline --output runs",
+    "",
+    "# 3) 单结构评价（低成本：L0+L1 真实几何与筛选电学）",
+    "python -m naura_topopt orl-eval --output runs",
+    "",
+    "# 4) 交付报告（逐项匹配表 + 信号表 + 四问）",
+    "python -m naura_topopt orl-report --output runs --reports reports",
+    "",
+    "# 5) 正式训练（用户手动启动；先装 torch(cu128)）",
+    "#    pip install torch --index-url https://download.pytorch.org/whl/cu128",
+    "#    pip install stable-baselines3>=2.2 tensorboard",
+    "python -m naura_topopt orl-train --course A_geometry_capability --timesteps 200000 --launch",
+    "#    （课程 C/D/E 会被物理闸门自动拒绝，见 orl-dryrun 输出）",
+    "",
+    "# 6) 基准与消融（短规模烟测可由 Codex 跑，大规模由用户启动）",
+    "python -m naura_topopt orl-baseline --name random_3d_search --steps 4",
+    "python -m naura_topopt orl-baseline --ablation no_spatial_encoder",
+    "",
+    "# 7) 真实历史三维动画（复用 Phase 9v 渲染器）",
+    "python -m naura_topopt p9s-history --history runs/official_rl/history.json --fps 4"
+  ]
+}

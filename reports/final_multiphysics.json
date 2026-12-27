@@ -1,0 +1,55 @@
+{
+  "schema": "v11.final_multiphysics/1",
+  "candidate": "v9_sac_s2",
+  "solve": {
+    "h_m": 0.0002,
+    "n_cells": 37252,
+    "R_Ohm": 13.631541806557786,
+    "P_in_W": 733.5927322088437,
+    "T_max_K": 2986.789387725102,
+    "band1_W": 649.5303508194359,
+    "outer_iterations": 8,
+    "status": "OK"
+  },
+  "temperature_uniformity": {
+    "T_surface_mean_K": 1483.7327157299742,
+    "T_surface_std_K": 632.9585552771847,
+    "CV_T": 0.42659877251933387,
+    "T_surface_P95_K": 2737.101921245676,
+    "T_surface_P99_K": 2877.8910326800546,
+    "T_min_K": 541.6092602277644,
+    "T_max_K": 2986.789387725102,
+    "hotspot_fraction": 0.0,
+    "hotspot_threshold_K": 3000.0
+  },
+  "thermal_stress": {
+    "sigma_vm_max_Pa": 3178724948.917179,
+    "sigma_vm_mean_Pa": 1518845076.555851,
+    "sigma_hydro_max_Pa": 3178724948.917179,
+    "sigma_grad_max_Pa": 851374.5011036878,
+    "E_ref_Pa": 411000000000.0,
+    "status": "RELATIVE / thermal-mismatch proxy, NOT_VERIFIED",
+    "note": "A free body with a uniform temperature carries zero stress; this proxy measures the local thermal-expansion mismatch and temperature-gradient stress, an upper-style risk indicator."
+  },
+  "creep_risk": {
+    "creep_rate_max_1_s": 1802567921075.503,
+    "creep_rate_mean_1_s": 41591189591.01559,
+    "D_creep_max_1h": 6489244515871811.0,
+    "A_creep": 1e-07,
+    "n": 4.0,
+    "Q_J_mol": 500000.0,
+    "status": "RELATIVE / Norton-Arrhenius, NOT_VERIFIED",
+    "note": "A, n, Q are literature-plausible, not official; the number is a relative creep-risk indicator only."
+  },
+  "evaporation_risk": {
+    "mass_loss_rate_kg_s": 2.601187345817338e-10,
+    "max_flux_kg_m2_s": 5.201401763963416e-06,
+    "mean_flux_kg_m2_s": 6.078011370553058e-08,
+    "max_recession_speed_m_s": 2.688062927112876e-10,
+    "area_m2": 0.004279668442904949,
+    "variant": "physical_sign",
+    "status": "RELATIVE (EVAP_SIGN_UNRESOLVED)",
+    "note": "Absolute life is not declared: the official evaporation sign conflict is unresolved (see materials.evaporation_rate_*)."
+  },
+  "wall_seconds": 54.7
+}

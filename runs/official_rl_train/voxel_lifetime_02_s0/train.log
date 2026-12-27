@@ -1,0 +1,20 @@
+[21:47:15] START method=sac_engineering seed=0 total_steps=180 device=auto
+[21:47:15] INIT strategy=feasible candidate=v6best_start grading=UNVERIFIED
+[21:48:22] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1674.4512477086841, "P_rad_band1_W": 240.92287991429546}
+[21:48:23] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[21:48:23] step 0/180 stage=A_geometry_capability reward=-0.050 bestR=None updates=0 critic=None dt=0.21s
+[21:49:27] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1673.8998548779487, "P_rad_band1_W": 241.11096730974202}
+[21:49:33] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[21:49:35] step 50/180 stage=B_electric_topology reward=-0.049 bestR=4.149901091525464 updates=28 critic=0.04495810717344284 dt=0.31s
+[21:50:35] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1687.111842000005, "P_rad_band1_W": 245.09388154373812}
+[21:50:35] EVENT CHECKPOINT: {}
+[21:50:48] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[21:52:24] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1741.5775865290868, "P_rad_band1_W": 260.1594559140939}
+[21:52:29] step 100/180 stage=C_thermal_constraint reward=0.035 bestR=4.149901091525464 updates=78 critic=0.6833476424217224 dt=0.32s
+[21:54:09] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1747.6668798184564, "P_rad_band1_W": 261.90651489364734}
+[21:54:09] EVENT CHECKPOINT: {}
+[21:54:15] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[21:56:32] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1749.1968901618222, "P_rad_band1_W": 262.36630937872286}
+[21:56:32] step 150/180 stage=D_multi_physics reward=3.002 bestR=4.149901091525464 updates=128 critic=0.28011536598205566 dt=70.58s
+[21:57:37] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1782.3645404891122, "P_rad_band1_W": 271.33079973393114}
+[21:57:40] DONE status=TRAINED steps=180 stop_reason=None bestR=4.149901091525464 history=None

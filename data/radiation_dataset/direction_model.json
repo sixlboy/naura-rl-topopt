@@ -1,0 +1,78 @@
+{
+  "coef": [
+    -0.015040839841745939,
+    -0.0008491470171709162,
+    -0.0016269713787700805,
+    0.005403050565652397,
+    0.004721651558247671,
+    0.0,
+    0.0,
+    -0.0017036183386173484,
+    0.0,
+    -0.029233021087399887
+  ],
+  "mean": [
+    5.70981334221013,
+    5.087272727272727,
+    0.46211833038756117,
+    0.9143148518148518,
+    4.28492682956992,
+    0.0,
+    0.0,
+    0.6363636363636364,
+    0.0
+  ],
+  "scale": [
+    0.5084151574188093,
+    5.7508024592764295,
+    0.34956204079543896,
+    0.7997327446701025,
+    1.167543280597415,
+    1.0,
+    1.0,
+    0.48104569292083466,
+    1.0
+  ],
+  "noise_floor_pct": 0.024060133158707645,
+  "feature_names": [
+    "log1p_cells_moved",
+    "d_exposed_area_mm2",
+    "added_mean_openness",
+    "removed_mean_exposure",
+    "log1p_n_pairs",
+    "style_fin",
+    "style_open",
+    "style_reroute",
+    "parent_R_Ohm"
+  ],
+  "report": {
+    "n_samples": 32,
+    "alpha": 1.0,
+    "per_split": {
+      "train": {
+        "n": 11,
+        "r2": 0.6703254997306568,
+        "sign_accuracy": 1.0,
+        "n_above_noise_floor": 6,
+        "mae_pct": 0.008870971303293335
+      },
+      "val": {
+        "n": 7,
+        "r2": 0.6233238169868471,
+        "sign_accuracy": 1.0,
+        "n_above_noise_floor": 3,
+        "mae_pct": 0.00918690593045618
+      },
+      "test": {
+        "n": 14,
+        "r2": 0.3237988910834705,
+        "sign_accuracy": 0.8333333333333334,
+        "n_above_noise_floor": 6,
+        "mae_pct": 0.01163671307488079
+      }
+    },
+    "verdict": "USABLE_AS_BOUNDED_SHAPING",
+    "note": "fitted only on real 100 V samples; a sign accuracy near 0.5 means the shaping term must be disabled, not tuned"
+  },
+  "label": "SURROGATE_DIRECTION_ONLY_NOT_A_RADIATION_SOLVE"
+}

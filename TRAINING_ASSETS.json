@@ -1,0 +1,2474 @@
+{
+  "tag": "training-archive-v1",
+  "archives": [
+    {
+      "name": "training-archive-01.zip",
+      "size": 690685490,
+      "sha256": "03174186b6203bc1bd2f95eaf28785e5fa4b8c68f0ef5045ad73c72650fb5d20",
+      "files": [
+        {
+          "path": "archive_frozen/runs_current_v10_frozen/best_model.pt",
+          "sha256": "b27d4c362566321ec2f7d7777540b9c26e3d0b0e5883f34e8188d96321279ef4",
+          "size": 7004975
+        },
+        {
+          "path": "archive_frozen/runs_current_v10_frozen/best_model.v7.pt",
+          "sha256": "29700ef7bbd84ca65095ce626170cb396a1bc3a3d97d2cdc0dde8f9d271743c6",
+          "size": 6933551
+        },
+        {
+          "path": "archive_frozen/runs_current_v10_frozen/best_model.v8.pt",
+          "sha256": "a6806b0a6e79556c2f852d9532b58fb131113bb25130496ddfcc0840779730d2",
+          "size": 6933551
+        },
+        {
+          "path": "archive_frozen/runs_current_v10_frozen/best_model.v9_s1.pt",
+          "sha256": "456fe41636e9c58546df50f80f651c534d34aee4b9a56ecea7dacaa3d298686a",
+          "size": 7005231
+        },
+        {
+          "path": "archive_frozen/runs_current_v10_frozen/best_model.zip",
+          "sha256": "c77249ad5a23b35aea0d5713823dcc8870807c7df0753b8326c1337d9e55e331",
+          "size": 6376009
+        },
+        {
+          "path": "data/hf_cache/S1_fields.pkl",
+          "sha256": "fb3481ae839aa9c4eb63a234d95a3cf6cae552adfe79ee5b0970d7a0cb60d936",
+          "size": 3147074
+        },
+        {
+          "path": "data/hf_cache/v6_best_fields.pkl",
+          "sha256": "2ccf0efe1cf57d522ae1e17c87f4968282b0962a9ab825fe14164236123dfffb",
+          "size": 3147074
+        },
+        {
+          "path": "runs/_probe_train/sac_ckpt.pt",
+          "sha256": "87431ca7ec085d7b5941677e4ec300ab6919a99f246e9e2ac14e9200ef812f29",
+          "size": 6978395
+        },
+        {
+          "path": "runs/_probe_train/official_rl_train/smoke_sac_full/checkpoints/final.pt",
+          "sha256": "029406bd3c593d19ce3617203b59cb03f3ae88fa9ed5d6eebb996da5e92070a1",
+          "size": 7179515
+        },
+        {
+          "path": "runs/_probe_train/official_rl_train/smoke_sac_full/checkpoints/step_00005.pt",
+          "sha256": "79da1e5813403ab8878ba8601153b05dac857790bc12a99618c7513cee3c7927",
+          "size": 7191199
+        },
+        {
+          "path": "runs/_probe_train/official_rl_train/smoke_sac_full/checkpoints/step_00010.pt",
+          "sha256": "235020425492a885b9f3c82a348922d297c327adaeb0ffed9d24a0fde21f9429",
+          "size": 7191967
+        },
+        {
+          "path": "runs/_probe_train2/official_rl_train/smoke_v2/checkpoints/final.pt",
+          "sha256": "8a0510330a75755f2494eae08331e5a39f988172b16423ebacf1682469344f21",
+          "size": 7181627
+        },
+        {
+          "path": "runs/_probe_train2/official_rl_train/smoke_v2/checkpoints/step_00003.pt",
+          "sha256": "d610f76db7163e9e5c216d38105ea0d0d5faaad9dad1b75e57c1bc5870633bdf",
+          "size": 7192415
+        },
+        {
+          "path": "runs/_probe_train2/official_rl_train/smoke_v2/checkpoints/step_00006.pt",
+          "sha256": "d73102cdce051516799a881972656f5582b3ec3d9559fb2c7e48d04ae2b600ef",
+          "size": 7193759
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/resume_test/checkpoints/final.pt",
+          "sha256": "b29f5f9f21ba99e9c531344d1c44e438b3e7b4aeecfa87f6b7747729ca807a2b",
+          "size": 7186619
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/resume_test/checkpoints/step_00016.pt",
+          "sha256": "4dd54754ca0428bc575c587c5bdd467c68673d58d65e87d58dc3ca5ba8551629",
+          "size": 7196447
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/resume_test/checkpoints/step_00024.pt",
+          "sha256": "9920d7750fa4619e5bca74e9e3b31809df404390ae7c98cfaf870cad414f7c9d",
+          "size": 7197727
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/smoke_sac_full/checkpoints/final.pt",
+          "sha256": "ba06f4947cedfb7ace9b08d5fb030756ade73efe7b30c0d2aa0dfe99f593a754",
+          "size": 7183611
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/smoke_sac_full/checkpoints/step_00008.pt",
+          "sha256": "34d5fa6ffd7db8519729130baf275f47ec3b346af832d73fbbc18c78c1ea3478",
+          "size": 7192927
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/smoke_sac_full/checkpoints/step_00016.pt",
+          "sha256": "f8a88f10e970812376997574ccb6f37e3f256ae8b7b8c38de6f528996a56e7d5",
+          "size": 7194655
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/smoke_sac_standard/checkpoints/final.pt",
+          "sha256": "46d98fe328803391239ae7033cddc3d2452862b68fd6a302047375338f3ba0d5",
+          "size": 6904635
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/smoke_sac_standard/checkpoints/step_00008.pt",
+          "sha256": "03ba0cce0e9e18d20d168526856856e91e9fe40b23e4087a7b60ce2c41cdc5eb",
+          "size": 6912175
+        },
+        {
+          "path": "runs/_probe_train3/official_rl_train/smoke_sac_standard/checkpoints/step_00016.pt",
+          "sha256": "94de1bddafee7917de7620082717adc5de0f53d75907504b0961535bc73a03e2",
+          "size": 6913967
+        },
+        {
+          "path": "runs/current/best_model.pt",
+          "sha256": "b27d4c362566321ec2f7d7777540b9c26e3d0b0e5883f34e8188d96321279ef4",
+          "size": 7004975
+        },
+        {
+          "path": "runs/current/best_model.v7.pt",
+          "sha256": "29700ef7bbd84ca65095ce626170cb396a1bc3a3d97d2cdc0dde8f9d271743c6",
+          "size": 6933551
+        },
+        {
+          "path": "runs/current/best_model.v8.pt",
+          "sha256": "a6806b0a6e79556c2f852d9532b58fb131113bb25130496ddfcc0840779730d2",
+          "size": 6933551
+        },
+        {
+          "path": "runs/current/best_model.v9_s1.pt",
+          "sha256": "456fe41636e9c58546df50f80f651c534d34aee4b9a56ecea7dacaa3d298686a",
+          "size": 7005231
+        },
+        {
+          "path": "runs/current/best_model.zip",
+          "sha256": "c77249ad5a23b35aea0d5713823dcc8870807c7df0753b8326c1337d9e55e331",
+          "size": 6376009
+        },
+        {
+          "path": "runs/official_rl_train/official_rl_train/_smoke_model_b/checkpoints/final.pt",
+          "sha256": "82e2c6511d81b7bf947da77e2797c73237aadaed4c0c174a6ea73c6c41c4eb6f",
+          "size": 6906043
+        },
+        {
+          "path": "runs/official_rl_train/official_rl_train/_smoke_model_b/checkpoints/step_00004.pt",
+          "sha256": "b39fe1ca94581f507a7e18b2af368b047073aacb99b6c68a77d92cf3855c2ef1",
+          "size": 6915823
+        },
+        {
+          "path": "runs/official_rl_train/official_rl_train/_smoke_model_c/checkpoints/final.pt",
+          "sha256": "24a591f2ea44f9af542878a16be0b3e628aba00801e9fd860fd9984296c2316f",
+          "size": 10611243
+        },
+        {
+          "path": "runs/official_rl_train/official_rl_train/_smoke_model_c/checkpoints/step_00004.pt",
+          "sha256": "ae3e0a55a814e511bdbdc6c462968952234ceeda73d29c3792b3804016057731",
+          "size": 10625843
+        },
+        {
+          "path": "runs/official_rl_train/probe_v4_feasible/checkpoints/step_00010.pt",
+          "sha256": "d5fd037474145e3b7c6b0f0b26bc7a4d0e300628cf9dea3135e4f44f88f4cd2a",
+          "size": 3069621
+        },
+        {
+          "path": "runs/official_rl_train/probe_v4_feasible/checkpoints/step_00020.pt",
+          "sha256": "41664985ccd92d3c984440f52d3011c12189913df0c2fab0858e91a0f4616e13",
+          "size": 6916527
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s0_2000/checkpoints/final.pt",
+          "sha256": "be799aa7d61c4ded262453ff06563e0a2aa9895e46d08d71858f34270ce35967",
+          "size": 7374267
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "6857f54b5df8cbeaeb921765d6c391c48a76d04e07f00831163e005f0dfd59de",
+          "size": 7262319
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "e29fe3f422b594e5d5a220bd01f33ad3bdc9534788ddbe3e9db5aea06138ac2a",
+          "size": 7323759
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s1_2000/checkpoints/final.pt",
+          "sha256": "36b13a584fdc50bb2f2e16187012656e553119f6ed8c8169164486ccdc7b3c23",
+          "size": 7373051
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "17c488a5ac8e94624832c3e10307f2a9059e4b3e930150f74e37a14bd81c8e26",
+          "size": 7261359
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "0b1ced0b95623df82d5912ec4eceddf0ee49bc5ac0398ac811fb959f6b0fb246",
+          "size": 7322479
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s2_2000/checkpoints/final.pt",
+          "sha256": "abda1a9108db2b34f991084f0c43e519c0017d1a509434a3ba5e744e1e31fc1a",
+          "size": 7375291
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "677c8ada8ef1e807f4149ef070f419fbd9ffc003dc1289feb10d5f0db51e1fd1",
+          "size": 7263471
+        },
+        {
+          "path": "runs/official_rl_train/sac_b2_v3_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "8bc6805554a85030db57ec5b64434bf50de88b13f7133544abcea29cb2cefcf8",
+          "size": 7324399
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s0_2000/checkpoints/final.pt",
+          "sha256": "8f04693caa5161017bf037d8bb8eea02c7d5ad6a6da7f31d9ba74608d2663c80",
+          "size": 10901003
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "a8502ed4b81a9b084c5e50ba60dbb18ebcc999573c6fdebeb935f4a083457ec8",
+          "size": 10733803
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "5b4c50b57ddaf160730f9641607e993f5c326fd0c13d4f05070dcd57423e2ea3",
+          "size": 10824171
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s1_2000/checkpoints/final.pt",
+          "sha256": "bd049082c7cc7d2d12781e2b131ce039abe0327d4d3ef58f2e611eeac448daa8",
+          "size": 10893387
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "ac70910996413102f9a7bfbe24589a0c0a995c51767301395c81ce113c057ae4",
+          "size": 10727403
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "f1f4d33b0db632a966311d4f43accffd13597b04f46ff54dfbd519f8c37fad78",
+          "size": 10817259
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s2_2000/checkpoints/final.pt",
+          "sha256": "e4ebb4558dc83f21cda2017bfc4920376da52ca58d3c8ff6ddba1656502843d4",
+          "size": 10892939
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "6b53c8c439d2acb02f6e96a551de9cd5e70d6a4a8a01612425dbe9b55cb6224e",
+          "size": 10726955
+        },
+        {
+          "path": "runs/official_rl_train/sac_c1_v3_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "ff5f6531396f666c236e134924ac0111ce4098afaf84481eed6cf18a7efafaa5",
+          "size": 10817003
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s0_2000/checkpoints/final.pt",
+          "sha256": "52aeb07dcfe037ed7eb5b25fc6ee7ad5032bb8899bc047abd3b9241b42a08b13",
+          "size": 7788827
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "23fe223db6948a22f3d18f0208068be5f283553ae03acbe2ebbaa9de9b3959bd",
+          "size": 7681399
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "1c6913610072d3ae55de6375118ee145eabc44558745fd7b969fdb1a2be772f0",
+          "size": 7741559
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s1_2000/checkpoints/final.pt",
+          "sha256": "2917b2ee9fdefd15af9629a2d44df59471268d0e5ac09f1fa3e18d743bb01ae9",
+          "size": 7781211
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "b914fc602055cf573313442f99ccf37057b809739233615b8dbcf71dc4058889",
+          "size": 7679351
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "4dc92db51ae9635135b20a4bb7196cab6755009b5a3a3c3ef63a0328a80ff22a",
+          "size": 7737655
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s2_2000/checkpoints/final.pt",
+          "sha256": "1fa6d21101c01e2df9d77bca8f62d316e35593af4549936fb32f26d7d9868be7",
+          "size": 7784091
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "6ef2e81a393fffcd5b4d0b24518a4eb981a3faa3a550d96ea29a8976239b3cca",
+          "size": 7679863
+        },
+        {
+          "path": "runs/official_rl_train/sac_c2_v3_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "8b674b46a87f610a83021509852b8c3180a8108c19ac5f6c8ea590a75731d3a1",
+          "size": 7739191
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_2000/checkpoints/final.pt",
+          "sha256": "4e72a57a532aefa914a61c5ffcaf81067fc2d1d65a99e8b6ca774cbe7b6ef9cd",
+          "size": 7513083
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "1427e60b886229a555e11f979e6e03f5f92d5dc05fbc775d09df9495e5a5d7c8",
+          "size": 7437599
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "9fd4abc6fc3f33d2a4eb9519103e687b303c891c4795b95ecb4fc4300e131a08",
+          "size": 7481567
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_20000_resume/checkpoints/final.pt",
+          "sha256": "c89104afdd86b5cb43a1c1324ab365699a1fd6d84f7fe225b5fcdd39953a2978",
+          "size": 10831419
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_20000_resume/checkpoints/step_19500.pt",
+          "sha256": "dd3228168d40c9652dfc7036c776f5b7465ebc68b63a6379a004ff9f47e71804",
+          "size": 10750751
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_20000_resume/checkpoints/step_19750.pt",
+          "sha256": "c0c67807e16f7959f48be87f9601b04978c3ca785804547853762e1880129ac3",
+          "size": 10797407
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_6000/checkpoints/final.pt",
+          "sha256": "0312eacf8098ecf6de569ac507371672190adb69e667bf3add29abfed6db5c72",
+          "size": 8214011
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_6000/checkpoints/step_05500.pt",
+          "sha256": "2457994e3f9ea0e6e6965ae0c44b8e089bfa3f78988e2188267869eaf0538196",
+          "size": 8133663
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s0_6000/checkpoints/step_05750.pt",
+          "sha256": "6a92dbedce47c9bef165f566da5b33e47f5cddf9812fee9dbd26fde0d73bb739",
+          "size": 8180063
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s1_2000/checkpoints/final.pt",
+          "sha256": "bab19284cdca66d0f4b8885b4418e2e627de77d4da1f354b296e5a3e50f6f28e",
+          "size": 7498299
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "09d95f00b1145b191d82f41b7e9ef8a9d6bf23ca19bed3b29b8a7d7519388bb7",
+          "size": 7430687
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "f7a53e76a768be420730c4c30627097cddd326daa1869f27787c85e07a646a48",
+          "size": 7470239
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s2_2000/checkpoints/final.pt",
+          "sha256": "c66666889065806f29c405baa5b642d1be1fc1fdb550ad54e986398556d6d846",
+          "size": 7506619
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "def84a35da0f0f6c58c71e64c48b5a185d458b56fa0133f0e3c3913ce9e5ce4e",
+          "size": 7432863
+        },
+        {
+          "path": "runs/official_rl_train/sac_full_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "9e13d6652425ce2cdf45c2f5c33c1d833fcb1a256eb5e1adb783e8460cfe76cb",
+          "size": 7475615
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s0_2000/checkpoints/final.pt",
+          "sha256": "3db025325497d25d9f4d0711bc627bcc3376aaeab22f450ca67550809e5a75da",
+          "size": 7354171
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "36c8188a9ead754918486c5b27adf0a882e1acf4b213cafa532d509e1786efcc",
+          "size": 7250031
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "8783696a75d70e6c639f23196f395d5aa1833157ecb542bc88762632891b408c",
+          "size": 7307503
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s1_2000/checkpoints/final.pt",
+          "sha256": "3220d44f84fad0363e834867c092ac8909e5156d6b99f99bd7ab85185a98dad5",
+          "size": 7357691
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "41981819494026261e754aea97e6becb8c6d5e9988a93dbcc6d5639fc663b73e",
+          "size": 7250031
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "90d07dd03e9b6cb2a77aa2175941afbe66e94d28383efef5b03e15211d2bc65e",
+          "size": 7309103
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s2_2000/checkpoints/final.pt",
+          "sha256": "f73c9f8ed25cd471531583a3b5b367bfbd198975b1537c19a6dc00888454474d",
+          "size": 7360891
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "fb5a8a159a3bf9019f5ea226fad28caad6178daf59bc089413bd4ba5c325ef68",
+          "size": 7252911
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "a21414bfd152c9e2a8a15d6ba1d7454d7a5c4cd54dd861f5523927d3a5293d4d",
+          "size": 7312175
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s0_2000/checkpoints/final.pt",
+          "sha256": "856f4b7ced42a4a3410bc90611020647ad94bc0f3986e9cc059b2d47ba340e54",
+          "size": 7369723
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "0991ff8debc0d460391af42eb841b7fc31a997d51235638230447087c59688ad",
+          "size": 7259567
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "b34b76c8eefb617a972446a3281de139378b10f5d498735d34ebc146ded9c1a6",
+          "size": 7319791
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s1_2000/checkpoints/final.pt",
+          "sha256": "98ef9e9b92e51580bc25cc6c3349c13a5874cee47cef7da2634081aba7f2aff3",
+          "size": 7362363
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "c655ece2dcd14be6972ef152d1b52b093b46ded0011e4f4b7de7be45fe8db593",
+          "size": 7257839
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "18b3bf837c1a3f61396a3f2064b0759bcdea0d5a5d008fc31b4c087bba8ab975",
+          "size": 7316143
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s2_2000/checkpoints/final.pt",
+          "sha256": "87d912f28f5013578e00765830d6426aab10e177bada1cd8cccb42727018ef2a",
+          "size": 7364923
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "d62db495abde98760d3eeaeeccaa0f2e45d4fbab4f16f16b014936ebb71b36d4",
+          "size": 7257967
+        },
+        {
+          "path": "runs/official_rl_train/sac_pbrs_v2_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "4100a79cd0578dfa095f6a9bb370c84c687187af5741e80c08b5698280830540",
+          "size": 7317359
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s0_2000/checkpoints/final.pt",
+          "sha256": "cb9ab2c08b1889fa0fe4bc931c1ad710d95fae5ca58b49554e5ff10c6af55d77",
+          "size": 11311211
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s0_2000/checkpoints/step_00750.pt",
+          "sha256": "1e47e4bf7111bef13e2a2478e733ccf88eb0591a1df33632543a841950f563d5",
+          "size": 10809959
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s0_2000/checkpoints/step_01000.pt",
+          "sha256": "9990f77b970049fec6bd2131d9b1297e3a6528bbbe86467969253e1fcf7ab8ba",
+          "size": 10895655
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s0_2000/checkpoints/step_01250.pt",
+          "sha256": "23fbe8bc5421a0a0bf6664904d0f0187575ee8375a6790fa898f560ff19abad7",
+          "size": 11056499
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "503a8e210a0f1aa8dbf333bba1fbacdc87a0bcbd4f8cd7c58df0e2085cd09a37",
+          "size": 11147507
+        }
+      ]
+    },
+    {
+      "name": "training-archive-02.zip",
+      "size": 697479037,
+      "sha256": "65bdbd57fb8c75b321719d2e4a6e680edba2976ddb2d4b574cdfb0f39be15a94",
+      "files": [
+        {
+          "path": "runs/official_rl_train/sac_physics_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "7dfeaa2b50b4a2c4b9bfc1c7be747e2ba4d264626a36bfa7de41bf92b11803b0",
+          "size": 11237491
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s1_2000/checkpoints/final.pt",
+          "sha256": "e2816f7a99710bfbb2cf28b940b706948aa3ecf3132e52674e078ea97b96fff8",
+          "size": 11306859
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s1_2000/checkpoints/step_00750.pt",
+          "sha256": "c24d5170894fc2c68d9613f58b01ab1c6ebb855e402fb738348fad5b01b4b486",
+          "size": 10809319
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s1_2000/checkpoints/step_01000.pt",
+          "sha256": "212ac583f2926627a235d01b9e05c040813c5475bb4552d5efd4a765751c1819",
+          "size": 10893863
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s1_2000/checkpoints/step_01250.pt",
+          "sha256": "2194b665ddf0a9de7e6f52560efcd040a3e87d612c4066b148956d0817be39fa",
+          "size": 11053811
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "730ea161cb12e6f2e286853ba9fa103e74ae23c2c76d920cf424df5e7b3dacfc",
+          "size": 11143219
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "e0cc56d8f0dad0afd0eda0e09b71be2ffafb15ae87ff0662964eecc7311225b1",
+          "size": 11231859
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s2_2000/checkpoints/final.pt",
+          "sha256": "eacc264789c3ee3524337d69dc893492ffe194bf8e2ecb8c13769eec7d504101",
+          "size": 11301803
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s2_2000/checkpoints/step_00750.pt",
+          "sha256": "652411991fb0479497be5b16309b10ae8d502bff5ebd31eb1cb0fb286c3cb99b",
+          "size": 10807143
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s2_2000/checkpoints/step_01000.pt",
+          "sha256": "fe87050d3286df0f5a22e9f5de5695f7bb17db4b268840a6910356d460424306",
+          "size": 10890727
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s2_2000/checkpoints/step_01250.pt",
+          "sha256": "5098894ced3913482f441db34aee42ed40a12eaaab7db1838b279d8fe1fb510c",
+          "size": 11049011
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "6cbda070d3c2182e7d8eb38303dc75831c02407f806be5fd0df5b5d06fe64ee6",
+          "size": 11137779
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "48d29a52e684a1008b4c943dced97ed5bb81f32135632c0dd8490e46b1011ac6",
+          "size": 11227443
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s0_2000/checkpoints/final.pt",
+          "sha256": "7104adba79ea88f4fb044f68e234b8b087ce591fa94ae582da71e57ba17b2300",
+          "size": 11319915
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s0_2000/checkpoints/step_00500.pt",
+          "sha256": "9be6bb26ab7c940d15588c92a2ded07d454ae397a7bad2b079673fff288f05fd",
+          "size": 10726951
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s0_2000/checkpoints/step_00750.pt",
+          "sha256": "41e94f6678dc78e04fa68095a299c457b7838423921b62b1209a839fe520d0a1",
+          "size": 10814631
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s0_2000/checkpoints/step_01000.pt",
+          "sha256": "1671c8393d85054d6c24ebc62683395146d77d661e0614397216011214a3c2fe",
+          "size": 10902247
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s0_2000/checkpoints/step_01250.pt",
+          "sha256": "388e217a2e0ccb6bad0d36f2baa1491f23ee432caacaf50dd47db8415c48a3a3",
+          "size": 11063603
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "4f239d65c2d20b0e1e481e202881aac96f02b4b2f5e49a45ef6e769c39c85b31",
+          "size": 11155379
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "7e27a25b7fb3f45b482323a89a055f435be0ee7fafeea5b406ba1c6148bf9d6c",
+          "size": 11245747
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s1_2000/checkpoints/final.pt",
+          "sha256": "195203d8bc650b8da95b53b1cb78fee3cfef2026125805ab1f979ab866745d6d",
+          "size": 11312299
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s1_2000/checkpoints/step_00750.pt",
+          "sha256": "bf11a37cd39c98241ea12bdffed1756614481e94f09492453dbc3327997d0bc2",
+          "size": 10813671
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s1_2000/checkpoints/step_01000.pt",
+          "sha256": "7ab0d0dfd199df2a73ff87861284c428405a6fa2cb54841843a0026b20acef76",
+          "size": 10898791
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s1_2000/checkpoints/step_01250.pt",
+          "sha256": "0ca8959a1bf52bbde4fcf80b16af5208cc6abe7e8cfc61c27b2cafd1b2fa2c45",
+          "size": 11059635
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s1_2000/checkpoints/step_01500.pt",
+          "sha256": "60ca84af7b466a5e03b2c1da9f0e234d7ef2ef706ed9fcb2207db549d9e48144",
+          "size": 11148915
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s1_2000/checkpoints/step_01750.pt",
+          "sha256": "e5f52db7a9561841ec3584db03f869f0de38263835279440e6723b2c42a6616c",
+          "size": 11238771
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s2_2000/checkpoints/final.pt",
+          "sha256": "1232b0d5cdf3472473fc240bca928a37ac7962d0bade9a0b11392dc4d4f6b0f9",
+          "size": 11311851
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s2_2000/checkpoints/step_00500.pt",
+          "sha256": "281888a1d59d16a8699f630913aaec07f5c91202334b3cac146340417fde474d",
+          "size": 10726951
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s2_2000/checkpoints/step_00750.pt",
+          "sha256": "4f9e7a0271dd644639281ec224f3233291321f61488af5a3c6f9352518c359b2",
+          "size": 10812071
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s2_2000/checkpoints/step_01000.pt",
+          "sha256": "37b7978477da793ac45e5f008d892305a41588edc33195604615f6606b972530",
+          "size": 10897703
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s2_2000/checkpoints/step_01250.pt",
+          "sha256": "50a8a0545dfa77831bff3c2b6e8ba56f7e00735b9339256c08da2c6d270590c6",
+          "size": 11058291
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s2_2000/checkpoints/step_01500.pt",
+          "sha256": "0f103021d1c9e770e4a3f64f5da8dec3e452b87ff151d2e5a2175882655f4d7a",
+          "size": 11148531
+        },
+        {
+          "path": "runs/official_rl_train/sac_physics_v2_s2_2000/checkpoints/step_01750.pt",
+          "sha256": "fd554ed667fa0df0ccf9338760bab823dff3484ce85a46ba9fc262ad274c556b",
+          "size": 11238515
+        },
+        {
+          "path": "runs/official_rl_train/sac_standard_s0_2000/checkpoints/final.pt",
+          "sha256": "4788953e4f1447ce5766b5b10b31a33e691b9d9e25d1d9fab36ae78c6656682f",
+          "size": 7241147
+        },
+        {
+          "path": "runs/official_rl_train/sac_standard_s0_2000/checkpoints/step_01500.pt",
+          "sha256": "61fd4d7b6413d010745e285ab099a73d5d2cc40a894803d950a70ac45415cacc",
+          "size": 7159791
+        },
+        {
+          "path": "runs/official_rl_train/sac_standard_s0_2000/checkpoints/step_01750.pt",
+          "sha256": "9b96e207b967651498f961b3afd9a01654db82f0012b6b79250bed0e7b5b7e90",
+          "size": 7205743
+        },
+        {
+          "path": "runs/official_rl_train/smoke_b2/checkpoints/final.pt",
+          "sha256": "836fef6b12e44a2420260641d51f10bfcc5dd64186b81731aa2e55ef309fbf29",
+          "size": 6903227
+        },
+        {
+          "path": "runs/official_rl_train/smoke_c1/checkpoints/final.pt",
+          "sha256": "9d041e90ed794680be86e71100e37529602fe66fadc6800f84cfd65e848365ba",
+          "size": 10187723
+        },
+        {
+          "path": "runs/official_rl_train/smoke_c2/checkpoints/final.pt",
+          "sha256": "3a3f5bcbb0c884f105ea27a25c09c46eeab2b39265b1cd2be68cb99c83cadc50",
+          "size": 7321435
+        },
+        {
+          "path": "runs/official_rl_train/smoke_v4_feasible/checkpoints/final.pt",
+          "sha256": "46c10a3c8ddcaad4fca1419ccaeccfc3a5d836fe4450ef91555ccc7ab15bd333",
+          "size": 6902715
+        },
+        {
+          "path": "runs/official_rl_train/smoke_v5_original/checkpoints/final.pt",
+          "sha256": "b4fc20df3b17d0c4e7f8e03388771773e3a71afec2ac89e3e11c808b3bbe932b",
+          "size": 6906235
+        },
+        {
+          "path": "runs/official_rl_train/smoke_v5_topology/checkpoints/final.pt",
+          "sha256": "0a4ff14fe5d692396559dfeb2b08a64b6858347d213b034b54126337822726f0",
+          "size": 6906491
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s0/best_model.pt",
+          "sha256": "e026650e882f4b83fe8613693e7d92170a0611335a6b2ccd6319ce5b868493dc",
+          "size": 20460427
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s0/best_model.zip",
+          "sha256": "534629e78d9b5ec19fd18d034dd10ededb377e46742a935d45e1b74c080fada4",
+          "size": 18197624
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s0/checkpoints/final.pt",
+          "sha256": "e026650e882f4b83fe8613693e7d92170a0611335a6b2ccd6319ce5b868493dc",
+          "size": 20460427
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s1/best_model.pt",
+          "sha256": "05dc68d0999b21a1b84c07d7a33b080cf68c825c3c01d5b1066e0bc526c8e26d",
+          "size": 20461451
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s1/best_model.zip",
+          "sha256": "d4debb9efd784e918c7b8705c51343f29eb9548b9cc6d96b2535f77cf091c26c",
+          "size": 18176887
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s1/checkpoints/final.pt",
+          "sha256": "05dc68d0999b21a1b84c07d7a33b080cf68c825c3c01d5b1066e0bc526c8e26d",
+          "size": 20461451
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s2/best_model.pt",
+          "sha256": "7984149630fd4849e91a56b1bf957c472f0a846d43d5ef87d5091967716e5f09",
+          "size": 20460811
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s2/best_model.zip",
+          "sha256": "4e660c490096dc4a3def7905ffd1e468f23532d11a37d00368257671eacf7fe4",
+          "size": 18181363
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_new_sac_s2/checkpoints/final.pt",
+          "sha256": "7984149630fd4849e91a56b1bf957c472f0a846d43d5ef87d5091967716e5f09",
+          "size": 20460811
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s0/best_model.pt",
+          "sha256": "4f01311b83fabb40d5c7062e557e0bf40bb57001a7c4711fa9223c57c030eb29",
+          "size": 6933435
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s0/best_model.zip",
+          "sha256": "4b04fc9585e599ac91dbc239432b7a0258f485c1778c97d05a26ddfbe75c6b1a",
+          "size": 6393023
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s0/checkpoints/final.pt",
+          "sha256": "4f01311b83fabb40d5c7062e557e0bf40bb57001a7c4711fa9223c57c030eb29",
+          "size": 6933435
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s1/best_model.pt",
+          "sha256": "42adc89b008b2d0d29c6394d3a93a39141ea4333f60b1f52fa03c6c34a391db6",
+          "size": 6934523
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s1/best_model.zip",
+          "sha256": "bdc7414a25df3fb9076c1690cda77173f1f2f45d0978c57eabcee517fb81236c",
+          "size": 6384765
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s1/checkpoints/final.pt",
+          "sha256": "42adc89b008b2d0d29c6394d3a93a39141ea4333f60b1f52fa03c6c34a391db6",
+          "size": 6934523
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s2/best_model.pt",
+          "sha256": "4bd5f05156da6d818f328294e39e98ecacbe944a8a6dc3e5bc98a6b3f07bbabf",
+          "size": 6933819
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s2/best_model.zip",
+          "sha256": "f03d781aa30f9e2f36ef1c1e0cd393e91ff399203e03befab1f5de32dfdd9c08",
+          "size": 6381328
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_old_sac_s2/checkpoints/final.pt",
+          "sha256": "4bd5f05156da6d818f328294e39e98ecacbe944a8a6dc3e5bc98a6b3f07bbabf",
+          "size": 6933819
+        },
+        {
+          "path": "runs/official_rl_train/v11_active_smoke/checkpoints/final.pt",
+          "sha256": "ac40e03d28070786a6e0abda7d0e7686777366b272b166ae25b465fab11d105e",
+          "size": 9629311
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s0/best_model.pt",
+          "sha256": "07264f4c0728b44f966ce5656560304f52e4c4311c986efde6ce4715ac7dac0b",
+          "size": 20386555
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s0/best_model.zip",
+          "sha256": "cbafb6b2bdd7fb9acd1f9b053fc1f28c3893aae4c38246d651875127497158d9",
+          "size": 15782842
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s0/checkpoints/final.pt",
+          "sha256": "07264f4c0728b44f966ce5656560304f52e4c4311c986efde6ce4715ac7dac0b",
+          "size": 20386555
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s1/best_model.pt",
+          "sha256": "014a78db79b5168d728ddf0425bf2886d53e20603df3134d2677ae52b0e92965",
+          "size": 20387131
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s1/best_model.zip",
+          "sha256": "5dcd64845def17aecddd23456f561835ac06ba0daabf9073135ffa57f2cb970f",
+          "size": 15767199
+        }
+      ]
+    },
+    {
+      "name": "training-archive-03.zip",
+      "size": 715775146,
+      "sha256": "88b2d1afd771f7a460f76dc2fab7c02e482733d1d28c9a02f579df10eb31ec69",
+      "files": [
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s1/checkpoints/final.pt",
+          "sha256": "014a78db79b5168d728ddf0425bf2886d53e20603df3134d2677ae52b0e92965",
+          "size": 20387131
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s2/best_model.pt",
+          "sha256": "76bc4fc17dc30e73a08430fe4fb6380bda0c0789a9b1e52af891cc3cd5051e9d",
+          "size": 20386811
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s2/best_model.zip",
+          "sha256": "7bbaf22d49b347e1efdd191d7036acb38134280f32ee7b869f14d69fd6590d53",
+          "size": 15769472
+        },
+        {
+          "path": "runs/official_rl_train/v11_new_sac_s2/checkpoints/final.pt",
+          "sha256": "76bc4fc17dc30e73a08430fe4fb6380bda0c0789a9b1e52af891cc3cd5051e9d",
+          "size": 20386811
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s0/best_model.pt",
+          "sha256": "9aea80694a10ecb35b6c333bd96f9688f4e9208128eae0f95db16b903faaf2b5",
+          "size": 6930107
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s0/best_model.zip",
+          "sha256": "b6df315b8751b3bb437dab8aadc4bfa6f13ee46b7d7f3f65caea6fc957d07153",
+          "size": 6393610
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s0/checkpoints/final.pt",
+          "sha256": "9aea80694a10ecb35b6c333bd96f9688f4e9208128eae0f95db16b903faaf2b5",
+          "size": 6930107
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s1/best_model.pt",
+          "sha256": "3cce5a3646b747fda2d2d5ce79e5a93b56d914cd499bf433e7886fbe27af8277",
+          "size": 6930683
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s1/best_model.zip",
+          "sha256": "bd3423c3f5b8f00c1d9f6ec5f019c22d711c56aa1750103b0ff850c5810af4b8",
+          "size": 6385479
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s1/checkpoints/final.pt",
+          "sha256": "3cce5a3646b747fda2d2d5ce79e5a93b56d914cd499bf433e7886fbe27af8277",
+          "size": 6930683
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s2/best_model.pt",
+          "sha256": "9aab30b04e4b3e0cad01a547bef488fc4700577088b98208978c4fd22c735624",
+          "size": 6930363
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s2/best_model.zip",
+          "sha256": "a2bd25d6fc86982a476b3376ebde918eaedddcf17486be55ef2241547eac5296",
+          "size": 6383080
+        },
+        {
+          "path": "runs/official_rl_train/v11_old_sac_s2/checkpoints/final.pt",
+          "sha256": "9aab30b04e4b3e0cad01a547bef488fc4700577088b98208978c4fd22c735624",
+          "size": 6930363
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s0/checkpoints/final.pt",
+          "sha256": "1acd37274fcf85f7506a91e4a76390df0cbd19e96101c2fb627bab479cb31ba5",
+          "size": 7028923
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s0/checkpoints/step_00400.pt",
+          "sha256": "f099c077621ff0d0d67ff78522e043da145de3756383fc89c5c60b2c7dfa109b",
+          "size": 6995183
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s0/checkpoints/step_00500.pt",
+          "sha256": "584931c83e990ac8b4d16c1eb5297429fc36c88490a1143461a85d64ee050b57",
+          "size": 7017519
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s1/checkpoints/final.pt",
+          "sha256": "395c55eb64a49510394c2b026157c629569c3a324d022c8bc6db284d1c91592d",
+          "size": 7029627
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s1/checkpoints/step_00400.pt",
+          "sha256": "9416530bfc6a9642da809bc23edcacae7870e39e199710ff50567736d07353a5",
+          "size": 6995247
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s1/checkpoints/step_00500.pt",
+          "sha256": "23a5bb0445eefbd21e8bce54d48cb53e0caebade43726f74dcdbf50f9289fd69",
+          "size": 7018031
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s2/checkpoints/final.pt",
+          "sha256": "047201008eb786931a13690b4c4778bf6e3b29aa0a19f6b24b01cddbda6f3965",
+          "size": 7032187
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s2/checkpoints/step_00400.pt",
+          "sha256": "76e50d35c6d088d7ea817bf532410215ec8d3a4e2e5a8167a2e21fee9d278d5b",
+          "size": 6997743
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_cylinder_s2/checkpoints/step_00500.pt",
+          "sha256": "15369301d08f444db0b734204a51c3414070bf06b8174cb1f8ba2c3a5ee97b5a",
+          "size": 7020399
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s0/checkpoints/final.pt",
+          "sha256": "b2f9a7dee9fa44f7320f31d32413b0837ec7465c91f267e92271ad120335da54",
+          "size": 7026491
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s0/checkpoints/step_00400.pt",
+          "sha256": "bc6d4bcb745841bbe35d2083741cc238c1ec948a14f85814537c94caf95b1b94",
+          "size": 6992815
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s0/checkpoints/step_00500.pt",
+          "sha256": "4631dfcb5c6c01e543e36611a17166bf6c90d34f42c7996ac8fcfeae55c9b3e5",
+          "size": 7015087
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s1/checkpoints/final.pt",
+          "sha256": "a42c22c501e18a94b6ddbac11239cdd487ac8c6f2c04f0c43c183dce636540e2",
+          "size": 7029435
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s1/checkpoints/step_00400.pt",
+          "sha256": "6e02b9ceddc49c334f8b42295b6ce8019610c38596b4f84cd06e1193eaecfc4a",
+          "size": 6995055
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s1/checkpoints/step_00500.pt",
+          "sha256": "71e4d0e9862e7101b7544596069a29c6bc8b50cf4259ef1424f8834e409b418c",
+          "size": 7017839
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s2/checkpoints/final.pt",
+          "sha256": "6f2253ffd6f1ccb61e91154ac2f80fdf95bdbc91034b4fbbabc15a98e453c2e7",
+          "size": 7029307
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s2/checkpoints/step_00400.pt",
+          "sha256": "d956719f0fb216aa1c945e681c2fc866acaed087ebf59415ae5cec496df8179f",
+          "size": 6994415
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_feasible_s2/checkpoints/step_00500.pt",
+          "sha256": "5476f358cdfd5280b9af24dde49f69bafc8c1da39cecb5d5b5ab7fbdfbbbbc02",
+          "size": 7017455
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s0/checkpoints/final.pt",
+          "sha256": "e456f3fa591fc369721c6889900f507076efa0cd0ac2bd92d6bb1b94d1e0bc6d",
+          "size": 7028987
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s0/checkpoints/step_00400.pt",
+          "sha256": "ce21f62d2f4261d34a34d0f498388a3fcdf552008b00c37dcbfb265810a83a61",
+          "size": 6995183
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s0/checkpoints/step_00500.pt",
+          "sha256": "12c0548b5b1debf09bea03d2257c4c52c9a1665a514aa09ed6f49e4f7406ad46",
+          "size": 7017583
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s1/checkpoints/final.pt",
+          "sha256": "bfa3b0c7e94919c77c1d18f5e93cfce2ee64591e582ca38be87fd290a2ee9fba",
+          "size": 7029435
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s1/checkpoints/step_00400.pt",
+          "sha256": "8cb33aa04f619c93eef74c2375858f6b5e889d9cfa95058eb766deeb4e461d53",
+          "size": 6995055
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s1/checkpoints/step_00500.pt",
+          "sha256": "9ce399b4d43fe76e4c5a72bf8ca71bfd35719ef7b0ee3d895e6ca80d8491e4cf",
+          "size": 7017839
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s2/checkpoints/final.pt",
+          "sha256": "e1953f868e44af00a51568367b77ae0ffedbbcd0b927f77ed351f9d56a76242b",
+          "size": 7028091
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s2/checkpoints/step_00400.pt",
+          "sha256": "c012c9abff00bf06668fe4b75d3ba443b515e3809b5a81657b812ac001d98098",
+          "size": 6993263
+        },
+        {
+          "path": "runs/official_rl_train/v4_b2_mixed_s2/checkpoints/step_00500.pt",
+          "sha256": "c4f61f816d925f48d1057db18a050d32d1ebdc69fb3df5d9e97d24aaff2d9eba",
+          "size": 7016111
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s0/checkpoints/final.pt",
+          "sha256": "58a818214bb4e67c01f616f7885ceff05d73b36f688f09ab617ed6dc852055b2",
+          "size": 6982651
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s0/checkpoints/step_00200.pt",
+          "sha256": "c82e9f05d12a596b041aba417843d0c9cedf499113944a7f9620e509f20cf23f",
+          "size": 6951599
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s0/checkpoints/step_00300.pt",
+          "sha256": "807ff1f5e67648c35b6ce84208b8205f55cd15d91c211dc0bd089d9cbf4ab899",
+          "size": 6972399
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s1/checkpoints/final.pt",
+          "sha256": "0c2a35836c982c35def0b3618177eb8d16d0af43c22a6a654672acc107ea9dc1",
+          "size": 6984763
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s1/checkpoints/step_00200.pt",
+          "sha256": "4fc30483760e18aaaeada4488134aebadcdb0217af571c4063550946a5d202d0",
+          "size": 6951919
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s1/checkpoints/step_00300.pt",
+          "sha256": "0a97ccdea81da7e95863a4adb5c135b273fbe2652cfb9e320b6993fae3b058f9",
+          "size": 6973935
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s2/checkpoints/final.pt",
+          "sha256": "14fbde86cd7c2529a38615bf0a711e23699cae1a0445d8e75e1cc5efe93016d3",
+          "size": 6983867
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s2/checkpoints/step_00200.pt",
+          "sha256": "04825cf1c25913442a2237bf0825a965789e2d45debed390ea719c48d7105719",
+          "size": 6951599
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_original_s2/checkpoints/step_00300.pt",
+          "sha256": "24b7e5a042743b5e4389af978f55a13b50124768b0db115a4e054bd1ec487eb6",
+          "size": 6973039
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s0/checkpoints/final.pt",
+          "sha256": "00b65bf3694dbb2144fc725a9fd3a640c92af62ea5ee7c6ad85a126afbba51b0",
+          "size": 6981883
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s0/checkpoints/step_00200.pt",
+          "sha256": "817188a97de690e907b3e714c8286d7548d2f34ea1b47d2e09026993b7c4ee2b",
+          "size": 6952431
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s0/checkpoints/step_00300.pt",
+          "sha256": "d807b663ccef105e0f5452bc6fa7f220ab26af6383b408ed206e06178e5bf2b6",
+          "size": 6972591
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s1/checkpoints/final.pt",
+          "sha256": "7c62339812841e85466ae3bb1e709302f8d2ea75cae0863b95e74899f3680b4c",
+          "size": 6981755
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s1/checkpoints/step_00200.pt",
+          "sha256": "5045308067b58ffff1a5515bcb272c8920f094d40c8c5e562c6c19993e261f08",
+          "size": 6952303
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s1/checkpoints/step_00300.pt",
+          "sha256": "1234a2ae1a40fda71fa1324cc33697287d8d744cad9f35a81eda5c0335781312",
+          "size": 6972783
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s2/checkpoints/final.pt",
+          "sha256": "1eb68e95851331be7fbdfa3707a8870a93379e5731f1e255ac254034f55d2c45",
+          "size": 6981947
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s2/checkpoints/step_00200.pt",
+          "sha256": "d9cebe9899d751390fbdfbec2d98012b9ba14ca608c7e7dd31f412b4ae4c326d",
+          "size": 6952623
+        },
+        {
+          "path": "runs/official_rl_train/v5_sac_topology_s2/checkpoints/step_00300.pt",
+          "sha256": "1c57b0338236da3843a4068832dd3ec97635daae5dd9671c96580493b078e175",
+          "size": 6972719
+        },
+        {
+          "path": "runs/official_rl_train/v6_minimal_smoke/best_model.pt",
+          "sha256": "dd246899819e2bbf34e08dff14d4e95a62c97bced144f8f5917aeb62037a2e16",
+          "size": 6916335
+        },
+        {
+          "path": "runs/official_rl_train/v6_minimal_smoke/best_model.zip",
+          "sha256": "f5f9cd9362290b992bd96369f005970d9718ee4be10fd5e9f47aaf93cc2fa53d",
+          "size": 6388832
+        },
+        {
+          "path": "runs/official_rl_train/v6_minimal_smoke/checkpoints/final.pt",
+          "sha256": "f88715f6e606e97e090dc15d9aab900e9b105b14607f190692f498d54118f285",
+          "size": 6905531
+        },
+        {
+          "path": "runs/official_rl_train/v6_minimal_smoke/checkpoints/step_00001.pt",
+          "sha256": "dd246899819e2bbf34e08dff14d4e95a62c97bced144f8f5917aeb62037a2e16",
+          "size": 6916335
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s0/best_model.pt",
+          "sha256": "b6116c92ae04dbecb56d48a3aae1aee9faef3b0cfe832279c362b3c51f4cab16",
+          "size": 6970223
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s0/best_model.zip",
+          "sha256": "71f45c0ea46a2ac6495df268892bf1cb387d52be61b4ae5b981df507ba121a1e",
+          "size": 6397797
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s0/checkpoints/final.pt",
+          "sha256": "2ce02f9199b3fa8a355d3f1ba9151858d2dfd6bb3a5c84d767f7acaf80e51889",
+          "size": 6978107
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s0/checkpoints/step_00100.pt",
+          "sha256": "b2f38ebbb6a34f7c3c9e4a7c209b110eb963a4f00b286cc99791312c9ddc0415",
+          "size": 6933935
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s0/checkpoints/step_00200.pt",
+          "sha256": "df7571b909b6b0fe08b8e133677a47f901466ba835db7898a5fdf793c212fb4c",
+          "size": 6951279
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s0/checkpoints/step_00300.pt",
+          "sha256": "b6116c92ae04dbecb56d48a3aae1aee9faef3b0cfe832279c362b3c51f4cab16",
+          "size": 6970223
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s1/best_model.pt",
+          "sha256": "29700ef7bbd84ca65095ce626170cb396a1bc3a3d97d2cdc0dde8f9d271743c6",
+          "size": 6933551
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s1/best_model.zip",
+          "sha256": "c77249ad5a23b35aea0d5713823dcc8870807c7df0753b8326c1337d9e55e331",
+          "size": 6376009
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s1/checkpoints/final.pt",
+          "sha256": "75be7c381e59cd3d83faa7f291b7e39100b38b4cc2776cc86164eea53a3c7cf9",
+          "size": 6979003
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s1/checkpoints/step_00100.pt",
+          "sha256": "29700ef7bbd84ca65095ce626170cb396a1bc3a3d97d2cdc0dde8f9d271743c6",
+          "size": 6933551
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s1/checkpoints/step_00200.pt",
+          "sha256": "7c1e29cee9d82959d471d155826e57058310f8ddce4dc83264c2ec042c92a142",
+          "size": 6952047
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s1/checkpoints/step_00300.pt",
+          "sha256": "fbba2e56605ec9ed39df31916dd07548bf30102c8e74315fdc986c496b9335ec",
+          "size": 6971055
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s2/best_model.pt",
+          "sha256": "5c7c98da9177eda7818dd875426d707982409e2bb6f3e76876c88c874de6e359",
+          "size": 6951855
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s2/best_model.zip",
+          "sha256": "9d50f35f1dccbc8f20ae73f87a4e160aaddcade80da9ec4065c1e3ae0bf3edf3",
+          "size": 6390925
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s2/checkpoints/final.pt",
+          "sha256": "a10e7b7e341d13293df926df2455faa0df79be68cafd23aad0f6717466afb633",
+          "size": 6978939
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s2/checkpoints/step_00100.pt",
+          "sha256": "da1ae7a05131cf63c6df06997d307618fabf11acc971947f3c222e25b432e250",
+          "size": 6934127
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s2/checkpoints/step_00200.pt",
+          "sha256": "5c7c98da9177eda7818dd875426d707982409e2bb6f3e76876c88c874de6e359",
+          "size": 6951855
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_fb_s2/checkpoints/step_00300.pt",
+          "sha256": "82484191ee41e25e745b85a6f40a8b40d71a2b923d666c758fa4f99dc359dbec",
+          "size": 6970991
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s0/best_model.pt",
+          "sha256": "8c11bfc702113b19843d1cfa077001c1c1afb34dd1cb7e34b5fe427253e34bf5",
+          "size": 6951279
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s0/best_model.zip",
+          "sha256": "8b7d15d3a4d6142f3afb8d99d6486dc7cc32b5e1dab6e6816f34853c103feaf2",
+          "size": 6387553
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s0/checkpoints/final.pt",
+          "sha256": "490c222a3cca16fd100dd5f1b350165eeac447c8c4300eb701b076630f431583",
+          "size": 6977979
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s0/checkpoints/step_00100.pt",
+          "sha256": "a1992466eda088346e731a9a400eadcb4fc9ede95a2ce6b1e43f84c9bb737943",
+          "size": 6933935
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s0/checkpoints/step_00200.pt",
+          "sha256": "8c11bfc702113b19843d1cfa077001c1c1afb34dd1cb7e34b5fe427253e34bf5",
+          "size": 6951279
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s0/checkpoints/step_00300.pt",
+          "sha256": "e07803e6116b630de7a5f44ebdffd550278ee0069839fa418d6b119032f3382e",
+          "size": 6970159
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s1/best_model.pt",
+          "sha256": "70216449d13e01d1a2ffce21f16004318d8ae0b4e7ec09b19484cb1ead9015da",
+          "size": 6933551
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s1/best_model.zip",
+          "sha256": "a4d4637cbef06c889466440ab8183ab6501fe26f2634fb95c991525d090027e5",
+          "size": 6375992
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s1/checkpoints/final.pt",
+          "sha256": "3cd18d0a49247dc63d54ebbbd20758a1ab262217c81bf147b9a5b0f9f0922425",
+          "size": 6979003
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s1/checkpoints/step_00100.pt",
+          "sha256": "70216449d13e01d1a2ffce21f16004318d8ae0b4e7ec09b19484cb1ead9015da",
+          "size": 6933551
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s1/checkpoints/step_00200.pt",
+          "sha256": "eb3ecbab047d8ee72757778eb52aa361f5ef585d7ca0ef670a6633bff7e7b2cd",
+          "size": 6952047
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s1/checkpoints/step_00300.pt",
+          "sha256": "e19b72277ea090febf859a05014b72a61afa7aa6142ef79915143fead89c7266",
+          "size": 6970991
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s2/best_model.pt",
+          "sha256": "efa7a7826969636f01e94aae462c8c9d7a86c0963a1d2013ff78dfde07bfd5fe",
+          "size": 6951855
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s2/best_model.zip",
+          "sha256": "f9af1845cdeef616b55d4654d26f4e7ffa669bce24ff5f863235cb4d5ea019c4",
+          "size": 6391677
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s2/checkpoints/final.pt",
+          "sha256": "99da19b3671f308038e3419b6daa50ee7aa01952863c19b455090c95cf3b232a",
+          "size": 6978939
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s2/checkpoints/step_00100.pt",
+          "sha256": "202011829a34a943455355fccd76d71e5ee0b1804236bed6c4efcfd8bd7b9f5b",
+          "size": 6934127
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s2/checkpoints/step_00200.pt",
+          "sha256": "efa7a7826969636f01e94aae462c8c9d7a86c0963a1d2013ff78dfde07bfd5fe",
+          "size": 6951855
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_s2/checkpoints/step_00300.pt",
+          "sha256": "2d3bd0bc0d87faa8cf7963e07908066c03dfdb68aac2876cb0d645b78a2fe95e",
+          "size": 6970991
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s0/best_model.pt",
+          "sha256": "5faa35b70646c62cec3bf5f6a8a33f0e76300ecf84806255f885007b1ae91fca",
+          "size": 6951279
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s0/best_model.zip",
+          "sha256": "9af4f240ad21f837a63d1ddb99c8957d3115c50034e03221b9a6266356930068",
+          "size": 6387621
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s0/checkpoints/final.pt",
+          "sha256": "b9a5cf4cdd4ef05738012eae3c58b114b7222046c1bb27f87a712c30e3dce540",
+          "size": 6977915
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s0/checkpoints/step_00100.pt",
+          "sha256": "c2ca1cce162344b147d11576a100d2c70e28194f01662258922467298011b3ad",
+          "size": 6933871
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s0/checkpoints/step_00200.pt",
+          "sha256": "5faa35b70646c62cec3bf5f6a8a33f0e76300ecf84806255f885007b1ae91fca",
+          "size": 6951279
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s0/checkpoints/step_00300.pt",
+          "sha256": "11724262ea1095c5987dd0fc9bd59e3631eef34d32fccd70412ee17e1f893a8d",
+          "size": 6970159
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s1/best_model.pt",
+          "sha256": "21b631656241584465e2213ea842d3378a667937cf7bba61fbaf12314a6730ca",
+          "size": 6933487
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s1/best_model.zip",
+          "sha256": "b6f24f60468ea9f205bd01768c4069feadb6d6a748117851bdfbc7a250929193",
+          "size": 6375977
+        }
+      ]
+    },
+    {
+      "name": "training-archive-04.zip",
+      "size": 729172435,
+      "sha256": "0ea06c2cbe1a3b00d70d1254e2d79a207e8e902d95c31a5ffc6afef84c8ee050",
+      "files": [
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s1/checkpoints/final.pt",
+          "sha256": "ae92c4fc8f4ebb45d797ddcd19d992580d70382be218de4f3c8c3af6324e0712",
+          "size": 6978939
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s1/checkpoints/step_00100.pt",
+          "sha256": "21b631656241584465e2213ea842d3378a667937cf7bba61fbaf12314a6730ca",
+          "size": 6933487
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s1/checkpoints/step_00200.pt",
+          "sha256": "dd23f9f04c11c2a924291b9f83a5c13820a2509a03c5ed29bf9599a8c3b2042a",
+          "size": 6951983
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s1/checkpoints/step_00300.pt",
+          "sha256": "b965ad9791e70ec92665e79b3d00341abec0fb99c54d025046de9aca980593c4",
+          "size": 6970991
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s2/best_model.pt",
+          "sha256": "732f99e5f11cd928336a332e4f0bddbec4db1aefc1c4a4aaf2a4646a80161b0f",
+          "size": 6951855
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s2/best_model.zip",
+          "sha256": "05e589325fcb9879f363da95ba3c05bb205c002311137ddcec5f1f03bdf41121",
+          "size": 6391784
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s2/checkpoints/final.pt",
+          "sha256": "02ff62cbf677760a2055558c5557d6bd82a5f90794af0d41149c4011d88d0530",
+          "size": 6978939
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s2/checkpoints/step_00100.pt",
+          "sha256": "f6208fb1c6a9ab1890b9b6c614fb3976945177e8b247ee647a306edda70548aa",
+          "size": 6934063
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s2/checkpoints/step_00200.pt",
+          "sha256": "732f99e5f11cd928336a332e4f0bddbec4db1aefc1c4a4aaf2a4646a80161b0f",
+          "size": 6951855
+        },
+        {
+          "path": "runs/official_rl_train/v6_sac_rad_v5obj_s2/checkpoints/step_00300.pt",
+          "sha256": "2fe21c25017a55b8a149693353ee710530a216bb5cef794bd4d9e8e5e7eed65b",
+          "size": 6970927
+        },
+        {
+          "path": "runs/official_rl_train/v6_smoke_rad/best_model.pt",
+          "sha256": "562051ce94d91aee6a3e818e9bf33869a9f8c4a7684d90c6d9cfb1d99ad54923",
+          "size": 6906235
+        },
+        {
+          "path": "runs/official_rl_train/v6_smoke_rad/best_model.zip",
+          "sha256": "0ddac8db86bfe37c12180c3d6f8077634962db64d35b3ee0a39d5602b0f25661",
+          "size": 6382259
+        },
+        {
+          "path": "runs/official_rl_train/v6_smoke_rad/checkpoints/final.pt",
+          "sha256": "562051ce94d91aee6a3e818e9bf33869a9f8c4a7684d90c6d9cfb1d99ad54923",
+          "size": 6906235
+        },
+        {
+          "path": "runs/official_rl_train/v6_smoke_v5obj/checkpoints/final.pt",
+          "sha256": "4f0854277c39ba6a2a35c6bfc506bd94456975d2f8f43bb9a9a81e9a3874d0ee",
+          "size": 6906299
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s0/best_model.pt",
+          "sha256": "86e4c4b69b974de51b48967b2a3a74bd0567a3f8fd911c4ce711e93f53779b58",
+          "size": 6932399
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s0/best_model.zip",
+          "sha256": "34c1d23ab69d95e083bd24970de5d617155351f63914bd194d4a4643195609e1",
+          "size": 6374744
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s0/checkpoints/final.pt",
+          "sha256": "5f52ead47ed802a36d9333ca11f28b23df0e758ef5f01351a7341236f75dcc83",
+          "size": 6935035
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s0/checkpoints/step_00100.pt",
+          "sha256": "86e4c4b69b974de51b48967b2a3a74bd0567a3f8fd911c4ce711e93f53779b58",
+          "size": 6932399
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s1/best_model.pt",
+          "sha256": "ccab6d2e617ce1028bc1f7826a3b0acf0f3a7791e484f39c8f9df7ea6b7d1ab8",
+          "size": 6932399
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s1/best_model.zip",
+          "sha256": "70ba2cf9bac8be5a779fa77d848df88c5bb2a577e5e2eea7547463b36dfc3895",
+          "size": 6374842
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s1/checkpoints/final.pt",
+          "sha256": "e86a4d0591de3649f9e4e7d1e552b56da2df00c7b8cfedf377f0d7b94769441d",
+          "size": 6934843
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s1/checkpoints/step_00100.pt",
+          "sha256": "ccab6d2e617ce1028bc1f7826a3b0acf0f3a7791e484f39c8f9df7ea6b7d1ab8",
+          "size": 6932399
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s2/best_model.pt",
+          "sha256": "fbbf620f769ab572f9fe8b4380f68d94245539c6e652ee6e2a330713ef184867",
+          "size": 6932527
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s2/best_model.zip",
+          "sha256": "ba9173f7f1ad3553272324514ce04833c35acadd12cd3f8048fd3105516f80a6",
+          "size": 6374834
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s2/checkpoints/final.pt",
+          "sha256": "a490bc9282ff1d4ad001d18e1873e160cfb553091c912bfe8d4ea4f4b384822e",
+          "size": 6935291
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s2/checkpoints/step_00100.pt",
+          "sha256": "fbbf620f769ab572f9fe8b4380f68d94245539c6e652ee6e2a330713ef184867",
+          "size": 6932527
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s3/best_model.pt",
+          "sha256": "a27aa9b79e41b92bfa9305e05e3a872319aad4730491260dcae2998f85d65117",
+          "size": 6932655
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s3/best_model.zip",
+          "sha256": "ca7b2d29a38f9acb4e5afcd041ee7ea3a52614620b42885ea818d46833ce6810",
+          "size": 6374861
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s3/checkpoints/final.pt",
+          "sha256": "b1478c717ecd1c38d4c7e32b36f8ea517e39a55de1964d930a5e1bb3e76ed8fd",
+          "size": 6935099
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s3/checkpoints/step_00100.pt",
+          "sha256": "a27aa9b79e41b92bfa9305e05e3a872319aad4730491260dcae2998f85d65117",
+          "size": 6932655
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s4/best_model.pt",
+          "sha256": "47404d38f12d85a12a36d340e88bb277800b4096d3095021eb095c0f5ecb7b93",
+          "size": 6932527
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s4/best_model.zip",
+          "sha256": "2c4995601b654675691b039a884c3db486ffe18aa1d49ff91bea860676cc5a02",
+          "size": 6374873
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s4/checkpoints/final.pt",
+          "sha256": "f181045878c2dec5f9fa3d913d4ffc064511553482917446162bbab5474f0f0a",
+          "size": 6934843
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s4/checkpoints/step_00100.pt",
+          "sha256": "47404d38f12d85a12a36d340e88bb277800b4096d3095021eb095c0f5ecb7b93",
+          "size": 6932527
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s5/best_model.pt",
+          "sha256": "b44ac4f28749c1adf1b998add2ac0c32289283e748793334ada72b7e925a5825",
+          "size": 6932527
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s5/best_model.zip",
+          "sha256": "5a28474ea5fa977d6d1562a252e8962585c81a173677cf9ee53e5b3dadbeb3e4",
+          "size": 6374811
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s5/checkpoints/final.pt",
+          "sha256": "359857f13c613fca7582905b20abd6c59f7988365097966aa6389a27a581ed17",
+          "size": 6934843
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_branch_stubs_s5/checkpoints/step_00100.pt",
+          "sha256": "b44ac4f28749c1adf1b998add2ac0c32289283e748793334ada72b7e925a5825",
+          "size": 6932527
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_mid_s0/checkpoints/final.pt",
+          "sha256": "65a434f256b494d44b5fbe8ca5bd7f45dcc18436b50b9c8faf5056b320cb8791",
+          "size": 6927227
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_mid_s0/checkpoints/step_00100.pt",
+          "sha256": "fd78257fecd70865827c1727b59f0168b035c6117d98cce9d3c0c344607708bc",
+          "size": 6928367
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_mid_s1/checkpoints/final.pt",
+          "sha256": "af12dc6005f8786ee32cf29d659dacba7a47cb208d8db91f708c0a1b25145569",
+          "size": 6927227
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_mid_s1/checkpoints/step_00100.pt",
+          "sha256": "70f3f23a1112b2f743c0382cd779effe4503167f9ce1c912a28b66d2f29bde62",
+          "size": 6928367
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_mid_s2/checkpoints/final.pt",
+          "sha256": "b76e6a75331405187214e631480017de215eadb92671ef628f39a895e2638ea3",
+          "size": 6927227
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_mid_s2/checkpoints/step_00100.pt",
+          "sha256": "9f1357983d952a094a527bd003ba4738df8141a41250abf532751eb0297c7ab6",
+          "size": 6928367
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_top_s0/checkpoints/final.pt",
+          "sha256": "22062fd0d544a51fc2ce5cebfc135be980dd067d0a7214a7d403ee74593e0777",
+          "size": 6927227
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_top_s0/checkpoints/step_00100.pt",
+          "sha256": "4bccedd5f14e27e8dccd53c01336148f48152da6191a0c42224bb86582b36469",
+          "size": 6928367
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_top_s1/checkpoints/final.pt",
+          "sha256": "7e4b743946d7796369d73681e579f2d261e19b83523c7bea28dc44ba47219477",
+          "size": 6927227
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_top_s1/checkpoints/step_00100.pt",
+          "sha256": "7ad866ec8785d2e6c55a9dcaf7431ba0a196ad247b0f7b63d916ffc217088a25",
+          "size": 6928367
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_top_s2/checkpoints/final.pt",
+          "sha256": "fa12e3d7403da25b86acaf767db204cd4ddedcb302a11a79840480c9171f413a",
+          "size": 6927227
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_local_thick_top_s2/checkpoints/step_00100.pt",
+          "sha256": "fd401f97cdfcf409ff40c6819e8b4b04c186cc8cf9ceb35c080257d456e53601",
+          "size": 6928367
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s0/best_model.pt",
+          "sha256": "27f92dc12dd6e6846ecf97edb30a75041254485e1d8b8321a58ad56bac75697a",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s0/best_model.zip",
+          "sha256": "f96d252cfc522a31c063dbfee4fe00544b9bda2b5c191569c6f1b1a33bc23bb5",
+          "size": 6373727
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s0/checkpoints/final.pt",
+          "sha256": "d36faf9a8a38a43cefe1230f58b4043f87cbf0e07e977a6559f9448fe0d49f30",
+          "size": 6931131
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s0/checkpoints/step_00100.pt",
+          "sha256": "27f92dc12dd6e6846ecf97edb30a75041254485e1d8b8321a58ad56bac75697a",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s1/best_model.pt",
+          "sha256": "900741f40138369e40e7913050652739f916226307008460f7ab872512be5e80",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s1/best_model.zip",
+          "sha256": "4eb5e69f6d3e643ede414c23a93f255f8774c98f7ab7d3a55b32aad84d4b643e",
+          "size": 6373728
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s1/checkpoints/final.pt",
+          "sha256": "942cdb00d75afd1fd50c021ad2d8129cffa182dd8830034f0055d8ca4ae03d9c",
+          "size": 6931195
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s1/checkpoints/step_00100.pt",
+          "sha256": "900741f40138369e40e7913050652739f916226307008460f7ab872512be5e80",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s2/best_model.pt",
+          "sha256": "d20a3e6f72fda372aa8d4d09d1fca7d88e59658b3b46f64d50251ea28dfb6f71",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s2/best_model.zip",
+          "sha256": "83d18f8a996fc3c2be9cc6cdad7762adc6f3bc7bad093a8aba0bc45f0b46477b",
+          "size": 6373756
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s2/checkpoints/final.pt",
+          "sha256": "06320ce82ad209e58a123f52b96b8f8cabba81edcde95a26a0582c1b09cb483f",
+          "size": 6931131
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s2/checkpoints/step_00100.pt",
+          "sha256": "d20a3e6f72fda372aa8d4d09d1fca7d88e59658b3b46f64d50251ea28dfb6f71",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s3/best_model.pt",
+          "sha256": "959143df998446a7a6edb387f4d3fde16a3b2d2ad371572ec3fded35d81ba64b",
+          "size": 6930735
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s3/best_model.zip",
+          "sha256": "7cc678fe98958dedc4d55e695e9721f121e82f47ceb75378e18d82837c7831c5",
+          "size": 6374024
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s3/checkpoints/final.pt",
+          "sha256": "4492eb5e4950d978fd1de0b14e96f529bc5d1284b53680a533975e6700017016",
+          "size": 6931323
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s3/checkpoints/step_00100.pt",
+          "sha256": "959143df998446a7a6edb387f4d3fde16a3b2d2ad371572ec3fded35d81ba64b",
+          "size": 6930735
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s4/best_model.pt",
+          "sha256": "dfc72b8ddfc841aeb74846957b3052261bfad608fab85a7b91c7adfeab3da09c",
+          "size": 6930671
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s4/best_model.zip",
+          "sha256": "04b5a00348891f4e7c228715b9288e21746f63f42c9e33eed916a02aab85f0ec",
+          "size": 6373820
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s4/checkpoints/final.pt",
+          "sha256": "fb5c927ec0a38512c85bc8e5934765d433c1f841023a7d68e013a6d7fff19782",
+          "size": 6931195
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s4/checkpoints/step_00100.pt",
+          "sha256": "dfc72b8ddfc841aeb74846957b3052261bfad608fab85a7b91c7adfeab3da09c",
+          "size": 6930671
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s5/best_model.pt",
+          "sha256": "a751fdeb5371f0d8ff078319f37cdedc005bcbdf3965c3f39ab7fce3b7a3a592",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s5/best_model.zip",
+          "sha256": "9c6f420294c3ad70a7e7a6832a1287ed644ab1d778b4fddeb8d4f2720af42db3",
+          "size": 6373739
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s5/checkpoints/final.pt",
+          "sha256": "89fea1a1d866a4fb2b1d8c60112902e52ee03e06ad725cf1e3eafabcdec6b7ed",
+          "size": 6931131
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_s1_series_box_s5/checkpoints/step_00100.pt",
+          "sha256": "a751fdeb5371f0d8ff078319f37cdedc005bcbdf3965c3f39ab7fce3b7a3a592",
+          "size": 6930543
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_smoke/best_model.pt",
+          "sha256": "92beb2f499108de3b15c82f4b16214242b1bee5edf77ac0ec43f7a2dc727ceea",
+          "size": 6908475
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_smoke/best_model.zip",
+          "sha256": "7850804545579b403e34729624f78114075f2b764e7e7de411a634b8509e3514",
+          "size": 6372160
+        },
+        {
+          "path": "runs/official_rl_train/v7_frozen_smoke/checkpoints/final.pt",
+          "sha256": "92beb2f499108de3b15c82f4b16214242b1bee5edf77ac0ec43f7a2dc727ceea",
+          "size": 6908475
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s0/best_model.pt",
+          "sha256": "80bb26b6a603503bda8096bdd09fa709d55408498381df61f64050adeac4652b",
+          "size": 6933999
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s0/best_model.zip",
+          "sha256": "4d76651da38193ac962a09aac49ab50a03211e211ff29c513e262b819bbf5200",
+          "size": 6388756
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s0/checkpoints/final.pt",
+          "sha256": "b707f25101ab8021b10915dc631666763bd884a3aef5a09183603d4a9b21d16f",
+          "size": 6978171
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s0/checkpoints/step_00100.pt",
+          "sha256": "80bb26b6a603503bda8096bdd09fa709d55408498381df61f64050adeac4652b",
+          "size": 6933999
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s0/checkpoints/step_00200.pt",
+          "sha256": "a0a74af4134d0b4de8ad263e3ea10464ea552c76f0ba7dcec8bfdd3fda03297b",
+          "size": 6951407
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s0/checkpoints/step_00300.pt",
+          "sha256": "ed4a9013f5530880d90c4ca4a8b96c987706b27d014f70d18c105cd9f06e9586",
+          "size": 6970607
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s1/best_model.pt",
+          "sha256": "a6806b0a6e79556c2f852d9532b58fb131113bb25130496ddfcc0840779730d2",
+          "size": 6933551
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s1/best_model.zip",
+          "sha256": "60ee764f5dd5152f034ce0ef2d9c39f615b50b6649ed1640d5282c5cbe0d988d",
+          "size": 6382165
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s1/checkpoints/final.pt",
+          "sha256": "badcf1acc492871e4591c22e02b4abbb1f73c1c0ffa78a5cb757c09b6513e2bb",
+          "size": 6979003
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s1/checkpoints/step_00100.pt",
+          "sha256": "a6806b0a6e79556c2f852d9532b58fb131113bb25130496ddfcc0840779730d2",
+          "size": 6933551
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s1/checkpoints/step_00200.pt",
+          "sha256": "3f8470c2369ff2b9ae524050a855daca0d16652c8d1a3d354e5551ebb69bac67",
+          "size": 6951983
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s1/checkpoints/step_00300.pt",
+          "sha256": "dac64d417f11f30ef94338bd0a0145e371a658d0e99ced9d21b874ddad20fa30",
+          "size": 6971183
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s2/best_model.pt",
+          "sha256": "010a97907e592b0e2a1ef99c33e833ec19d14c2d921d4f907bc923897fbc249c",
+          "size": 6970991
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s2/best_model.zip",
+          "sha256": "3a7563ceac3c9ff5a860debbb43708d4faea3f84e76d033fcc210e05840215b4",
+          "size": 6405907
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s2/checkpoints/final.pt",
+          "sha256": "229f3b3fdca1e799df6c3fe53d736f4bd602f04ef4944d5b2b5518bfc3baebd6",
+          "size": 6979003
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s2/checkpoints/step_00100.pt",
+          "sha256": "4f319b2a60539eefe30b6e98e38104273d813e13e540c823de2f7c7b9b45f09d",
+          "size": 6934127
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s2/checkpoints/step_00200.pt",
+          "sha256": "aa29479cf43a5cc574ea8b8518c29924589031a269f161932eb4a5dbef15ca91",
+          "size": 6951919
+        },
+        {
+          "path": "runs/official_rl_train/v8_sac_fixed_s2/checkpoints/step_00300.pt",
+          "sha256": "010a97907e592b0e2a1ef99c33e833ec19d14c2d921d4f907bc923897fbc249c",
+          "size": 6970991
+        },
+        {
+          "path": "runs/official_rl_train/v9_probe_sac/best_model.pt",
+          "sha256": "dc2cb8d7fdfef965e4127d4d85718825ab22817fb1234b75f5094c61b2b3a1c7",
+          "size": 6977199
+        },
+        {
+          "path": "runs/official_rl_train/v9_probe_sac/best_model.zip",
+          "sha256": "577c65a73fd4c2868663993db5c718ede837e838ed324ccd8e72b36ce5e7aa8f",
+          "size": 6388469
+        },
+        {
+          "path": "runs/official_rl_train/v9_probe_sac/checkpoints/final.pt",
+          "sha256": "912474c4fbe59ff78339f3f35451e0071d0a5ff8b13ba50637f2f18502ed858f",
+          "size": 6982843
+        },
+        {
+          "path": "runs/official_rl_train/v9_probe_sac/checkpoints/step_00100.pt",
+          "sha256": "628049897e7b49d0a6a2bd4d2e34f4beecfafcbe2b1e21825d9b98ccefa66e76",
+          "size": 6930031
+        },
+        {
+          "path": "runs/official_rl_train/v9_probe_sac/checkpoints/step_00200.pt",
+          "sha256": "74a1751c2e8cbe3b22b031a6a97f7b0911c9ecfe4b6237da7305412eafc04edf",
+          "size": 6944879
+        },
+        {
+          "path": "runs/official_rl_train/v9_probe_sac/checkpoints/step_00300.pt",
+          "sha256": "44a6acfffc8a0d7c1a713b838d8caf90786aeee14b43d150427931f531a6444f",
+          "size": 6960431
+        },
+        {
+          "path": "runs/official_rl_train/v9_probe_sac/checkpoints/step_00400.pt",
+          "sha256": "dc2cb8d7fdfef965e4127d4d85718825ab22817fb1234b75f5094c61b2b3a1c7",
+          "size": 6977199
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/best_model.pt",
+          "sha256": "f4b20c3ef717aa6a2f7bcc192f2d42a3bd3df17ae1831bc76f82df75d488eeb2",
+          "size": 7004783
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/best_model.zip",
+          "sha256": "576759da1eb3b16a8b8da4b0377ded83564e236d596f2f328202e8229e7303c3",
+          "size": 6395574
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/checkpoints/final.pt",
+          "sha256": "f13907cff9fe76f01c022e9fb4cedfa75046ce0a834cd4647b7ed987c78bc3d6",
+          "size": 7047419
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/checkpoints/step_00150.pt",
+          "sha256": "abb035f340c25d7cb8c9a0dcfe9170efe8e4ba1e3c7b9ff72073f5e8286f6091",
+          "size": 6937071
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/checkpoints/step_00300.pt",
+          "sha256": "eace8e9ddfd784f51aa09698f26d210eb776ecced0933087db6ad145b37441ba",
+          "size": 6959535
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/checkpoints/step_00450.pt",
+          "sha256": "1a42d6ce36de0b48582f481f4f5264bf1d76064a54268212b1462d8fc4bd3b8a",
+          "size": 6981679
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/checkpoints/step_00600.pt",
+          "sha256": "f4b20c3ef717aa6a2f7bcc192f2d42a3bd3df17ae1831bc76f82df75d488eeb2",
+          "size": 7004783
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s0/checkpoints/step_00750.pt",
+          "sha256": "c853aba7b2695c5943552f630bc589e6792bb0161f3ba58691448b5a615e6983",
+          "size": 7031087
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/best_model.pt",
+          "sha256": "456fe41636e9c58546df50f80f651c534d34aee4b9a56ecea7dacaa3d298686a",
+          "size": 7005231
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/best_model.zip",
+          "sha256": "5b16109a3d2d74bb8ba8d84e2536d50605b065018c2e5e6578964e8bfa79a996",
+          "size": 6378734
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/checkpoints/final.pt",
+          "sha256": "1d7bc0ff7e6b54330eb542cdae5263d8fd52acee8e463f6adc806dd4f10bd5e0",
+          "size": 7045371
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/checkpoints/step_00150.pt",
+          "sha256": "d0e082da044d9737327a18ced402ccd39fad59a69b7386e652eea4f8775a1ddf",
+          "size": 6937391
+        }
+      ]
+    },
+    {
+      "name": "training-archive-05.zip",
+      "size": 671428885,
+      "sha256": "8df428d75340855b3ce4d6b76dd234e882bb17e69c2ebf3e050d21b2b7dc2547",
+      "files": [
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/checkpoints/step_00300.pt",
+          "sha256": "cfdf9944c590a087df034d39f7ced5f80a5f554ca6f851878ecd475376a90507",
+          "size": 6960239
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/checkpoints/step_00450.pt",
+          "sha256": "0b521dd6a7e7c0f189a557956d0ced06cc121640fe7564fe4b9bea40403c23b5",
+          "size": 6982447
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/checkpoints/step_00600.pt",
+          "sha256": "456fe41636e9c58546df50f80f651c534d34aee4b9a56ecea7dacaa3d298686a",
+          "size": 7005231
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s1/checkpoints/step_00750.pt",
+          "sha256": "79540d94b4bbad73da7dc4dbb3bf98d3c7343dd254878c19e0e701c8f914f5aa",
+          "size": 7030255
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/best_model.pt",
+          "sha256": "b27d4c362566321ec2f7d7777540b9c26e3d0b0e5883f34e8188d96321279ef4",
+          "size": 7004975
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/best_model.zip",
+          "sha256": "1033d980243363be486bc43fd1f4017011d4173eb7df804e84c8b47289c224f3",
+          "size": 6386774
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/checkpoints/final.pt",
+          "sha256": "9c73e6a65a6ce6d70eaa55d0eb2573d9d0789dfcced84c18448779e079a8ddbc",
+          "size": 7046715
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/checkpoints/step_00150.pt",
+          "sha256": "4e19cefa74843785bed33b74d0f02a42cfcfafdbf0f4fd1f99f7002fcb8bc92b",
+          "size": 6937391
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/checkpoints/step_00300.pt",
+          "sha256": "1d32014237f63f3c047696a0635e735e396682d7f21a25ee33f3ccefa9cb6675",
+          "size": 6959663
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/checkpoints/step_00450.pt",
+          "sha256": "d15b9a2a50fd7498cda8adb8d187a1b76e29612b38e5a530986234a5ed348de2",
+          "size": 6981935
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/checkpoints/step_00600.pt",
+          "sha256": "b27d4c362566321ec2f7d7777540b9c26e3d0b0e5883f34e8188d96321279ef4",
+          "size": 7004975
+        },
+        {
+          "path": "runs/official_rl_train/v9_sac_fixed_s2/checkpoints/step_00750.pt",
+          "sha256": "fbd5500ac3401c57b034b5bc83bb548ef30ab0f5829d4c8ba4ee37848a626a58",
+          "size": 7031087
+        },
+        {
+          "path": "runs/official_rl_train/v9_smoke_sac/best_model.pt",
+          "sha256": "cacb64ac85dfe0c48de3101ecfe305a3948884598143e6224513ec5a3d962f8a",
+          "size": 6923247
+        },
+        {
+          "path": "runs/official_rl_train/v9_smoke_sac/best_model.zip",
+          "sha256": "2cb49480c24eb07e161b6785796a98f55d8e1209eaee5d5e5ed0e1d62ac43593",
+          "size": 6384809
+        },
+        {
+          "path": "runs/official_rl_train/v9_smoke_sac/checkpoints/final.pt",
+          "sha256": "a9e526d9f3245a9fd3bd57d47675f0657f56bf31fc76c0045773c46f42afccec",
+          "size": 6914363
+        },
+        {
+          "path": "runs/official_rl_train/v9_smoke_sac/checkpoints/step_00050.pt",
+          "sha256": "cacb64ac85dfe0c48de3101ecfe305a3948884598143e6224513ec5a3d962f8a",
+          "size": 6923247
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0/best_model.pt",
+          "sha256": "807ef9562aa4027c327e10fff8372f19f2ef685edf397f5295dbc52e8d317b86",
+          "size": 20367567
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0/best_model.zip",
+          "sha256": "7f96c18c24851b2ceb8b15cc31dff49ed4bd1a60d411751107704ce49ef8f714",
+          "size": 15767804
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0/checkpoints/final.pt",
+          "sha256": "0927bfcc1ef45c85fadd43afcbbdedc4c5fdb1eed5368220300a3f3620ee2a9f",
+          "size": 20465803
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0/checkpoints/step_00060.pt",
+          "sha256": "807ef9562aa4027c327e10fff8372f19f2ef685edf397f5295dbc52e8d317b86",
+          "size": 20367567
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0/checkpoints/step_00120.pt",
+          "sha256": "b65d8d2cfc86d6ea7e8132496144a1c21afd1dcfe2cd6121fe43af1a2463eb14",
+          "size": 20464667
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0_smoke_711532/best_model.pt",
+          "sha256": "176a9a3d9cae179c848c926bd27989b33c5ba64a5388a0c925105d2c0495a143",
+          "size": 20321467
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0_smoke_711532/best_model.zip",
+          "sha256": "bb64de9880e5e9fa9472a77bcb1aab7bf2e41110ec15585c84ecff878b74c5ea",
+          "size": 15770406
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0_smoke_711532/checkpoints/final.pt",
+          "sha256": "176a9a3d9cae179c848c926bd27989b33c5ba64a5388a0c925105d2c0495a143",
+          "size": 20321467
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0_smoke_abb5ce/best_model.pt",
+          "sha256": "245fe12ddcf6f4fb52d0101eb3205ccfe909e7d9bf22771689a6a8edb51ac860",
+          "size": 20321467
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0_smoke_abb5ce/best_model.zip",
+          "sha256": "1d40bcfe2a0f08d07ac665ca285185bb0294bf9e4b9c7093e90afdbc8b41ff29",
+          "size": 15770356
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s0_smoke_abb5ce/checkpoints/final.pt",
+          "sha256": "245fe12ddcf6f4fb52d0101eb3205ccfe909e7d9bf22771689a6a8edb51ac860",
+          "size": 20321467
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s1/best_model.pt",
+          "sha256": "300a90272c95aa1dff0095514cca00f6fced051a56899e1c0c1d9ee8455f2860",
+          "size": 20367247
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s1/best_model.zip",
+          "sha256": "a83583b190edd74a3e2a232e7da7dbbe2cd96391c514d37820c4bf06abb6963b",
+          "size": 15752805
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s1/checkpoints/final.pt",
+          "sha256": "86f2229d051b54803753259fea241a183aaeaa0b1c4af6d3489b28f3760fafd6",
+          "size": 20466315
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s1/checkpoints/step_00060.pt",
+          "sha256": "300a90272c95aa1dff0095514cca00f6fced051a56899e1c0c1d9ee8455f2860",
+          "size": 20367247
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s1/checkpoints/step_00120.pt",
+          "sha256": "247fb4e9cb68ff15d872f5261a6266a98261cd7355d9f4ffabbf8bb149e5916e",
+          "size": 20464219
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s2/best_model.pt",
+          "sha256": "a917260b5c87d8c1acc1f128800fee0d20c04d27dece5edbe794df4a8b3da147",
+          "size": 20367567
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s2/best_model.zip",
+          "sha256": "c57df1828b7139e82c39a5ce6d2983759e8546cfdbb8b15ebd4ceda5919fe9f7",
+          "size": 15769569
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s2/checkpoints/final.pt",
+          "sha256": "329e347e284c3719a343388eff70d3bec64147e093b6f37b6c337fb3d1eb4092",
+          "size": 20465547
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s2/checkpoints/step_00060.pt",
+          "sha256": "a917260b5c87d8c1acc1f128800fee0d20c04d27dece5edbe794df4a8b3da147",
+          "size": 20367567
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_01_s2/checkpoints/step_00120.pt",
+          "sha256": "1cf94cf31e6d25acb14011c8149d21f68ea51e67dbe89f52a6a3ffc3223d299d",
+          "size": 20464539
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s0/best_model.pt",
+          "sha256": "3003858d122db092804e21a81a6eb01b6d8147ad204ae994d5797d67b0d3fb46",
+          "size": 20461019
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s0/best_model.zip",
+          "sha256": "3dfc2f2b38453a2c8f6447194faa7153c18aa347b15c6fa90e84c13702e117d6",
+          "size": 18178161
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s0/checkpoints/final.pt",
+          "sha256": "5738717f157737082be98191a4a1e988ff2957031e1cf6dccad72ea0345822fa",
+          "size": 20460491
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s0/checkpoints/step_00060.pt",
+          "sha256": "a8701ea2b7bc6ba0054fafe9bae81844d73a7d1b8f31717075b43d5b53b72edf",
+          "size": 20365967
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s0/checkpoints/step_00120.pt",
+          "sha256": "3003858d122db092804e21a81a6eb01b6d8147ad204ae994d5797d67b0d3fb46",
+          "size": 20461019
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s0_smoke_84582e/checkpoints/final.pt",
+          "sha256": "eb9a4085337b24400f50ac76c51e244364dc54aebce208112430e9f3c774758c",
+          "size": 20321275
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s0_smoke_f76196/checkpoints/final.pt",
+          "sha256": "decbf55ccf428bed906d595ec1e301add3ae0d3a7e24bc4da63685f4880a8219",
+          "size": 20321275
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s1/best_model.pt",
+          "sha256": "8123f7639d39f855b306efb98d65d5c6e9e3f6d0b6350ec361dceaab89eddb8f",
+          "size": 20461403
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s1/best_model.zip",
+          "sha256": "5d10998bb445265e52e3a2aaacfd1020ad803537b4b2d768c75255321c79eb37",
+          "size": 18148651
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s1/checkpoints/final.pt",
+          "sha256": "57920caafc32007b8785b0e51bc23c73a375df0596b841afb5738c7e468f25a5",
+          "size": 20461387
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s1/checkpoints/step_00060.pt",
+          "sha256": "bb4a0d69231188ac6bfd57cc97799be50b62785ab90028d1b22a890f70cee5b1",
+          "size": 20366095
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s1/checkpoints/step_00120.pt",
+          "sha256": "8123f7639d39f855b306efb98d65d5c6e9e3f6d0b6350ec361dceaab89eddb8f",
+          "size": 20461403
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s2/best_model.pt",
+          "sha256": "3a7e11b5dd907ce8c74b30ae73974c56da5a39fef2c5de7a1b24c8b7a4f7f291",
+          "size": 20461659
+        }
+      ]
+    },
+    {
+      "name": "training-archive-06.zip",
+      "size": 683812425,
+      "sha256": "e356087b42e408c5804a4a8264d486badf3b2a11cc2525190687bbef77434418",
+      "files": [
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s2/best_model.zip",
+          "sha256": "9850b83bcd40b6eab8020df20910438ab1d274e0dce54a3261e17d287951e660",
+          "size": 18172811
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s2/checkpoints/final.pt",
+          "sha256": "aef166e0880accd29cf4a9fd5595a88012da0a7c6b75ff7c47ec4f7246e47015",
+          "size": 20461131
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s2/checkpoints/step_00060.pt",
+          "sha256": "b3125e078bc25e3837244d57707e27755b4c0facc2a8c758018f9d0a968c5bb7",
+          "size": 20366479
+        },
+        {
+          "path": "runs/official_rl_train/voxel_edit_02_s2/checkpoints/step_00120.pt",
+          "sha256": "3a7e11b5dd907ce8c74b30ae73974c56da5a39fef2c5de7a1b24c8b7a4f7f291",
+          "size": 20461659
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s0/best_model.pt",
+          "sha256": "f0ed66aeb1e38e177a8ab9b7d469ffa5ca142b9c773589e13d7230b555471385",
+          "size": 20371983
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s0/best_model.zip",
+          "sha256": "026742638248765b70701892703e5ac8f38f7ebb5ef6cf883c3942d2802be5b3",
+          "size": 16554346
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s0/checkpoints/final.pt",
+          "sha256": "edbac30d0ad65f23beabed927d74f14cea1f95b4e32c5e8629c41587834f19fc",
+          "size": 20474123
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s0/checkpoints/step_00060.pt",
+          "sha256": "f0ed66aeb1e38e177a8ab9b7d469ffa5ca142b9c773589e13d7230b555471385",
+          "size": 20371983
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s0/checkpoints/step_00120.pt",
+          "sha256": "8535953eeda045b65a0dba45842a418342926fcec1863f959a764c81f8fe3492",
+          "size": 20471067
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s1/best_model.pt",
+          "sha256": "a299ad10b898f76012ab303a043be96ba48fcf671b5d0a1f4e5234e03226efb5",
+          "size": 20371599
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s1/best_model.zip",
+          "sha256": "ec7f2db5d3effd55a508a8d16a5a422bd4ea15598d3309dc41b8d3a880781549",
+          "size": 16539371
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s1/checkpoints/final.pt",
+          "sha256": "5860614953d01678c6ae1ecd8003936e1dbedc42ec79d0fd9ca8419067e41e56",
+          "size": 20474635
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s1/checkpoints/step_00060.pt",
+          "sha256": "a299ad10b898f76012ab303a043be96ba48fcf671b5d0a1f4e5234e03226efb5",
+          "size": 20371599
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s1/checkpoints/step_00120.pt",
+          "sha256": "0621a85eac1b2cc0156adbdefaa5b9b2ebbc2bd65f4fd695951a1d750a5e7265",
+          "size": 20470619
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s2/best_model.pt",
+          "sha256": "76b481c7e09a86f9abca5e3863e6736df0446d201b68ad2f63ffc3c3984d29b5",
+          "size": 20371919
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s2/best_model.zip",
+          "sha256": "af561e200273eb4d21da7ee4bb8c0e233b905321fe35e8b2edef8cf2cde9d70d",
+          "size": 16554683
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s2/checkpoints/final.pt",
+          "sha256": "a2da39b084c2089f8b49fa458eedbfac495adec788671b7f7bdb592ac120c19e",
+          "size": 20473931
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s2/checkpoints/step_00060.pt",
+          "sha256": "76b481c7e09a86f9abca5e3863e6736df0446d201b68ad2f63ffc3c3984d29b5",
+          "size": 20371919
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_01_s2/checkpoints/step_00120.pt",
+          "sha256": "0dd44fb115ef8e714df60a1c8ec98bc373010710df4b263fbb37adf6c95535a7",
+          "size": 20470875
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s0/best_model.pt",
+          "sha256": "c464372e75f69d89f064a3906c42ec2773253539a1e4de987106b61e254025b5",
+          "size": 20467739
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s0/best_model.zip",
+          "sha256": "b92076de192669a42a5e6b2e63be4e3315821d87a2bb0e688ea4bf3d41a9bfe8",
+          "size": 18184436
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s0/checkpoints/final.pt",
+          "sha256": "19afed041b65a957579e5b5e88b5df48dd5663055bff779b00ed016c03d6a1a0",
+          "size": 20469387
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s0/checkpoints/step_00060.pt",
+          "sha256": "8e98040e849e5b3c52354561a2a38e6292f66785e217a53cfcde17e0dfab3ec4",
+          "size": 20370575
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s0/checkpoints/step_00120.pt",
+          "sha256": "c464372e75f69d89f064a3906c42ec2773253539a1e4de987106b61e254025b5",
+          "size": 20467739
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s1/best_model.pt",
+          "sha256": "fe2e529ad2ad6d670c335572514bb5b43f9c8aa17b53fde32e691b71a497ee8b",
+          "size": 20370639
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s1/best_model.zip",
+          "sha256": "6054c1e4a9ccd2fbb5b9ca89aea8e4891b547876ceba2f2796b31e0e656271fd",
+          "size": 16528111
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s1/checkpoints/final.pt",
+          "sha256": "0ae5e5ab144d6bb278db83e48eb6a36f229663e906eeb025268931656bff7c62",
+          "size": 20470091
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s1/checkpoints/step_00060.pt",
+          "sha256": "fe2e529ad2ad6d670c335572514bb5b43f9c8aa17b53fde32e691b71a497ee8b",
+          "size": 20370639
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s1/checkpoints/step_00120.pt",
+          "sha256": "d95c15d7a3edbbd62dd877d4735c06c7fbc79ca256edf9f9718f2864fb959d5d",
+          "size": 20468187
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s2/best_model.pt",
+          "sha256": "1c04bc9b10cba745b45a9f7f4c09218ac31b73ee896f6d6b629972d33f22f0ae",
+          "size": 20468123
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s2/best_model.zip",
+          "sha256": "9f59d3dba0886ea61ae15431b5182af2e7177bc856908cfe2945abb34d6f636d",
+          "size": 18173009
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s2/checkpoints/final.pt",
+          "sha256": "5101a06f897d90ba822eb803f0d91d10e84f01f11cef719bdb81eafdd4a7c76b",
+          "size": 20469963
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s2/checkpoints/step_00060.pt",
+          "sha256": "73beaae48350f2bef0c090b9d15743b851d1a8f408e1c82fa452a41224f44ef0",
+          "size": 20370895
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_02_s2/checkpoints/step_00120.pt",
+          "sha256": "1c04bc9b10cba745b45a9f7f4c09218ac31b73ee896f6d6b629972d33f22f0ae",
+          "size": 20468123
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s0/best_model.pt",
+          "sha256": "6784266bc3516fa8c8bc0f9c8f6f57a69f1c4194ac360e4f9c7d915291b56469",
+          "size": 20467803
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s0/best_model.zip",
+          "sha256": "85250c2822eb1ed7243932a3224c9a2ffd6854c18001d4025e8c55f69e136181",
+          "size": 18184903
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s0/checkpoints/final.pt",
+          "sha256": "898c27bc756af5f9dbcabcbe71c92c4a4a62f86a147830c688953a068c95bb75",
+          "size": 20469515
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s0/checkpoints/step_00060.pt",
+          "sha256": "a22bbfef72123287a23670d2bc69e336ecb2869154beefea039e120b81947f78",
+          "size": 20370639
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s0/checkpoints/step_00120.pt",
+          "sha256": "6784266bc3516fa8c8bc0f9c8f6f57a69f1c4194ac360e4f9c7d915291b56469",
+          "size": 20467803
+        }
+      ]
+    },
+    {
+      "name": "training-archive-07.zip",
+      "size": 175571250,
+      "sha256": "4dd6fd5f173de321bdea373fe3b200cf730fad290fd8aa95a5c1de80a63c484a",
+      "files": [
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s1/best_model.pt",
+          "sha256": "c5351cfe13c433813b5751350808e8d09f1e81862d90a3108ad36bd6fbf74645",
+          "size": 20370767
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s1/best_model.zip",
+          "sha256": "bdbfc36b9750984dcab4044d482cf36c331e9214605b47f8f59d98b57cd80062",
+          "size": 16527934
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s1/checkpoints/final.pt",
+          "sha256": "5c2dc2da574d94768e778d01590779e5ff3f752e866c73997fdcd0e99dc210cf",
+          "size": 20470219
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s1/checkpoints/step_00060.pt",
+          "sha256": "c5351cfe13c433813b5751350808e8d09f1e81862d90a3108ad36bd6fbf74645",
+          "size": 20370767
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s1/checkpoints/step_00120.pt",
+          "sha256": "060889ed3a7a8913becba40696f8d1a79dd24f51e1f56fc9bb53b1f72cf25539",
+          "size": 20468251
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s2/best_model.pt",
+          "sha256": "64a20b7bd6e55698263b98163daf91dbf6d3e74a544e03d64a173d286919e697",
+          "size": 20468251
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s2/best_model.zip",
+          "sha256": "49069ffdb7d4c35ae9f0638951b37049db09edbe2ecfa70738accf83ce8a44b2",
+          "size": 18173493
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s2/checkpoints/final.pt",
+          "sha256": "807743b54a85573218722b589f2dc8a7d521221f556ca6c5cc8aa44e357253fe",
+          "size": 20470091
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s2/checkpoints/step_00060.pt",
+          "sha256": "8fcba89fb9d71e4539be3288a424e4149e1c93708dbff587cb94faa8a7f9cba0",
+          "size": 20371023
+        },
+        {
+          "path": "runs/official_rl_train/voxel_lifetime_w4_02_s2/checkpoints/step_00120.pt",
+          "sha256": "64a20b7bd6e55698263b98163daf91dbf6d3e74a544e03d64a173d286919e697",
+          "size": 20468251
+        }
+      ]
+    }
+  ]
+}

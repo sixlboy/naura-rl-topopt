@@ -1,0 +1,60 @@
+[2026-11-30 16:16:37] START v7_frozen_s1_series_box_s0 method=sac_b2_v3 seed=0 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:16:40] START v7_frozen_branch_stubs_s0 method=sac_b2_v3 seed=0 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:16:44] START v7_frozen_pitch_0p6_s0 method=sac_b2_v3 seed=0 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:16:48] START v7_frozen_pitch_0p6_s1 method=sac_b2_v3 seed=1 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:16:53] START v7_frozen_pitch_0p6_s2 method=sac_b2_v3 seed=2 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:16:58] START v7_frozen_wire_0p3_pitch_0p6_s0 method=sac_b2_v3 seed=0 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:17:02] START v7_frozen_wire_0p3_pitch_0p6_s1 method=sac_b2_v3 seed=1 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:17:07] START v7_frozen_wire_0p3_pitch_0p6_s2 method=sac_b2_v3 seed=2 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:17:41] START v7_frozen_local_thick_mid_s0 method=sac_b2_v3 seed=0 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:19:53] DONE v7_frozen_local_thick_mid_s0 status=TRAINED stop=None steps=200 bestR=None official_evals=5 official_feasible=0 wall=132.9s
+[2026-11-30 16:19:53] COMPARISON written for 1 runs (equal budget 400)
+[2026-11-30 16:19:56] START v7_frozen_local_thick_mid_s1 method=sac_b2_v3 seed=1 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:19:58] DONE v7_frozen_branch_stubs_s0 status=TRAINED stop=None steps=200 bestR=4.612479066328659 official_evals=5 official_feasible=1 wall=197.9s
+[2026-11-30 16:19:58] COMPARISON written for 2 runs (equal budget 400)
+[2026-11-30 16:20:01] START v7_frozen_branch_stubs_s1 method=sac_b2_v3 seed=1 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:22:08] DONE v7_frozen_local_thick_mid_s1 status=TRAINED stop=None steps=200 bestR=None official_evals=5 official_feasible=0 wall=131.7s
+[2026-11-30 16:22:08] COMPARISON written for 3 runs (equal budget 400)
+[2026-11-30 16:22:11] START v7_frozen_local_thick_mid_s2 method=sac_b2_v3 seed=2 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:23:14] DONE v7_frozen_branch_stubs_s1 status=TRAINED stop=None steps=200 bestR=4.612576092459259 official_evals=5 official_feasible=1 wall=192.7s
+[2026-11-30 16:23:14] COMPARISON written for 4 runs (equal budget 400)
+[2026-11-30 16:23:17] START v7_frozen_branch_stubs_s2 method=sac_b2_v3 seed=2 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:23:22] DONE v7_frozen_s1_series_box_s0 status=TRAINED stop=None steps=200 bestR=5.151240078544492 official_evals=5 official_feasible=5 wall=405.4s
+[2026-11-30 16:23:22] COMPARISON written for 5 runs (equal budget 400)
+[2026-11-30 16:23:25] START v7_frozen_s1_series_box_s1 method=sac_b2_v3 seed=1 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:24:22] DONE v7_frozen_local_thick_mid_s2 status=TRAINED stop=None steps=200 bestR=None official_evals=5 official_feasible=0 wall=131.6s
+[2026-11-30 16:24:22] COMPARISON written for 6 runs (equal budget 400)
+[2026-11-30 16:24:25] START v7_frozen_local_thick_top_s0 method=sac_b2_v3 seed=0 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:26:42] DONE v7_frozen_branch_stubs_s2 status=TRAINED stop=None steps=200 bestR=4.6125482537126485 official_evals=5 official_feasible=1 wall=204.9s
+[2026-11-30 16:26:42] COMPARISON written for 7 runs (equal budget 400)
+[2026-11-30 16:26:47] DONE v7_frozen_local_thick_top_s0 status=TRAINED stop=None steps=200 bestR=None official_evals=5 official_feasible=0 wall=142.0s
+[2026-11-30 16:26:47] COMPARISON written for 8 runs (equal budget 400)
+[2026-11-30 16:26:50] START v7_frozen_local_thick_top_s1 method=sac_b2_v3 seed=1 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:29:09] DONE v7_frozen_local_thick_top_s1 status=TRAINED stop=None steps=200 bestR=None official_evals=5 official_feasible=0 wall=138.7s
+[2026-11-30 16:29:09] COMPARISON written for 9 runs (equal budget 400)
+[2026-11-30 16:29:11] START v7_frozen_local_thick_top_s2 method=sac_b2_v3 seed=2 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:30:29] DONE v7_frozen_s1_series_box_s1 status=TRAINED stop=None steps=200 bestR=5.1510993627494575 official_evals=5 official_feasible=5 wall=423.8s
+[2026-11-30 16:30:29] COMPARISON written for 10 runs (equal budget 400)
+[2026-11-30 16:30:32] START v7_frozen_s1_series_box_s2 method=sac_b2_v3 seed=2 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:31:32] DONE v7_frozen_local_thick_top_s2 status=TRAINED stop=None steps=200 bestR=None official_evals=5 official_feasible=0 wall=140.2s
+[2026-11-30 16:31:32] COMPARISON written for 11 runs (equal budget 400)
+[2026-11-30 16:37:06] DONE v7_frozen_s1_series_box_s2 status=TRAINED stop=None steps=200 bestR=5.150833334298199 official_evals=5 official_feasible=5 wall=393.9s
+[2026-11-30 16:37:06] COMPARISON written for 12 runs (equal budget 400)
+[2026-11-30 16:42:06] START v7_frozen_s1_series_box_s3 method=sac_b2_v3 seed=3 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:42:11] START v7_frozen_branch_stubs_s3 method=sac_b2_v3 seed=3 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:45:56] DONE v7_frozen_branch_stubs_s3 status=TRAINED stop=None steps=200 bestR=4.6124980395328565 official_evals=5 official_feasible=1 wall=224.9s
+[2026-11-30 16:45:56] COMPARISON written for 13 runs (equal budget 400)
+[2026-11-30 16:45:59] START v7_frozen_branch_stubs_s4 method=sac_b2_v3 seed=4 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:49:29] DONE v7_frozen_s1_series_box_s3 status=TRAINED stop=None steps=200 bestR=5.151224145899699 official_evals=5 official_feasible=5 wall=443.6s
+[2026-11-30 16:49:29] COMPARISON written for 14 runs (equal budget 400)
+[2026-11-30 16:49:32] START v7_frozen_s1_series_box_s4 method=sac_b2_v3 seed=4 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:49:37] DONE v7_frozen_branch_stubs_s4 status=TRAINED stop=None steps=200 bestR=4.612503914942888 official_evals=5 official_feasible=1 wall=218.3s
+[2026-11-30 16:49:37] COMPARISON written for 15 runs (equal budget 400)
+[2026-11-30 16:49:40] START v7_frozen_branch_stubs_s5 method=sac_b2_v3 seed=5 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 16:53:18] DONE v7_frozen_branch_stubs_s5 status=TRAINED stop=None steps=200 bestR=4.612478270479418 official_evals=5 official_feasible=1 wall=218.2s
+[2026-11-30 16:53:18] COMPARISON written for 16 runs (equal budget 400)
+[2026-11-30 16:56:48] DONE v7_frozen_s1_series_box_s4 status=TRAINED stop=None steps=200 bestR=5.151629529065908 official_evals=5 official_feasible=5 wall=436.0s
+[2026-11-30 16:56:48] COMPARISON written for 17 runs (equal budget 400)
+[2026-11-30 16:56:51] START v7_frozen_s1_series_box_s5 method=sac_b2_v3 seed=5 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+[2026-11-30 17:03:28] DONE v7_frozen_s1_series_box_s5 status=TRAINED stop=None steps=200 bestR=5.150925409528358 official_evals=5 official_feasible=5 wall=397.2s
+[2026-11-30 17:03:28] COMPARISON written for 18 runs (equal budget 400)

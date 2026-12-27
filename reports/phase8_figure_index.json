@@ -1,0 +1,91 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "version": "phase8_render_v1",
+  "panels": [
+    {
+      "id": "01_phase8_geometry",
+      "title": "v4 geometry and thermal boundary conditions",
+      "files": [
+        "figures\\phase8_01_geometry.png"
+      ]
+    },
+    {
+      "id": "02_phase8_conditions",
+      "title": "multi-source / multi-sink condition family",
+      "files": [
+        "figures\\phase8_02_conditions.png"
+      ]
+    },
+    {
+      "id": "03_phase8_sink_switch",
+      "title": "left/right cold-source switching",
+      "files": [
+        "figures\\phase8_03_sink_switch.png"
+      ]
+    },
+    {
+      "id": "04_phase8_fields",
+      "title": "temperature field per condition",
+      "files": [
+        "figures\\phase8_04_fields.png"
+      ]
+    },
+    {
+      "id": "05_phase8_topologies",
+      "title": "optimal topology per condition",
+      "files": [
+        "figures\\phase8_05_topologies.png"
+      ]
+    },
+    {
+      "id": "06_phase8_iou",
+      "title": "binary-layout IoU matrix",
+      "files": [
+        "figures\\phase8_06_iou.png"
+      ]
+    },
+    {
+      "id": "07_phase8_cross_matrix",
+      "title": "cross-case performance matrix",
+      "files": [
+        "figures\\phase8_07_cross_matrix.png"
+      ]
+    },
+    {
+      "id": "08_phase8_specialised_vs_common",
+      "title": "case-specific vs common design",
+      "files": [
+        "figures\\phase8_08_specialised_vs_common.png"
+      ]
+    },
+    {
+      "id": "09_phase8_worst_case",
+      "title": "worst-case performance change",
+      "files": [
+        "figures\\phase8_09_worst_case.png"
+      ]
+    },
+    {
+      "id": "10_phase8_pde_cost",
+      "title": "PDE cost vs performance",
+      "files": [
+        "figures\\phase8_10_pde_cost.png"
+      ]
+    },
+    {
+      "id": "11_phase8_admission",
+      "title": "RL admission status",
+      "files": [
+        "figures\\phase8_11_admission.png"
+      ]
+    }
+  ],
+  "reports": {
+    "physical_cases": "reports\\phase8_physical_cases.md",
+    "topology_variation": "reports\\phase8_topology_variation.md",
+    "cross_case": "reports\\phase8_cross_case_performance.md",
+    "robust": "reports\\phase8_robust_optimization.md",
+    "admission": "reports\\phase8_rl_admission.md",
+    "delivery": "reports\\phase8_delivery.md"
+  }
+}

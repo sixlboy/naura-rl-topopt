@@ -1,0 +1,57 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/v5_refine_experiments
+
+# Separate from the 4-arm fair comparison: local refinement from TWO verified
+# starts.  It is reported as "local optimisation near the feasible domain",
+# NOT as the 4-arm mechanism comparison and NOT as an RL discovery when the
+# start already contains branch_stubs.
+compute:
+  root: runs
+  device: auto
+  warmup_steps: 2
+  official_eval_period: 25
+  official_eval_n_rays: 16
+  official_eval_n_outer: 10
+  official_eval_tol_K: 0.5
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  thermal_period: 100
+  curriculum_mode: fractional
+  monitor_enabled: false
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: true
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 100
+
+runs:
+  - name: v5_refine_s1_s0
+    method: local_search
+    seed: 0
+    total_steps: 100
+    init_strategy: local
+    init_candidate_ids: [s1_base]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    v5_objective: true
+    action_mode: topology_safe
+    allow_topology_change: false
+    bridge_thresh: 8
+  - name: v5_refine_branch_s1
+    method: local_search
+    seed: 1
+    total_steps: 100
+    init_strategy: local
+    init_candidate_ids: [branch_stubs]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    v5_objective: true
+    action_mode: topology_safe
+    allow_topology_change: false
+    bridge_thresh: 8

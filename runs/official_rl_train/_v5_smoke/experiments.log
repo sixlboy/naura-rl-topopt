@@ -1,0 +1,13 @@
+[2026-11-27 08:54:15] START smoke_v5_original method=sac_b2_v3 seed=0 steps=6 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 08:56:35] DONE smoke_v5_original status=TRAINED stop=None steps=6 bestR=None official_evals=3 official_feasible=3 wall=140.4s
+[2026-11-27 08:56:35] START smoke_v5_topology method=sac_b2_v3 seed=0 steps=6 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 08:58:50] DONE smoke_v5_topology status=TRAINED stop=None steps=6 bestR=None official_evals=3 official_feasible=3 wall=134.7s
+[2026-11-27 08:58:50] COMPARISON written for 2 runs (equal budget 6)
+[2026-11-27 09:00:18] START smoke_v5_topology method=sac_b2_v3 seed=0 steps=6 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 09:02:44] DONE smoke_v5_topology status=TRAINED stop=None steps=6 bestR=5.1514892075584395 official_evals=3 official_feasible=3 wall=146.0s
+[2026-11-27 09:02:44] COMPARISON written for 1 runs (equal budget 6)
+[2026-11-27 09:04:07] START smoke_v5_original method=sac_b2_v3 seed=0 steps=6 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 09:05:03] DONE smoke_v5_original status=TRAINED stop=None steps=6 bestR=5.15092920733913 official_evals=3 official_feasible=1 wall=56.4s
+[2026-11-27 09:05:03] START smoke_v5_topology method=sac_b2_v3 seed=0 steps=6 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 09:07:37] DONE smoke_v5_topology status=TRAINED stop=None steps=6 bestR=5.1514892075584395 official_evals=3 official_feasible=3 wall=153.7s
+[2026-11-27 09:07:37] COMPARISON written for 2 runs (equal budget 6)

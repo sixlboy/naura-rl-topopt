@@ -1,0 +1,15 @@
+{
+  "backend": "native node-centred finite volume (scipy sparse direct)",
+  "unknown": "temperature",
+  "interface": "harmonic mean",
+  "grid_family": [
+    21,
+    41,
+    61,
+    81,
+    121,
+    161
+  ],
+  "objective": "excess",
+  "simp_objective": "rmse"
+}

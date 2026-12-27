@@ -1,0 +1,61 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/v6_smoke_experiments
+
+# Six-step smoke test of the v6 path: radiation-sensitive action + v6
+# objective, one real 100 V re-check at step 0 and at the last step.
+compute:
+  root: runs
+  device: auto
+  warmup_steps: 2
+  batch_size: 8
+  updates_per_step: 1
+  checkpoint_every: 6
+  thermal_period: 100
+  official_eval_period: 5
+  official_eval_n_rays: 16
+  official_eval_n_outer: 6
+  official_eval_tol_K: 1.0
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: false
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: true
+  output_level: debug
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 6
+
+runs:
+  - name: v6_smoke_rad
+    method: sac_b2_v3
+    seed: 0
+    total_steps: 6
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    v6_objective: true
+    w_v6_band1: 2.0
+    w_v6_direction: 0.0
+    v6_margin_guard_K: 150
+    v6_use_heat_prior: true
+    v6_band1_scale_pct: 3.0
+  - name: v6_smoke_v5obj
+    method: sac_b2_v3
+    seed: 1
+    total_steps: 6
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    v5_objective: true

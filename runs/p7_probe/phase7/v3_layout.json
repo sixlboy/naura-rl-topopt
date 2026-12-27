@@ -1,0 +1,199 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "layout_version": "phase7_v3_layout_v1",
+  "physical_model": "heat_fv_v3_dual_die",
+  "volume": {
+    "cap_design": 0.15,
+    "design_nodes": 377,
+    "mode": "all rungs matched to the same design fill"
+  },
+  "objective": "hotspot rise K",
+  "ladder": [
+    {
+      "rung": "A0-unconnected",
+      "objective_K": 8.871655038290726,
+      "fill": 0.0
+    },
+    {
+      "rung": "A1-single-trace",
+      "objective_K": 7.0271236532015,
+      "fill": 0.15119363395225463
+    },
+    {
+      "rung": "A2-two-traces",
+      "objective_K": 6.874290611439278,
+      "fill": 0.15119363395225463
+    },
+    {
+      "rung": "A3-wide-trunk",
+      "objective_K": 5.842643123813957,
+      "fill": 0.15119363395225463
+    },
+    {
+      "rung": "A4-stepped-slab",
+      "objective_K": 5.4414607980397705,
+      "fill": 0.15119363395225463
+    },
+    {
+      "rung": "A5-best-optimiser",
+      "objective_K": 5.058396686500487,
+      "fill": 0.15119363395225463
+    }
+  ],
+  "decomposition": [
+    {
+      "from": "A0-unconnected",
+      "to": "A1-single-trace",
+      "cause": "connectivity (no path -> one path)",
+      "gain_K": 1.8445313850892262,
+      "fill_from": 0.0,
+      "fill_to": 0.15119363395225463
+    },
+    {
+      "from": "A1-single-trace",
+      "to": "A2-two-traces",
+      "cause": "path count (one -> two parallel paths)",
+      "gain_K": 0.15283304176222146,
+      "fill_from": 0.15119363395225463,
+      "fill_to": 0.15119363395225463
+    },
+    {
+      "from": "A2-two-traces",
+      "to": "A3-wide-trunk",
+      "cause": "width/length allocation (thin -> trunk, tuned width)",
+      "gain_K": 1.031647487625321,
+      "fill_from": 0.15119363395225463,
+      "fill_to": 0.15119363395225463
+    },
+    {
+      "from": "A3-wide-trunk",
+      "to": "A4-stepped-slab",
+      "cause": "rule-based shape (rectangle -> stepped slab)",
+      "gain_K": 0.40118232577418667,
+      "fill_from": 0.15119363395225463,
+      "fill_to": 0.15119363395225463
+    },
+    {
+      "from": "A4-stepped-slab",
+      "to": "A5-best-optimiser",
+      "cause": "true topological layout (PDE search)",
+      "gain_K": 0.38306411153928366,
+      "fill_from": 0.15119363395225463,
+      "fill_to": 0.15119363395225463
+    }
+  ],
+  "decomposition_sums": {
+    "connectivity_K": 1.8445313850892262,
+    "path_count_K": 0.15283304176222146,
+    "width_length_K": 1.031647487625321,
+    "rule_shape_K": 0.40118232577418667,
+    "true_topology_K": 0.38306411153928366,
+    "total_K": 3.813258351790239
+  },
+  "volume_attribution": {
+    "rows": [
+      {
+        "cap_design": 0.1,
+        "rule": "H10-trunk-w2",
+        "objective_K": 5.9669246965455045,
+        "fill": 0.09814323607427056
+      },
+      {
+        "cap_design": 0.15,
+        "rule": "H8-stepped-slab",
+        "objective_K": 5.4426263759633,
+        "fill": 0.13262599469496023
+      },
+      {
+        "cap_design": 0.2,
+        "rule": "H8-stepped-slab",
+        "objective_K": 4.932282671618054,
+        "fill": 0.1883289124668435
+      },
+      {
+        "cap_design": 0.3,
+        "rule": "H7-slab-fit",
+        "objective_K": 4.722067534507573,
+        "fill": 0.2546419098143236
+      }
+    ],
+    "K_per_unit_fill": 7.954426272683052,
+    "note": "a positive slope means extra material alone buys part of the improvement; the ladder above already holds volume fixed"
+  },
+  "effective_paths": {
+    "best_optimiser_components": [
+      {
+        "nodes": 57,
+        "fill_removed": 0.15119363395225463,
+        "objective_K": 8.871655038290726,
+        "delta_K": 3.813258351790239,
+        "delta_over_gain": null
+      }
+    ],
+    "best_heuristic_components": [
+      {
+        "nodes": 43,
+        "fill_removed": 0.11405835543766578,
+        "objective_K": 8.76718448713865,
+        "delta_K": 3.3245581111753495,
+        "delta_over_gain": null
+      },
+      {
+        "nodes": 7,
+        "fill_removed": 0.01856763925729443,
+        "objective_K": 5.547723855530762,
+        "delta_K": 0.10509747956746196,
+        "delta_over_gain": null
+      }
+    ],
+    "n_components": 1,
+    "n_effective_paths": 1,
+    "criterion": "a cluster is effective if removing it costs >1% of the total gain over the unconnected baseline"
+  },
+  "layout_gain_K": 0.38306411153928366,
+  "numerical_uncertainty_K": 0.009128214906739263,
+  "gain_to_uncertainty_ratio": 41.964843669102436,
+  "pair_detail": {
+    "series_K": [
+      0.4184202796464547,
+      0.39482653095546993,
+      0.38422968946281344,
+      0.3791784556140101
+    ],
+    "grids": [
+      30,
+      60,
+      120,
+      240
+    ],
+    "at_evaluation_grid_K": 0.38422968946281344,
+    "T_inf_K": 0.3751014745560742,
+    "order_q": 1.1305951487871968,
+    "uncertainty_K": 0.009128214906739263,
+    "relative_uncertainty": 0.023757182635993856
+  },
+  "total_gain_K": 3.813258351790239,
+  "total_uncertainty_K": 0.07367088118180964,
+  "total_gain_ratio": 51.76072677045412,
+  "total_pair_detail": {
+    "series_K": [
+      4.05773508493337,
+      3.8924573467826917,
+      3.813258351790239,
+      3.7748803550603043
+    ],
+    "grids": [
+      30,
+      60,
+      120,
+      240
+    ],
+    "at_evaluation_grid_K": 3.813258351790239,
+    "T_inf_K": 3.7395874706084293,
+    "order_q": 1.0565141285321331,
+    "uncertainty_K": 0.07367088118180964,
+    "relative_uncertainty": 0.019319666905658995
+  },
+  "verdict": "RESOLVED — layout gain exceeds twice the numerical uncertainty",
+  "note": "Layout gain is measured against the best RULE-BASED layout at identical volume, on the shared evaluation grid. The order-free check is the component ablation. DEMO / NOT OFFICIAL."
+}

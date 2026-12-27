@@ -1,0 +1,58 @@
+{
+  "reference_volume_m3": 2.945243112740431e-07,
+  "reference_name": "analytic billet",
+  "rows": [
+    {
+      "name": "analytic billet pi R^2 H",
+      "volume_m3": 2.945243112740431e-07,
+      "relative_to_reference": 0.0,
+      "role": "official definition of the raw-material volume"
+    },
+    {
+      "name": "design-lattice voxels (0.1 mm)",
+      "volume_m3": 2.9640000000000003e-07,
+      "relative_to_reference": 0.006368536158672722,
+      "role": "the number the volume constraint is actually enforced on",
+      "n_cells": 296400,
+      "h_m": 0.0001
+    },
+    {
+      "name": "solve-grid integral (0.50 mm)",
+      "volume_m3": 3.0000000000000004e-07,
+      "relative_to_reference": 0.01859163578813039,
+      "role": "what the physics solver thinks the material volume is",
+      "n_cells": 2400,
+      "h_m": 0.0005
+    }
+  ],
+  "design_vs_analytic": 0.006368536158672722,
+  "solve_vs_design": 0.012145748987854255,
+  "stl": [
+    {
+      "name": "design_resolution",
+      "path": "runs\\phase9b\\geometry\\billet_design_0p1mm.stl",
+      "status": "OK",
+      "volume_m3": 2.963999970842156e-07,
+      "relative_to_reference": 0.006368526258693885,
+      "watertight": true,
+      "n_triangles": 67904,
+      "edges_not_shared_by_2": 0,
+      "role": "independent check that rasterisation -> STL keeps the solid"
+    },
+    {
+      "name": "solve_resolution",
+      "path": "runs\\phase9b\\geometry\\billet_solve.stl",
+      "status": "OK",
+      "volume_m3": 3.000000008381898e-07,
+      "relative_to_reference": 0.018591638634040564,
+      "watertight": true,
+      "n_triangles": 2720,
+      "edges_not_shared_by_2": 0,
+      "role": "independent check that rasterisation -> STL keeps the solid"
+    }
+  ],
+  "provenance": "DEMO / NOT OFFICIAL",
+  "design_cells": 296400,
+  "solve_cells": 2400,
+  "note": "The volume constraint is enforced on the design-lattice INTEGER count. The analytic billet is 0.6 % smaller because a lattice cannot represent pi R^2 exactly; that gap is a rasterisation offset that is identical for every structure, so it cancels in any comparison but must never be quoted as 'the' volume."
+}

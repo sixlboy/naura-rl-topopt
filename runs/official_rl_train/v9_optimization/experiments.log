@@ -1,0 +1,13 @@
+[2026-12-02 11:11:20] START v9_sac_fixed_s0 method=sac_b2_v3 seed=0 steps=900 stages={'A_geometry_capability': 225, 'B_electric_topology': 225, 'C_thermal_constraint': 225, 'D_multi_physics': 225}
+[2026-12-02 11:38:20] DONE v9_sac_fixed_s0 status=TRAINED stop=None steps=900 bestR=4.154714272833465 official_evals=10 official_feasible=7 wall=1620.1s
+[2026-12-02 11:38:20] START v9_sac_fixed_s1 method=sac_b2_v3 seed=1 steps=900 stages={'A_geometry_capability': 225, 'B_electric_topology': 225, 'C_thermal_constraint': 225, 'D_multi_physics': 225}
+[2026-12-02 12:03:53] DONE v9_sac_fixed_s1 status=TRAINED stop=None steps=900 bestR=4.154714272833465 official_evals=10 official_feasible=7 wall=1533.2s
+[2026-12-02 12:03:53] START v9_sac_fixed_s2 method=sac_b2_v3 seed=2 steps=900 stages={'A_geometry_capability': 225, 'B_electric_topology': 225, 'C_thermal_constraint': 225, 'D_multi_physics': 225}
+[2026-12-02 12:30:34] DONE v9_sac_fixed_s2 status=TRAINED stop=None steps=900 bestR=3.8184445098939714 official_evals=10 official_feasible=7 wall=1601.0s
+[2026-12-02 12:30:34] START v9_local_fixed_s0 method=local_search seed=0 steps=900 stages={'A_geometry_capability': 225, 'B_electric_topology': 225, 'C_thermal_constraint': 225, 'D_multi_physics': 225}
+[2026-12-02 12:41:13] DONE v9_local_fixed_s0 status=TRAINED stop=None steps=900 bestR=4.142258849013154 official_evals=1 official_feasible=1 wall=638.5s
+[2026-12-02 12:41:13] START v9_local_fixed_s1 method=local_search seed=1 steps=900 stages={'A_geometry_capability': 225, 'B_electric_topology': 225, 'C_thermal_constraint': 225, 'D_multi_physics': 225}
+[2026-12-02 12:52:06] DONE v9_local_fixed_s1 status=TRAINED stop=None steps=900 bestR=4.14558218232361 official_evals=1 official_feasible=1 wall=653.1s
+[2026-12-02 12:52:06] START v9_local_fixed_s2 method=local_search seed=2 steps=900 stages={'A_geometry_capability': 225, 'B_electric_topology': 225, 'C_thermal_constraint': 225, 'D_multi_physics': 225}
+[2026-12-02 13:03:10] DONE v9_local_fixed_s2 status=TRAINED stop=None steps=900 bestR=4.011555721943382 official_evals=1 official_feasible=1 wall=664.5s
+[2026-12-02 13:03:11] COMPARISON written for 6 runs (equal budget 900)

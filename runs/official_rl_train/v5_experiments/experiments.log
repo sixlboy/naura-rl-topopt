@@ -1,0 +1,29 @@
+[2026-11-27 09:08:06] START v5_local_random_s1 method=local_search seed=1 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_local_random_s2 method=local_search seed=2 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_global_search_s0 method=global_search seed=0 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_global_search_s1 method=global_search seed=1 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_global_search_s2 method=global_search seed=2 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_sac_original_s1 method=sac_b2_v3 seed=1 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_sac_original_s0 method=sac_b2_v3 seed=0 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_sac_original_s2 method=sac_b2_v3 seed=2 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_sac_topology_s0 method=sac_b2_v3 seed=0 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_sac_topology_s1 method=sac_b2_v3 seed=1 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:08:06] START v5_sac_topology_s2 method=sac_b2_v3 seed=2 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:10:02] DONE v5_sac_original_s1 status=AUTO_STOPPED stop=ANOMALY_PDE_ERROR_RATE steps=120 bestR=0.03966337594178649 official_evals=2 official_feasible=0 wall=116.1s
+[2026-11-27 09:10:02] COMPARISON written for 1 runs (equal budget 400)
+[2026-11-27 09:14:46] DONE v5_sac_topology_s1 status=AUTO_STOPPED stop=ANOMALY_ALL_ACTIONS_REPEAT_OR_INVALID steps=207 bestR=5.15092920733913 official_evals=3 official_feasible=1 wall=400.3s
+[2026-11-27 09:14:46] COMPARISON written for 2 runs (equal budget 400)
+[2026-11-27 09:16:27] DONE v5_sac_original_s0 status=AUTO_STOPPED stop=ANOMALY_PDE_ERROR_RATE steps=146 bestR=5.15092920733913 official_evals=2 official_feasible=1 wall=501.0s
+[2026-11-27 09:16:27] COMPARISON written for 3 runs (equal budget 400)
+[2026-11-27 09:16:43] DONE v5_sac_topology_s2 status=AUTO_STOPPED stop=ANOMALY_ALL_ACTIONS_REPEAT_OR_INVALID steps=214 bestR=5.15092920733913 official_evals=3 official_feasible=1 wall=516.5s
+[2026-11-27 09:16:43] COMPARISON written for 4 runs (equal budget 400)
+[2026-11-27 09:16:48] DONE v5_sac_topology_s0 status=AUTO_STOPPED stop=ANOMALY_ALL_ACTIONS_REPEAT_OR_INVALID steps=207 bestR=5.1514892075584395 official_evals=3 official_feasible=1 wall=522.2s
+[2026-11-27 09:16:48] COMPARISON written for 5 runs (equal budget 400)
+[2026-11-27 09:19:57] DONE v5_local_random_s1 status=TRAINED stop=None steps=400 bestR=5.15092920733913 official_evals=5 official_feasible=5 wall=711.0s
+[2026-11-27 09:19:57] COMPARISON written for 6 runs (equal budget 400)
+[2026-11-27 09:19:59] DONE v5_local_random_s0 status=TRAINED stop=None steps=400 bestR=5.15092920733913 official_evals=5 official_feasible=5 wall=713.7s
+[2026-11-27 09:20:00] COMPARISON written for 7 runs (equal budget 400)
+[2026-11-27 09:20:30] DONE v5_local_random_s2 status=TRAINED stop=None steps=400 bestR=5.15092920733913 official_evals=5 official_feasible=5 wall=744.6s
+[2026-11-27 09:20:30] COMPARISON written for 8 runs (equal budget 400)
+[2026-11-27 09:25:36] DONE v5_sac_original_s2 status=AUTO_STOPPED stop=ANOMALY_PDE_ERROR_RATE steps=130 bestR=0.04873226785663351 official_evals=2 official_feasible=1 wall=1049.8s
+[2026-11-27 09:25:36] COMPARISON written for 9 runs (equal budget 400)

@@ -1,0 +1,310 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "conditions_version": "phase7_v3_conditions_v1",
+  "physical_model": "heat_fv_v3_dual_die",
+  "grid": {
+    "evaluation_cells": 120
+  },
+  "volume_cap_design": 0.15,
+  "sweep": {
+    "power_ratio": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "power_scale": [
+      1.0
+    ],
+    "power_total_W": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ]
+  },
+  "cases": [
+    {
+      "power_ratio": 0.25,
+      "power_scale": 1.0,
+      "best": "SIMP-MMA",
+      "J_best": 3.9133738926291812,
+      "best_heuristic": "H8-stepped-slab",
+      "J_by_method": {
+        "H0-original": 6.340519706025248,
+        "H1-trace-die2": 5.2366719667252255,
+        "H2-trace-die1": 5.03316434969264,
+        "H3-two-traces": 5.03316434969264,
+        "H4-L-route": 5.196751434917758,
+        "H5-dogleg": 5.1533477892980954,
+        "H6-Y-branch": 6.143645276984671,
+        "H7-slab-fit": 4.317001125427623,
+        "H8-stepped-slab": 4.105811741120988,
+        "H9-slab-plus-riser": 4.967560825108535,
+        "H10-trunk-w2": 4.3707097865626565,
+        "H10-trunk-w3": 4.3707097865626565,
+        "SIMP-MMA": 3.9133738926291812,
+        "BESO": 4.049062389704034
+      }
+    },
+    {
+      "power_ratio": 0.5,
+      "power_scale": 1.0,
+      "best": "SIMP-MMA",
+      "J_best": 4.308712660135313,
+      "best_heuristic": "H8-stepped-slab",
+      "J_by_method": {
+        "H0-original": 7.1842314834474905,
+        "H1-trace-die2": 5.864567276280525,
+        "H2-trace-die1": 5.655119954940631,
+        "H3-two-traces": 5.655119954940631,
+        "H4-L-route": 5.821183512800587,
+        "H5-dogleg": 5.769079283273754,
+        "H6-Y-branch": 6.982073162809343,
+        "H7-slab-fit": 4.8215167243677115,
+        "H8-stepped-slab": 4.551416619401834,
+        "H9-slab-plus-riser": 5.586339235404978,
+        "H10-trunk-w2": 4.8752327040865,
+        "H10-trunk-w3": 4.8752327040865,
+        "SIMP-MMA": 4.308712660135313,
+        "BESO": 4.477073415969016
+      }
+    },
+    {
+      "power_ratio": 1.0,
+      "power_scale": 1.0,
+      "best": "SIMP-MMA",
+      "J_best": 5.140502337195869,
+      "best_heuristic": "H8-stepped-slab",
+      "J_by_method": {
+        "H0-original": 8.871655038290726,
+        "H1-trace-die2": 7.120357895392317,
+        "H2-trace-die1": 6.899031165436099,
+        "H3-two-traces": 6.899031165436099,
+        "H4-L-route": 7.070047668565508,
+        "H5-dogleg": 7.000542271225811,
+        "H6-Y-branch": 8.65892893445772,
+        "H7-slab-fit": 5.83054792224749,
+        "H8-stepped-slab": 5.4426263759633,
+        "H9-slab-plus-riser": 6.823896055998091,
+        "H10-trunk-w2": 5.8842785391344705,
+        "H10-trunk-w3": 5.8842785391344705,
+        "SIMP-MMA": 5.140502337195869,
+        "BESO": 5.262018987274928
+      }
+    },
+    {
+      "power_ratio": 2.0,
+      "power_scale": 1.0,
+      "best": "SIMP-MMA",
+      "J_best": 6.680614950304971,
+      "best_heuristic": "H8-stepped-slab",
+      "J_by_method": {
+        "H0-original": 12.246502147977765,
+        "H1-trace-die2": 9.63193913361647,
+        "H2-trace-die1": 9.386853586428401,
+        "H3-two-traces": 9.386853586428401,
+        "H4-L-route": 9.567775980096258,
+        "H5-dogleg": 9.463468247129867,
+        "H6-Y-branch": 12.01264047775544,
+        "H7-slab-fit": 7.848610318007047,
+        "H8-stepped-slab": 7.225045889086971,
+        "H9-slab-plus-riser": 9.299009697183806,
+        "H10-trunk-w2": 7.90237020922973,
+        "H10-trunk-w3": 7.90237020922973,
+        "SIMP-MMA": 6.680614950304971,
+        "BESO": 6.914390817580511
+      }
+    },
+    {
+      "power_ratio": 4.0,
+      "power_scale": 1.0,
+      "best": "SIMP-MMA",
+      "J_best": 9.823633199835797,
+      "best_heuristic": "H8-stepped-slab",
+      "J_by_method": {
+        "H0-original": 18.996196367352752,
+        "H1-trace-die2": 14.655101610063184,
+        "H2-trace-die1": 14.362498428412493,
+        "H3-two-traces": 14.362498428412493,
+        "H4-L-route": 14.563232603157303,
+        "H5-dogleg": 14.389320198937469,
+        "H6-Y-branch": 18.720063564350596,
+        "H7-slab-fit": 11.884735109525764,
+        "H8-stepped-slab": 10.789884915333744,
+        "H9-slab-plus-riser": 14.249236979555292,
+        "H10-trunk-w2": 11.93855354941985,
+        "H10-trunk-w3": 11.93855354941985,
+        "SIMP-MMA": 9.823633199835797,
+        "BESO": 10.198849520937415
+      }
+    }
+  ],
+  "cross_evaluation_K": {
+    "ids": [
+      "r0.25_s1.00",
+      "r0.50_s1.00",
+      "r1.00_s1.00",
+      "r2.00_s1.00",
+      "r4.00_s1.00"
+    ],
+    "matrix": [
+      [
+        3.9133738926291812,
+        4.308712660135313,
+        5.099390195147009,
+        6.680745265170174,
+        9.84345540521673
+      ],
+      [
+        3.9133738926291812,
+        4.308712660135313,
+        5.099390195147009,
+        6.680745265170174,
+        9.84345540521673
+      ],
+      [
+        3.9598405333310893,
+        4.353394467952569,
+        5.140502337195869,
+        6.71471807568264,
+        9.86314955265641
+      ],
+      [
+        3.9251131018828005,
+        4.3187562230861545,
+        5.1060424654924645,
+        6.680614950304971,
+        9.829759919929927
+      ],
+      [
+        3.9586197993515952,
+        4.3496206927173375,
+        5.131622479448083,
+        6.695626052910768,
+        9.823633199835797
+      ]
+    ],
+    "penalty_vs_own_case_K": [
+      [
+        0.0,
+        0.0,
+        -0.04111214204885982,
+        0.00013031486520276303,
+        0.019822205380933156
+      ],
+      [
+        0.0,
+        0.0,
+        -0.04111214204885982,
+        0.00013031486520276303,
+        0.019822205380933156
+      ],
+      [
+        0.04646664070190809,
+        0.0446818078172555,
+        0.0,
+        0.03410312537766913,
+        0.03951635282061261
+      ],
+      [
+        0.011739209253619265,
+        0.010043562950841078,
+        -0.03445987170340459,
+        0.0,
+        0.006126720094130178
+      ],
+      [
+        0.04524590672241402,
+        0.040908032582024134,
+        -0.00887985774778599,
+        0.015011102605797078,
+        0.0
+      ]
+    ]
+  },
+  "max_penalty_K": 0.04646664070190809,
+  "mean_penalty_K": 0.010409174393481635,
+  "relative_max_penalty": 0.007778969135486124,
+  "statistically_distinct": true,
+  "practically_distinct": false,
+  "max_hamming_nodes": 6,
+  "max_hamming_fraction": 0.015915119363395226,
+  "uncertainty_K": 0.001720851565128051,
+  "worst_pair": {
+    "a": "r1.00_s1.00",
+    "b": "r0.25_s1.00"
+  },
+  "geometry_change_hamming": {
+    "ids": [
+      "r0.25_s1.00",
+      "r0.50_s1.00",
+      "r1.00_s1.00",
+      "r2.00_s1.00",
+      "r4.00_s1.00"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        2,
+        4,
+        6
+      ],
+      [
+        0,
+        0,
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        2,
+        0,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        0,
+        2
+      ],
+      [
+        6,
+        6,
+        4,
+        2,
+        0
+      ]
+    ]
+  },
+  "same_layout_all_cases": false,
+  "distinct_layout_needed": false,
+  "distinct_layout_criterion": "max cross-case penalty > 2x numerical uncertainty AND > 2 % of the objective",
+  "sensitivity_profile": {
+    "reference": {
+      "n_free": 377,
+      "max_abs_sensitivity": 0.1279546574896875,
+      "median_abs_sensitivity": 7.378291715783232e-14,
+      "frac_below_1pct_of_max": 0.7877984084880637,
+      "frac_below_5pct_of_max": 0.8010610079575596,
+      "frac_below_10pct_of_max": 0.8090185676392573,
+      "frac_solid_nodes_negative_gain": 0.0
+    },
+    "other_end": {
+      "n_free": 377,
+      "max_abs_sensitivity": 0.11350461034785748,
+      "median_abs_sensitivity": 7.401094731620725e-14,
+      "frac_below_1pct_of_max": 0.7851458885941645,
+      "frac_below_5pct_of_max": 0.7984084880636605,
+      "frac_below_10pct_of_max": 0.8116710875331565,
+      "frac_solid_nodes_negative_gain": 0.0
+    }
+  },
+  "note": "Cross penalties are measured with the same solver and grid, so a penalty inside the uncertainty means one layout serves every case. DEMO / NOT OFFICIAL."
+}

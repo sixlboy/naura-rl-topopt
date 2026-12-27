@@ -1,0 +1,230 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "area_model": {
+    "T_K": 2000.0,
+    "analytic_lateral_area_m2": 0.0002356194490192345,
+    "phases": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.25,
+        0.25
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "rows": [
+      {
+        "h_m": 0.0005,
+        "area_model": "raw",
+        "area_m2_mean": 0.00029625,
+        "area_error_vs_analytic": 0.25732405042597306,
+        "area_spread_across_phases": 0.052631578947368585,
+        "P_band1_spread_across_phases": 0.05263157894736836,
+        "n_cells": 2400
+      },
+      {
+        "h_m": 0.0005,
+        "area_model": "subcell",
+        "area_m2_mean": 0.0002350759314140305,
+        "area_error_vs_analytic": -0.0023067603606850007,
+        "area_spread_across_phases": 0.11333182518305218,
+        "P_band1_spread_across_phases": 0.11333182518305218,
+        "n_cells": 2400
+      },
+      {
+        "h_m": 0.0005,
+        "area_model": "coarea",
+        "area_m2_mean": 0.00020737850718433037,
+        "area_error_vs_analytic": -0.11985827974921848,
+        "area_spread_across_phases": 0.025480388279633504,
+        "P_band1_spread_across_phases": 0.025480388279633504,
+        "n_cells": 2400
+      },
+      {
+        "h_m": 0.00025,
+        "area_model": "raw",
+        "area_m2_mean": 0.00029812500000000005,
+        "area_error_vs_analytic": 0.26528179758056813,
+        "area_spread_across_phases": 0.02564102564102555,
+        "P_band1_spread_across_phases": 0.02564102564102555,
+        "n_cells": 18960
+      },
+      {
+        "h_m": 0.00025,
+        "area_model": "subcell",
+        "area_m2_mean": 0.0002350473077967763,
+        "area_error_vs_analytic": -0.0024282427653563587,
+        "area_spread_across_phases": 0.056964776571739595,
+        "P_band1_spread_across_phases": 0.05696477657173982,
+        "n_cells": 18960
+      },
+      {
+        "h_m": 0.00025,
+        "area_model": "coarea",
+        "area_m2_mean": 0.00020734351346618496,
+        "area_error_vs_analytic": -0.12000679770175204,
+        "area_spread_across_phases": 0.013971644890220958,
+        "P_band1_spread_across_phases": 0.013971644890220958,
+        "n_cells": 18960
+      },
+      {
+        "h_m": 0.0002,
+        "area_model": "raw",
+        "area_m2_mean": 0.00029700000000000006,
+        "area_error_vs_analytic": 0.26050714928781127,
+        "area_spread_across_phases": 0.04166666666666652,
+        "P_band1_spread_across_phases": 0.04166666666666674,
+        "n_cells": 36300
+      },
+      {
+        "h_m": 0.0002,
+        "area_model": "subcell",
+        "area_m2_mean": 0.0002332642579858657,
+        "area_error_vs_analytic": -0.009995741196969443,
+        "area_spread_across_phases": 0.019353797946399798,
+        "P_band1_spread_across_phases": 0.019353797946399798,
+        "n_cells": 36300
+      },
+      {
+        "h_m": 0.0002,
+        "area_model": "coarea",
+        "area_m2_mean": 0.00020621237126761116,
+        "area_error_vs_analytic": -0.12480751429489478,
+        "area_spread_across_phases": 0.013002877891675757,
+        "P_band1_spread_across_phases": 0.013002877891675757,
+        "n_cells": 36300
+      }
+    ],
+    "worst_by_resolution": {
+      "0.50 mm": 0.11333182518305218,
+      "0.25 mm": 0.05696477657173982,
+      "0.20 mm": 0.04166666666666674
+    },
+    "note": "the spread is not Monte-Carlo noise: the view factors are symmetrised and row-normalised, and the same seed is used; it is where the staircase falls relative to the smooth surface"
+  },
+  "escape_efficiency": [
+    {
+      "h_m": 0.0005,
+      "T_K": 2000.0,
+      "n_facets": 1200,
+      "area_model": "subcell",
+      "area_m2": 0.00022990783327259123,
+      "self_view_mean": 0.010874279627700482,
+      "row_sum_error": 0.0,
+      "P_band1_W": 53.661989373687874,
+      "P_band1_if_all_escapes_W": 53.835163570808945,
+      "escape_efficiency": 0.996783251212875,
+      "occlusion_loss_fraction": 0.0037213167265418207,
+      "note": "escape_efficiency < 1 on a convex body is spurious self-absorption; it is a property of the staircase, not of the shape"
+    },
+    {
+      "h_m": 0.00025,
+      "T_K": 2000.0,
+      "n_facets": 4800,
+      "area_model": "subcell",
+      "area_m2": 0.00023215427063405514,
+      "self_view_mean": 0.012290783157253965,
+      "row_sum_error": 0.0,
+      "P_band1_W": 54.161564058158405,
+      "P_band1_if_all_escapes_W": 54.361188809203476,
+      "escape_efficiency": 0.996327807477763,
+      "occlusion_loss_fraction": 0.00417656424049426,
+      "note": "escape_efficiency < 1 on a convex body is spurious self-absorption; it is a property of the staircase, not of the shape"
+    },
+    {
+      "h_m": 0.0002,
+      "T_K": 2000.0,
+      "n_facets": 7200,
+      "area_model": "subcell",
+      "area_m2": 0.00023155937378760427,
+      "self_view_mean": 0.008294149478751754,
+      "row_sum_error": 0.0,
+      "P_band1_W": 54.104206476780234,
+      "P_band1_if_all_escapes_W": 54.22188790509523,
+      "escape_efficiency": 0.9978296324074704,
+      "occlusion_loss_fraction": 0.0026754616752251905,
+      "note": "escape_efficiency < 1 on a convex body is spurious self-absorption; it is a property of the staircase, not of the shape"
+    }
+  ],
+  "truncation": {
+    "rows": [
+      {
+        "case": "cylinder D5H15",
+        "h_m": 0.0005,
+        "far_field_cells": 6.0,
+        "n_facets": 1200,
+        "nnz": 1720,
+        "P_band1_dense_W": 53.661989373687874,
+        "P_band1_sparse_W": 53.66813567942022,
+        "relative_error": 0.00011453741846101373
+      },
+      {
+        "case": "cylinder D5H15",
+        "h_m": 0.0005,
+        "far_field_cells": 10.0,
+        "n_facets": 1200,
+        "nnz": 1786,
+        "P_band1_dense_W": 53.661989373687874,
+        "P_band1_sparse_W": 53.66281962662589,
+        "relative_error": 1.5471900086216905e-05
+      },
+      {
+        "case": "cylinder D5H15",
+        "h_m": 0.0005,
+        "far_field_cells": 200.0,
+        "n_facets": 1200,
+        "nnz": 1796,
+        "P_band1_dense_W": 53.661989373687874,
+        "P_band1_sparse_W": 53.66198936726469,
+        "relative_error": -1.1969714108772678e-10
+      },
+      {
+        "case": "plates 4mm/4mm",
+        "h_m": 0.0005,
+        "far_field_cells": 6.0,
+        "n_facets": 320,
+        "nnz": 0,
+        "P_band1_dense_W": 18.00442244054149,
+        "P_band1_sparse_W": 18.7422680846004,
+        "relative_error": 0.04098135591383745
+      },
+      {
+        "case": "plates 4mm/4mm",
+        "h_m": 0.0005,
+        "far_field_cells": 10.0,
+        "n_facets": 320,
+        "nnz": 3848,
+        "P_band1_dense_W": 18.00442244054149,
+        "P_band1_sparse_W": 18.0212882558804,
+        "relative_error": 0.0009367595875184875
+      },
+      {
+        "case": "plates 4mm/4mm",
+        "h_m": 0.0005,
+        "far_field_cells": 200.0,
+        "n_facets": 320,
+        "nnz": 3950,
+        "P_band1_dense_W": 18.00442244054149,
+        "P_band1_sparse_W": 18.00442244275815,
+        "relative_error": 1.2311751618199196e-10
+      }
+    ],
+    "T_K": 2000.0
+  },
+  "reciprocity": {
+    "max_abs_asymmetry_W": 4.1359030627651384e-25,
+    "relative": 1.0560165913108241e-16,
+    "row_sum_error": 0.0
+  },
+  "verdict": "BLOCKED_RADIATION_GEOMETRY",
+  "verdict_reason": "The same analytic cylinder, sampled at four lattice phases, gives 0-3 um escape powers that differ by more than 2 % at every resolution tested. A convex body cannot absorb its own emission, so this spread is a pure staircase artefact, and it is larger than the differences the phase-9 report used to rank shapes (0.55 %). The occlusion machinery itself is verified (reciprocity, row sums, analytic plate view factors, shield -> 0); what is not converged is the emission area of a curved voxel surface."
+}

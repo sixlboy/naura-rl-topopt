@@ -1,0 +1,824 @@
+{
+  "schema": "official_rl.train_result/1",
+  "run_id": "v5_global_search_s1",
+  "method": "global_search",
+  "seed": 1,
+  "status": "TRAINED",
+  "stop_reason": null,
+  "steps_executed": 5,
+  "steps_planned": 5,
+  "resumed_from_step": 0,
+  "pde_budget_includes_resume": false,
+  "stages": [
+    "A_geometry_capability",
+    "B_electric_topology",
+    "C_thermal_constraint",
+    "D_multi_physics"
+  ],
+  "steps_per_stage": {
+    "A_geometry_capability": 2,
+    "B_electric_topology": 1,
+    "C_thermal_constraint": 1,
+    "D_multi_physics": 1
+  },
+  "trained_weights": null,
+  "checkpoint_dir": "runs\\official_rl_train\\v5_global_search_s1\\checkpoints",
+  "n_checkpoints": 0,
+  "n_gradient_updates": 0,
+  "replay_buffer_size": 0,
+  "weight_update_verified": false,
+  "n_steps_with_nonzero_weight_delta": 0,
+  "device": "cpu-numpy",
+  "gpu": {
+    "torch_available": true,
+    "torch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 5070 Ti",
+    "n_scalars": 11,
+    "action_dim": 12,
+    "aux_dim": 20,
+    "coarse_shape": [
+      8,
+      8,
+      8,
+      16
+    ],
+    "medium_shape": [
+      8,
+      16,
+      16,
+      32
+    ]
+  },
+  "best_screen_R_Ohm": 5.15092920733913,
+  "best_screen_basis": "L1 SCREEN_ONLY isothermal 0.5 mm PDE; NOT official",
+  "n_rankable_screen_steps": 5,
+  "valid_action_ratio": 0.8,
+  "invalid_action_ratio": 0.2,
+  "n_accepted": 4,
+  "n_distinct_geometry_candidates": 4,
+  "n_official_100v_evaluations": 5,
+  "official_feasible_structures": 5,
+  "official_feasible_reason": "5 REAL 100 V coupled solves on accepted designs: OK=5; feasible=5. A result below the official 3000 C limit additionally requires an equal-volume design lattice, single connectivity and a rankable coarse guard. Radiation/lifetime remain UNVERIFIED, so formal reward stays None (AGENTS #55/#68/#87)",
+  "official_100v_evaluations": [
+    {
+      "step": 0,
+      "tag": "start_before_action",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "status": "OK",
+      "T_max_K": 1654.5768136297559,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 35.58741288010053,
+      "P_W": 280.9982291807165,
+      "P_rad_all_W": 281.01219345869316,
+      "P_rad_band1_W": 204.18194512722482,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": -4.9695252590576674e-05,
+      "safety_margin_K": 1618.5731863702442,
+      "temperature_uniformity": 0.009813320826946251,
+      "coarse_mesh_hash": "sha256:70d669e9eeba48cefa77b7f109eac3aa",
+      "design_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 62.9202
+    },
+    {
+      "step": 1,
+      "tag": "step_00001",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "status": "OK",
+      "T_max_K": 1654.5768136297559,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 35.58741288010053,
+      "P_W": 280.9982291807165,
+      "P_rad_all_W": 281.01219345869316,
+      "P_rad_band1_W": 204.18194512722482,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": -4.9695252590576674e-05,
+      "safety_margin_K": 1618.5731863702442,
+      "temperature_uniformity": 0.009813320826946251,
+      "coarse_mesh_hash": "sha256:70d669e9eeba48cefa77b7f109eac3aa",
+      "design_geometry_hash": "sha256:eff627a7b596609481ebe0502bbf6a7f",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 52.3667
+    },
+    {
+      "step": 2,
+      "tag": "step_00002",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "status": "OK",
+      "T_max_K": 1654.5768136297559,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 35.58741288010053,
+      "P_W": 280.9982291807165,
+      "P_rad_all_W": 281.01219345869316,
+      "P_rad_band1_W": 204.18194512722482,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": -4.9695252590576674e-05,
+      "safety_margin_K": 1618.5731863702442,
+      "temperature_uniformity": 0.009813320826946251,
+      "coarse_mesh_hash": "sha256:70d669e9eeba48cefa77b7f109eac3aa",
+      "design_geometry_hash": "sha256:bfca198616040305daf3a73750e694af",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 45.1193
+    },
+    {
+      "step": 3,
+      "tag": "step_00003",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "status": "OK",
+      "T_max_K": 1654.5768136297559,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 35.58741288010053,
+      "P_W": 280.9982291807165,
+      "P_rad_all_W": 281.01219345869316,
+      "P_rad_band1_W": 204.18194512722482,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": -4.9695252590576674e-05,
+      "safety_margin_K": 1618.5731863702442,
+      "temperature_uniformity": 0.009813320826946251,
+      "coarse_mesh_hash": "sha256:70d669e9eeba48cefa77b7f109eac3aa",
+      "design_geometry_hash": "sha256:38e64cc9125235cb1be57c6c4b84b622",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 47.7211
+    },
+    {
+      "step": 4,
+      "tag": "step_00004",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "status": "OK",
+      "T_max_K": 1654.5768136297559,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 35.58741288010053,
+      "P_W": 280.9982291807165,
+      "P_rad_all_W": 281.01219345869316,
+      "P_rad_band1_W": 204.18194512722482,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": -4.9695252590576674e-05,
+      "safety_margin_K": 1618.5731863702442,
+      "temperature_uniformity": 0.009813320826946251,
+      "coarse_mesh_hash": "sha256:70d669e9eeba48cefa77b7f109eac3aa",
+      "design_geometry_hash": "sha256:75ccd57a98f4e2be1a143f180b9a02ef",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 45.4889
+    }
+  ],
+  "formal_reward": null,
+  "official_T_max_K": 1654.5768136297559,
+  "corrected_sac": {
+    "method": "global_search",
+    "pbrs_enabled": false,
+    "pbrs_config": null,
+    "pbrs_noop_shaping_suppressed": 0,
+    "constraint_critic_enabled": false,
+    "constraint_eta": 0.02,
+    "constraint_d": 0.0,
+    "n_constraint_cost_records": 0,
+    "constraint_cost_valid_rate": null,
+    "physics_aux_enabled": false,
+    "transient_period": 0,
+    "n_transient_solves": 0,
+    "transient_seconds": 0.0,
+    "final_lambda": null,
+    "note": "PBRS is bounded/versioned and suppressed on no-ops; constraint critic uses conservative state costs, never a fabricated 100 V steady temperature"
+  },
+  "physics_cost": {
+    "official_100v_solves": 5,
+    "official_100v_seconds": 253.609,
+    "diagnostic_300w_solves": 1,
+    "diagnostic_300w_seconds": 38.343,
+    "candidate_selection_solves": 0,
+    "screen_pde_per_step": 1,
+    "n_env_steps": 5,
+    "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics. candidate_selection_solves are the real coarse electric PDEs spent ranking several proposals per step (non-zero only for global_search) and are included in the ledger pde_calls"
+  },
+  "history_sampling": {
+    "stride": 1,
+    "policy": "every geometry-changing REAL step"
+  },
+  "thermal_diagnostic": {
+    "basis": "DIAGNOSTIC_300W_NOT_OFFICIAL",
+    "n_samples": 2,
+    "T_max_K_last": 1554.0869225433182,
+    "T_std_K_last": 8.592258236297056,
+    "note": "NOT the official 100 V temperature"
+  },
+  "stage_manifest": {
+    "stages": [
+      "A_geometry_capability",
+      "B_electric_topology",
+      "C_thermal_constraint",
+      "D_multi_physics"
+    ],
+    "weights": {
+      "A_geometry_capability": {
+        "validity": 1.2,
+        "novelty": 0.8,
+        "topology": 0.9,
+        "screen_R": 0.0,
+        "thermal": 0.0,
+        "hard_constraint": 2.0,
+        "physics_unusable": 0.4
+      },
+      "B_electric_topology": {
+        "validity": 0.8,
+        "novelty": 0.4,
+        "topology": 0.4,
+        "screen_R": 1.4,
+        "thermal": 0.0,
+        "hard_constraint": 2.0,
+        "physics_unusable": 0.4
+      },
+      "C_thermal_constraint": {
+        "validity": 0.6,
+        "novelty": 0.3,
+        "topology": 0.3,
+        "screen_R": 1.0,
+        "thermal": 1.2,
+        "hard_constraint": 2.0,
+        "physics_unusable": 0.4
+      },
+      "D_multi_physics": {
+        "validity": 0.5,
+        "novelty": 0.3,
+        "topology": 0.3,
+        "screen_R": 1.0,
+        "thermal": 1.0,
+        "hard_constraint": 2.0,
+        "physics_unusable": 0.4
+      }
+    },
+    "theory_R_target_Ohm": 3.774,
+    "theory_basis": "phase9b theoretical necessary-condition point (w=0.5 mm, L=1.178 m, R=3.774 Ohm, P@100V=2650 W, T_eq=2583 C); NOT_SOLVED_AS_3D_FIELD; NOT official feasible",
+    "official_target_enabled": false,
+    "official_target_reason": "radiation BLOCKED_RADIATION_GEOMETRY, lifetime EVAP_SIGN_UNRESOLVED / LIFETIME_DEFINITION_AMBIGUOUS, official 100 V has no steady state; formal reward stays None",
+    "shaping": "Ng et al. 1999 potential-based, bounded, overshoot-penalised"
+  },
+  "config": {
+    "method": "global_search",
+    "use_pbrs": false,
+    "pbrs_config": null,
+    "use_constraint_critic": false,
+    "constraint_eta": 0.02,
+    "constraint_d": 0.0,
+    "use_physics_aux": false,
+    "transient_period": 0,
+    "transient_t_end_s": 0.0002,
+    "transient_dt_s": 2e-06,
+    "transient_n_rays": 8,
+    "stages": [
+      "A_geometry_capability",
+      "B_electric_topology",
+      "C_thermal_constraint",
+      "D_multi_physics"
+    ],
+    "steps_per_stage": {
+      "A_geometry_capability": 2,
+      "B_electric_topology": 1,
+      "C_thermal_constraint": 1,
+      "D_multi_physics": 1
+    },
+    "seed": 1,
+    "device": "auto",
+    "lr": 0.0003,
+    "batch_size": 64,
+    "updates_per_step": 1,
+    "warmup_steps": 4,
+    "tau": 0.005,
+    "gamma": 0.99,
+    "checkpoint_every": 10,
+    "thermal_period": 3,
+    "aux_weight": 0.05,
+    "official_eval_period": 1,
+    "official_eval_n_rays": 16,
+    "official_eval_coarsen": 2,
+    "official_eval_n_outer": 10,
+    "official_eval_tol_K": 0.5,
+    "history_stride": 1,
+    "record_history": false,
+    "monitor_enabled": true,
+    "terminal_monitor": false,
+    "terminal_refresh_s": 1.0,
+    "tensorboard": false,
+    "monitor_log_every": 50,
+    "monitor_window": 100,
+    "eval_period": 5000,
+    "eval_steps": 16,
+    "eval_stage": "B_electric_topology",
+    "eval_seed_offset": 10000,
+    "eval_deterministic": true,
+    "record_best_solution": true,
+    "curriculum_mode": "fractional",
+    "stagnation_window": 400,
+    "stagnation_min_new_structures": 4,
+    "repeat_window": 100,
+    "max_pde_error_rate": 1.0,
+    "resume": false,
+    "root": "runs",
+    "run_id": "v5_global_search_s1",
+    "init_strategy": "feasible",
+    "feasible_library": ".\\data\\feasible_library",
+    "init_candidate_ids": [
+      "s1_series_box"
+    ],
+    "objective_mode": "constraint_first",
+    "band1_objective_verified": true,
+    "final_shape_name": "final_shape.png",
+    "solve_resolution_m": 0.0002,
+    "action_mode": "original",
+    "allow_topology_change": false,
+    "bridge_thresh": 8,
+    "v5_objective": true,
+    "w_band1": 1.0,
+    "w_uniformity": 0.25,
+    "lifetime_reward_enabled": false,
+    "total_steps": 5
+  },
+  "physics_hash": "eb8136021d213f94",
+  "config_hash": "sha256:922f50d63eb6396e7369faef",
+  "history": null,
+  "telemetry": "runs\\official_rl_train\\v5_global_search_s1\\telemetry.jsonl",
+  "panel": {
+    "step": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "stage": [
+      "A_geometry_capability",
+      "A_geometry_capability",
+      "B_electric_topology",
+      "C_thermal_constraint",
+      "D_multi_physics"
+    ],
+    "reward": [
+      -0.0,
+      -1.0005,
+      -0.0,
+      -0.0,
+      -0.0
+    ],
+    "actor_loss": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "critic_loss": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "alpha": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "aux_loss": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "best_screen_R": [
+      5.15092920733913,
+      5.15092920733913,
+      5.15092920733913,
+      5.15092920733913,
+      5.15092920733913
+    ],
+    "screen_R": [
+      5.15092920733913,
+      5.15092920733913,
+      5.15092920733913,
+      5.15092920733913,
+      5.15092920733913
+    ],
+    "valid_action": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "new_structure": [
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "pde_calls": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "wall_seconds": [
+      211.778,
+      241.495,
+      296.106,
+      521.168,
+      605.405
+    ],
+    "update_seconds": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actor_weight_delta": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "critic_weight_delta": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "n_updates": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "thermal_T_max_K": [
+      null,
+      null,
+      null,
+      1554.0869225433182,
+      1554.0869225433182
+    ],
+    "thermal_T_std_K": [
+      null,
+      null,
+      null,
+      8.592258236297056,
+      8.592258236297056
+    ],
+    "pbrs_shaping": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "pbrs_phi_s": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "pbrs_phi_s2": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "pbrs_noop_suppressed": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "lambda_hard": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "lambda_thermal": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "j_cost_hard": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "j_cost_thermal": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "constraint_loss": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "transient_risk_level": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "transient_t_hit_s": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "transient_state": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "aux_n_trained": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "events": [
+    {
+      "kind": "OFFICIAL_100V_RECHECK",
+      "step": 0,
+      "wall": 63.65,
+      "status": "OK",
+      "feasible": true,
+      "T_max_K": 1654.5768136297559,
+      "P_rad_band1_W": 204.18194512722482
+    },
+    {
+      "kind": "STAGE_CHANGE",
+      "step": 0,
+      "wall": 63.7,
+      "stage": "A_geometry_capability"
+    },
+    {
+      "kind": "OFFICIAL_100V_RECHECK",
+      "step": 1,
+      "wall": 293.86,
+      "status": "OK",
+      "feasible": true,
+      "T_max_K": 1654.5768136297559,
+      "P_rad_band1_W": 204.18194512722482
+    },
+    {
+      "kind": "STAGE_CHANGE",
+      "step": 2,
+      "wall": 293.91,
+      "stage": "B_electric_topology"
+    },
+    {
+      "kind": "OFFICIAL_100V_RECHECK",
+      "step": 2,
+      "wall": 341.23,
+      "status": "OK",
+      "feasible": true,
+      "T_max_K": 1654.5768136297559,
+      "P_rad_band1_W": 204.18194512722482
+    },
+    {
+      "kind": "STAGE_CHANGE",
+      "step": 3,
+      "wall": 341.27,
+      "stage": "C_thermal_constraint"
+    },
+    {
+      "kind": "OFFICIAL_100V_RECHECK",
+      "step": 3,
+      "wall": 568.89,
+      "status": "OK",
+      "feasible": true,
+      "T_max_K": 1654.5768136297559,
+      "P_rad_band1_W": 204.18194512722482
+    },
+    {
+      "kind": "STAGE_CHANGE",
+      "step": 4,
+      "wall": 568.93,
+      "stage": "D_multi_physics"
+    },
+    {
+      "kind": "OFFICIAL_100V_RECHECK",
+      "step": 4,
+      "wall": 650.91,
+      "status": "OK",
+      "feasible": true,
+      "T_max_K": 1654.5768136297559,
+      "P_rad_band1_W": 204.18194512722482
+    }
+  ],
+  "wall_seconds": 650.96,
+  "best_structure": {
+    "geometry_hash": "sha256:75ccd57a98f4e2be1a143f180b9a02ef",
+    "n_cells": 296400,
+    "mask_npy": "runs\\official_rl_train\\v5_global_search_s1\\best_design.npy"
+  },
+  "integrity": {
+    "official_voltage_modified": false,
+    "temperature_limit_modified": false,
+    "material_properties_modified": false,
+    "volume_constraint_modified": false,
+    "formal_reward_produced": false,
+    "official_score_produced": false,
+    "no_steady_state_temperature_fabricated": false
+  },
+  "best_feasible": {
+    "step": 0,
+    "tag": "start_before_action",
+    "voltage_V": 100.0,
+    "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+    "status": "OK",
+    "T_max_K": 1654.5768136297559,
+    "T_limit_K": 3273.15,
+    "R_Ohm": 35.58741288010053,
+    "P_W": 280.9982291807165,
+    "P_rad_all_W": 281.01219345869316,
+    "P_rad_band1_W": 204.18194512722482,
+    "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+    "energy_imbalance": -4.9695252590576674e-05,
+    "safety_margin_K": 1618.5731863702442,
+    "temperature_uniformity": 0.009813320826946251,
+    "coarse_mesh_hash": "sha256:70d669e9eeba48cefa77b7f109eac3aa",
+    "design_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+    "checks": {
+      "steady_converged": true,
+      "T_below_official_limit": true,
+      "equal_volume_design_lattice": true,
+      "single_connectivity": true,
+      "coarse_guard_rankable": true
+    },
+    "feasible": true,
+    "seconds": 62.9202,
+    "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+    "formal_objective": null,
+    "n_feasible_rechecks": 5
+  },
+  "initialization": {
+    "strategy": "feasible",
+    "applied": true,
+    "candidate_id": "s1_series_box",
+    "source": "FE.boustrophedon + exact integer volume projection",
+    "geometry_hash": "6da96cdebb6f3aa4910f",
+    "grading": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+    "n_cells": 296400,
+    "exact_volume": true
+  },
+  "objective": {
+    "mode": "constraint_first",
+    "band1_objective_verified": true,
+    "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+    "screen_R_is_not_the_ranking_basis": true,
+    "formal_objective": null,
+    "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+  },
+  "final_shape": {
+    "image": ".\\runs\\official_rl_train\\v5_global_search_s1\\final_shape.png",
+    "mask": ".\\runs\\official_rl_train\\v5_global_search_s1\\best_feasible_mask.npy",
+    "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+    "shape": [
+      80,
+      80,
+      150
+    ],
+    "cells": 296400,
+    "camera": {
+      "elev": 35.264,
+      "azim": -45.0
+    },
+    "source": "global_search seed 1",
+    "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+    "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+  },
+  "resolution": {
+    "solve_resolution_m_from": 0.0005,
+    "solve_resolution_m_to": 0.0002,
+    "coarsen_k": 2,
+    "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+    "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+  },
+  "v5": {
+    "action_mode": "original",
+    "allow_topology_change": false,
+    "bridge_thresh": 8,
+    "objective_verified_band1": true,
+    "lifetime_reward_enabled": false,
+    "cold_screen_R_is_primary_reward": false,
+    "rejection_counts": {},
+    "n_rejected_actions": 0,
+    "n_official_rechecks": 5,
+    "n_feasible_rechecks": 5,
+    "n_feasible_at_step0": 1,
+    "n_new_feasible_after_step0": 4,
+    "new_feasible_geometry_hashes": [
+      "38e64cc9125235cb1be5",
+      "75ccd57a98f4e2be1a14",
+      "bfca198616040305daf3",
+      "eff627a7b596609481eb"
+    ],
+    "new_feasible_band1_W": [
+      204.18194512722482,
+      204.18194512722482,
+      204.18194512722482,
+      204.18194512722482
+    ],
+    "new_feasible_T_max_K": [
+      1654.5768136297559,
+      1654.5768136297559,
+      1654.5768136297559,
+      1654.5768136297559
+    ],
+    "feasible_recheck_fraction": 1.0,
+    "note": "feasible retention counts only REAL 100 V re-checks. A step>0 re-check counts as NEW only when its geometry hash differs from every step-0/start hash; repeated re-checks of the start are not discoveries."
+  },
+  "monitor": {
+    "last_logged_step": 4,
+    "last_eval_step": -1,
+    "best_solution": null,
+    "tb_dir": "runs\\official_rl_train\\v5_global_search_s1\\tensorboard",
+    "tb_error": null,
+    "x_axis_by_group": {
+      "rollout": "environment step (env_step)",
+      "eval": "environment step at which the independent evaluation ran (env_step)",
+      "train": "gradient update count (gradient_update)",
+      "exploration": "gradient update count (gradient_update); per-action means use env_step",
+      "physics": "environment step (env_step)",
+      "system": "environment step (env_step)"
+    },
+    "monitor_enabled": true,
+    "csv": "runs\\official_rl_train\\v5_global_search_s1\\monitor_metrics.csv",
+    "aggregates_jsonl": "runs\\official_rl_train\\v5_global_search_s1\\monitor_aggregates.jsonl",
+    "evaluations_jsonl": "runs\\official_rl_train\\v5_global_search_s1\\evaluations.jsonl",
+    "best_solutions_jsonl": "runs\\official_rl_train\\v5_global_search_s1\\best_solutions.jsonl",
+    "config_json": "runs\\official_rl_train\\v5_global_search_s1\\monitor_config.json",
+    "n_evaluations": 0,
+    "terminal": false,
+    "tensorboard": false
+  }
+}

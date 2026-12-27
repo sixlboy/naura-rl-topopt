@@ -1,0 +1,25 @@
+[2026-11-25 22:47:38] START sac_c1_v3_s0_2000 method=sac_c1_v3 seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 23:15:04] DONE sac_c1_v3_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.004175542200468804 official_evals=21 official_feasible=0 wall=1645.5s
+[2026-11-25 23:15:04] START sac_c1_v3_s1_2000 method=sac_c1_v3 seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 23:21:13] START sac_c2_v3_s0_2000 method=sac_c2_v3 seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 23:21:15] START sac_b2_v3_s0_2000 method=sac_b2_v3 seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 23:48:26] DONE sac_c1_v3_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.004188714094968825 official_evals=21 official_feasible=0 wall=2002.3s
+[2026-11-25 23:48:26] START sac_c1_v3_s2_2000 method=sac_c1_v3 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 23:54:17] DONE sac_b2_v3_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.004149334454535384 official_evals=21 official_feasible=0 wall=1981.9s
+[2026-11-25 23:54:17] START sac_b2_v3_s1_2000 method=sac_b2_v3 seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 23:54:31] DONE sac_c2_v3_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.004609644747797696 official_evals=21 official_feasible=0 wall=1998.1s
+[2026-11-25 23:54:31] START sac_c2_v3_s1_2000 method=sac_c2_v3 seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-26 00:19:56] DONE sac_c1_v3_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.004706454922483246 official_evals=21 official_feasible=0 wall=1890.1s
+[2026-11-26 00:19:56] SKIP sac_c2_v3_s0_2000 (existing sac_c2_v3_s0_2000.json)
+[2026-11-26 00:19:56] START sac_c2_v3_s1_2000 method=sac_c2_v3 seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-26 00:25:43] DONE sac_c2_v3_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.005775035121324713 official_evals=21 official_feasible=0 wall=1872.5s
+[2026-11-26 00:25:44] START sac_c2_v3_s2_2000 method=sac_c2_v3 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-26 00:26:51] DONE sac_b2_v3_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.006143453315218084 official_evals=21 official_feasible=0 wall=1953.5s
+[2026-11-26 00:26:51] START sac_b2_v3_s2_2000 method=sac_b2_v3 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-26 00:50:52] DONE sac_c2_v3_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.005775035121324713 official_evals=21 official_feasible=0 wall=1856.0s
+[2026-11-26 00:50:53] START sac_c2_v3_s2_2000 method=sac_c2_v3 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-26 00:58:17] DONE sac_c2_v3_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.00695321874656334 official_evals=21 official_feasible=0 wall=1953.9s
+[2026-11-26 00:58:18] COMPARISON written for 8 runs (equal budget 2000)
+[2026-11-26 00:59:06] DONE sac_b2_v3_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.008939062647734081 official_evals=21 official_feasible=0 wall=1935.1s
+[2026-11-26 00:59:06] COMPARISON written for 9 runs (equal budget 2000)
+[2026-11-26 01:09:22] COMPARISON rebuilt from 9 existing runs (equal budget 2000); no experiment executed

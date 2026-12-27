@@ -1,0 +1,43 @@
+# Phase-9 — the OFFICIAL competition problem, in 3-D.
+#
+# This file is NOT the v4 DEMO model.  Every number below is either quoted from
+# research/official_problem/official_transcription.md or is explicitly marked
+# UNVERIFIED in official3d/spec.py::UNVERIFIED.
+#
+# Rules this file encodes (do not relax them):
+#   1. D5 mm x H15 mm, pure tungsten, are OFFICIAL.  100 V DC is OFFICIAL.
+#   2. The 0.1 mm grid is the OFFICIAL *design* resolution.  The physics may be
+#      solved on a coarser mesh, but only as an integer coarsening of that
+#      lattice, so the design variables and the unknowns never disagree.
+#   3. "Volume strictly equal" is an integer statement on the design lattice:
+#      n_cells == n_billet.  A shape is projected onto that integer count
+#      (voxel.VoxelGrid.match_cell_count), never rescaled.
+#   4. Official numbers may not be edited to make a run converge.  The loader
+#      refuses an override unless allow_official_override is set, which only a
+#      documented sensitivity study may do.
+
+official3d:
+  # --- OFFICIAL ---------------------------------------------------------
+  diameter_m: 0.005            # official: "直径 5 mm"
+  height_m: 0.015              # official: "高度 15 mm"
+  design_resolution_m: 0.0001  # official: "网格分辨率为 0.1mm"
+  voltage_V: 100.0             # official: "规定直流电压 100V"  DO NOT EDIT
+  T_limit_C: 3000.0            # official: "稳态和瞬态温度均应小于 3000°C"
+
+  # --- material ---------------------------------------------------------
+  material: "pure tungsten (W)"
+  density_kg_m3: 19350.0       # official solid density
+
+  # --- UNVERIFIED, see the register in official3d/spec.py ---------------
+  envelope_diameter_m: 0.008   # ENVELOPE: how far the shape may grow
+  electrode_radius_m: 0.0025   # ELECTRODE_AREA: contact patch radius
+  T_env_K: 300.0               # vacuum-chamber ambient; not stated explicitly
+
+  # --- discretisation split --------------------------------------------
+  solve_resolution_m: 0.0005   # 5 design voxels per solve cell
+  convergence_resolutions_m: [0.001, 0.0005, 0.0002]
+
+  # --- budget -----------------------------------------------------------
+  max_iterations: 500          # official "迭代次数 <= 500"; ITERATION_DEF open
+
+provenance: "OFFICIAL PROBLEM / PHYSICS BASE — NOT A DEMO"

@@ -1,0 +1,778 @@
+{
+  "schema": "official_rl.s1_response_surface/1",
+  "purpose": "R / T_max / P_in / 0-3um net power around S1, real PDE only",
+  "official_voltage_V": 100.0,
+  "temperature_limit_K": 3273.15,
+  "design_cells": 296400,
+  "radiation_model": "sparse view factors n_rays=4 far_field_cells=4",
+  "assumptions": [
+    "D8_BOX_ENVELOPE_UNVERIFIED",
+    "ENDPOINT_ELECTRODE_AREA_UNVERIFIED",
+    "ELECTRODE_CONDUCTION_NOT_MODELLED",
+    "FIXED_SOURCE_TRANSIENT_NOT_FULLY_RECOUPLED"
+  ],
+  "candidates": [
+    {
+      "geometry": {
+        "candidate": "s1_base",
+        "geometry_hash": "6da96cdebb6f3aa4910f",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 1,
+        "electrode_blobs": {
+          "bottom": 1,
+          "top": 1
+        },
+        "electrode_cells": {
+          "bottom": 5,
+          "top": 5
+        },
+        "cells_outside_D8_cylinder": 74556,
+        "min_gap_cells": 2,
+        "phantom_edges": 0,
+        "topology_preserved": true,
+        "shortcut_flag": "NONE",
+        "rankable": true,
+        "coarse_shape": [
+          40,
+          40,
+          75
+        ],
+        "coarse_cells": 37249,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 1,
+          "design_components": 1,
+          "electrode_cells_per_face": [
+            2,
+            2
+          ],
+          "min_gap_design_cells": 2.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": true,
+          "verdict": "RANKABLE"
+        },
+        "geometry_grading": "NUMERICALLY_SOLVED"
+      },
+      "steady": {
+        "status": "OK",
+        "outer_iterations": 9,
+        "outer_converged": true,
+        "resistance_Ohm": 35.57803053217854,
+        "current_A": 2.810723317288601,
+        "power_W": 281.07233173501584,
+        "T_max_K": 1654.709548070526,
+        "T_mean_K": 1480.7173645740174,
+        "T_std_K": 16.241152716373957,
+        "P_rad_W": 281.0685749519629,
+        "P_rad_band1_W": 204.2299222217036,
+        "occlusion_loss_W": 42.88082704978291,
+        "occlusion_loss_fraction": 0.17352878082479603,
+        "energy_imbalance": 1.3365894215768759e-05,
+        "volume_m3": 2.9799200000000004e-07,
+        "area_m2": 0.004636624827980995,
+        "n_components": 1,
+        "n_floating_cells": 0,
+        "radiation_facets": 124634,
+        "sparse_nnz": 315424,
+        "radiation_build_s": 38.37,
+        "solve_s": 8.27,
+        "note": "",
+        "safety_margin_K": 1618.4404519294742,
+        "temperature_uniformity": 0.009815107875162717,
+        "physical_flags": []
+      },
+      "error": null,
+      "source": "FE.boustrophedon({'wire': 0.0002, 'pitch': 0.0004})",
+      "extra": {
+        "wire_m": 0.0002,
+        "pitch_m": 0.0004,
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 247752,
+          "cells_after": 296400,
+          "removed": 0,
+          "added": 48648,
+          "sweeps": 18,
+          "exact": true,
+          "n_components": 1
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "pitch_0p6",
+        "geometry_hash": "493317fceb8b85fb9274",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 1,
+        "electrode_blobs": {
+          "bottom": 1,
+          "top": 1
+        },
+        "electrode_cells": {
+          "bottom": 5,
+          "top": 5
+        },
+        "cells_outside_D8_cylinder": 58712,
+        "min_gap_cells": 1,
+        "phantom_edges": 0,
+        "topology_preserved": true,
+        "shortcut_flag": "NONE",
+        "rankable": true,
+        "coarse_shape": [
+          40,
+          42,
+          73
+        ],
+        "coarse_cells": 37262,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 1,
+          "design_components": 1,
+          "electrode_cells_per_face": [
+            2,
+            2
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": true,
+          "verdict": "RANKABLE"
+        },
+        "geometry_grading": "NUMERICALLY_SOLVED"
+      },
+      "steady": {
+        "status": "OVER_TEMPERATURE",
+        "outer_iterations": 1,
+        "outer_converged": true,
+        "resistance_Ohm": 0.02039254503632107,
+        "current_A": 4903.752808778427,
+        "power_W": 490375.2808826404,
+        "T_max_K": null,
+        "T_mean_K": 9006.999752683996,
+        "T_std_K": 21813.70451628322,
+        "P_rad_W": 25294165996.984573,
+        "P_rad_band1_W": 25294148960.078392,
+        "occlusion_loss_W": 1623511208.7848358,
+        "occlusion_loss_fraction": 0.060313979692143464,
+        "energy_imbalance": -51580.24192446423,
+        "volume_m3": 2.9809600000000005e-07,
+        "area_m2": 0.002630834933370352,
+        "n_components": 1,
+        "n_floating_cells": 0,
+        "radiation_facets": 73194,
+        "sparse_nnz": 259796,
+        "radiation_build_s": 1.35,
+        "solve_s": 0.5,
+        "note": "peak temperature reached 947795 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+        "physical_flags": [
+          "R_BELOW_1_OHM_LIKELY_PARALLEL_SHORT",
+          "RADIATED_ABOVE_ELECTRICAL_INPUT"
+        ]
+      },
+      "error": null,
+      "source": "FE.boustrophedon({'wire': 0.0002, 'pitch': 0.0006})",
+      "extra": {
+        "wire_m": 0.0002,
+        "pitch_m": 0.0006,
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 116184,
+          "cells_after": 296400,
+          "removed": 0,
+          "added": 180216,
+          "sweeps": 122,
+          "exact": true,
+          "n_components": 1
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "pitch_0p8",
+        "geometry_hash": "297f4421e6b890e82806",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 1,
+        "electrode_blobs": {
+          "bottom": 1,
+          "top": 1
+        },
+        "electrode_cells": {
+          "bottom": 5,
+          "top": 5
+        },
+        "cells_outside_D8_cylinder": 36540,
+        "min_gap_cells": 1,
+        "phantom_edges": 0,
+        "topology_preserved": true,
+        "shortcut_flag": "NONE",
+        "rankable": true,
+        "coarse_shape": [
+          40,
+          40,
+          73
+        ],
+        "coarse_cells": 37272,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 1,
+          "design_components": 1,
+          "electrode_cells_per_face": [
+            2,
+            2
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": true,
+          "verdict": "RANKABLE"
+        },
+        "geometry_grading": "NUMERICALLY_SOLVED"
+      },
+      "steady": {
+        "status": "OVER_TEMPERATURE",
+        "outer_iterations": 1,
+        "outer_converged": true,
+        "resistance_Ohm": 0.009534008148656407,
+        "current_A": 10488.768043909491,
+        "power_W": 1048876.8043944724,
+        "T_max_K": null,
+        "T_mean_K": 13108.792734903278,
+        "T_std_K": 71974.98430811851,
+        "P_rad_W": 4060091617144.735,
+        "P_rad_band1_W": 4060089024750.403,
+        "occlusion_loss_W": 141096730372.85742,
+        "occlusion_loss_fraction": 0.03358497781270272,
+        "energy_imbalance": -3870893.656201944,
+        "volume_m3": 2.9817600000000004e-07,
+        "area_m2": 0.0017326072556897998,
+        "n_components": 1,
+        "n_floating_cells": 0,
+        "radiation_facets": 48902,
+        "sparse_nnz": 108148,
+        "radiation_build_s": 0.37,
+        "solve_s": 0.49,
+        "note": "peak temperature reached 3789020 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+        "physical_flags": [
+          "R_BELOW_1_OHM_LIKELY_PARALLEL_SHORT",
+          "RADIATED_ABOVE_ELECTRICAL_INPUT"
+        ]
+      },
+      "error": null,
+      "source": "FE.boustrophedon({'wire': 0.0002, 'pitch': 0.0008})",
+      "extra": {
+        "wire_m": 0.0002,
+        "pitch_m": 0.0008,
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 64196,
+          "cells_after": 296400,
+          "removed": 0,
+          "added": 232204,
+          "sweeps": 256,
+          "exact": true,
+          "n_components": 1
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "wire_0p3_pitch_0p6",
+        "geometry_hash": "b1b7be173240592b75fe",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 1,
+        "electrode_blobs": {
+          "bottom": 1,
+          "top": 1
+        },
+        "electrode_cells": {
+          "bottom": 7,
+          "top": 10
+        },
+        "cells_outside_D8_cylinder": 81102,
+        "min_gap_cells": 1,
+        "phantom_edges": 0,
+        "topology_preserved": true,
+        "shortcut_flag": "NONE",
+        "rankable": true,
+        "coarse_shape": [
+          40,
+          42,
+          73
+        ],
+        "coarse_cells": 49003,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 1,
+          "design_components": 1,
+          "electrode_cells_per_face": [
+            2,
+            4
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": true,
+          "verdict": "RANKABLE"
+        },
+        "geometry_grading": "NUMERICALLY_SOLVED"
+      },
+      "steady": {
+        "status": "OK",
+        "outer_iterations": 9,
+        "outer_converged": true,
+        "resistance_Ohm": 9.595793399981625,
+        "current_A": 10.421233120774723,
+        "power_W": 1042.1233122476388,
+        "T_max_K": 3977.513030267828,
+        "T_mean_K": 2153.11609406149,
+        "T_std_K": 100.13057276946675,
+        "P_rad_W": 1042.1077564025793,
+        "P_rad_band1_W": 920.1045589751905,
+        "occlusion_loss_W": 181.78398519500774,
+        "occlusion_loss_fraction": 0.164974929775592,
+        "energy_imbalance": 1.492706753282581e-05,
+        "volume_m3": 3.920240000000001e-07,
+        "area_m2": 0.0031966257374733686,
+        "n_components": 1,
+        "n_floating_cells": 0,
+        "radiation_facets": 107706,
+        "sparse_nnz": 259974,
+        "radiation_build_s": 13.73,
+        "solve_s": 10.77,
+        "note": "",
+        "safety_margin_K": -704.363030267828,
+        "temperature_uniformity": 0.025174165868848054,
+        "physical_flags": [
+          "ABOVE_TEMPERATURE_LIMIT"
+        ]
+      },
+      "error": null,
+      "source": "FE.boustrophedon({'wire': 0.0003, 'pitch': 0.0006})",
+      "extra": {
+        "wire_m": 0.0003,
+        "pitch_m": 0.0006,
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 248852,
+          "cells_after": 296400,
+          "removed": 0,
+          "added": 47548,
+          "sweeps": 32,
+          "exact": true,
+          "n_components": 1
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "wire_0p3_pitch_0p8",
+        "geometry_hash": "5e74d2f966b1c7e23069",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 1,
+        "electrode_blobs": {
+          "bottom": 1,
+          "top": 1
+        },
+        "electrode_cells": {
+          "bottom": 7,
+          "top": 10
+        },
+        "cells_outside_D8_cylinder": 48370,
+        "min_gap_cells": 1,
+        "phantom_edges": 0,
+        "topology_preserved": true,
+        "shortcut_flag": "NONE",
+        "rankable": true,
+        "coarse_shape": [
+          40,
+          40,
+          73
+        ],
+        "coarse_cells": 46813,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 1,
+          "design_components": 1,
+          "electrode_cells_per_face": [
+            2,
+            4
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": true,
+          "verdict": "RANKABLE"
+        },
+        "geometry_grading": "NUMERICALLY_SOLVED"
+      },
+      "steady": {
+        "status": "OVER_TEMPERATURE",
+        "outer_iterations": 1,
+        "outer_converged": true,
+        "resistance_Ohm": 0.011536115783606415,
+        "current_A": 8668.428947471784,
+        "power_W": 866842.894765451,
+        "T_max_K": null,
+        "T_mean_K": 12141.590678386616,
+        "T_std_K": 48891.72102929522,
+        "P_rad_W": 1561638958872.0454,
+        "P_rad_band1_W": 1561637949723.1782,
+        "occlusion_loss_W": 90792732359.8894,
+        "occlusion_loss_fraction": 0.054944956750279744,
+        "energy_imbalance": -1801523.7841358741,
+        "volume_m3": 3.745040000000001e-07,
+        "area_m2": 0.0019454517168924212,
+        "n_components": 1,
+        "n_floating_cells": 0,
+        "radiation_facets": 60762,
+        "sparse_nnz": 199054,
+        "radiation_build_s": 0.65,
+        "solve_s": 0.52,
+        "note": "peak temperature reached 2998796 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+        "physical_flags": [
+          "R_BELOW_1_OHM_LIKELY_PARALLEL_SHORT",
+          "RADIATED_ABOVE_ELECTRICAL_INPUT"
+        ]
+      },
+      "error": null,
+      "source": "FE.boustrophedon({'wire': 0.0003, 'pitch': 0.0008})",
+      "extra": {
+        "wire_m": 0.0003,
+        "pitch_m": 0.0008,
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 135410,
+          "cells_after": 296400,
+          "removed": 0,
+          "added": 160990,
+          "sweeps": 186,
+          "exact": true,
+          "n_components": 1
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "wire_0p6_pitch_0p8",
+        "geometry_hash": "c6589589e8a6379f9517",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 194,
+        "electrode_blobs": {
+          "bottom": 12,
+          "top": 12
+        },
+        "electrode_cells": {
+          "bottom": 26,
+          "top": 42
+        },
+        "cells_outside_D8_cylinder": 11607,
+        "min_gap_cells": 2,
+        "phantom_edges": 0,
+        "topology_preserved": false,
+        "shortcut_flag": "TOPOLOGY_CHANGED",
+        "rankable": false,
+        "coarse_shape": [
+          40,
+          40,
+          74
+        ],
+        "coarse_cells": 37423,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 192,
+          "design_components": 194,
+          "electrode_cells_per_face": [
+            6,
+            9
+          ],
+          "min_gap_design_cells": 2.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": false,
+          "verdict": "VETO: coarse resistance is forbidden for ranking"
+        },
+        "geometry_grading": "UNVERIFIED"
+      },
+      "steady": null,
+      "error": "GEOMETRY_NOT_RANKABLE",
+      "source": "FE.boustrophedon({'wire': 0.0006, 'pitch': 0.0008})",
+      "extra": {
+        "wire_m": 0.0006,
+        "pitch_m": 0.0008,
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 527344,
+          "cells_after": 296400,
+          "removed": 230944,
+          "added": 0,
+          "sweeps": 42,
+          "exact": true,
+          "n_components": 194
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "local_thick_mid",
+        "geometry_hash": "9b267ba381a97cdf2149",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 3,
+        "electrode_blobs": {
+          "bottom": 2,
+          "top": 2
+        },
+        "electrode_cells": {
+          "bottom": 5,
+          "top": 5
+        },
+        "cells_outside_D8_cylinder": 237254,
+        "min_gap_cells": 2,
+        "phantom_edges": 0,
+        "topology_preserved": false,
+        "shortcut_flag": "TOPOLOGY_CHANGED",
+        "rankable": false,
+        "coarse_shape": [
+          40,
+          40,
+          75
+        ],
+        "coarse_cells": 37344,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 3,
+          "design_components": 3,
+          "electrode_cells_per_face": [
+            1,
+            1
+          ],
+          "min_gap_design_cells": 2.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": false,
+          "verdict": "VETO: coarse resistance is forbidden for ranking"
+        },
+        "geometry_grading": "UNVERIFIED"
+      },
+      "steady": null,
+      "error": "GEOMETRY_NOT_RANKABLE",
+      "source": "S1 + local xy dilation + exact volume projection",
+      "extra": {
+        "slab": [
+          0.35,
+          0.55
+        ],
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 336112,
+          "cells_after": 296400,
+          "removed": 39712,
+          "added": 0,
+          "sweeps": 20,
+          "exact": true,
+          "n_components": 3
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "local_thick_top",
+        "geometry_hash": "aa52f45d0dff173af263",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 3,
+        "electrode_blobs": {
+          "bottom": 2,
+          "top": 2
+        },
+        "electrode_cells": {
+          "bottom": 5,
+          "top": 5
+        },
+        "cells_outside_D8_cylinder": 236668,
+        "min_gap_cells": 1,
+        "phantom_edges": 0,
+        "topology_preserved": false,
+        "shortcut_flag": "TOPOLOGY_CHANGED",
+        "rankable": false,
+        "coarse_shape": [
+          40,
+          40,
+          75
+        ],
+        "coarse_cells": 37493,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 3,
+          "design_components": 3,
+          "electrode_cells_per_face": [
+            1,
+            1
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": false,
+          "verdict": "VETO: coarse resistance is forbidden for ranking"
+        },
+        "geometry_grading": "UNVERIFIED"
+      },
+      "steady": null,
+      "error": "GEOMETRY_NOT_RANKABLE",
+      "source": "S1 + local xy dilation + exact volume projection",
+      "extra": {
+        "slab": [
+          0.65,
+          0.85
+        ],
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 333714,
+          "cells_after": 296400,
+          "removed": 37314,
+          "added": 0,
+          "sweeps": 77,
+          "exact": true,
+          "n_components": 3
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    },
+    {
+      "geometry": {
+        "candidate": "branch_stubs",
+        "geometry_hash": "b08bda872131581ed0be",
+        "n_cells": 296400,
+        "exact_integer_volume": true,
+        "volume_m3": 2.9640000000000003e-07,
+        "n_components": 1,
+        "electrode_blobs": {
+          "bottom": 1,
+          "top": 1
+        },
+        "electrode_cells": {
+          "bottom": 5,
+          "top": 5
+        },
+        "cells_outside_D8_cylinder": 234272,
+        "min_gap_cells": 2,
+        "phantom_edges": 0,
+        "topology_preserved": true,
+        "shortcut_flag": "NONE",
+        "rankable": true,
+        "coarse_shape": [
+          40,
+          40,
+          75
+        ],
+        "coarse_cells": 38011,
+        "guard": {
+          "phantom_edges": 0,
+          "coarse_components": 1,
+          "design_components": 1,
+          "electrode_cells_per_face": [
+            2,
+            2
+          ],
+          "min_gap_design_cells": 2.0,
+          "gap_resolved_by_coarse": false,
+          "rankable_by_coarse_resistance": true,
+          "verdict": "RANKABLE"
+        },
+        "geometry_grading": "NUMERICALLY_SOLVED"
+      },
+      "steady": {
+        "status": "OK",
+        "outer_iterations": 9,
+        "outer_converged": true,
+        "resistance_Ohm": 33.785142142912086,
+        "current_A": 2.959880990791669,
+        "power_W": 295.9880991197497,
+        "T_max_K": 1735.952541050395,
+        "T_mean_K": 1477.7808776554252,
+        "T_std_K": 180.99510254180754,
+        "P_rad_W": 295.98320123357405,
+        "P_rad_band1_W": 221.48729152825877,
+        "occlusion_loss_W": 45.30459641235211,
+        "occlusion_loss_fraction": 0.1698124960322524,
+        "energy_imbalance": 1.654757806206675e-05,
+        "volume_m3": 3.0408800000000007e-07,
+        "area_m2": 0.004276267718523741,
+        "n_components": 1,
+        "n_floating_cells": 0,
+        "radiation_facets": 121598,
+        "sparse_nnz": 294176,
+        "radiation_build_s": 7.09,
+        "solve_s": 7.23,
+        "note": "",
+        "safety_margin_K": 1537.197458949605,
+        "temperature_uniformity": 0.104262702039245,
+        "physical_flags": []
+      },
+      "error": null,
+      "source": "S1 + lateral stubs at folds + exact volume projection",
+      "extra": {
+        "stub_z": [
+          10,
+          28,
+          46,
+          64,
+          82,
+          100,
+          118,
+          136
+        ],
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 306348,
+          "cells_after": 296400,
+          "removed": 9948,
+          "added": 0,
+          "sweeps": 47,
+          "exact": true,
+          "n_components": 1
+        }
+      },
+      "config_hash": "34d8f40c1f41f1d367d4"
+    }
+  ],
+  "summary": {
+    "n_candidates": 9,
+    "n_solved": 3,
+    "wall_seconds": 102.6,
+    "temperature_qualified": [
+      {
+        "candidate": "s1_base",
+        "T_max_K": 1654.709548070526,
+        "R_Ohm": 35.57803053217854,
+        "P_W": 281.07233173501584,
+        "P_band1_W": 204.2299222217036,
+        "margin_K": 1618.4404519294742
+      },
+      {
+        "candidate": "branch_stubs",
+        "T_max_K": 1735.952541050395,
+        "R_Ohm": 33.785142142912086,
+        "P_W": 295.9880991197497,
+        "P_band1_W": 221.48729152825877,
+        "margin_K": 1537.197458949605
+      }
+    ],
+    "grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION",
+    "official_feasible": false
+  }
+}

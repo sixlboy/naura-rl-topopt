@@ -1,0 +1,34 @@
+{
+  "device": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "cpu_count": 24,
+    "requested": "auto",
+    "torch": "not installed (ModuleNotFoundError)",
+    "cuda_available": false,
+    "device": "cpu"
+  },
+  "comsol": {
+    "installed": true,
+    "root": "E:\\Apps\\comsol\\COMSOL60\\Multiphysics",
+    "version": "COMSOL60",
+    "comsol_exe": "E:\\Apps\\comsol\\COMSOL60\\Multiphysics\\bin\\win64\\comsol.exe",
+    "java": "",
+    "mph": false,
+    "jpype": false,
+    "licence_checked": false,
+    "reason": "",
+    "required_modules_status": "UNVERIFIED",
+    "licence_legal_status": "UNVERIFIED - user must confirm",
+    "interface_status": "BLOCKED"
+  },
+  "status_legend": "interface_status=READY requires installation + authorised licence (user-confirmed) + MPh + JPype1. Licence legality is NEVER auto-verified or circumvented.",
+  "python": "3.12.10",
+  "naura_topopt": "0.1.0",
+  "status": {
+    "python_only_demo": "READY",
+    "rl_training": "READY (user must launch manually)",
+    "comsol": "DETECTED",
+    "scoring": "OFFICIAL_SCORING_UNVERIFIED"
+  }
+}

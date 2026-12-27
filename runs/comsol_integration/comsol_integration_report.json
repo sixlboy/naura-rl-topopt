@@ -1,0 +1,26 @@
+{
+  "steps": [
+    {
+      "step": "0_licence",
+      "status": "BLOCKED",
+      "detail": "User has not passed --licence-confirmed. No COMSOL action taken."
+    },
+    {
+      "step": "1_import_mph_jpype",
+      "status": "BLOCKED",
+      "detail": "import failed (ModuleNotFoundError: No module named 'mph'). Fix: python -m pip install MPh JPype1"
+    }
+  ],
+  "comsol_detection": {
+    "installed": true,
+    "version": "COMSOL60",
+    "comsol_exe": "E:\\Apps\\comsol\\COMSOL60\\Multiphysics\\bin\\win64\\comsol.exe",
+    "java": "",
+    "mph": false,
+    "jpype": false,
+    "licence_note": null,
+    "warning": null,
+    "interface_status": null
+  },
+  "note": "No licence modification, crack, patch invocation or authorisation bypass performed. UNVERIFIED/BLOCKED statuses are intentional and honest."
+}

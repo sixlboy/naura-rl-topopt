@@ -1,0 +1,41 @@
+{
+  "device": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "cpu_count": 24,
+    "requested": "auto",
+    "torch": "not installed (ModuleNotFoundError)",
+    "cuda_available": false,
+    "device": "cpu"
+  },
+  "comsol": {
+    "installed": true,
+    "root": "E:\\Apps\\comsol\\COMSOL60\\Multiphysics",
+    "version": "COMSOL60",
+    "comsol_exe": "E:\\Apps\\comsol\\COMSOL60\\Multiphysics\\bin\\win64\\comsol.exe",
+    "java": "E:\\Apps\\comsol\\COMSOL60\\Multiphysics\\java\\win64\\jre\\bin\\java.exe",
+    "mph": false,
+    "jpype": false,
+    "licence_checked": true,
+    "reason": "",
+    "cpu_threads": 24,
+    "license_files": [
+      "license.dat",
+      "license.paid"
+    ],
+    "licence_note": "licence files present; LEGAL VALIDITY UNVERIFIED. User must confirm an authorised COMSOL licence.",
+    "warning": "non-standard patch directory detected: E:\\Apps\\comsol\\COMSOL6.0(64bit)\\_SolidSQUAD_; licence legality must be confirmed by user",
+    "required_modules_status": "UNVERIFIED",
+    "licence_legal_status": "UNVERIFIED - non-standard patch directory detected",
+    "interface_status": "BLOCKED"
+  },
+  "status_legend": "interface_status=READY requires installation + authorised licence (user-confirmed) + MPh + JPype1. Licence legality is NEVER auto-verified or circumvented.",
+  "python": "3.12.10",
+  "naura_topopt": "0.1.0",
+  "status": {
+    "python_only_demo": "READY",
+    "rl_training": "READY (user must launch manually)",
+    "comsol": "DETECTED",
+    "scoring": "OFFICIAL_SCORING_UNVERIFIED"
+  }
+}

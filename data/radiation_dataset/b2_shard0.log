@@ -1,0 +1,6 @@
+[shard 0] s1_series_box:topology_safe:swap step0 band1=204.18 feasible=True (54.89s)
+[shard 0] s1_series_box:topology_safe:swap step1 band1=204.15 feasible=True (62.35s)
+[shard 0] branch_stubs:topology_safe:swap step0 band1=221.41 feasible=True (14.54s)
+[shard 0] branch_stubs:topology_safe:swap step1 band1=221.37 feasible=True (14.71s)
+[shard 0] wrote 4 samples to .\data\radiation_dataset\shard_0.jsonl in 222s
+.\data\radiation_dataset\shard_0.jsonl

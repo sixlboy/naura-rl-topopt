@@ -1,0 +1,6 @@
+[2026-12-03 14:30:23] START v11_cmaes_s0 method=cmaes seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:34:46] DONE v11_cmaes_s0 status=TRAINED stop=None steps=180 bestR=4.125035138872833 official_evals=1 official_feasible=1 wall=263.2s
+[2026-12-03 14:34:46] START v11_cmaes_s1 method=cmaes seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:39:47] DONE v11_cmaes_s1 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=1 official_feasible=1 wall=301.1s
+[2026-12-03 14:39:47] START v11_cmaes_s2 method=cmaes seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 14:44:34] DONE v11_cmaes_s2 status=TRAINED stop=None steps=180 bestR=4.154714272833465 official_evals=1 official_feasible=1 wall=286.2s

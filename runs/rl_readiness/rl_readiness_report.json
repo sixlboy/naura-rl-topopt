@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "check": "torch_import",
+      "status": "BLOCKED",
+      "detail": "ModuleNotFoundError: No module named 'torch'. Fix: see docs/RL_SETUP.md"
+    }
+  ],
+  "n_pass": 0,
+  "n_fail": 0,
+  "n_blocked": 1,
+  "n_partial": 0,
+  "torch_ok": false,
+  "device": "",
+  "gpu": "",
+  "vram_gb": 0.0,
+  "compute_capability": "N/A",
+  "loss_log_rows": 0,
+  "note": "Interface readiness test only (tiny step budget). Formal training MUST be launched manually by the user. No download or network access is performed by this script."
+}

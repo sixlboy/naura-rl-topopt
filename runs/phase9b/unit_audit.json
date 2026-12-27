@@ -1,0 +1,83 @@
+{
+  "voltage_V": 1.0,
+  "temperature_K": 300.0,
+  "power_W": 24630.54187192119,
+  "h_m": 0.0005,
+  "h3_m3": 1.25e-10,
+  "unit_contract": {
+    "ElectricSolution.q_joule": "W_per_cell",
+    "OperatingPoint.q_joule": "W_per_m3",
+    "thermal.solve_steady(q_volumetric)": "W_per_m3",
+    "thermal.solve_transient(q_volumetric)": "W_per_m3",
+    "figures9 Joule plot": "W_per_cell"
+  },
+  "checks": [
+    {
+      "name": "sum(q_joule) as W_per_cell",
+      "value": 24630.54187192119,
+      "reference": 24630.54187192119,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "unit": "W",
+      "status": "PASS",
+      "expect": "match",
+      "note": "ElectricSolution stores W per cell, so the raw sum IS the power"
+    },
+    {
+      "name": "sum(q_volumetric)*h^3",
+      "value": 24630.54187192118,
+      "reference": 24630.54187192119,
+      "error": -2.95403879135847e-16,
+      "tolerance": 1e-10,
+      "unit": "W",
+      "status": "PASS",
+      "expect": "match",
+      "note": "the sanctioned conversion back to watts"
+    },
+    {
+      "name": "sum(q_volumetric)*1 (no h^3)",
+      "value": 197044334975369.44,
+      "reference": 24630.54187192119,
+      "error": 7999999998.999997,
+      "tolerance": 1e-10,
+      "unit": "W",
+      "status": "PASS",
+      "expect": "differ",
+      "note": "must NOT match: this is the error the tag prevents"
+    },
+    {
+      "name": "q_volumetric == q_cell/h^3",
+      "value": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "unit": "W/m3",
+      "status": "PASS",
+      "expect": "match",
+      "note": "pointwise identity of the two representations"
+    },
+    {
+      "name": "thermal q_in from q_volumetric",
+      "value": 24630.54187192118,
+      "reference": 24630.54187192119,
+      "error": -2.95403879135847e-16,
+      "tolerance": 1e-10,
+      "unit": "W",
+      "status": "PASS",
+      "expect": "match",
+      "note": "solve_steady multiplies by h^3 itself; this is the end-to-end check"
+    },
+    {
+      "name": "passing W per cell to a thermal solver",
+      "value": 1.0,
+      "reference": 1.0,
+      "error": 0.0,
+      "tolerance": 0.0,
+      "unit": "-",
+      "status": "PASS",
+      "note": "the unit tag makes the dangerous call raise instead of converge"
+    }
+  ],
+  "all_pass": true,
+  "provenance": "DEMO / NOT OFFICIAL"
+}

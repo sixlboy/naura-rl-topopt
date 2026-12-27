@@ -1,0 +1,22 @@
+# SIMP + MMA topology optimization (Python fast solver)
+geometry:
+  nx: 61
+  ny: 41
+simp:
+  p_k: 3.0
+  p_e: 3.0
+  volume_fraction: 0.45
+  filter_radius: 2.0
+  projection_beta: 4.0
+  projection_eta: 0.5
+  continuation: true
+  penalty_steps: [1.0, 2.0, 3.0]
+  beta_steps: [1.0, 2.0, 4.0]
+  max_iter: 40
+  move_limit: 0.20
+  mma_asymptote: 0.60
+  objective: rmse
+  min_feature_cells: 2
+physics:
+  target_T: 320.0
+provenance: "DEMO / NOT OFFICIAL"

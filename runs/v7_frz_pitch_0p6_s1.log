@@ -1,0 +1,17 @@
+[2026-11-30 16:16:48] START v7_frozen_pitch_0p6_s1 method=sac_b2_v3 seed=1 steps=200 stages={'A_geometry_capability': 50, 'B_electric_topology': 50, 'C_thermal_constraint': 50, 'D_multi_physics': 50}
+Traceback (most recent call last):
+  File ".\scripts\run_rl_experiments.py", line 419, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File ".\scripts\run_rl_experiments.py", line 391, in main
+    res = run_training(tc)
+          ^^^^^^^^^^^^^^^^
+  File ".\src\naura_topopt\official_rl\train_runner.py", line 2164, in run_training
+    return TrainingRunner(config).run()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\src\naura_topopt\official_rl\train_runner.py", line 1316, in run
+    obs, _ = env.reset(seed=cfg.seed, options=getattr(self, "_init_options", None))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\src\naura_topopt\official_rl\env.py", line 140, in reset
+    raise ValueError(
+ValueError: initial_mask shape (80, 84, 146) != design grid (80, 80, 150)

@@ -1,0 +1,75 @@
+{
+  "status": "UNTRAINED / BLOCKED (SAC track only)",
+  "provenance": "DEMO / NOT OFFICIAL",
+  "tracks": {
+    "SAC": {
+      "status": "UNTRAINED / BLOCKED",
+      "reason": "SAC UNTRAINED / BLOCKED (no checkpoint)",
+      "note": "Random Search is a SEPARATE baseline track below; it is never reported as SAC."
+    },
+    "RandomSearch": {
+      "track": "random",
+      "n_candidates_requested": 8,
+      "n_geometrically_valid": 4,
+      "n_top_k": 3,
+      "n_feasible": 0,
+      "stage_benefit": {
+        "candidate_screen_rmse_K": 16.82243813668669,
+        "local_search_rmse_K": 12.520600453507349,
+        "unified_binary_rmse_K": 12.520600453507349,
+        "note": "Screening uses fast RMSE on 0/1 solids; local search uses the same fast solver; the final number is the unified binary re-solve including mechanics."
+      },
+      "pde_calls": {
+        "screen": 4,
+        "local": 89,
+        "final_unified": 6,
+        "total": 99
+      },
+      "wall_time_s": 0.4631839001085609,
+      "best": {
+        "rank": 0,
+        "z": [
+          0.2739233746429086,
+          -0.4604265724722594,
+          -0.9180529521276106,
+          -0.9669447289429418,
+          0.6265404784005448,
+          0.8255111545554434,
+          0.21327155153435973,
+          0.4589931219679968,
+          0.08724998293084574,
+          0.8701448475755365,
+          0.6317071082430643,
+          -0.9945229996597038,
+          0.7148085531751387,
+          -0.9328288493890713,
+          0.45931089285988813,
+          -0.648688758794882,
+          0.7263578446997732,
+          0.08292244049818343,
+          -0.40057621892523043,
+          -0.1546255576046831,
+          -0.9433606577090741,
+          -0.7514334470008721,
+          0.34124882938726064,
+          0.2943790231485002
+        ],
+        "screen_rmse_K": 16.82243813668669,
+        "local_best_rmse_K": 12.520600453507349,
+        "unified_binary_rmse_K": 12.520600453507349,
+        "volume_fraction": 0.5111111111111111,
+        "max_von_mises_stress_Pa": 25678750.005914547,
+        "max_displacement_m": 1.2060984001116052e-05,
+        "final_feasible": false,
+        "mechanical_status": "PASS",
+        "local_pde_calls": 24
+      },
+      "best_feasible": null,
+      "label": "RANDOM SEARCH (UNTRAINED SAC NOT USED)",
+      "status": "EVALUATED"
+    }
+  },
+  "high_fidelity_status": "BLOCKED",
+  "final_label": "DEMO_FEM_ONLY",
+  "note": "UNTRAINED SAC is never replaced by random search; both tracks are retained separately with identical evaluation and local-search budgets."
+}

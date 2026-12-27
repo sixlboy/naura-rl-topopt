@@ -1,0 +1,7 @@
+{
+  "threshold": 0.5,
+  "min_feature_cells": 2,
+  "extrusion_thickness_m": 0.005,
+  "note": "2D DEMO extrusion, NOT official 3D design",
+  "provenance": "DEMO / NOT OFFICIAL"
+}

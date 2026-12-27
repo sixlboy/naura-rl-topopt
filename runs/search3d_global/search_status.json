@@ -1,0 +1,9 @@
+{
+  "status": "SEARCH_COMPLETED_NO_FEASIBLE_CLAIM",
+  "reason": "every frame is a structure actually produced and evaluated by the global searcher; no proxy result is an official one",
+  "n_steps": 12,
+  "n_accepted": 6,
+  "n_pde_calls": 31,
+  "cumulative_cost_s": 8.469379699788988,
+  "best_feasible": false
+}

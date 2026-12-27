@@ -1,0 +1,11 @@
+[09:04:07] START method=sac_b2_v3 seed=0 total_steps=6 device=auto
+[09:04:08] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[09:04:09] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[09:04:54] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[09:04:54] step 0/6 stage=A_geometry_capability reward=0.881 bestR=5.15092920733913 updates=0 critic=None dt=0.52s
+[09:04:55] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[09:04:59] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[09:04:59] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[09:05:00] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[09:05:02] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[09:05:03] DONE status=TRAINED steps=6 stop_reason=None bestR=5.15092920733913 history=None

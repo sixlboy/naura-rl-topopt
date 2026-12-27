@@ -1,0 +1,10 @@
+# COMSOL high-fidelity backend (COMSOL NOT INSTALLED on this machine -> BLOCKED)
+comsol:
+  backend: mph
+  comsol_root: ""
+  version_expected: "6.0"
+  require_modules: ["Heat Transfer", "Solid Mechanics"]
+  timeout_s: 300
+  workers: 1
+  cache_enabled: true
+  single_process: true

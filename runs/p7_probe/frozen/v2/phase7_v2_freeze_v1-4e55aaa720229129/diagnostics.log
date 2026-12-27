@@ -1,0 +1,8 @@
+P1 FAIL convection boundary location
+P2 PASS heat-source area allocation (power conservation)
+P3 FAIL power conservation across the nested grid family
+P4 PASS conduction-path continuity (source -> sink)
+P5 PASS fixed-solid / void / design mapping
+P6 PASS working-surface position
+P7 PASS thermal-resistance reference temperature
+P8 PASS material-interface discretisation (harmonic mean)

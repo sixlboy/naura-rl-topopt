@@ -1,0 +1,57 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/voxel_scale_study
+compute:
+  root: runs
+  device: auto
+  warmup_steps: 24
+  checkpoint_every: 60
+  thermal_period: 30
+  official_eval_period: 90
+  official_eval_n_rays: 8
+  official_eval_n_outer: 10
+  official_eval_tol_K: 0.5
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: true
+  terminal_monitor: false
+  tensorboard: false
+  eval_period: 0
+  record_best_solution: false
+  repeat_window: 1000
+  max_pde_error_rate: 1.0
+  output_level: standard
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 180
+
+_common: &common
+  method: sac_engineering
+  total_steps: 180
+  init_strategy: feasible
+  init_candidate_ids: [v6best_start]
+  feasible_library: data/feasible_library
+  objective_mode: constraint_first
+  band1_objective_verified: true  # Runner flag for approximate 100 V steady ranking
+  action_mode: v9
+  allow_topology_change: true
+  bridge_thresh: 400
+  v6_objective: true
+  w_v6_band1: 3.0
+  v6_margin_guard_K: 250
+  v6_band1_scale_pct: 3.0
+  fixed_electrode: true
+  use_constraint_critic: true
+  use_physics_aux: true
+  record_history: false
+
+runs:
+  - {<<: *common, name: voxel_edit_01_s0, seed: 0, edit_voxel_cells: 1}
+  - {<<: *common, name: voxel_edit_02_s0, seed: 0, edit_voxel_cells: 2}
+  - {<<: *common, name: voxel_edit_01_s1, seed: 1, edit_voxel_cells: 1}
+  - {<<: *common, name: voxel_edit_02_s1, seed: 1, edit_voxel_cells: 2}
+  - {<<: *common, name: voxel_edit_01_s2, seed: 2, edit_voxel_cells: 1}
+  - {<<: *common, name: voxel_edit_02_s2, seed: 2, edit_voxel_cells: 2}

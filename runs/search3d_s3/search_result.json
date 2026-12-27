@@ -1,0 +1,2289 @@
+{
+  "schema": "naura.search3d_s3/1",
+  "provenance": "ACTUAL_S3_DESIGN_LATTICE_SEARCH / not RL training",
+  "spec": {
+    "voltage_V": 100.0,
+    "design_h_mm": 0.1,
+    "solve_h_mm": 0.5,
+    "verification_h_mm": 0.2,
+    "seed": 17,
+    "n_steps": 4,
+    "proposals": 2,
+    "l3_resolution": "coarse"
+  },
+  "initial": {
+    "n_cells": 296400,
+    "geometry_hash": "sha256:54f4ba2149bde302a2b4e1c44de729a8",
+    "volume_mm3": 296.40000000000003,
+    "analytic_volume_mm3": 294.5243112740431,
+    "R_screen_Ohm": 4.14400000000027e-05
+  },
+  "current_candidate": {
+    "step": 2,
+    "hash": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+    "R_screen_Ohm": 0.0028041445275291477
+  },
+  "best_screen_candidate": {
+    "step": 2,
+    "hash": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+    "R_screen_Ohm": 0.0028041445275291477
+  },
+  "best_feasible": null,
+  "totals": {
+    "n_steps": 7,
+    "n_accepted": 2,
+    "n_rejected": 5,
+    "n_pde_calls": 25,
+    "cumulative_cost_s": 99.57430709968321,
+    "wall_clock_s": 109.8492552000098,
+    "n_feasible_found": 0,
+    "shortcuts_introduced": 0,
+    "coarse_topology_vetoes": 1
+  },
+  "steps": [
+    {
+      "index": 0,
+      "action": {
+        "kind": "reservoir_constriction",
+        "params": {
+          "width_cells": 15,
+          "band_z": [
+            37,
+            112
+          ],
+          "corridor_centres": [
+            [
+              40,
+              40,
+              37
+            ],
+            [
+              41,
+              38,
+              43
+            ],
+            [
+              39,
+              36,
+              49
+            ],
+            [
+              34,
+              32,
+              55
+            ],
+            [
+              32,
+              31,
+              61
+            ],
+            [
+              37,
+              29,
+              67
+            ],
+            [
+              38,
+              33,
+              73
+            ],
+            [
+              38,
+              36,
+              79
+            ],
+            [
+              41,
+              41,
+              85
+            ],
+            [
+              39,
+              39,
+              91
+            ],
+            [
+              37,
+              39,
+              97
+            ],
+            [
+              39,
+              44,
+              103
+            ],
+            [
+              35,
+              50,
+              109
+            ]
+          ],
+          "random_walk_cells": 62
+        },
+        "cells_moved": 136724,
+        "shortcut_flag": "NONE",
+        "description": "reservoir_constriction: 136724 cells moved from mid-band into the end reservoirs; corridor width 15 design cells, 76 layers",
+        "design_metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 156.0,
+            "geodesic_median_cells": 187.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0469798657718121,
+            "reachable_top_cells": 3823,
+            "min_cross_section_cells": 177,
+            "median_cross_section_cells": 177.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 1,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:e81ffdb8f0d5acccab3629fa7e7949a4"
+        }
+      },
+      "l1": {
+        "level": 1,
+        "basis": "0.1 mm DESIGN lattice; exact integer checks",
+        "status": "PASS",
+        "checks": {
+          "equal_volume_status": "PASS",
+          "connectivity_status": "PASS",
+          "electrode_status": "PASS",
+          "electrode_fixed_status": "PASS",
+          "isolation_gap_status": "UNVERIFIED",
+          "conductor_width_status": "PASS"
+        },
+        "metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 156.0,
+            "geodesic_median_cells": 187.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0469798657718121,
+            "reachable_top_cells": 3823,
+            "min_cross_section_cells": 177,
+            "median_cross_section_cells": 177.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 1,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:e81ffdb8f0d5acccab3629fa7e7949a4"
+        },
+        "seconds": 0.5056770001538098,
+        "n_pde": 0,
+        "geometry_hash": "sha256:e81ffdb8f0d5acccab3629fa7e7949a4"
+      },
+      "l2": {
+        "level": 2,
+        "basis": "SCREEN_ONLY / design-lattice geometry + guarded real isothermal PDE on 0.5 mm and 0.2 mm grids; never an official 100 V verdict",
+        "status": "OK",
+        "R_screen_Ohm": 0.00043419046191309847,
+        "rank_grid": "medium",
+        "convergence": {
+          "basis": "SCREEN_ONLY real isothermal electric PDE; never official",
+          "resolutions": {
+            "coarse": {
+              "status": "OK",
+              "guard": {
+                "k": 5,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.5,
+                "coarse_shape": [
+                  16,
+                  16,
+                  30
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 2270,
+                "coarse_volume_mm3": 283.75,
+                "coarse_edges": 5993,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  88,
+                  88
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "coarse"
+              },
+              "R_cold_Ohm": 0.0005988264767032366,
+              "P_isothermal_W": 16699328.418240258,
+              "n_active": 2270,
+              "three_d_excess": 0.46319110081794235,
+              "min_parallel_channels": 3,
+              "seconds": 0.007797199999913573,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "medium": {
+              "status": "OK",
+              "guard": {
+                "k": 2,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.2,
+                "coarse_shape": [
+                  40,
+                  40,
+                  75
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 38434,
+                "coarse_volume_mm3": 307.4720000000001,
+                "coarse_edges": 109935,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  524,
+                  524
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "medium"
+              },
+              "R_cold_Ohm": 0.00043419046191309847,
+              "P_isothermal_W": 23031367.285130225,
+              "n_active": 38434,
+              "three_d_excess": 0.5207731038658501,
+              "min_parallel_channels": 33,
+              "seconds": 1.804464900167659,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "fine": {
+              "status": "BLOCKED_COST",
+              "R_cold_Ohm": null,
+              "n_pde": 0,
+              "reason": "BLOCKED_COST_DIRECT_LU_EXCEEDS_SHORT_SEARCH_BUDGET"
+            }
+          },
+          "coarse_to_medium_relative_change": -0.27493108804493893,
+          "gain_resolves_gaps": true,
+          "verdict": "UNVERIFIED: coarse ranking vetoed or the resistance did not converge"
+        },
+        "shortcut_flag": "NONE",
+        "seconds": 3.1108615999110043,
+        "n_pde": 2,
+        "geometry_hash": "sha256:e81ffdb8f0d5acccab3629fa7e7949a4"
+      },
+      "l3": {
+        "level": 3,
+        "status": "OK",
+        "guard": {
+          "k": 5,
+          "rule": "majority",
+          "design_pitch_mm": 0.1,
+          "coarse_pitch_mm": 0.5,
+          "coarse_shape": [
+            16,
+            16,
+            30
+          ],
+          "design_cells": 296400,
+          "coarse_cells": 2270,
+          "coarse_volume_mm3": 283.75,
+          "coarse_edges": 5993,
+          "phantom_edges": 0,
+          "phantom_edge_fraction": 0.0,
+          "design_components": 1,
+          "coarse_components": 1,
+          "electrode_cells_per_face": [
+            88,
+            88
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "shortcut_flag": "NONE",
+          "topology_preserved": true,
+          "rankable_by_coarse_resistance": true,
+          "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+          "verdict": "RANKABLE",
+          "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+          "resolution": "coarse"
+        },
+        "grid_resolution_used": "coarse",
+        "radiation_model": "dense view factors",
+        "grid_pitch_mm": 0.5,
+        "n_pde": 2,
+        "seconds": 1.21099039982073,
+        "evaluation": {
+          "solver_status": "ABORTED_OVER_TEMPERATURE",
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "PASS",
+          "steady_thermal_status": "VIOLATED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED",
+          "overall_feasibility": "INFEASIBLE",
+          "official_status": "OVER_TEMPERATURE",
+          "official_R_Ohm": null,
+          "official_P_W": null,
+          "official_T_max_K": null,
+          "diag_status": "OK",
+          "diag_R_Ohm": 0.007944109411422538,
+          "diag_P_W": 300.0,
+          "diag_T_max_K": 2865.74030393916,
+          "diag_T_mean_K": 2842.9115878336565,
+          "diag_P_band1_W": 282.21508097503533,
+          "R_cold_Ohm": null,
+          "T_transient_max_K": null,
+          "n_cells": 296400,
+          "n_official_cells": 296400,
+          "volume_mm3": 296.40000000000003,
+          "official_volume_mm3": 294.5243112740431,
+          "n_components": 1,
+          "electrode_cells": [
+            88,
+            88
+          ],
+          "seconds": 1.2099958998151124,
+          "detail": {
+            "T_limit_K": 3273.15,
+            "T_steady_K": null,
+            "T_steady_margin_K": null,
+            "last_iterate_T_K": 8171221.334419972,
+            "solve": "peak temperature reached 8171221 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+            "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+            "volume_design_cells": 2270,
+            "volume_allowed_cells": 296400,
+            "volume_relative_error": -0.9923414304993252,
+            "electrode": {
+              "cells": 176,
+              "per_face": [
+                88,
+                88
+              ],
+              "faces": [
+                0,
+                29
+              ]
+            },
+            "radiation_reason": "0-3 um escape area not converged",
+            "gates": [
+              "solver_status",
+              "electrode_status",
+              "connectivity_status",
+              "equal_volume_status",
+              "steady_thermal_status"
+            ],
+            "official_voltage_V": 100.0,
+            "diag_label": "DIAGNOSTIC_NOT_OFFICIAL",
+            "physics_grid_pitch_mm": 0.5,
+            "volume_gate_basis": "0.1 mm design lattice, not the PDE grid"
+          },
+          "reward": null
+        },
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_T_max_K": null,
+        "reward": null
+      },
+      "accepted": true,
+      "reason": "accepted: legal design-lattice action, better guarded SCREEN_ONLY R, real 100 V re-solve conducted",
+      "hash_design": "sha256:e81ffdb8f0d5acccab3629fa7e7949a4",
+      "hash_before": "sha256:54f4ba2149bde302a2b4e1c44de729a8",
+      "n_cells": 296400,
+      "n_pde": 4,
+      "seconds": 4.321851999731734,
+      "cumulative_cost_s": 18.24523299979046
+    },
+    {
+      "index": 1,
+      "action": {
+        "kind": "continuous_field:rbf",
+        "space": "rbf",
+        "action_vector": [
+          0.11548909473138425,
+          -0.26384011667145746,
+          -0.5701160728764632,
+          -0.22835192482160305,
+          -0.14367100181278314,
+          0.2226862169979611,
+          0.47277174102657304,
+          -0.9694206868065769,
+          -0.49191817241472147,
+          0.20829170912786021,
+          -0.8325266106257136,
+          0.995527361845953,
+          0.6646922490014078,
+          -0.9264452846653504,
+          0.1350796262968892,
+          0.21868027409020696
+        ],
+        "field_seconds": 1.7436148999258876,
+        "status": "OK",
+        "cells_moved": 38092,
+        "shortcut_flag": "NONE",
+        "repairs": [
+          {
+            "op": "threshold",
+            "cells_on": 296400,
+            "cut": 0.09926075823180094
+          },
+          {
+            "op": "merge_islands",
+            "cells": 3108,
+            "clearance_respected": false
+          }
+        ],
+        "description": "gap-aware materialisation of rbf field",
+        "design_metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 149.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 2404,
+            "min_cross_section_cells": 1843,
+            "median_cross_section_cells": 1864.5,
+            "min_xy_branches": 1,
+            "max_xy_branches": 5,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:18ac86dd6c3668df49ac1a861f19e437"
+        }
+      },
+      "l1": {
+        "level": 1,
+        "basis": "0.1 mm DESIGN lattice; exact integer checks",
+        "status": "PASS",
+        "checks": {
+          "equal_volume_status": "PASS",
+          "connectivity_status": "PASS",
+          "electrode_status": "PASS",
+          "electrode_fixed_status": "PASS",
+          "isolation_gap_status": "UNVERIFIED",
+          "conductor_width_status": "PASS"
+        },
+        "metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 149.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 2404,
+            "min_cross_section_cells": 1843,
+            "median_cross_section_cells": 1864.5,
+            "min_xy_branches": 1,
+            "max_xy_branches": 5,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:18ac86dd6c3668df49ac1a861f19e437"
+        },
+        "seconds": 0.5831422999035567,
+        "n_pde": 0,
+        "geometry_hash": "sha256:18ac86dd6c3668df49ac1a861f19e437"
+      },
+      "l2": {
+        "level": 2,
+        "basis": "SCREEN_ONLY / design-lattice geometry + guarded real isothermal PDE on 0.5 mm and 0.2 mm grids; never an official 100 V verdict",
+        "status": "OK",
+        "R_screen_Ohm": 4.4080172204446176e-05,
+        "rank_grid": "medium",
+        "convergence": {
+          "basis": "SCREEN_ONLY real isothermal electric PDE; never official",
+          "resolutions": {
+            "coarse": {
+              "status": "OK",
+              "guard": {
+                "k": 5,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.5,
+                "coarse_shape": [
+                  16,
+                  16,
+                  30
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 2455,
+                "coarse_volume_mm3": 306.875,
+                "coarse_edges": 6569,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  80,
+                  80
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "coarse"
+              },
+              "R_cold_Ohm": 4.26238975598526e-05,
+              "P_isothermal_W": 234610173.45863602,
+              "n_active": 2455,
+              "three_d_excess": 0.04340244923482395,
+              "min_parallel_channels": 76,
+              "seconds": 0.016404799884185195,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "medium": {
+              "status": "OK",
+              "guard": {
+                "k": 2,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.2,
+                "coarse_shape": [
+                  40,
+                  40,
+                  75
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 37521,
+                "coarse_volume_mm3": 300.16800000000006,
+                "coarse_edges": 107647,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  482,
+                  490
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "medium"
+              },
+              "R_cold_Ohm": 4.4080172204446176e-05,
+              "P_isothermal_W": 226859367.82688138,
+              "n_active": 37521,
+              "three_d_excess": 0.04864074184293954,
+              "min_parallel_channels": 462,
+              "seconds": 2.0063068999443203,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "fine": {
+              "status": "BLOCKED_COST",
+              "R_cold_Ohm": null,
+              "n_pde": 0,
+              "reason": "BLOCKED_COST_DIRECT_LU_EXCEEDS_SHORT_SEARCH_BUDGET"
+            }
+          },
+          "coarse_to_medium_relative_change": 0.034165684697150756,
+          "gain_resolves_gaps": true,
+          "verdict": "GAP_RESOLVING_CONVERGED"
+        },
+        "shortcut_flag": "NONE",
+        "seconds": 3.5192077001556754,
+        "n_pde": 2,
+        "geometry_hash": "sha256:18ac86dd6c3668df49ac1a861f19e437"
+      },
+      "l3": {
+        "n_pde": 0,
+        "seconds": 0.0,
+        "overall_feasibility": "UNDETERMINED",
+        "official_status": null
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY design-lattice R",
+      "hash_design": "sha256:18ac86dd6c3668df49ac1a861f19e437",
+      "hash_before": "sha256:e81ffdb8f0d5acccab3629fa7e7949a4",
+      "n_cells": 296400,
+      "n_pde": 2,
+      "seconds": 3.5192077001556754,
+      "cumulative_cost_s": 18.24523299979046
+    },
+    {
+      "index": 2,
+      "action": {
+        "kind": "reservoir_constriction",
+        "params": {
+          "width_cells": 7,
+          "band_z": [
+            37,
+            112
+          ],
+          "corridor_centres": [
+            [
+              40,
+              40,
+              37
+            ],
+            [
+              36,
+              42,
+              43
+            ],
+            [
+              34,
+              46,
+              49
+            ],
+            [
+              29,
+              51,
+              55
+            ],
+            [
+              25,
+              45,
+              61
+            ],
+            [
+              24,
+              41,
+              67
+            ],
+            [
+              24,
+              39,
+              73
+            ],
+            [
+              25,
+              43,
+              79
+            ],
+            [
+              25,
+              43,
+              85
+            ],
+            [
+              24,
+              38,
+              91
+            ],
+            [
+              28,
+              34,
+              97
+            ],
+            [
+              27,
+              32,
+              103
+            ],
+            [
+              31,
+              36,
+              109
+            ]
+          ],
+          "random_walk_cells": 58
+        },
+        "cells_moved": 13169,
+        "shortcut_flag": "NONE",
+        "description": "reservoir_constriction: 13169 cells moved from mid-band into the end reservoirs; corridor width 7 design cells, 76 layers",
+        "design_metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 186.0,
+            "geodesic_median_cells": 218.0,
+            "straight_layers": 149,
+            "tortuosity": 1.2483221476510067,
+            "reachable_top_cells": 3967,
+            "min_cross_section_cells": 37,
+            "median_cross_section_cells": 37.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 1,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:6dde6584efeb4c6cef89cc396d19e1d3"
+        }
+      },
+      "l1": {
+        "level": 1,
+        "basis": "0.1 mm DESIGN lattice; exact integer checks",
+        "status": "PASS",
+        "checks": {
+          "equal_volume_status": "PASS",
+          "connectivity_status": "PASS",
+          "electrode_status": "PASS",
+          "electrode_fixed_status": "PASS",
+          "isolation_gap_status": "UNVERIFIED",
+          "conductor_width_status": "PASS"
+        },
+        "metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 186.0,
+            "geodesic_median_cells": 218.0,
+            "straight_layers": 149,
+            "tortuosity": 1.2483221476510067,
+            "reachable_top_cells": 3967,
+            "min_cross_section_cells": 37,
+            "median_cross_section_cells": 37.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 1,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:6dde6584efeb4c6cef89cc396d19e1d3"
+        },
+        "seconds": 0.5722185000777245,
+        "n_pde": 0,
+        "geometry_hash": "sha256:6dde6584efeb4c6cef89cc396d19e1d3"
+      },
+      "l2": {
+        "level": 2,
+        "basis": "SCREEN_ONLY / design-lattice geometry + guarded real isothermal PDE on 0.5 mm and 0.2 mm grids; never an official 100 V verdict",
+        "status": "OK",
+        "R_screen_Ohm": 0.0028041445275291477,
+        "rank_grid": "medium",
+        "convergence": {
+          "basis": "SCREEN_ONLY real isothermal electric PDE; never official",
+          "resolutions": {
+            "coarse": {
+              "status": "VETO",
+              "guard": {
+                "k": 5,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.5,
+                "coarse_shape": [
+                  16,
+                  16,
+                  30
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 2249,
+                "coarse_volume_mm3": 281.125,
+                "coarse_edges": 5993,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 10,
+                "electrode_cells_per_face": [
+                  88,
+                  88
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "TOPOLOGY_CHANGED",
+                "topology_preserved": false,
+                "rankable_by_coarse_resistance": false,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "VETO: coarse resistance is forbidden for ranking",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "coarse"
+              },
+              "R_cold_Ohm": null,
+              "seconds": 0.0,
+              "n_pde": 0
+            },
+            "medium": {
+              "status": "OK",
+              "guard": {
+                "k": 2,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.2,
+                "coarse_shape": [
+                  40,
+                  40,
+                  75
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 38525,
+                "coarse_volume_mm3": 308.20000000000005,
+                "coarse_edges": 110469,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  524,
+                  524
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "medium"
+              },
+              "R_cold_Ohm": 0.0028041445275291477,
+              "P_isothermal_W": 3566149.9976067487,
+              "n_active": 38525,
+              "three_d_excess": 0.7506025610027154,
+              "min_parallel_channels": 4,
+              "seconds": 2.205145600019023,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "fine": {
+              "status": "BLOCKED_COST",
+              "R_cold_Ohm": null,
+              "n_pde": 0,
+              "reason": "BLOCKED_COST_DIRECT_LU_EXCEEDS_SHORT_SEARCH_BUDGET"
+            }
+          },
+          "coarse_to_medium_relative_change": null,
+          "gain_resolves_gaps": true,
+          "verdict": "GAP_RESOLVING_MEDIUM_ONLY: the coarse grid cannot represent this topology, so cross-resolution convergence is not available; the medium-grid resistance is still a real PDE result on a gap-resolving mesh"
+        },
+        "shortcut_flag": "NONE",
+        "seconds": 3.5107855000533164,
+        "n_pde": 1,
+        "geometry_hash": "sha256:6dde6584efeb4c6cef89cc396d19e1d3"
+      },
+      "l3": {
+        "level": 3,
+        "status": "OK",
+        "guard": {
+          "k": 2,
+          "rule": "majority",
+          "design_pitch_mm": 0.1,
+          "coarse_pitch_mm": 0.2,
+          "coarse_shape": [
+            40,
+            40,
+            75
+          ],
+          "design_cells": 296400,
+          "coarse_cells": 38525,
+          "coarse_volume_mm3": 308.20000000000005,
+          "coarse_edges": 110469,
+          "phantom_edges": 0,
+          "phantom_edge_fraction": 0.0,
+          "design_components": 1,
+          "coarse_components": 1,
+          "electrode_cells_per_face": [
+            524,
+            524
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "shortcut_flag": "NONE",
+          "topology_preserved": true,
+          "rankable_by_coarse_resistance": true,
+          "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+          "verdict": "RANKABLE",
+          "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+          "resolution": "medium"
+        },
+        "grid_resolution_used": "medium_fallback",
+        "radiation_model": "sparse far-field view factors (>8 cells dropped), UNVERIFIED",
+        "grid_pitch_mm": 0.2,
+        "n_pde": 2,
+        "seconds": 19.34723459999077,
+        "evaluation": {
+          "solver_status": "ABORTED_OVER_TEMPERATURE",
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "PASS",
+          "steady_thermal_status": "VIOLATED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED",
+          "overall_feasibility": "INFEASIBLE",
+          "official_status": "OVER_TEMPERATURE",
+          "official_R_Ohm": null,
+          "official_P_W": null,
+          "official_T_max_K": null,
+          "diag_status": "OK",
+          "diag_R_Ohm": 0.03378643232161038,
+          "diag_P_W": 300.0,
+          "diag_T_max_K": 2790.9950500715427,
+          "diag_T_mean_K": 2771.791276124708,
+          "diag_P_band1_W": 281.2804469372907,
+          "R_cold_Ohm": null,
+          "T_transient_max_K": null,
+          "n_cells": 296400,
+          "n_official_cells": 296400,
+          "volume_mm3": 296.40000000000003,
+          "official_volume_mm3": 294.5243112740431,
+          "n_components": 1,
+          "electrode_cells": [
+            524,
+            524
+          ],
+          "seconds": 19.344394500134513,
+          "detail": {
+            "T_limit_K": 3273.15,
+            "T_steady_K": null,
+            "T_steady_margin_K": null,
+            "last_iterate_T_K": 4286116.388608153,
+            "solve": "peak temperature reached 4286116 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+            "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+            "volume_design_cells": 38525,
+            "volume_allowed_cells": 296400,
+            "volume_relative_error": -0.8700236167341431,
+            "electrode": {
+              "cells": 1048,
+              "per_face": [
+                524,
+                524
+              ],
+              "faces": [
+                0,
+                74
+              ]
+            },
+            "radiation_reason": "0-3 um escape area not converged",
+            "gates": [
+              "solver_status",
+              "electrode_status",
+              "connectivity_status",
+              "equal_volume_status",
+              "steady_thermal_status"
+            ],
+            "official_voltage_V": 100.0,
+            "diag_label": "DIAGNOSTIC_NOT_OFFICIAL",
+            "physics_grid_pitch_mm": 0.2,
+            "volume_gate_basis": "0.1 mm design lattice, not the PDE grid"
+          },
+          "reward": null
+        },
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_T_max_K": null,
+        "reward": null
+      },
+      "accepted": true,
+      "reason": "accepted: legal design-lattice action, better guarded SCREEN_ONLY R, real 100 V re-solve conducted",
+      "hash_design": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+      "hash_before": "sha256:e81ffdb8f0d5acccab3629fa7e7949a4",
+      "n_cells": 296400,
+      "n_pde": 3,
+      "seconds": 22.858020100044087,
+      "cumulative_cost_s": 51.57572890003212
+    },
+    {
+      "index": 3,
+      "action": {
+        "kind": "continuous_field:neural",
+        "space": "neural",
+        "action_vector": [
+          -0.8300572663448063,
+          -0.26840702574193775,
+          -0.28568904116631666,
+          -0.18598523188904514,
+          -0.1286887030116879,
+          0.4176741486157163,
+          -0.9998804632024698,
+          0.17546080668518904
+        ],
+        "field_seconds": 2.0160975998733193,
+        "status": "OK",
+        "cells_moved": 362090,
+        "shortcut_flag": "NONE",
+        "repairs": [
+          {
+            "op": "threshold",
+            "cells_on": 296400,
+            "cut": 0.14174023358901697
+          }
+        ],
+        "description": "gap-aware materialisation of neural field",
+        "design_metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 165.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 3395,
+            "min_cross_section_cells": 1717,
+            "median_cross_section_cells": 1943.5,
+            "min_xy_branches": 1,
+            "max_xy_branches": 1,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:13026fc6d54ce88702d7fd460cd2af65"
+        }
+      },
+      "l1": {
+        "level": 1,
+        "basis": "0.1 mm DESIGN lattice; exact integer checks",
+        "status": "PASS",
+        "checks": {
+          "equal_volume_status": "PASS",
+          "connectivity_status": "PASS",
+          "electrode_status": "PASS",
+          "electrode_fixed_status": "PASS",
+          "isolation_gap_status": "UNVERIFIED",
+          "conductor_width_status": "PASS"
+        },
+        "metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 165.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 3395,
+            "min_cross_section_cells": 1717,
+            "median_cross_section_cells": 1943.5,
+            "min_xy_branches": 1,
+            "max_xy_branches": 1,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:13026fc6d54ce88702d7fd460cd2af65"
+        },
+        "seconds": 0.5693516000173986,
+        "n_pde": 0,
+        "geometry_hash": "sha256:13026fc6d54ce88702d7fd460cd2af65"
+      },
+      "l2": {
+        "level": 2,
+        "basis": "SCREEN_ONLY / design-lattice geometry + guarded real isothermal PDE on 0.5 mm and 0.2 mm grids; never an official 100 V verdict",
+        "status": "OK",
+        "R_screen_Ohm": 4.882334109499659e-05,
+        "rank_grid": "medium",
+        "convergence": {
+          "basis": "SCREEN_ONLY real isothermal electric PDE; never official",
+          "resolutions": {
+            "coarse": {
+              "status": "OK",
+              "guard": {
+                "k": 5,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.5,
+                "coarse_shape": [
+                  16,
+                  16,
+                  30
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 2426,
+                "coarse_volume_mm3": 303.25,
+                "coarse_edges": 6473,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  29,
+                  39
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "coarse"
+              },
+              "R_cold_Ohm": 4.7532616398451776e-05,
+              "P_isothermal_W": 210381854.77048296,
+              "n_active": 2426,
+              "three_d_excess": 0.15824169107335817,
+              "min_parallel_channels": 74,
+              "seconds": 0.010114099830389023,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "medium": {
+              "status": "OK",
+              "guard": {
+                "k": 2,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.2,
+                "coarse_shape": [
+                  40,
+                  40,
+                  75
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 38065,
+                "coarse_volume_mm3": 304.5200000000001,
+                "coarse_edges": 108491,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  488,
+                  493
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "medium"
+              },
+              "R_cold_Ohm": 4.882334109499659e-05,
+              "P_isothermal_W": 204820067.1179706,
+              "n_active": 38065,
+              "three_d_excess": 0.16540545611387225,
+              "min_parallel_channels": 444,
+              "seconds": 2.173780699959025,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "fine": {
+              "status": "BLOCKED_COST",
+              "R_cold_Ohm": null,
+              "n_pde": 0,
+              "reason": "BLOCKED_COST_DIRECT_LU_EXCEEDS_SHORT_SEARCH_BUDGET"
+            }
+          },
+          "coarse_to_medium_relative_change": 0.027154505565716303,
+          "gain_resolves_gaps": true,
+          "verdict": "GAP_RESOLVING_CONVERGED"
+        },
+        "shortcut_flag": "NONE",
+        "seconds": 3.714719699928537,
+        "n_pde": 2,
+        "geometry_hash": "sha256:13026fc6d54ce88702d7fd460cd2af65"
+      },
+      "l3": {
+        "n_pde": 0,
+        "seconds": 0.0,
+        "overall_feasibility": "UNDETERMINED",
+        "official_status": null
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY design-lattice R",
+      "hash_design": "sha256:13026fc6d54ce88702d7fd460cd2af65",
+      "hash_before": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+      "n_cells": 296400,
+      "n_pde": 2,
+      "seconds": 3.714719699928537,
+      "cumulative_cost_s": 51.57572890003212
+    },
+    {
+      "index": 4,
+      "action": {
+        "kind": "continuous_field:local",
+        "space": "local",
+        "action_vector": [
+          -0.8565224419672353,
+          -0.7573745389926352,
+          -0.7496587085887001,
+          -0.2818345778893263,
+          -0.42282203235518434,
+          -0.3791150489499684,
+          -0.44916651964279874,
+          -0.5323474897259415,
+          0.17014295544294855,
+          -0.3154058990672801,
+          -0.2154786341834849,
+          -0.24550738815761775,
+          0.5429314279218067,
+          0.13141795608480566,
+          0.26726727054440436,
+          0.24954522688312908,
+          -0.4687174394226654,
+          0.15014542200249847,
+          0.615135035943253,
+          -0.18390173547002875,
+          -0.32224396640845265,
+          -0.10344593433647575,
+          -0.4675288150855521,
+          0.521474484670587,
+          0.37184269833021255,
+          0.8652351193283865,
+          -0.42920912227462216,
+          0.24064346360215594,
+          0.10720751528656991,
+          -0.9141579055936284,
+          -0.8801962949632289,
+          0.44603325537535854,
+          -0.7170097100976869,
+          0.2746358546062406,
+          0.03506574936243534,
+          0.4822590604145356
+        ],
+        "field_seconds": 2.3699519000947475,
+        "status": "OK",
+        "cells_moved": 316122,
+        "shortcut_flag": "NONE",
+        "repairs": [
+          {
+            "op": "threshold",
+            "cells_on": 296400,
+            "cut": -0.021247290494412985
+          },
+          {
+            "op": "merge_islands",
+            "cells": 7978,
+            "clearance_respected": false
+          }
+        ],
+        "description": "gap-aware materialisation of local field",
+        "design_metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 170.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 3999,
+            "min_cross_section_cells": 1136,
+            "median_cross_section_cells": 1669.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 3,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:a4ede4c6afe95be18838f35734481458"
+        }
+      },
+      "l1": {
+        "level": 1,
+        "basis": "0.1 mm DESIGN lattice; exact integer checks",
+        "status": "PASS",
+        "checks": {
+          "equal_volume_status": "PASS",
+          "connectivity_status": "PASS",
+          "electrode_status": "PASS",
+          "electrode_fixed_status": "PASS",
+          "isolation_gap_status": "UNVERIFIED",
+          "conductor_width_status": "PASS"
+        },
+        "metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 170.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 3999,
+            "min_cross_section_cells": 1136,
+            "median_cross_section_cells": 1669.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 3,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:a4ede4c6afe95be18838f35734481458"
+        },
+        "seconds": 0.6276966000441462,
+        "n_pde": 0,
+        "geometry_hash": "sha256:a4ede4c6afe95be18838f35734481458"
+      },
+      "l2": {
+        "level": 2,
+        "basis": "SCREEN_ONLY / design-lattice geometry + guarded real isothermal PDE on 0.5 mm and 0.2 mm grids; never an official 100 V verdict",
+        "status": "OK",
+        "R_screen_Ohm": 6.369186922864346e-05,
+        "rank_grid": "medium",
+        "convergence": {
+          "basis": "SCREEN_ONLY real isothermal electric PDE; never official",
+          "resolutions": {
+            "coarse": {
+              "status": "OK",
+              "guard": {
+                "k": 5,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.5,
+                "coarse_shape": [
+                  16,
+                  16,
+                  30
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 2428,
+                "coarse_volume_mm3": 303.5,
+                "coarse_edges": 6325,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  25,
+                  56
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "coarse"
+              },
+              "R_cold_Ohm": 6.42986831953555e-05,
+              "P_isothermal_W": 155524180.3260234,
+              "n_active": 2428,
+              "three_d_excess": 0.3615825443543763,
+              "min_parallel_channels": 46,
+              "seconds": 0.00874770013615489,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "medium": {
+              "status": "OK",
+              "guard": {
+                "k": 2,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.2,
+                "coarse_shape": [
+                  40,
+                  40,
+                  75
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 38425,
+                "coarse_volume_mm3": 307.4000000000001,
+                "coarse_edges": 108658,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  490,
+                  508
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "medium"
+              },
+              "R_cold_Ohm": 6.369186922864346e-05,
+              "P_isothermal_W": 157005911.76093915,
+              "n_active": 38425,
+              "three_d_excess": 0.36629075663170196,
+              "min_parallel_channels": 287,
+              "seconds": 1.288649900117889,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "fine": {
+              "status": "BLOCKED_COST",
+              "R_cold_Ohm": null,
+              "n_pde": 0,
+              "reason": "BLOCKED_COST_DIRECT_LU_EXCEEDS_SHORT_SEARCH_BUDGET"
+            }
+          },
+          "coarse_to_medium_relative_change": -0.009437424478326961,
+          "gain_resolves_gaps": true,
+          "verdict": "GAP_RESOLVING_CONVERGED"
+        },
+        "shortcut_flag": "NONE",
+        "seconds": 2.88657380011864,
+        "n_pde": 2,
+        "geometry_hash": "sha256:a4ede4c6afe95be18838f35734481458"
+      },
+      "l3": {
+        "level": 3,
+        "status": "OK",
+        "guard": {
+          "k": 5,
+          "rule": "majority",
+          "design_pitch_mm": 0.1,
+          "coarse_pitch_mm": 0.5,
+          "coarse_shape": [
+            16,
+            16,
+            30
+          ],
+          "design_cells": 296400,
+          "coarse_cells": 2428,
+          "coarse_volume_mm3": 303.5,
+          "coarse_edges": 6325,
+          "phantom_edges": 0,
+          "phantom_edge_fraction": 0.0,
+          "design_components": 1,
+          "coarse_components": 1,
+          "electrode_cells_per_face": [
+            25,
+            56
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "shortcut_flag": "NONE",
+          "topology_preserved": true,
+          "rankable_by_coarse_resistance": true,
+          "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+          "verdict": "RANKABLE",
+          "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+          "resolution": "coarse"
+        },
+        "grid_resolution_used": "coarse",
+        "radiation_model": "dense view factors",
+        "grid_pitch_mm": 0.5,
+        "n_pde": 2,
+        "seconds": 1.5260888999328017,
+        "evaluation": {
+          "solver_status": "ABORTED_OVER_TEMPERATURE",
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "PASS",
+          "steady_thermal_status": "VIOLATED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED",
+          "overall_feasibility": "INFEASIBLE",
+          "official_status": "OVER_TEMPERATURE",
+          "official_R_Ohm": null,
+          "official_P_W": null,
+          "official_T_max_K": null,
+          "diag_status": "OK",
+          "diag_R_Ohm": 0.0008478404841063267,
+          "diag_P_W": 300.0,
+          "diag_T_max_K": 2696.575123817052,
+          "diag_T_mean_K": 2668.22026501103,
+          "diag_P_band1_W": 279.2689024056799,
+          "R_cold_Ohm": null,
+          "T_transient_max_K": null,
+          "n_cells": 296400,
+          "n_official_cells": 296400,
+          "volume_mm3": 296.40000000000003,
+          "official_volume_mm3": 294.5243112740431,
+          "n_components": 1,
+          "electrode_cells": [
+            25,
+            56
+          ],
+          "seconds": 1.5250130998902023,
+          "detail": {
+            "T_limit_K": 3273.15,
+            "T_steady_K": null,
+            "T_steady_margin_K": null,
+            "last_iterate_T_K": 17167804.70133569,
+            "solve": "peak temperature reached 17167805 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+            "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+            "volume_design_cells": 2428,
+            "volume_allowed_cells": 296400,
+            "volume_relative_error": -0.991808367071525,
+            "electrode": {
+              "cells": 81,
+              "per_face": [
+                25,
+                56
+              ],
+              "faces": [
+                0,
+                29
+              ]
+            },
+            "radiation_reason": "0-3 um escape area not converged",
+            "gates": [
+              "solver_status",
+              "electrode_status",
+              "connectivity_status",
+              "equal_volume_status",
+              "steady_thermal_status"
+            ],
+            "official_voltage_V": 100.0,
+            "diag_label": "DIAGNOSTIC_NOT_OFFICIAL",
+            "physics_grid_pitch_mm": 0.5,
+            "volume_gate_basis": "0.1 mm design lattice, not the PDE grid"
+          },
+          "reward": null
+        },
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_T_max_K": null,
+        "reward": null
+      },
+      "accepted": false,
+      "reason": "rejected: SCREEN_ONLY R did not improve",
+      "hash_design": "sha256:a4ede4c6afe95be18838f35734481458",
+      "hash_before": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+      "n_cells": 296400,
+      "n_pde": 4,
+      "seconds": 4.412662700051442,
+      "cumulative_cost_s": 70.2565178994555
+    },
+    {
+      "index": 5,
+      "action": {
+        "kind": "continuous_field:neural",
+        "space": "neural",
+        "action_vector": [
+          -0.4210706014160861,
+          -0.8577268220444836,
+          0.0781202545011257,
+          -0.9173733512471942,
+          -0.31897369682147403,
+          0.37215819062947264,
+          -0.061974302799452374,
+          0.0385727643635323
+        ],
+        "field_seconds": 2.270188899943605,
+        "status": "OK",
+        "cells_moved": 364568,
+        "shortcut_flag": "NONE",
+        "repairs": [
+          {
+            "op": "threshold",
+            "cells_on": 296400,
+            "cut": 0.1428839694142172
+          }
+        ],
+        "description": "gap-aware materialisation of neural field",
+        "design_metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 174.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 3662,
+            "min_cross_section_cells": 1044,
+            "median_cross_section_cells": 1982.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 2,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:db9fd98dcfcbe86151b7b6eac66839d3"
+        }
+      },
+      "l1": {
+        "level": 1,
+        "basis": "0.1 mm DESIGN lattice; exact integer checks",
+        "status": "PASS",
+        "checks": {
+          "equal_volume_status": "PASS",
+          "connectivity_status": "PASS",
+          "electrode_status": "PASS",
+          "electrode_fixed_status": "PASS",
+          "isolation_gap_status": "UNVERIFIED",
+          "conductor_width_status": "PASS"
+        },
+        "metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 174.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 3662,
+            "min_cross_section_cells": 1044,
+            "median_cross_section_cells": 1982.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 2,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:db9fd98dcfcbe86151b7b6eac66839d3"
+        },
+        "seconds": 0.624224100029096,
+        "n_pde": 0,
+        "geometry_hash": "sha256:db9fd98dcfcbe86151b7b6eac66839d3"
+      },
+      "l2": {
+        "level": 2,
+        "basis": "SCREEN_ONLY / design-lattice geometry + guarded real isothermal PDE on 0.5 mm and 0.2 mm grids; never an official 100 V verdict",
+        "status": "OK",
+        "R_screen_Ohm": 5.4827877517490586e-05,
+        "rank_grid": "medium",
+        "convergence": {
+          "basis": "SCREEN_ONLY real isothermal electric PDE; never official",
+          "resolutions": {
+            "coarse": {
+              "status": "OK",
+              "guard": {
+                "k": 5,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.5,
+                "coarse_shape": [
+                  16,
+                  16,
+                  30
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 2431,
+                "coarse_volume_mm3": 303.875,
+                "coarse_edges": 6473,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  16,
+                  39
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "coarse"
+              },
+              "R_cold_Ohm": 5.30723494643004e-05,
+              "P_isothermal_W": 188422033.33633804,
+              "n_active": 2431,
+              "three_d_excess": 0.22066083970050854,
+              "min_parallel_channels": 46,
+              "seconds": 0.010792899876832962,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "medium": {
+              "status": "OK",
+              "guard": {
+                "k": 2,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.2,
+                "coarse_shape": [
+                  40,
+                  40,
+                  75
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 38029,
+                "coarse_volume_mm3": 304.2320000000001,
+                "coarse_edges": 108195,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  481,
+                  497
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "medium"
+              },
+              "R_cold_Ohm": 5.4827877517490586e-05,
+              "P_isothermal_W": 182388968.03566366,
+              "n_active": 38029,
+              "three_d_excess": 0.228306842964056,
+              "min_parallel_channels": 272,
+              "seconds": 2.3948442998807877,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "fine": {
+              "status": "BLOCKED_COST",
+              "R_cold_Ohm": null,
+              "n_pde": 0,
+              "reason": "BLOCKED_COST_DIRECT_LU_EXCEEDS_SHORT_SEARCH_BUDGET"
+            }
+          },
+          "coarse_to_medium_relative_change": 0.03307801653610709,
+          "gain_resolves_gaps": true,
+          "verdict": "GAP_RESOLVING_CONVERGED"
+        },
+        "shortcut_flag": "NONE",
+        "seconds": 3.982782700099051,
+        "n_pde": 2,
+        "geometry_hash": "sha256:db9fd98dcfcbe86151b7b6eac66839d3"
+      },
+      "l3": {
+        "n_pde": 0,
+        "seconds": 0.0,
+        "overall_feasibility": "UNDETERMINED",
+        "official_status": null
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY design-lattice R",
+      "hash_design": "sha256:db9fd98dcfcbe86151b7b6eac66839d3",
+      "hash_before": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+      "n_cells": 296400,
+      "n_pde": 2,
+      "seconds": 3.982782700099051,
+      "cumulative_cost_s": 70.2565178994555
+    },
+    {
+      "index": 6,
+      "action": {
+        "kind": "continuous_field:rbf",
+        "space": "rbf",
+        "action_vector": [
+          0.11576987989790877,
+          -0.6056576195734216,
+          0.6258669749064107,
+          0.32166460134810637,
+          0.3951883585698408,
+          -0.3285213491720951,
+          0.6536793390329747,
+          -0.17362608617810626,
+          -0.008642586500867244,
+          -0.23001673228313724,
+          -0.6251017644871051,
+          -0.535609908503873,
+          -0.32462463013214715,
+          -0.12039140824302597,
+          0.5056674616314456,
+          -0.91503634788789
+        ],
+        "field_seconds": 1.828819600166753,
+        "status": "OK",
+        "cells_moved": 317092,
+        "shortcut_flag": "NONE",
+        "repairs": [
+          {
+            "op": "threshold",
+            "cells_on": 296400,
+            "cut": 0.10046057171793586
+          },
+          {
+            "op": "merge_islands",
+            "cells": 1838,
+            "clearance_respected": false
+          }
+        ],
+        "description": "gap-aware materialisation of rbf field",
+        "design_metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 149.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 1994,
+            "min_cross_section_cells": 1735,
+            "median_cross_section_cells": 1806.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 8,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:f4bd4d32ea993e0cffb6313e26cbd420"
+        }
+      },
+      "l1": {
+        "level": 1,
+        "basis": "0.1 mm DESIGN lattice; exact integer checks",
+        "status": "PASS",
+        "checks": {
+          "equal_volume_status": "PASS",
+          "connectivity_status": "PASS",
+          "electrode_status": "PASS",
+          "electrode_fixed_status": "PASS",
+          "isolation_gap_status": "UNVERIFIED",
+          "conductor_width_status": "PASS"
+        },
+        "metrics": {
+          "n_cells": 296400,
+          "official_cell_count": 296400,
+          "equal_volume": true,
+          "analytic_volume_mm3": 294.5243112740431,
+          "design_volume_mm3": 296.4000000000001,
+          "components": 1,
+          "connectivity_ok": true,
+          "electrode_cells_per_face": [
+            1976,
+            1976
+          ],
+          "electrode_ok": true,
+          "fixed_preserved": true,
+          "path": {
+            "geodesic_min_cells": 149.0,
+            "geodesic_median_cells": 149.0,
+            "straight_layers": 149,
+            "tortuosity": 1.0,
+            "reachable_top_cells": 1994,
+            "min_cross_section_cells": 1735,
+            "median_cross_section_cells": 1806.0,
+            "min_xy_branches": 1,
+            "max_xy_branches": 8,
+            "min_gap_cells": 1.0,
+            "min_gap_mm": 0.1,
+            "min_conductor_width_cells": 2.0,
+            "min_conductor_width_mm": 0.2,
+            "min_gap_note": "void thickness between two solids; 9 means no gap at or below 8 design cells was found (lower bound)",
+            "basis": "exact 6-neighbour BFS + 4-neighbour layer components + two-sided gap search on the 0.1 mm design lattice"
+          },
+          "geometry_hash": "sha256:f4bd4d32ea993e0cffb6313e26cbd420"
+        },
+        "seconds": 0.6263188000302762,
+        "n_pde": 0,
+        "geometry_hash": "sha256:f4bd4d32ea993e0cffb6313e26cbd420"
+      },
+      "l2": {
+        "level": 2,
+        "basis": "SCREEN_ONLY / design-lattice geometry + guarded real isothermal PDE on 0.5 mm and 0.2 mm grids; never an official 100 V verdict",
+        "status": "OK",
+        "R_screen_Ohm": 4.488772636407636e-05,
+        "rank_grid": "medium",
+        "convergence": {
+          "basis": "SCREEN_ONLY real isothermal electric PDE; never official",
+          "resolutions": {
+            "coarse": {
+              "status": "OK",
+              "guard": {
+                "k": 5,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.5,
+                "coarse_shape": [
+                  16,
+                  16,
+                  30
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 2474,
+                "coarse_volume_mm3": 309.25,
+                "coarse_edges": 6573,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  77,
+                  75
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "coarse"
+              },
+              "R_cold_Ohm": 4.342165107373693e-05,
+              "P_isothermal_W": 230299856.2403469,
+              "n_active": 2474,
+              "three_d_excess": 0.05031504785136165,
+              "min_parallel_channels": 70,
+              "seconds": 0.0108559001237154,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "medium": {
+              "status": "OK",
+              "guard": {
+                "k": 2,
+                "rule": "majority",
+                "design_pitch_mm": 0.1,
+                "coarse_pitch_mm": 0.2,
+                "coarse_shape": [
+                  40,
+                  40,
+                  75
+                ],
+                "design_cells": 296400,
+                "coarse_cells": 37724,
+                "coarse_volume_mm3": 301.7920000000001,
+                "coarse_edges": 107931,
+                "phantom_edges": 0,
+                "phantom_edge_fraction": 0.0,
+                "design_components": 1,
+                "coarse_components": 1,
+                "electrode_cells_per_face": [
+                  478,
+                  474
+                ],
+                "min_gap_design_cells": 1.0,
+                "gap_resolved_by_coarse": false,
+                "shortcut_flag": "NONE",
+                "topology_preserved": true,
+                "rankable_by_coarse_resistance": true,
+                "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+                "verdict": "RANKABLE",
+                "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+                "resolution": "medium"
+              },
+              "R_cold_Ohm": 4.488772636407636e-05,
+              "P_isothermal_W": 222778046.69571215,
+              "n_active": 37724,
+              "three_d_excess": 0.05418280732849112,
+              "min_parallel_channels": 440,
+              "seconds": 2.061603100039065,
+              "n_pde": 1,
+              "current_density_basis": "real isothermal FV solution"
+            },
+            "fine": {
+              "status": "BLOCKED_COST",
+              "R_cold_Ohm": null,
+              "n_pde": 0,
+              "reason": "BLOCKED_COST_DIRECT_LU_EXCEEDS_SHORT_SEARCH_BUDGET"
+            }
+          },
+          "coarse_to_medium_relative_change": 0.033763692860269146,
+          "gain_resolves_gaps": true,
+          "verdict": "GAP_RESOLVING_CONVERGED"
+        },
+        "shortcut_flag": "NONE",
+        "seconds": 3.6564489998854697,
+        "n_pde": 2,
+        "geometry_hash": "sha256:f4bd4d32ea993e0cffb6313e26cbd420"
+      },
+      "l3": {
+        "level": 3,
+        "status": "OK",
+        "guard": {
+          "k": 5,
+          "rule": "majority",
+          "design_pitch_mm": 0.1,
+          "coarse_pitch_mm": 0.5,
+          "coarse_shape": [
+            16,
+            16,
+            30
+          ],
+          "design_cells": 296400,
+          "coarse_cells": 2474,
+          "coarse_volume_mm3": 309.25,
+          "coarse_edges": 6573,
+          "phantom_edges": 0,
+          "phantom_edge_fraction": 0.0,
+          "design_components": 1,
+          "coarse_components": 1,
+          "electrode_cells_per_face": [
+            77,
+            75
+          ],
+          "min_gap_design_cells": 1.0,
+          "gap_resolved_by_coarse": false,
+          "shortcut_flag": "NONE",
+          "topology_preserved": true,
+          "rankable_by_coarse_resistance": true,
+          "gap_warning": "a design gap at/below one coarse cell; no phantom edge was measured, but verify on the medium grid",
+          "verdict": "RANKABLE",
+          "basis": "face-adjacency counting across every coarse interface on the 0.1 mm design lattice; no coarse R is computed when phantom edges exist",
+          "resolution": "coarse"
+        },
+        "grid_resolution_used": "coarse",
+        "radiation_model": "dense view factors",
+        "grid_pitch_mm": 0.5,
+        "n_pde": 2,
+        "seconds": 1.440589200006798,
+        "evaluation": {
+          "solver_status": "ABORTED_OVER_TEMPERATURE",
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "PASS",
+          "steady_thermal_status": "VIOLATED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED",
+          "overall_feasibility": "INFEASIBLE",
+          "official_status": "OVER_TEMPERATURE",
+          "official_R_Ohm": null,
+          "official_P_W": null,
+          "official_T_max_K": null,
+          "diag_status": "OK",
+          "diag_R_Ohm": 0.0005991573491821127,
+          "diag_P_W": 300.0,
+          "diag_T_max_K": 2804.412762328982,
+          "diag_T_mean_K": 2790.569834999755,
+          "diag_P_band1_W": 281.584520306635,
+          "R_cold_Ohm": null,
+          "T_transient_max_K": null,
+          "n_cells": 296400,
+          "n_official_cells": 296400,
+          "volume_mm3": 296.40000000000003,
+          "official_volume_mm3": 294.5243112740431,
+          "n_components": 1,
+          "electrode_cells": [
+            77,
+            75
+          ],
+          "seconds": 1.4395292000845075,
+          "detail": {
+            "T_limit_K": 3273.15,
+            "T_steady_K": null,
+            "T_steady_margin_K": null,
+            "last_iterate_T_K": 21966122.530009102,
+            "solve": "peak temperature reached 21966123 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+            "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+            "volume_design_cells": 2474,
+            "volume_allowed_cells": 296400,
+            "volume_relative_error": -0.9916531713900135,
+            "electrode": {
+              "cells": 152,
+              "per_face": [
+                77,
+                75
+              ],
+              "faces": [
+                0,
+                29
+              ]
+            },
+            "radiation_reason": "0-3 um escape area not converged",
+            "gates": [
+              "solver_status",
+              "electrode_status",
+              "connectivity_status",
+              "equal_volume_status",
+              "steady_thermal_status"
+            ],
+            "official_voltage_V": 100.0,
+            "diag_label": "DIAGNOSTIC_NOT_OFFICIAL",
+            "physics_grid_pitch_mm": 0.5,
+            "volume_gate_basis": "0.1 mm design lattice, not the PDE grid"
+          },
+          "reward": null
+        },
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_T_max_K": null,
+        "reward": null
+      },
+      "accepted": false,
+      "reason": "rejected: SCREEN_ONLY R did not improve",
+      "hash_design": "sha256:f4bd4d32ea993e0cffb6313e26cbd420",
+      "hash_before": "sha256:6dde6584efeb4c6cef89cc396d19e1d3",
+      "n_cells": 296400,
+      "n_pde": 4,
+      "seconds": 5.097038199892268,
+      "cumulative_cost_s": 99.57430709968321
+    }
+  ]
+}

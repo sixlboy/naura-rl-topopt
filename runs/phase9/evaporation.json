@@ -1,0 +1,111 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "audit": {
+    "rows": [
+      {
+        "T_K": 2000.0,
+        "official_literal_g_cm2_s": 6.385977093293073e+30,
+        "physical_sign_g_cm2_s": 2.38178117111858e-14,
+        "figure1_reading_g_cm2_s": 1e-14,
+        "literal_over_reading": 6.385977093293073e+44,
+        "physical_over_reading": 2.38178117111858,
+        "log10_ratio_between_variants": 44.42832549870266
+      },
+      {
+        "T_K": 2500.0,
+        "official_literal_g_cm2_s": 2.303534953226233e+26,
+        "physical_sign_g_cm2_s": 6.602895249623854e-10,
+        "figure1_reading_g_cm2_s": 1e-10,
+        "literal_over_reading": 2.303534953226233e+36,
+        "physical_over_reading": 6.602895249623853,
+        "log10_ratio_between_variants": 35.542660398962134
+      },
+      {
+        "T_K": 3000.0,
+        "official_literal_g_cm2_s": 2.514817303639233e+23,
+        "physical_sign_g_cm2_s": 6.048153071791483e-07,
+        "figure1_reading_g_cm2_s": 6e-07,
+        "literal_over_reading": 4.191362172732055e+29,
+        "physical_over_reading": 1.0080255119652473,
+        "log10_ratio_between_variants": 29.618883665801775
+      }
+    ],
+    "A_g_cm2_s": 390000000.0,
+    "B_printed_K": -102300.0,
+    "B_used_K": 102300.0,
+    "status": "EVAP_SIGN_UNRESOLVED",
+    "note": "Official prints B = -1.023e5 but only B = +1.023e5 reproduces figure 1. The literal reading is retained and reported; the physical one is used for all quantitative work and every number derived from it is flagged.",
+    "consequence": "Lifetime scales as 1/gamma_e, so a sign error changes the life by ~1e30. No absolute life figure can be declared credible until the official answers."
+  },
+  "operating_point_T_max_K": 2913.8710887796515,
+  "mass_loss": {
+    "rate_kg_s": 4.957914667480821e-10,
+    "rate_g_s": 4.957914667480822e-07,
+    "mean_flux_kg_m2_s": 1.899980290317275e-06,
+    "area_m2": 0.00026094558415934443,
+    "temperature_stats": {
+      "min_K": 2899.580008252925,
+      "max_K": 2913.8201308929474,
+      "mean_area_weighted_K": 2901.434528444071
+    }
+  },
+  "lifetime_physical_sign": {
+    "status": "LIFETIME_DEFINITION_AMBIGUOUS",
+    "mass_initial_kg": 0.005805000000000001,
+    "rate_kg_s": 4.957914667480821e-10,
+    "equivalent_diameter_m": 0.00911381145262089,
+    "scales": {
+      "diameter": {
+        "mass_fraction_to_failure": 0.3599999999999999,
+        "time_s": 4215078.5968687385,
+        "time_h": 1170.855165796872,
+        "time_year": 0.1335677807206105
+      },
+      "height": {
+        "mass_fraction_to_failure": 0.2,
+        "time_s": 2341710.3315937445,
+        "time_h": 650.4750921093735,
+        "time_year": 0.07420432262256142
+      },
+      "equivalent_diameter": {
+        "mass_fraction_to_failure": 0.3599999999999999,
+        "time_s": 4215078.5968687385,
+        "time_h": 1170.855165796872,
+        "time_year": 0.1335677807206105
+      }
+    },
+    "time_s_min": 2341710.3315937445,
+    "time_s_max": 4215078.5968687385,
+    "time_h_min": 650.4750921093735,
+    "time_h_max": 1170.855165796872,
+    "spread_factor": 1.7999999999999994,
+    "note": "The official statement does not define L_i, so a range is reported. None of these figures may be presented as the scored 'device life' while EVAP_SIGN is unresolved.",
+    "variant": "physical_sign"
+  },
+  "lifetime_official_literal": {
+    "status": "LIFETIME_DEFINITION_AMBIGUOUS",
+    "rate_kg_s": 2.0911722999311628e+21,
+    "time_h_min": 1.542197168595893e-28,
+    "time_h_max": 2.7759549034726066e-28
+  },
+  "ripple_unit_cell": {
+    "h_m": 5e-05,
+    "amplitude_m": 0.0002,
+    "period_m": 0.0005,
+    "cells_per_period": 10.0,
+    "cells_amplitude": 4.0,
+    "area_ratio_model": 1.0476375190254945,
+    "area_ratio_analytic": 1.3206724915228296,
+    "area_ratio_error": -0.20673935002803479,
+    "volume_ratio_rippled_over_flat": 1.0,
+    "self_view_mean_rippled": 0.052734227542125096,
+    "self_view_mean_flat": 0.0,
+    "escape_per_area_rippled_W_m2": 634215.4864992314,
+    "escape_per_area_flat_W_m2": 646839.836442203,
+    "evaporation_enhancement_area_only": 1.0476375190254945,
+    "status": "RIPPLE_UNIT_CELL",
+    "note": "0.1 mm design resolution samples this ripple only 5.0 times per period, so the manufacturing grid cannot resolve it; this study runs on a 50 um verification mesh."
+  },
+  "declared_lifetime": null,
+  "reason": "EVAP_SIGN unresolved and L_i undefined: no design life is declared. Only the ratio between variants and the range across candidate scales are reported."
+}

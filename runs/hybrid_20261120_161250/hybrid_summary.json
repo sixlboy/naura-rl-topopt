@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "provenance": "DEMO / NOT OFFICIAL",
+  "n_candidates": 8,
+  "n_screened": 3,
+  "n_feasible": 0,
+  "leaderboard": "runs\\hybrid_20261120_161250\\leaderboard.json",
+  "note": "Feasibility requires COMSOL verification; see each candidate's comsol_result.solver_status."
+}

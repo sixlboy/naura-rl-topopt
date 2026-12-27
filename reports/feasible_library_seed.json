@@ -1,0 +1,92 @@
+{
+  "schema": "official_rl.feasible_library_seed/1",
+  "s1": {
+    "candidate_id": "s1_series_box",
+    "source": "FE.boustrophedon + exact integer volume projection",
+    "geometry_hash": "6da96cdebb6f3aa4910f",
+    "mask_path": "s1_series_box/mask.npy",
+    "mesh_m": 0.0001,
+    "shape": [
+      80,
+      80,
+      150
+    ],
+    "n_cells": 296400,
+    "volume_m3": 2.9640000000000003e-07,
+    "analytic_volume_m3": 2.945243112740431e-07,
+    "design_cells": 296400,
+    "exact_volume": true,
+    "n_components": 1,
+    "electrode_blobs": {},
+    "electrode_basis": "PATH_ENDPOINT_PADS_UNVERIFIED_AREA",
+    "envelope_basis": "D8_BOX_ENVELOPE_UNVERIFIED",
+    "physics_config_hash": "UNVERIFIED",
+    "steady": {},
+    "transient": {},
+    "radiation": {},
+    "lifetime": {},
+    "geometry_checks": {
+      "parameters": {
+        "wire_m": 0.0002,
+        "pitch_m": 0.0004,
+        "envelope": "box",
+        "envelope_diameter_m": 0.008,
+        "design_resolution_m": 0.0001
+      },
+      "volume_projection": {
+        "target_cells": 296400,
+        "cells_before": 247752,
+        "cells_after": 296400,
+        "removed": 0,
+        "added": 48648,
+        "sweeps": 18,
+        "exact": true,
+        "n_components": 1
+      },
+      "original_meta": {
+        "kind": "boustrophedon",
+        "electrode_basis": "PATH_ENDPOINT_PADS_UNVERIFIED_AREA",
+        "electrode_endpoints_xy_cells": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "path_length_m": 6.3076
+      },
+      "assumptions": [
+        "D8_BOX_ENVELOPE_UNVERIFIED",
+        "ENDPOINT_ELECTRODE_AREA_UNVERIFIED",
+        "ELECTRODE_CONDUCTION_NOT_MODELLED"
+      ]
+    },
+    "grading": "UNVERIFIED",
+    "trust": {},
+    "pde_cost": {},
+    "notes": [
+      "v3 coupled_series_case seed",
+      "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS only"
+    ],
+    "created_at": "2026-11-26 08:44:56"
+  },
+  "index": [
+    {
+      "candidate_id": "s1_series_box",
+      "source": "FE.boustrophedon + exact integer volume projection",
+      "geometry_hash": "6da96cdebb6f3aa4910f",
+      "n_cells": 296400,
+      "exact_volume": true,
+      "grading": "UNVERIFIED",
+      "R_Ohm": null,
+      "T_max_K": null,
+      "P_net_band1_W": null,
+      "P_electric_W": null,
+      "safety_margin_K": null,
+      "trust": {}
+    }
+  ]
+}

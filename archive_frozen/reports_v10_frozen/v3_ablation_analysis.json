@@ -1,0 +1,3924 @@
+{
+  "schema": "official_rl.v3_ablation_analysis/1",
+  "generated_at": "2026-11-26 01:09:29",
+  "budget_steps": 2000,
+  "fairness": {
+    "same_action_space": true,
+    "same_screen_pde": true,
+    "same_curriculum_proportions": true,
+    "same_budget": true,
+    "same_seed_set": [
+      0,
+      1,
+      2
+    ],
+    "old_v2_not_overwritten": true
+  },
+  "by_group": {
+    "A": {
+      "label": "Model A (original SAC)",
+      "n_runs": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.00552539,
+          "std": 0.00110248,
+          "min": 0.00409405,
+          "max": 0.00677644
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6985,
+          "std": 0.06161304,
+          "min": 0.62,
+          "max": 0.7705
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1397.0,
+          "std": 123.22607949,
+          "min": 1240.0,
+          "max": 1541.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1572.64766667,
+          "std": 15.52888589,
+          "min": 1558.685,
+          "max": 1594.309
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_full_s0_2000",
+          "method": "sac_full",
+          "group": "A",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004094045107676301,
+          "valid_action_ratio": 0.7705,
+          "n_distinct_geometry_candidates": 1541,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1594.309,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_full_s1_2000",
+          "method": "sac_full",
+          "group": "A",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.0057056731964115585,
+          "valid_action_ratio": 0.62,
+          "n_distinct_geometry_candidates": 1240,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1564.949,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_full_s2_2000",
+          "method": "sac_full",
+          "group": "A",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00677643764796929,
+          "valid_action_ratio": 0.705,
+          "n_distinct_geometry_candidates": 1410,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1558.685,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "B": {
+      "label": "Model B (PBRS, v2)",
+      "n_runs": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0057793,
+          "std": 0.00095676,
+          "min": 0.00460964,
+          "max": 0.00695322
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.70566667,
+          "std": 0.03123655,
+          "min": 0.6715,
+          "max": 0.747
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1411.33333333,
+          "std": 62.47310532,
+          "min": 1343.0,
+          "max": 1494.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1550.10733333,
+          "std": 72.38072709,
+          "min": 1490.821,
+          "max": 1652.016
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.90966667,
+          "std": 0.03163946,
+          "min": 0.871,
+          "max": 0.9485
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.89283333,
+          "std": 0.00612826,
+          "min": 0.8855,
+          "max": 0.9005
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "projection_repair_mean": {
+          "n": 1,
+          "mean": 0.03836975,
+          "std": 0.0,
+          "min": 0.03836975,
+          "max": 0.03836975
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.04568033,
+          "std": 0.00421932,
+          "min": 0.0415,
+          "max": 0.051458
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_pbrs_v2_s0_2000",
+          "method": "sac_pbrs_v2",
+          "group": "B",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004609644747797696,
+          "valid_action_ratio": 0.747,
+          "n_distinct_geometry_candidates": 1494,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1490.821,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.9095,
+          "shaping_zero_rate": 0.9005,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.0415,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_pbrs_v2_s1_2000",
+          "method": "sac_pbrs_v2",
+          "group": "B",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005775035121324713,
+          "valid_action_ratio": 0.6715,
+          "n_distinct_geometry_candidates": 1343,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1507.485,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.871,
+          "shaping_zero_rate": 0.8855,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.051458,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_pbrs_v2_s2_2000",
+          "method": "sac_pbrs_v2",
+          "group": "B",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00695321874656334,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1652.016,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.9485,
+          "shaping_zero_rate": 0.8925,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0383697505,
+          "near_saturation_action_rate": 0.044083,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "B2": {
+      "label": "B2 (physics-anchored ramp PBRS only)",
+      "n_runs": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.00641062,
+          "std": 0.0019645,
+          "min": 0.00414933,
+          "max": 0.00893906
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.79083333,
+          "std": 0.00922256,
+          "min": 0.779,
+          "max": 0.8015
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1581.66666667,
+          "std": 18.44511378,
+          "min": 1558.0,
+          "max": 1603.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1953.944,
+          "std": 18.84027624,
+          "min": 1932.716,
+          "max": 1978.503
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.00083333,
+          "std": 0.0004714,
+          "min": 0.0005,
+          "max": 0.0015
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.90166667,
+          "std": 0.00834,
+          "min": 0.89,
+          "max": 0.909
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.03577571,
+          "std": 0.00313102,
+          "min": 0.03177285,
+          "max": 0.03941658
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.04329167,
+          "std": 0.00162767,
+          "min": 0.041625,
+          "max": 0.0455
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_b2_v3_s0_2000",
+          "method": "sac_b2_v3",
+          "group": "B2",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004149334454535384,
+          "valid_action_ratio": 0.792,
+          "n_distinct_geometry_candidates": 1584,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1978.503,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-af699ceb4e",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.0015,
+          "shaping_zero_rate": 0.906,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0361376895,
+          "near_saturation_action_rate": 0.04275,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_b2_v3_s1_2000",
+          "method": "sac_b2_v3",
+          "group": "B2",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.006143453315218084,
+          "valid_action_ratio": 0.779,
+          "n_distinct_geometry_candidates": 1558,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1950.613,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-af699ceb4e",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.0005,
+          "shaping_zero_rate": 0.89,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0317728535,
+          "near_saturation_action_rate": 0.041625,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_b2_v3_s2_2000",
+          "method": "sac_b2_v3",
+          "group": "B2",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.008939062647734081,
+          "valid_action_ratio": 0.8015,
+          "n_distinct_geometry_candidates": 1603,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1932.716,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-af699ceb4e",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.0005,
+          "shaping_zero_rate": 0.909,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.039416581,
+          "near_saturation_action_rate": 0.0455,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "C1": {
+      "label": "C1 (PBRS + constraint critic only)",
+      "n_runs": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0043569,
+          "std": 0.00024723,
+          "min": 0.00417554,
+          "max": 0.00470645
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6155,
+          "std": 0.03753221,
+          "min": 0.5865,
+          "max": 0.6685
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1231.0,
+          "std": 75.06441678,
+          "min": 1173.0,
+          "max": 1337.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1841.43866667,
+          "std": 148.41739349,
+          "min": 1642.672,
+          "max": 1999.221
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 3,
+          "mean": 50.0,
+          "std": 0.0,
+          "min": 50.0,
+          "max": 50.0
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.866,
+          "std": 0.0376187,
+          "min": 0.8185,
+          "max": 0.9105
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.91583333,
+          "std": 0.01650421,
+          "min": 0.8925,
+          "max": 0.928
+        },
+        "thermal_cost_one_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.02075533,
+          "std": 0.00478544,
+          "min": 0.01610365,
+          "max": 0.02733818
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.07636133,
+          "std": 0.02434747,
+          "min": 0.043042,
+          "max": 0.100542
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_c1_v3_s0_2000",
+          "method": "sac_c1_v3",
+          "group": "C1",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004175542200468804,
+          "valid_action_ratio": 0.6685,
+          "n_distinct_geometry_candidates": 1337,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1642.672,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.9105,
+          "shaping_zero_rate": 0.8925,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0273381775,
+          "near_saturation_action_rate": 0.043042,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c1_v3_s1_2000",
+          "method": "sac_c1_v3",
+          "group": "C1",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004188714094968825,
+          "valid_action_ratio": 0.5915,
+          "n_distinct_geometry_candidates": 1183,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1999.221,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.8185,
+          "shaping_zero_rate": 0.927,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.016103651500000003,
+          "near_saturation_action_rate": 0.0855,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c1_v3_s2_2000",
+          "method": "sac_c1_v3",
+          "group": "C1",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004706454922483246,
+          "valid_action_ratio": 0.5865,
+          "n_distinct_geometry_candidates": 1173,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1882.423,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.869,
+          "shaping_zero_rate": 0.928,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0188241735,
+          "near_saturation_action_rate": 0.100542,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "C2": {
+      "label": "C2 (PBRS + auxiliary heads only)",
+      "n_runs": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0057793,
+          "std": 0.00095676,
+          "min": 0.00460964,
+          "max": 0.00695322
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.70566667,
+          "std": 0.03123655,
+          "min": 0.6715,
+          "max": 0.747
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1411.33333333,
+          "std": 62.47310532,
+          "min": 1343.0,
+          "max": 1494.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1930.39166667,
+          "std": 58.55738843,
+          "min": 1853.035,
+          "max": 1994.671
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.90626833,
+          "std": 0.02757201,
+          "min": 0.871,
+          "max": 0.938305
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.89143,
+          "std": 0.00651382,
+          "min": 0.8855,
+          "max": 0.9005
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 5.47069655,
+          "std": 0.04868302,
+          "min": 5.401849,
+          "max": 5.50537634
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.03631269,
+          "std": 0.00197722,
+          "min": 0.03405335,
+          "max": 0.03886912
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.04591067,
+          "std": 0.00414403,
+          "min": 0.0415,
+          "max": 0.051458
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_c2_v3_s0_2000",
+          "method": "sac_c2_v3",
+          "group": "C2",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004609644747797696,
+          "valid_action_ratio": 0.747,
+          "n_distinct_geometry_candidates": 1494,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1994.671,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.9095,
+          "shaping_zero_rate": 0.9005,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 5.505376344086022,
+          "projection_repair_mean": 0.0360155875,
+          "near_saturation_action_rate": 0.0415,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c2_v3_s1_2000",
+          "method": "sac_c2_v3",
+          "group": "C2",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005775035121324713,
+          "valid_action_ratio": 0.6715,
+          "n_distinct_geometry_candidates": 1343,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1853.035,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.871,
+          "shaping_zero_rate": 0.8855,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 5.504864311315925,
+          "projection_repair_mean": 0.034053353,
+          "near_saturation_action_rate": 0.051458,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c2_v3_s2_2000",
+          "method": "sac_c2_v3",
+          "group": "C2",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00695321874656334,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1943.469,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.938305,
+          "shaping_zero_rate": 0.88829,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 5.401848998459168,
+          "projection_repair_mean": 0.038869122791254866,
+          "near_saturation_action_rate": 0.044774,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "C3": {
+      "label": "Model C3 (full constraint + aux, v2)",
+      "n_runs": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0043569,
+          "std": 0.00024723,
+          "min": 0.00417554,
+          "max": 0.00470645
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6155,
+          "std": 0.03753221,
+          "min": 0.5865,
+          "max": 0.6685
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1231.0,
+          "std": 75.06441678,
+          "min": 1173.0,
+          "max": 1337.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1604.32766667,
+          "std": 65.36865884,
+          "min": 1526.823,
+          "max": 1686.719
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 3,
+          "mean": 50.0,
+          "std": 0.0,
+          "min": 50.0,
+          "max": 50.0
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.865985,
+          "std": 0.03763764,
+          "min": 0.818455,
+          "max": 0.9105
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.91582733,
+          "std": 0.01650015,
+          "min": 0.8925,
+          "max": 0.928
+        },
+        "thermal_cost_one_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 5.50431001,
+          "std": 0.00108802,
+          "min": 5.50281618,
+          "max": 5.50537634
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.02075533,
+          "std": 0.00478544,
+          "min": 0.01610365,
+          "max": 0.02733818
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.07636167,
+          "std": 0.02434759,
+          "min": 0.043042,
+          "max": 0.100542
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_physics_v2_s0_2000",
+          "method": "sac_physics_v2",
+          "group": "C3",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004175542200468804,
+          "valid_action_ratio": 0.6685,
+          "n_distinct_geometry_candidates": 1337,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1686.719,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.9105,
+          "shaping_zero_rate": 0.8925,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 5.505376344086022,
+          "projection_repair_mean": 0.0273381775,
+          "near_saturation_action_rate": 0.043042,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_physics_v2_s1_2000",
+          "method": "sac_physics_v2",
+          "group": "C3",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004188714094968825,
+          "valid_action_ratio": 0.5915,
+          "n_distinct_geometry_candidates": 1183,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1599.441,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.818455,
+          "shaping_zero_rate": 0.926982,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 5.504737516005122,
+          "projection_repair_mean": 0.016103651500000003,
+          "near_saturation_action_rate": 0.085501,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_physics_v2_s2_2000",
+          "method": "sac_physics_v2",
+          "group": "C3",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004706454922483246,
+          "valid_action_ratio": 0.5865,
+          "n_distinct_geometry_candidates": 1173,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1526.823,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.869,
+          "shaping_zero_rate": 0.928,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 5.502816180235535,
+          "projection_repair_mean": 0.0188241735,
+          "near_saturation_action_rate": 0.100542,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "GLOBAL": {
+      "label": "Global search",
+      "n_runs": 1,
+      "seeds": [
+        0
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 1,
+          "mean": 0.00748354,
+          "std": 0.0,
+          "min": 0.00748354,
+          "max": 0.00748354
+        },
+        "valid_action_ratio": {
+          "n": 1,
+          "mean": 0.8895,
+          "std": 0.0,
+          "min": 0.8895,
+          "max": 0.8895
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 1,
+          "mean": 1779.0,
+          "std": 0.0,
+          "min": 1779.0,
+          "max": 1779.0
+        },
+        "n_official_100v_evals": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 1,
+          "mean": 6616.0,
+          "std": 0.0,
+          "min": 6616.0,
+          "max": 6616.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 1,
+          "mean": 3488.74,
+          "std": 0.0,
+          "min": 3488.74,
+          "max": 3488.74
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "rollback_events": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "global_search_s0_2000",
+          "method": "global_search",
+          "group": "GLOBAL",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.007483538936009378,
+          "valid_action_ratio": 0.8895,
+          "n_distinct_geometry_candidates": 1779,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 6616,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 3488.74,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "RANDOM": {
+      "label": "Random search",
+      "n_runs": 3,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0048489,
+          "std": 0.00060909,
+          "min": 0.00419195,
+          "max": 0.00565988
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.59683333,
+          "std": 0.07345898,
+          "min": 0.5275,
+          "max": 0.6985
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1193.66666667,
+          "std": 146.91796653,
+          "min": 1055.0,
+          "max": 1397.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1314.934,
+          "std": 99.44289273,
+          "min": 1217.523,
+          "max": 1451.484
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 2,
+          "mean": 0.0506665,
+          "std": 0.0016665,
+          "min": 0.049,
+          "max": 0.052333
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "random_s0_2000",
+          "method": "random",
+          "group": "RANDOM",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005659879546068343,
+          "valid_action_ratio": 0.5645,
+          "n_distinct_geometry_candidates": 1129,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1451.484,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        },
+        {
+          "run": "random_s1_2000",
+          "method": "random",
+          "group": "RANDOM",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004694880586937518,
+          "valid_action_ratio": 0.5275,
+          "n_distinct_geometry_candidates": 1055,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1275.795,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.049,
+          "rollback_events": 0
+        },
+        {
+          "run": "random_s2_2000",
+          "method": "random",
+          "group": "RANDOM",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004191954826739509,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1217.523,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.052333,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "STANDARD": {
+      "label": "SAC-standard",
+      "n_runs": 1,
+      "seeds": [
+        0
+      ],
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 1,
+          "mean": 0.00508531,
+          "std": 0.0,
+          "min": 0.00508531,
+          "max": 0.00508531
+        },
+        "valid_action_ratio": {
+          "n": 1,
+          "mean": 0.842,
+          "std": 0.0,
+          "min": 0.842,
+          "max": 0.842
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 1,
+          "mean": 1684.0,
+          "std": 0.0,
+          "min": 1684.0,
+          "max": 1684.0
+        },
+        "n_official_100v_evals": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 1,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 1,
+          "mean": 1533.126,
+          "std": 0.0,
+          "min": 1533.126,
+          "max": 1533.126
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "rollback_events": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_standard_s0_2000",
+          "method": "sac_standard",
+          "group": "STANDARD",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005085307990586982,
+          "valid_action_ratio": 0.842,
+          "n_distinct_geometry_candidates": 1684,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1533.126,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        }
+      ]
+    }
+  },
+  "by_method": {
+    "global_search": {
+      "label": "Global search",
+      "seeds": [
+        0
+      ],
+      "n_runs": 1,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 1,
+          "mean": 0.00748354,
+          "std": 0.0,
+          "min": 0.00748354,
+          "max": 0.00748354
+        },
+        "valid_action_ratio": {
+          "n": 1,
+          "mean": 0.8895,
+          "std": 0.0,
+          "min": 0.8895,
+          "max": 0.8895
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 1,
+          "mean": 1779.0,
+          "std": 0.0,
+          "min": 1779.0,
+          "max": 1779.0
+        },
+        "n_official_100v_evals": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 1,
+          "mean": 6616.0,
+          "std": 0.0,
+          "min": 6616.0,
+          "max": 6616.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 1,
+          "mean": 3488.74,
+          "std": 0.0,
+          "min": 3488.74,
+          "max": 3488.74
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "rollback_events": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "global_search_s0_2000",
+          "method": "global_search",
+          "group": "GLOBAL",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.007483538936009378,
+          "valid_action_ratio": 0.8895,
+          "n_distinct_geometry_candidates": 1779,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 6616,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 3488.74,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "random": {
+      "label": "Random search",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0048489,
+          "std": 0.00060909,
+          "min": 0.00419195,
+          "max": 0.00565988
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.59683333,
+          "std": 0.07345898,
+          "min": 0.5275,
+          "max": 0.6985
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1193.66666667,
+          "std": 146.91796653,
+          "min": 1055.0,
+          "max": 1397.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1314.934,
+          "std": 99.44289273,
+          "min": 1217.523,
+          "max": 1451.484
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 2,
+          "mean": 0.0506665,
+          "std": 0.0016665,
+          "min": 0.049,
+          "max": 0.052333
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "random_s0_2000",
+          "method": "random",
+          "group": "RANDOM",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005659879546068343,
+          "valid_action_ratio": 0.5645,
+          "n_distinct_geometry_candidates": 1129,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1451.484,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        },
+        {
+          "run": "random_s1_2000",
+          "method": "random",
+          "group": "RANDOM",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004694880586937518,
+          "valid_action_ratio": 0.5275,
+          "n_distinct_geometry_candidates": 1055,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1275.795,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.049,
+          "rollback_events": 0
+        },
+        {
+          "run": "random_s2_2000",
+          "method": "random",
+          "group": "RANDOM",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004191954826739509,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1217.523,
+          "n_gradient_updates": 0,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.052333,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "sac_full": {
+      "label": "Model A (original SAC)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.00552539,
+          "std": 0.00110248,
+          "min": 0.00409405,
+          "max": 0.00677644
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6985,
+          "std": 0.06161304,
+          "min": 0.62,
+          "max": 0.7705
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1397.0,
+          "std": 123.22607949,
+          "min": 1240.0,
+          "max": 1541.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1572.64766667,
+          "std": 15.52888589,
+          "min": 1558.685,
+          "max": 1594.309
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_full_s0_2000",
+          "method": "sac_full",
+          "group": "A",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004094045107676301,
+          "valid_action_ratio": 0.7705,
+          "n_distinct_geometry_candidates": 1541,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1594.309,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_full_s1_2000",
+          "method": "sac_full",
+          "group": "A",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.0057056731964115585,
+          "valid_action_ratio": 0.62,
+          "n_distinct_geometry_candidates": 1240,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1564.949,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_full_s2_2000",
+          "method": "sac_full",
+          "group": "A",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00677643764796929,
+          "valid_action_ratio": 0.705,
+          "n_distinct_geometry_candidates": 1410,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1558.685,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "sac_standard": {
+      "label": "SAC-standard",
+      "seeds": [
+        0
+      ],
+      "n_runs": 1,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 1,
+          "mean": 0.00508531,
+          "std": 0.0,
+          "min": 0.00508531,
+          "max": 0.00508531
+        },
+        "valid_action_ratio": {
+          "n": 1,
+          "mean": 0.842,
+          "std": 0.0,
+          "min": 0.842,
+          "max": 0.842
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 1,
+          "mean": 1684.0,
+          "std": 0.0,
+          "min": 1684.0,
+          "max": 1684.0
+        },
+        "n_official_100v_evals": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 1,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 1,
+          "mean": 1533.126,
+          "std": 0.0,
+          "min": 1533.126,
+          "max": 1533.126
+        },
+        "transient_overtemp_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "shaping_zero_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "projection_repair_mean": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "near_saturation_action_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "rollback_events": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_standard_s0_2000",
+          "method": "sac_standard",
+          "group": "STANDARD",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005085307990586982,
+          "valid_action_ratio": 0.842,
+          "n_distinct_geometry_candidates": 1684,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1533.126,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": false,
+          "pbrs_reward_version": null,
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": null,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": null,
+          "shaping_zero_rate": null,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": null,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": null,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "sac_pbrs_v2": {
+      "label": "Model B (PBRS, v2)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0057793,
+          "std": 0.00095676,
+          "min": 0.00460964,
+          "max": 0.00695322
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.70566667,
+          "std": 0.03123655,
+          "min": 0.6715,
+          "max": 0.747
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1411.33333333,
+          "std": 62.47310532,
+          "min": 1343.0,
+          "max": 1494.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1550.10733333,
+          "std": 72.38072709,
+          "min": 1490.821,
+          "max": 1652.016
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.90966667,
+          "std": 0.03163946,
+          "min": 0.871,
+          "max": 0.9485
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.89283333,
+          "std": 0.00612826,
+          "min": 0.8855,
+          "max": 0.9005
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "projection_repair_mean": {
+          "n": 1,
+          "mean": 0.03836975,
+          "std": 0.0,
+          "min": 0.03836975,
+          "max": 0.03836975
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.04568033,
+          "std": 0.00421932,
+          "min": 0.0415,
+          "max": 0.051458
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_pbrs_v2_s0_2000",
+          "method": "sac_pbrs_v2",
+          "group": "B",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004609644747797696,
+          "valid_action_ratio": 0.747,
+          "n_distinct_geometry_candidates": 1494,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1490.821,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.9095,
+          "shaping_zero_rate": 0.9005,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.0415,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_pbrs_v2_s1_2000",
+          "method": "sac_pbrs_v2",
+          "group": "B",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005775035121324713,
+          "valid_action_ratio": 0.6715,
+          "n_distinct_geometry_candidates": 1343,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1507.485,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.871,
+          "shaping_zero_rate": 0.8855,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": null,
+          "near_saturation_action_rate": 0.051458,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_pbrs_v2_s2_2000",
+          "method": "sac_pbrs_v2",
+          "group": "B",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00695321874656334,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1652.016,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.9485,
+          "shaping_zero_rate": 0.8925,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0383697505,
+          "near_saturation_action_rate": 0.044083,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "sac_physics_v2": {
+      "label": "Model C3 (full constraint + aux, v2)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0043569,
+          "std": 0.00024723,
+          "min": 0.00417554,
+          "max": 0.00470645
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6155,
+          "std": 0.03753221,
+          "min": 0.5865,
+          "max": 0.6685
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1231.0,
+          "std": 75.06441678,
+          "min": 1173.0,
+          "max": 1337.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1604.32766667,
+          "std": 65.36865884,
+          "min": 1526.823,
+          "max": 1686.719
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 3,
+          "mean": 50.0,
+          "std": 0.0,
+          "min": 50.0,
+          "max": 50.0
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.865985,
+          "std": 0.03763764,
+          "min": 0.818455,
+          "max": 0.9105
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.91582733,
+          "std": 0.01650015,
+          "min": 0.8925,
+          "max": 0.928
+        },
+        "thermal_cost_one_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 5.50431001,
+          "std": 0.00108802,
+          "min": 5.50281618,
+          "max": 5.50537634
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.02075533,
+          "std": 0.00478544,
+          "min": 0.01610365,
+          "max": 0.02733818
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.07636167,
+          "std": 0.02434759,
+          "min": 0.043042,
+          "max": 0.100542
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_physics_v2_s0_2000",
+          "method": "sac_physics_v2",
+          "group": "C3",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004175542200468804,
+          "valid_action_ratio": 0.6685,
+          "n_distinct_geometry_candidates": 1337,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1686.719,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.9105,
+          "shaping_zero_rate": 0.8925,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 5.505376344086022,
+          "projection_repair_mean": 0.0273381775,
+          "near_saturation_action_rate": 0.043042,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_physics_v2_s1_2000",
+          "method": "sac_physics_v2",
+          "group": "C3",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004188714094968825,
+          "valid_action_ratio": 0.5915,
+          "n_distinct_geometry_candidates": 1183,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1599.441,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.818455,
+          "shaping_zero_rate": 0.926982,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 5.504737516005122,
+          "projection_repair_mean": 0.016103651500000003,
+          "near_saturation_action_rate": 0.085501,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_physics_v2_s2_2000",
+          "method": "sac_physics_v2",
+          "group": "C3",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004706454922483246,
+          "valid_action_ratio": 0.5865,
+          "n_distinct_geometry_candidates": 1173,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1526.823,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.869,
+          "shaping_zero_rate": 0.928,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 5.502816180235535,
+          "projection_repair_mean": 0.0188241735,
+          "near_saturation_action_rate": 0.100542,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "sac_b2_v3": {
+      "label": "B2 (physics-anchored ramp PBRS only)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.00641062,
+          "std": 0.0019645,
+          "min": 0.00414933,
+          "max": 0.00893906
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.79083333,
+          "std": 0.00922256,
+          "min": 0.779,
+          "max": 0.8015
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1581.66666667,
+          "std": 18.44511378,
+          "min": 1558.0,
+          "max": 1603.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1953.944,
+          "std": 18.84027624,
+          "min": 1932.716,
+          "max": 1978.503
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.00083333,
+          "std": 0.0004714,
+          "min": 0.0005,
+          "max": 0.0015
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.90166667,
+          "std": 0.00834,
+          "min": 0.89,
+          "max": 0.909
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.03577571,
+          "std": 0.00313102,
+          "min": 0.03177285,
+          "max": 0.03941658
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.04329167,
+          "std": 0.00162767,
+          "min": 0.041625,
+          "max": 0.0455
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_b2_v3_s0_2000",
+          "method": "sac_b2_v3",
+          "group": "B2",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004149334454535384,
+          "valid_action_ratio": 0.792,
+          "n_distinct_geometry_candidates": 1584,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1978.503,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-af699ceb4e",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.0015,
+          "shaping_zero_rate": 0.906,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0361376895,
+          "near_saturation_action_rate": 0.04275,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_b2_v3_s1_2000",
+          "method": "sac_b2_v3",
+          "group": "B2",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.006143453315218084,
+          "valid_action_ratio": 0.779,
+          "n_distinct_geometry_candidates": 1558,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1950.613,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-af699ceb4e",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.0005,
+          "shaping_zero_rate": 0.89,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0317728535,
+          "near_saturation_action_rate": 0.041625,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_b2_v3_s2_2000",
+          "method": "sac_b2_v3",
+          "group": "B2",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.008939062647734081,
+          "valid_action_ratio": 0.8015,
+          "n_distinct_geometry_candidates": 1603,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1932.716,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-af699ceb4e",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.0005,
+          "shaping_zero_rate": 0.909,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.039416581,
+          "near_saturation_action_rate": 0.0455,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "sac_c1_v3": {
+      "label": "C1 (PBRS + constraint critic only)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0043569,
+          "std": 0.00024723,
+          "min": 0.00417554,
+          "max": 0.00470645
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6155,
+          "std": 0.03753221,
+          "min": 0.5865,
+          "max": 0.6685
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1231.0,
+          "std": 75.06441678,
+          "min": 1173.0,
+          "max": 1337.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1841.43866667,
+          "std": 148.41739349,
+          "min": 1642.672,
+          "max": 1999.221
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 3,
+          "mean": 50.0,
+          "std": 0.0,
+          "min": 50.0,
+          "max": 50.0
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.866,
+          "std": 0.0376187,
+          "min": 0.8185,
+          "max": 0.9105
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.91583333,
+          "std": 0.01650421,
+          "min": 0.8925,
+          "max": 0.928
+        },
+        "thermal_cost_one_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.02075533,
+          "std": 0.00478544,
+          "min": 0.01610365,
+          "max": 0.02733818
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.07636133,
+          "std": 0.02434747,
+          "min": 0.043042,
+          "max": 0.100542
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_c1_v3_s0_2000",
+          "method": "sac_c1_v3",
+          "group": "C1",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004175542200468804,
+          "valid_action_ratio": 0.6685,
+          "n_distinct_geometry_candidates": 1337,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1642.672,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.9105,
+          "shaping_zero_rate": 0.8925,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0273381775,
+          "near_saturation_action_rate": 0.043042,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c1_v3_s1_2000",
+          "method": "sac_c1_v3",
+          "group": "C1",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004188714094968825,
+          "valid_action_ratio": 0.5915,
+          "n_distinct_geometry_candidates": 1183,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1999.221,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.8185,
+          "shaping_zero_rate": 0.927,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.016103651500000003,
+          "near_saturation_action_rate": 0.0855,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c1_v3_s2_2000",
+          "method": "sac_c1_v3",
+          "group": "C1",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004706454922483246,
+          "valid_action_ratio": 0.5865,
+          "n_distinct_geometry_candidates": 1173,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1882.423,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": true,
+          "physics_aux_enabled": false,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": 50.0,
+          "phi_R_zero_rate": 0.869,
+          "shaping_zero_rate": 0.928,
+          "thermal_cost_one_rate": 1.0,
+          "lambda_thermal_max": 50.0,
+          "aux_tasks_trained_mean": 0.0,
+          "projection_repair_mean": 0.0188241735,
+          "near_saturation_action_rate": 0.100542,
+          "rollback_events": 0
+        }
+      ]
+    },
+    "sac_c2_v3": {
+      "label": "C2 (PBRS + auxiliary heads only)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0057793,
+          "std": 0.00095676,
+          "min": 0.00460964,
+          "max": 0.00695322
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.70566667,
+          "std": 0.03123655,
+          "min": 0.6715,
+          "max": 0.747
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1411.33333333,
+          "std": 62.47310532,
+          "min": 1343.0,
+          "max": 1494.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1930.39166667,
+          "std": 58.55738843,
+          "min": 1853.035,
+          "max": 1994.671
+        },
+        "transient_overtemp_rate": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "lambda_thermal_max": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "phi_R_zero_rate": {
+          "n": 3,
+          "mean": 0.90626833,
+          "std": 0.02757201,
+          "min": 0.871,
+          "max": 0.938305
+        },
+        "shaping_zero_rate": {
+          "n": 3,
+          "mean": 0.89143,
+          "std": 0.00651382,
+          "min": 0.8855,
+          "max": 0.9005
+        },
+        "thermal_cost_one_rate": {
+          "n": 0,
+          "mean": null,
+          "std": null,
+          "min": null,
+          "max": null
+        },
+        "aux_tasks_trained_mean": {
+          "n": 3,
+          "mean": 5.47069655,
+          "std": 0.04868302,
+          "min": 5.401849,
+          "max": 5.50537634
+        },
+        "projection_repair_mean": {
+          "n": 3,
+          "mean": 0.03631269,
+          "std": 0.00197722,
+          "min": 0.03405335,
+          "max": 0.03886912
+        },
+        "near_saturation_action_rate": {
+          "n": 3,
+          "mean": 0.04591067,
+          "std": 0.00414403,
+          "min": 0.0415,
+          "max": 0.051458
+        },
+        "rollback_events": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_c2_v3_s0_2000",
+          "method": "sac_c2_v3",
+          "group": "C2",
+          "seed": 0,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004609644747797696,
+          "valid_action_ratio": 0.747,
+          "n_distinct_geometry_candidates": 1494,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1994.671,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.9095,
+          "shaping_zero_rate": 0.9005,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 5.505376344086022,
+          "projection_repair_mean": 0.0360155875,
+          "near_saturation_action_rate": 0.0415,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c2_v3_s1_2000",
+          "method": "sac_c2_v3",
+          "group": "C2",
+          "seed": 1,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005775035121324713,
+          "valid_action_ratio": 0.6715,
+          "n_distinct_geometry_candidates": 1343,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1853.035,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.871,
+          "shaping_zero_rate": 0.8855,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 5.504864311315925,
+          "projection_repair_mean": 0.034053353,
+          "near_saturation_action_rate": 0.051458,
+          "rollback_events": 0
+        },
+        {
+          "run": "sac_c2_v3_s2_2000",
+          "method": "sac_c2_v3",
+          "group": "C2",
+          "seed": 2,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00695321874656334,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "pde_calls": 2000,
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1943.469,
+          "n_gradient_updates": 1953,
+          "pbrs_enabled": true,
+          "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+          "constraint_critic_enabled": false,
+          "physics_aux_enabled": true,
+          "transient_overtemp_rate": 1.0,
+          "final_lambda_thermal": null,
+          "phi_R_zero_rate": 0.938305,
+          "shaping_zero_rate": 0.88829,
+          "thermal_cost_one_rate": null,
+          "lambda_thermal_max": null,
+          "aux_tasks_trained_mean": 5.401848998459168,
+          "projection_repair_mean": 0.038869122791254866,
+          "near_saturation_action_rate": 0.044774,
+          "rollback_events": 0
+        }
+      ]
+    }
+  },
+  "module_attribution": {
+    "comparison_keys": [
+      "best_screen_R_Ohm",
+      "valid_action_ratio",
+      "n_distinct_geometry_candidates"
+    ],
+    "model_B_reference": {
+      "best_screen_R_Ohm": 0.0057793,
+      "valid_action_ratio": 0.70566667,
+      "n_distinct_geometry_candidates": 1411.33333333
+    },
+    "C1_constraint_only": {
+      "best_screen_R_Ohm": 0.0043569,
+      "valid_action_ratio": 0.6155,
+      "n_distinct_geometry_candidates": 1231.0
+    },
+    "C2_aux_only": {
+      "best_screen_R_Ohm": 0.0057793,
+      "valid_action_ratio": 0.70566667,
+      "n_distinct_geometry_candidates": 1411.33333333
+    },
+    "C3_full": {
+      "best_screen_R_Ohm": 0.0043569,
+      "valid_action_ratio": 0.6155,
+      "n_distinct_geometry_candidates": 1231.0
+    },
+    "B2_ramp_pbrs": {
+      "best_screen_R_Ohm": 0.00641062,
+      "valid_action_ratio": 0.79083333,
+      "n_distinct_geometry_candidates": 1581.66666667
+    },
+    "C3_degraded_vs_B": true,
+    "C1_degraded_vs_B": true,
+    "C2_degraded_vs_B": false,
+    "C1_identical_to_C3_per_seed": true,
+    "primary_C_degradation": "CONSTRAINT_CRITIC_DOMINANT_AUX_ZERO_EFFECT"
+  },
+  "physics_evidence": {
+    "benchmark_verdict": "UNVERIFIED",
+    "coupled_series_status": "OK",
+    "coupled_series_T_max_K": 1658.5278123773912,
+    "continuous_signal_usable": true,
+    "continuous_signal_energy_ledger": "INCOMPLETE_RADIATION_ONLY"
+  },
+  "seven_questions": {
+    "q1_official_feasible_structure": {
+      "verdict": "YES_ONLY_UNDER_UNVERIFIED_ASSUMPTIONS",
+      "evidence": {
+        "official_domain_feasible": "UNVERIFIED",
+        "series_coupled_status": "OK",
+        "series_coupled_T_max_K": 1658.5278123773912,
+        "series_coupled_temperature_limit_K": 3273.15,
+        "official_feasible_structures_in_all_rl_runs": 0
+      }
+    },
+    "q2_main_bottleneck": {
+      "verdict": "TOPOLOGY_ACTION_AND_ENVELOPE_ASSUMPTIONS_FIRST: a conditional 3-D structure passes 100 V, but it needs an unverified D8 envelope and endpoint-contact assumption; official-domain representation is the bottleneck",
+      "evidence": {
+        "physics": {
+          "official_domain_feasible": "UNVERIFIED",
+          "expanded_domain_series_path": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+          "official_100v_steady_state": "PHYSICALLY_FEASIBLE_ONLY_UNDER_UNVERIFIED_ASSUMPTIONS",
+          "reason": "D8 envelope and endpoint contact are not official, so no official-domain feasibility claim is made. Under those explicit assumptions the S1 0.2 mm model has a real 100 V coupled steady state below 3273.15 K with sparse-radiation approximation; it is PHYSICALLY_FEASIBLE only conditionally. The fixed-Q transient is a snapshot, not a fully recoupled transient proof."
+        },
+        "coupled": "OK"
+      }
+    },
+    "q3_model_B_repeatability": {
+      "verdict": "EFFECTIVE_INFO_SUPPORTED_PERFORMANCE_NOT",
+      "evidence": {
+        "A": {
+          "best_screen_R_Ohm": 0.00552539,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397.0
+        },
+        "B": {
+          "best_screen_R_Ohm": 0.0057793,
+          "valid_action_ratio": 0.70566667,
+          "n_distinct_geometry_candidates": 1411.33333333
+        },
+        "B_beats_random": false
+      }
+    },
+    "q4_model_C_degradation_module": {
+      "verdict": "CONSTRAINT_CRITIC_DOMINANT_AUX_ZERO_EFFECT",
+      "evidence": {
+        "comparison_keys": [
+          "best_screen_R_Ohm",
+          "valid_action_ratio",
+          "n_distinct_geometry_candidates"
+        ],
+        "model_B_reference": {
+          "best_screen_R_Ohm": 0.0057793,
+          "valid_action_ratio": 0.70566667,
+          "n_distinct_geometry_candidates": 1411.33333333
+        },
+        "C1_constraint_only": {
+          "best_screen_R_Ohm": 0.0043569,
+          "valid_action_ratio": 0.6155,
+          "n_distinct_geometry_candidates": 1231.0
+        },
+        "C2_aux_only": {
+          "best_screen_R_Ohm": 0.0057793,
+          "valid_action_ratio": 0.70566667,
+          "n_distinct_geometry_candidates": 1411.33333333
+        },
+        "C3_full": {
+          "best_screen_R_Ohm": 0.0043569,
+          "valid_action_ratio": 0.6155,
+          "n_distinct_geometry_candidates": 1231.0
+        },
+        "B2_ramp_pbrs": {
+          "best_screen_R_Ohm": 0.00641062,
+          "valid_action_ratio": 0.79083333,
+          "n_distinct_geometry_candidates": 1581.66666667
+        },
+        "C3_degraded_vs_B": true,
+        "C1_degraded_vs_B": true,
+        "C2_degraded_vs_B": false,
+        "C1_identical_to_C3_per_seed": true,
+        "primary_C_degradation": "CONSTRAINT_CRITIC_DOMINANT_AUX_ZERO_EFFECT"
+      }
+    },
+    "q5_continuous_thermal_signal": {
+      "verdict": "USABLE_FOR_CONTINUOUS_RANKING_ONLY",
+      "evidence": {
+        "T_max_trajectory": "VERIFIED_NUMERICALLY",
+        "first_hit_time": "VERIFIED_NUMERICALLY",
+        "pre_hit_heating_rate": "VERIFIED_NUMERICALLY",
+        "spatial_temperature_field": "VERIFIED_NUMERICALLY",
+        "energy_ledger": "INCOMPLETE_RADIATION_ONLY",
+        "steady_state": "NO_FIXED_POINT_AT_100V",
+        "usable_as_continuous_learning_signal": true,
+        "not_usable_as": "official score / evidence of safety / 300 W diagnostic substitute"
+      }
+    },
+    "q6_corrected_rl_beats_random": {
+      "verdict": "NO",
+      "rule": "mean(best_screen_R) - seed std > random mean at equal 2000-step budget; SCREEN_ONLY ranking only",
+      "evidence": {
+        "random_best_screen_R": 0.0048489,
+        "beats_random": {
+          "B": false,
+          "C1": false,
+          "C2": false,
+          "C3": false,
+          "B2": false
+        }
+      }
+    },
+    "q7_next_step_priority": {
+      "verdict": "TOPOLOGY_ACTION_AND_ENVELOPE_ASSUMPTIONS_FIRST: a conditional 3-D structure passes 100 V, but it needs an unverified D8 envelope and endpoint-contact assumption; official-domain representation is the bottleneck"
+    }
+  },
+  "caveat": "best_screen_R is SCREEN_ONLY. No official score exists while radiation/lifetime are UNVERIFIED and no official 100 V design converges below 3273.15 K."
+}

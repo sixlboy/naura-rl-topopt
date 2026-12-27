@@ -1,0 +1,77 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "spec_fingerprint": "afcea97219416c44",
+  "rows": [
+    {
+      "h_m": 0.0001,
+      "shape": [
+        80,
+        80,
+        150
+      ],
+      "n_cells": 296400,
+      "volume_m3": 2.9640000000000003e-07,
+      "volume_error": 0.006368536158672722,
+      "facets_all": 33952,
+      "facets_radiating": 30000,
+      "area_raw_m2": 0.00033952,
+      "area_subcell_m2": 0.00027127680368721485,
+      "lateral_area_subcell_m2": 0.00023431700537912548,
+      "lateral_area_analytic_m2": 0.0002356194490192345,
+      "lateral_area_error": -0.005527742491252097,
+      "n_components": 1,
+      "thin_fraction_r1": 0.11120107962213222,
+      "isolated_cells": 0
+    },
+    {
+      "h_m": 0.0002,
+      "shape": [
+        40,
+        40,
+        75
+      ],
+      "n_cells": 36300,
+      "volume_m3": 2.9040000000000006e-07,
+      "volume_error": -0.014003296557089762,
+      "facets_all": 8168,
+      "facets_radiating": 7200,
+      "area_raw_m2": 0.00032672,
+      "area_subcell_m2": 0.0002661148610059172,
+      "lateral_area_subcell_m2": 0.00023155937378760427,
+      "lateral_area_analytic_m2": 0.0002356194490192345,
+      "lateral_area_error": -0.017231494465038022,
+      "n_components": 1,
+      "thin_fraction_r1": 0.21168044077134984,
+      "isolated_cells": 0
+    },
+    {
+      "h_m": 0.0005,
+      "shape": [
+        16,
+        16,
+        30
+      ],
+      "n_cells": 2400,
+      "volume_m3": 3.0000000000000004e-07,
+      "volume_error": 0.01859163578813039,
+      "facets_all": 1360,
+      "facets_radiating": 1200,
+      "area_raw_m2": 0.00034,
+      "area_subcell_m2": 0.00026094558415934443,
+      "lateral_area_subcell_m2": 0.00022990783327259123,
+      "lateral_area_analytic_m2": 0.0002356194490192345,
+      "lateral_area_error": -0.02424085010986088,
+      "n_components": 1,
+      "thin_fraction_r1": 0.4866666666666667,
+      "isolated_cells": 0
+    }
+  ],
+  "design_resolution_m": 0.0001,
+  "official_voxel_count": 296400,
+  "official_voxel_volume_m3": 2.9640000000000003e-07,
+  "envelope_volume_m3": 7.539822368615503e-07,
+  "envelope_fill_fraction": 0.390625,
+  "electrode_pad_cells": 3952,
+  "envelope_unverified": true,
+  "volume_constraint": "the constraint is enforced on the integer voxel count 296400 at h = 0.10 mm; the solver mesh is a coarsening and its volume differs by the voxelisation error above"
+}

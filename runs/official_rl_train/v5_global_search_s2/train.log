@@ -1,0 +1,28 @@
+[09:08:06] START method=global_search seed=2 total_steps=400 device=auto
+[09:08:06] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[09:08:07] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[09:11:50] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[09:11:50] step 0/400 stage=A_geometry_capability reward=-40.800 bestR=None updates=0 critic=None dt=128.12s
+[09:26:35] START method=global_search seed=2 total_steps=3 device=auto
+[09:26:35] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[09:26:35] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[09:28:49] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[09:28:49] step 0/3 stage=A_geometry_capability reward=-40.800 bestR=None updates=0 critic=None dt=82.12s
+[09:28:49] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[09:33:52] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[09:33:52] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[09:34:06] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[09:34:08] DONE status=TRAINED steps=3 stop_reason=None bestR=7.708725607482666e-05 history=None
+[09:34:58] START method=global_search seed=2 total_steps=5 device=auto
+[09:34:58] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[09:36:02] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[09:36:02] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[09:37:26] step 0/5 stage=A_geometry_capability reward=-40.800 bestR=None updates=0 critic=None dt=84.68s
+[09:42:32] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[09:42:32] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[09:42:44] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[09:42:44] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[09:43:55] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[09:43:55] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[09:44:25] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[09:44:27] DONE status=TRAINED steps=5 stop_reason=None bestR=7.770349659530977e-05 history=None

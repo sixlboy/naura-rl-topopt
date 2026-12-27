@@ -1,0 +1,13 @@
+[2026-12-03 21:33:40] START voxel_lifetime_01_s0 method=sac_engineering seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 21:33:40] START voxel_lifetime_01_s1 method=sac_engineering seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 21:33:40] START voxel_lifetime_01_s2 method=sac_engineering seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 21:47:15] DONE voxel_lifetime_01_s0 status=TRAINED stop=None steps=180 bestR=4.156459709823021 official_evals=7 official_feasible=7 wall=815.1s
+[2026-12-03 21:47:15] START voxel_lifetime_02_s0 method=sac_engineering seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 21:47:16] DONE voxel_lifetime_01_s1 status=TRAINED stop=None steps=180 bestR=4.158708696013552 official_evals=7 official_feasible=7 wall=816.0s
+[2026-12-03 21:47:16] START voxel_lifetime_02_s1 method=sac_engineering seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 21:47:40] DONE voxel_lifetime_01_s2 status=TRAINED stop=None steps=180 bestR=4.159311591517653 official_evals=7 official_feasible=7 wall=840.0s
+[2026-12-03 21:47:40] START voxel_lifetime_02_s2 method=sac_engineering seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-03 21:57:40] DONE voxel_lifetime_02_s0 status=TRAINED stop=None steps=180 bestR=4.149901091525464 official_evals=7 official_feasible=7 wall=624.9s
+[2026-12-03 21:57:58] DONE voxel_lifetime_02_s2 status=TRAINED stop=None steps=180 bestR=4.087989620981487 official_evals=7 official_feasible=7 wall=618.0s
+[2026-12-03 21:58:09] DONE voxel_lifetime_02_s1 status=TRAINED stop=None steps=180 bestR=3.9667416681298873 official_evals=7 official_feasible=7 wall=653.2s
+[2026-12-03 21:58:36] COMPARISON rebuilt from 6 existing runs (equal budget 180); no experiment executed

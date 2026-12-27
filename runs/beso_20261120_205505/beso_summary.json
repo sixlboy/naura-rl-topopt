@@ -1,0 +1,13 @@
+{
+  "algorithm": "BESO-inspired Bidirectional Discrete Search (thermal adjoint sensitivity)",
+  "iterations": 6,
+  "initial_objective_K": 43.134073090421886,
+  "best_objective_K": 43.134073090421886,
+  "initial_volume_fraction": 0.2761904761904762,
+  "final_volume_fraction": 0.2761904761904762,
+  "exchange_pairs": 3,
+  "pde_calls": 10,
+  "initial_binary_rmse_K": 43.43609388794217,
+  "best_binary_rmse_K": 43.134073090421886,
+  "provenance": "DEMO / NOT OFFICIAL"
+}

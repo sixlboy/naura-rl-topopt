@@ -1,0 +1,554 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "version": "phase8_v4_admission_v1",
+  "physical_model": "heat_fv_v4_three_die_dual_sink+thermoelastic_cst_v1",
+  "criteria": {
+    "C1": {
+      "name": "layout headroom far above the numerical noise",
+      "rule": "max_cross_regret_K / paired_uncertainty_K > 5",
+      "unit": "ratio",
+      "revised_in_phase8": false
+    },
+    "C2": {
+      "name": "a simple rule does not reproduce the optimum",
+      "rule": "layout_gain_K / paired_uncertainty_K > 5 in >= half of the conditions AND layout_gain_K / J_s > 0.02",
+      "unit": "ratio",
+      "revised_in_phase8": true,
+      "old_rule": "layout_gain_K > 5 K (frozen on the v2 scale; unreachable when the whole objective is 1.2-6.2 K)"
+    },
+    "C3": {
+      "name": "the design domain is thermally active",
+      "rule": "fraction of design nodes with abs(dJ/drho) > 0.01*max must exceed 0.5",
+      "unit": "fraction",
+      "revised_in_phase8": false
+    },
+    "C4": {
+      "name": "the optimal layout depends on the load case",
+      "rule": "mean off-diagonal IoU < 0.9 AND mean off-diagonal regret resolvable (regret/uncertainty > 5)",
+      "unit": "mixed",
+      "revised_in_phase8": true,
+      "old_rule": ">= 2 cases with materially different optimal layouts (had no definition of materially)"
+    },
+    "C5": {
+      "name": "one evaluation is expensive enough to amortise a policy",
+      "rule": "seconds per solve > 1.0 AND PDE budget per design > 1e3",
+      "unit": "seconds",
+      "revised_in_phase8": false
+    }
+  },
+  "results": {
+    "C1": {
+      "status": "PASS",
+      "value": 84.59131283421613,
+      "unit": "ratio",
+      "detail": {
+        "max_cross_regret_K": 4.18375120629662,
+        "paired_uncertainty_K": 0.04945840259621015,
+        "worst_pair": "A1-left -> C2-right-only",
+        "threshold": 5.0
+      }
+    },
+    "C2": {
+      "status": "FAIL",
+      "value": 0.3333333333333333,
+      "unit": "fraction of conditions",
+      "detail": {
+        "n_conditions": 15,
+        "n_passing": 5,
+        "needed": 7,
+        "layout_gain_K": {
+          "A1-left": 0.2330207369311097,
+          "A2-right": 0.25961878988726994,
+          "A3-center": 0.10654015104398695,
+          "A4-ends": 0.36857682692743765,
+          "A5-uneven": 0.1869235935398592,
+          "A6-uniform": 0.1616451924127773,
+          "A7-tilt": 0.11466162470804875,
+          "A8-centre-heavy": 0.1373535874819254,
+          "B1-low": 0.08082259620670129,
+          "B2-mid": 0.12123389430996667,
+          "B3-high": 0.24246778861879648,
+          "C1-left-only": 0.6024571871281523,
+          "C2-right-only": 0.6226856828803307,
+          "C3-asym": 0.17975530623493796,
+          "C4-weak": 0.3114529903598964
+        },
+        "relative_gain": {
+          "A1-left": 0.10011626605481709,
+          "A2-right": 0.11279871826959909,
+          "A3-center": 0.03407257432871332,
+          "A4-ends": 0.211985669309656,
+          "A5-uneven": 0.08897745269060751,
+          "A6-uniform": 0.0711034460886856,
+          "A7-tilt": 0.04841628185108065,
+          "A8-centre-heavy": 0.04942622141622491,
+          "B1-low": 0.07110344608968068,
+          "B2-mid": 0.07110344608915539,
+          "B3-high": 0.07110344608833487,
+          "C1-left-only": 0.10788275177830546,
+          "C2-right-only": 0.11170137962463608,
+          "C3-asym": 0.07073653431974118,
+          "C4-weak": 0.08627346772783945
+        },
+        "gain_over_uncertainty": {
+          "A1-left": 4.711448908561502,
+          "A2-right": 5.249235241316988,
+          "A3-center": 2.154136515766702,
+          "A4-ends": 7.452259021315028,
+          "A5-uneven": 3.7794102463427035,
+          "A6-uniform": 3.2683059688054645,
+          "A7-tilt": 2.318344683393291,
+          "A8-centre-heavy": 2.7771537346911885,
+          "B1-low": 1.6341529844090534,
+          "B2-mid": 2.4512294766118563,
+          "B3-high": 4.902458953200726,
+          "C1-left-only": 12.181088662461509,
+          "C2-right-only": 12.590088846258961,
+          "C3-asym": 3.6344745644638365,
+          "C4-weak": 6.297271525380039
+        },
+        "note": "the phase-7 absolute 5 K threshold is reported below for continuity but is NOT used: on v4 the entire objective is 1.2-6.2 K, so a 5 K gain would mean beating the physical limit.",
+        "old_absolute_rule_passing": 0
+      }
+    },
+    "C3": {
+      "status": "FAIL",
+      "value": 0.13953488372093023,
+      "unit": "fraction of design nodes",
+      "detail": {
+        "per_condition": {
+          "A1-left": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 8.723150013519726e-05,
+            "reference_design": "H5-stepped-dominant"
+          },
+          "A2-right": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 8.723150013547453e-05,
+            "reference_design": "H5-stepped-dominant"
+          },
+          "A3-center": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 0.0002158905290255186,
+            "reference_design": "H4-slab-fit"
+          },
+          "A4-ends": {
+            "active_fraction": 0.10077519379844961,
+            "median_over_max": 0.00013927537537419113,
+            "reference_design": "H4-slab-fit"
+          },
+          "A5-uneven": {
+            "active_fraction": 0.14728682170542637,
+            "median_over_max": 0.00013937735252098066,
+            "reference_design": "H5-stepped-dominant"
+          },
+          "A6-uniform": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 0.0002664238932328567,
+            "reference_design": "H4-slab-fit"
+          },
+          "A7-tilt": {
+            "active_fraction": 0.14728682170542637,
+            "median_over_max": 0.00017578132868755416,
+            "reference_design": "H5-stepped-dominant"
+          },
+          "A8-centre-heavy": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 0.0002803968804968927,
+            "reference_design": "H4-slab-fit"
+          },
+          "B1-low": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 0.0002664238932326935,
+            "reference_design": "H4-slab-fit"
+          },
+          "B2-mid": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 0.00026642389323278825,
+            "reference_design": "H4-slab-fit"
+          },
+          "B3-high": {
+            "active_fraction": 0.13953488372093023,
+            "median_over_max": 0.00026642389323296145,
+            "reference_design": "H4-slab-fit"
+          },
+          "C1-left-only": {
+            "active_fraction": 0.13695090439276486,
+            "median_over_max": 0.00011010366954472321,
+            "reference_design": "H5-stepped-dominant"
+          },
+          "C2-right-only": {
+            "active_fraction": 0.13695090439276486,
+            "median_over_max": 0.00011010366954472393,
+            "reference_design": "H5-stepped-dominant"
+          },
+          "C3-asym": {
+            "active_fraction": 0.14728682170542637,
+            "median_over_max": 7.71649847691848e-05,
+            "reference_design": "H5-stepped-dominant"
+          },
+          "C4-weak": {
+            "active_fraction": 0.14728682170542637,
+            "median_over_max": 0.00023594245049125812,
+            "reference_design": "H5-stepped-dominant"
+          }
+        },
+        "median_active_fraction": 0.13953488372093023,
+        "min_active_fraction": 0.10077519379844961,
+        "max_active_fraction": 0.14728682170542637,
+        "threshold": 0.5
+      }
+    },
+    "C4": {
+      "status": "PASS",
+      "value": 0.5284910084759764,
+      "unit": "mean off-diagonal IoU",
+      "detail": {
+        "mean_offdiag_iou": 0.5284910084759764,
+        "min_offdiag_iou": 0.0,
+        "mean_offdiag_regret_K": 0.40219706461180854,
+        "median_uncertainty_K": 0.04945840259621015,
+        "regret_over_uncertainty": 8.132026986302783,
+        "thresholds": {
+          "iou_below": 0.9,
+          "ratio_above": 5.0
+        }
+      }
+    },
+    "C5": {
+      "status": "FAIL",
+      "value": 0.0158654332626611,
+      "unit": "seconds per solve",
+      "detail": {
+        "seconds_per_solve": 0.0158654332626611,
+        "grid": "121x81",
+        "grid_nodes": 9801,
+        "pde_budget_per_design": 554.0,
+        "thresholds": {
+          "seconds": 1.0,
+          "budget": 1000.0
+        },
+        "note": "a policy can only pay off when one evaluation is slow enough that amortising it beats calling the solver; at tens of milliseconds the solver wins outright."
+      }
+    }
+  },
+  "n_pass": 2,
+  "n_fail": 3,
+  "n_unverified": 0,
+  "overall": "PARTIAL",
+  "value_checks": [
+    {
+      "id": "Q1",
+      "question": "do the per-condition optima differ materially?",
+      "answer": "mean off-diagonal IoU 0.528, min 0.000; mean cross-case regret 0.402 K (resolvable: 8.132026986302783)",
+      "verdict": "YES, but the difference is small on average and large only for the sink-switch pairs"
+    },
+    {
+      "id": "Q2",
+      "question": "is there a learnable pattern linking condition to layout?",
+      "answer": "design centroid tracks the source centroid with r = 0.833 (Pearson) over a span of 4.47 lattice columns; that is a one-parameter law, not a policy",
+      "detail": {
+        "rows": [
+          {
+            "condition": "A1-left",
+            "design_centroid_col": 12.764462809917354,
+            "source_centroid_col": 8.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "A2-right",
+            "design_centroid_col": 17.235537190082646,
+            "source_centroid_col": 22.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "A3-center",
+            "design_centroid_col": 15.0,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "A4-ends",
+            "design_centroid_col": 15.0,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "A5-uneven",
+            "design_centroid_col": 13.846473029045644,
+            "source_centroid_col": 11.266666666666666,
+            "fill": 0.37019969278033793
+          },
+          {
+            "condition": "A6-uniform",
+            "design_centroid_col": 15.0,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "A7-tilt",
+            "design_centroid_col": 14.318181818181818,
+            "source_centroid_col": 10.800000000000002,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "A8-centre-heavy",
+            "design_centroid_col": 15.00413223140496,
+            "source_centroid_col": 14.999999999999998,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "B1-low",
+            "design_centroid_col": 15.0,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "B2-mid",
+            "design_centroid_col": 15.0,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "B3-high",
+            "design_centroid_col": 15.0,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "C1-left-only",
+            "design_centroid_col": 13.677685950413224,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "C2-right-only",
+            "design_centroid_col": 16.322314049586776,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          },
+          {
+            "condition": "C3-asym",
+            "design_centroid_col": 14.033195020746888,
+            "source_centroid_col": 15.0,
+            "fill": 0.37019969278033793
+          },
+          {
+            "condition": "C4-weak",
+            "design_centroid_col": 14.921487603305785,
+            "source_centroid_col": 15.0,
+            "fill": 0.3717357910906298
+          }
+        ],
+        "pearson_r": 0.8333381556866218,
+        "centroid_span_columns": 4.471074380165291
+      },
+      "verdict": "YES, and it is monotone and essentially one-dimensional - so a rule captures it"
+    },
+    {
+      "id": "Q3",
+      "question": "can a simple heuristic adapt quickly?",
+      "answer": "the 0-PDE rule family reaches the best optimiser within 0.187 K (median, range 0.081-0.623 K) while the optimiser spends ~554 PDE solves",
+      "verdict": "YES - a rule is within a few tenths of a kelvin for free"
+    },
+    {
+      "id": "Q4",
+      "question": "does classical optimisation need many PDE solves?",
+      "answer": "554 PDE solves per condition, 3.7 s wall time, at 16 ms per solve",
+      "verdict": "YES, but each solve is so cheap that the total is seconds"
+    },
+    {
+      "id": "Q5",
+      "question": "is there an effective low-dimensional design space?",
+      "answer": "7 PCA components explain 90 % of the variation over the 15 optima (651 nodes)",
+      "detail": {
+        "available": true,
+        "ids": [
+          "A1-left",
+          "A2-right",
+          "A3-center",
+          "A4-ends",
+          "A5-uneven",
+          "A6-uniform",
+          "A7-tilt",
+          "A8-centre-heavy",
+          "B1-low",
+          "B2-mid",
+          "B3-high",
+          "C1-left-only",
+          "C2-right-only",
+          "C3-asym",
+          "C4-weak"
+        ],
+        "n_designs": 15,
+        "nodes": 651,
+        "explained_variance": [
+          0.36261126540786326,
+          0.22315070066109138,
+          0.11764720703812369,
+          0.06900564177202757,
+          0.060491882398760195,
+          0.04857050422906215,
+          0.039205842840215416,
+          0.0340408526461928,
+          0.020741895112623258,
+          0.01925951062936692,
+          0.005274697264673434,
+          1.0858336491222876e-32,
+          3.192402110840159e-34,
+          2.416938283624986e-35,
+          1.7309373185903795e-36
+        ],
+        "cumulative": [
+          0.36261126540786326,
+          0.5857619660689546,
+          0.7034091731070783,
+          0.7724148148791059,
+          0.8329066972778661,
+          0.8814772015069283,
+          0.9206830443471438,
+          0.9547238969933366,
+          0.9754657921059599,
+          0.9947253027353268,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        "components_for_90pct": 7,
+        "components_for_99pct": 10
+      },
+      "verdict": "PARTLY"
+    },
+    {
+      "id": "Q6",
+      "question": "does the 24-dim RBF action space (the SAC action space) cover high-performance layouts?",
+      "answer": "CMA-ES in that same 24-dim space is within 0.041 K of the best optimiser (median, max 0.624 K)",
+      "detail": {
+        "per_condition": [
+          {
+            "condition": "A1-left",
+            "cmaes_K": 2.359258130971398,
+            "best_K": 2.327501275402369,
+            "gap_K": 0.03175685556902863
+          },
+          {
+            "condition": "A2-right",
+            "cmaes_K": 2.374991955424889,
+            "best_K": 2.3016111696123858,
+            "gap_K": 0.07338078581250329
+          },
+          {
+            "condition": "A3-center",
+            "cmaes_K": 3.1811358063858393,
+            "best_K": 3.126859450540678,
+            "gap_K": 0.054276355845161106
+          },
+          {
+            "condition": "A4-ends",
+            "cmaes_K": 1.7386874694300332,
+            "best_K": 1.7386874694300332,
+            "gap_K": 0.0
+          },
+          {
+            "condition": "A5-uneven",
+            "cmaes_K": 2.1861070415733366,
+            "best_K": 2.100797313110661,
+            "gap_K": 0.0853097284626756
+          },
+          {
+            "condition": "A6-uniform",
+            "cmaes_K": 2.280117724724562,
+            "best_K": 2.273380564581373,
+            "gap_K": 0.006737160143188703
+          },
+          {
+            "condition": "A7-tilt",
+            "cmaes_K": 2.4236397320690912,
+            "best_K": 2.3682451506855955,
+            "gap_K": 0.05539458138349573
+          },
+          {
+            "condition": "A8-centre-heavy",
+            "cmaes_K": 2.8314503063317034,
+            "best_K": 2.778961926408499,
+            "gap_K": 0.05248837992320432
+          },
+          {
+            "condition": "B1-low",
+            "cmaes_K": 1.1400588623517365,
+            "best_K": 1.1366902822791758,
+            "gap_K": 0.0033685800725606896
+          },
+          {
+            "condition": "B2-mid",
+            "cmaes_K": 1.7100882935380923,
+            "best_K": 1.7050354234301608,
+            "gap_K": 0.00505287010793154
+          },
+          {
+            "condition": "B3-high",
+            "cmaes_K": 3.4201765870973873,
+            "best_K": 3.4100708468836842,
+            "gap_K": 0.01010574021370303
+          },
+          {
+            "condition": "C1-left-only",
+            "cmaes_K": 6.0501457020938005,
+            "best_K": 5.584369857066463,
+            "gap_K": 0.4657758450273377
+          },
+          {
+            "condition": "C2-right-only",
+            "cmaes_K": 6.199026060823144,
+            "best_K": 5.574556777837643,
+            "gap_K": 0.6244692829855012
+          },
+          {
+            "condition": "C3-asym",
+            "cmaes_K": 2.581825703682,
+            "best_K": 2.5411947017705643,
+            "gap_K": 0.04063100191143576
+          },
+          {
+            "condition": "C4-weak",
+            "cmaes_K": 3.6428571573861745,
+            "best_K": 3.6100669019403995,
+            "gap_K": 0.032790255445775074
+          }
+        ]
+      },
+      "verdict": "YES - the representation is expressive enough"
+    },
+    {
+      "id": "Q7",
+      "question": "is the training reward identical to the final binary-solid evaluation?",
+      "answer": "NO for v3 (phase-7 finding: v3 was never wired into an env). For v4 every method in v4-caseopt is scored with the SAME UnifiedEvaluator call on the 1 mm grid, so a reward built from V4Case.evaluate would be consistent by construction - but no v4 environment exists yet, so this is UNVERIFIED.",
+      "verdict": "UNVERIFIED"
+    },
+    {
+      "id": "Q8",
+      "question": "could a learned policy cut the online cost of a new task?",
+      "answer": "a single fixed layout already costs only 0.205 K mean / 0.806 K worst-case regret against per-condition optima, i.e. the entire value a policy could recover is below 1 K while the classical route costs 3.7 s",
+      "verdict": "NO - there is almost nothing left to win online"
+    }
+  ],
+  "single_layout_worst_regret_K": 0.8062923916604063,
+  "verdict": "RL UNNECESSARY",
+  "sac_authorised": false,
+  "why": "one fixed layout is within 1 K of the per-condition optima in the worst case, so a policy cannot recover a meaningful amount; the cheap 0-PDE rule family is within a few tenths of a kelvin",
+  "phase7_comparison": {
+    "phase7": {
+      "C1": "PASS",
+      "C2": "FAIL",
+      "C3": "FAIL",
+      "C4": "FAIL",
+      "C5": "FAIL",
+      "overall": "PARTIAL"
+    },
+    "what_changed": "C2 and C4 were rewritten to be scale-free. C2 used a 5 K absolute threshold calibrated on the v2 problem (hundreds of kelvin); on v4 the whole objective is 1.2-6.2 K, so 5 K was unreachable by construction and the test carried no information. The replacement asks the same physical question - is the gain distinguishable from numerical noise - as a ratio. No threshold was relaxed to obtain a PASS: C5 still fails on the measured solve time, which is tens of milliseconds, not seconds."
+  },
+  "note": "DEMO / NOT OFFICIAL. Nothing is trained here; the verdict is a gate, not a result.",
+  "wall_time_s": 0.5062478999607265
+}

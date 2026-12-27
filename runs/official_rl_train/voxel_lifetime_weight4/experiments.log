@@ -1,0 +1,7 @@
+[2026-12-04 09:23:15] START voxel_lifetime_w4_02_s0 method=sac_engineering seed=0 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-04 09:23:15] START voxel_lifetime_w4_02_s1 method=sac_engineering seed=1 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-04 09:23:15] START voxel_lifetime_w4_02_s2 method=sac_engineering seed=2 steps=180 stages={'A_geometry_capability': 45, 'B_electric_topology': 45, 'C_thermal_constraint': 45, 'D_multi_physics': 45}
+[2026-12-04 09:33:56] DONE voxel_lifetime_w4_02_s2 status=TRAINED stop=None steps=180 bestR=4.087989620981487 official_evals=7 official_feasible=7 wall=641.2s
+[2026-12-04 09:34:02] DONE voxel_lifetime_w4_02_s0 status=TRAINED stop=None steps=180 bestR=4.149901091525464 official_evals=7 official_feasible=7 wall=647.2s
+[2026-12-04 09:34:39] DONE voxel_lifetime_w4_02_s1 status=TRAINED stop=None steps=180 bestR=3.9667416681298873 official_evals=7 official_feasible=7 wall=684.4s
+[2026-12-04 09:34:57] COMPARISON rebuilt from 3 existing runs (equal budget 180); no experiment executed

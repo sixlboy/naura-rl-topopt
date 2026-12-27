@@ -1,0 +1,259 @@
+{
+  "schema": "official_rl.v7_high_fidelity/1",
+  "source_gain_pct": 14.37,
+  "settings_baseline": {
+    "k_coarsen": 2,
+    "h_solve_mm": 0.2,
+    "n_rays": 4,
+    "far_field_cells": 4,
+    "electrode": "adiabatic (h_c=0)",
+    "transient": "cp(300K) frozen"
+  },
+  "checks": {
+    "A_electrode_conduction": [
+      {
+        "h_c_W_m2K": 0.0,
+        "gain_pct": 14.372930347797851,
+        "S1": {
+          "T_max_K": 1654.5975294196326,
+          "P_band1_W": 204.17095397785585,
+          "P_electrode_W": 0.0,
+          "energy_imbalance": -4.9695252590576674e-05,
+          "status": "OK"
+        },
+        "v6_best": {
+          "T_max_K": 1775.3386434104316,
+          "P_band1_W": 233.51630298352745,
+          "P_electrode_W": 0.0,
+          "energy_imbalance": -7.118704453770634e-05,
+          "status": "OK"
+        }
+      },
+      {
+        "h_c_W_m2K": 1000.0,
+        "gain_pct": 14.374395859799872,
+        "S1": {
+          "T_max_K": 1600.9340218127754,
+          "P_band1_W": 204.04293009423728,
+          "P_electrode_W": 0.14438075514299412,
+          "energy_imbalance": -2.629537827060501e-06,
+          "status": "OK"
+        },
+        "v6_best": {
+          "T_max_K": 1724.5388025226011,
+          "P_band1_W": 233.3728685899177,
+          "P_electrode_W": 0.1577134414739288,
+          "energy_imbalance": -2.732938281593703e-06,
+          "status": "OK"
+        }
+      },
+      {
+        "h_c_W_m2K": 10000.0,
+        "gain_pct": 14.365361236874573,
+        "S1": {
+          "T_max_K": 1551.9965845716974,
+          "P_band1_W": 203.38335635527676,
+          "P_electrode_W": 0.9160248383805534,
+          "energy_imbalance": -1.4206220780707068e-06,
+          "status": "OK"
+        },
+        "v6_best": {
+          "T_max_K": 1671.4661469327405,
+          "P_band1_W": 232.6001101913922,
+          "P_electrode_W": 1.036586690165428,
+          "energy_imbalance": -1.6853921677083282e-06,
+          "status": "OK"
+        }
+      },
+      {
+        "h_c_W_m2K": 50000.0,
+        "gain_pct": 14.329518566408783,
+        "S1": {
+          "T_max_K": 1548.8656220007072,
+          "P_band1_W": 202.82253643055344,
+          "P_electrode_W": 1.6122489365345944,
+          "energy_imbalance": -3.2852597934285045e-06,
+          "status": "OK"
+        },
+        "v6_best": {
+          "T_max_K": 1667.4454794676017,
+          "P_band1_W": 231.8860294452308,
+          "P_electrode_W": 1.8906443818135252,
+          "energy_imbalance": -4.716098472043752e-06,
+          "status": "OK"
+        }
+      },
+      {
+        "h_c_W_m2K": 200000.0,
+        "gain_pct": 14.310937227447805,
+        "S1": {
+          "T_max_K": 1547.7993833045514,
+          "P_band1_W": 202.63159008503737,
+          "P_electrode_W": 1.8577011817965308,
+          "energy_imbalance": -7.144404881225831e-07,
+          "status": "OK"
+        },
+        "v6_best": {
+          "T_max_K": 1666.0659913118657,
+          "P_band1_W": 231.63006974508644,
+          "P_electrode_W": 2.206409420147536,
+          "energy_imbalance": -1.3823415471769138e-06,
+          "status": "OK"
+        }
+      },
+      {
+        "h_c_W_m2K": 1000000.0,
+        "gain_pct": 14.3041558109257,
+        "S1": {
+          "T_max_K": 1547.4576734057412,
+          "P_band1_W": 202.5704526782615,
+          "P_electrode_W": 1.9370297285504297,
+          "energy_imbalance": -1.5170263653561524e-06,
+          "status": "OK"
+        },
+        "v6_best": {
+          "T_max_K": 1665.627923700307,
+          "P_band1_W": 231.54644585625752,
+          "P_electrode_W": 2.3104665219232032,
+          "energy_imbalance": -2.6462617193740846e-06,
+          "status": "OK"
+        }
+      }
+    ],
+    "C_radiation_convergence": [
+      {
+        "n_rays": 2,
+        "far_field_cells": 4.0,
+        "gain_pct": 14.225926499453223,
+        "S1": {
+          "P_band1_W": 199.27256949028134,
+          "occlusion_pct": 19.340166965563764,
+          "method": "sparse_ff4",
+          "n_facets": 124634
+        },
+        "v6_best": {
+          "P_band1_W": 227.6209387595406,
+          "occlusion_pct": 19.552038852074773,
+          "method": "sparse_ff4",
+          "n_facets": 126414
+        }
+      },
+      {
+        "n_rays": 4,
+        "far_field_cells": 4.0,
+        "gain_pct": 14.37492032877692,
+        "S1": {
+          "P_band1_W": 204.18194512722482,
+          "occlusion_pct": 17.3529922119482,
+          "method": "sparse_ff4",
+          "n_facets": 124634
+        },
+        "v6_best": {
+          "P_band1_W": 233.5329370650104,
+          "occlusion_pct": 17.462564076261337,
+          "method": "sparse_ff4",
+          "n_facets": 126414
+        }
+      },
+      {
+        "n_rays": 8,
+        "far_field_cells": 4.0,
+        "gain_pct": 14.428256846861597,
+        "S1": {
+          "P_band1_W": 206.16334213453888,
+          "occlusion_pct": 16.550979410117602,
+          "method": "sparse_ff4",
+          "n_facets": 124634
+        },
+        "v6_best": {
+          "P_band1_W": 235.9091186617842,
+          "occlusion_pct": 16.622751333991552,
+          "method": "sparse_ff4",
+          "n_facets": 126414
+        }
+      },
+      {
+        "n_rays": 4,
+        "far_field_cells": 3.0,
+        "gain_pct": 14.391856687852167,
+        "S1": {
+          "P_band1_W": 219.906233887479,
+          "occlusion_pct": 10.988250144178451,
+          "method": "sparse_ff3",
+          "n_facets": 124634
+        },
+        "v6_best": {
+          "P_band1_W": 251.554823916218,
+          "occlusion_pct": 11.093097096996079,
+          "method": "sparse_ff3",
+          "n_facets": 126414
+        }
+      },
+      {
+        "n_rays": 4,
+        "far_field_cells": 6.0,
+        "gain_pct": 14.432880991194775,
+        "S1": {
+          "P_band1_W": 190.0666555012211,
+          "occlusion_pct": 23.06645747903654,
+          "method": "sparse_ff6",
+          "n_facets": 124634
+        },
+        "v6_best": {
+          "P_band1_W": 217.49874969365652,
+          "occlusion_pct": 23.12951936481633,
+          "method": "sparse_ff6",
+          "n_facets": 126414
+        }
+      }
+    ],
+    "B_transient": [
+      {
+        "structure": "S1",
+        "T_max_steady_K": 1654.6832233078787,
+        "T_peak_transient_K": 2137.3170212272653,
+        "T_overshoot_K": 482.63379791938655,
+        "R_Ohm": 35.58003831433214,
+        "P_in_W": 281.0564707666411,
+        "P_band1_W": 204.21962304974832,
+        "P_rad_all_W": 281.05647076657,
+        "energy_imbalance_all_bands": 2.530136267665362e-13,
+        "t_end_s": 120.0,
+        "steps": 120,
+        "steady_reached": true,
+        "T_limit_K": 3273.15,
+        "under_T_limit": true
+      },
+      {
+        "structure": "v6_best",
+        "T_max_steady_K": 1775.4499740921146,
+        "T_peak_transient_K": 2453.670833840182,
+        "T_overshoot_K": 678.2208597480671,
+        "R_Ohm": 32.31341116327529,
+        "P_in_W": 309.4690297193454,
+        "P_band1_W": 233.5814358139177,
+        "P_rad_all_W": 309.46886592620405,
+        "energy_imbalance_all_bands": 5.292715121580455e-07,
+        "t_end_s": 120.0,
+        "steps": 120,
+        "steady_reached": true,
+        "T_limit_K": 3273.15,
+        "under_T_limit": true
+      }
+    ]
+  },
+  "summary": {
+    "electrode_gain_range_pct": [
+      14.3041558109257,
+      14.374395859799872
+    ],
+    "radiation_gain_range_pct": [
+      14.225926499453223,
+      14.432880991194775
+    ],
+    "all_gains_positive": true,
+    "max_T_vs_limit_K": 2453.670833840182,
+    "T_limit_K": 3273.15,
+    "transient_note": "peak is the transient overshoot during 300K->steady heat-up; steady_reached now uses ALL radiation bands + electrode conduction (not band1 alone)"
+  }
+}

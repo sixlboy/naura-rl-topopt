@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最终结构 v9_sac_s2 — 交互式 3D 细节</title>
+<style>
+  :root {
+    --bg: #0d1117; --panel: #161b22; --border: #30363d;
+    --fg: #e6edf3; --dim: #8b949e; --accent: #f0883e; --accent2: #58a6ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    background: var(--bg); color: var(--fg); overflow: hidden; height: 100vh;
+    display: flex; flex-direction: column;
+  }
+  header {
+    padding: 12px 18px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    background: var(--panel);
+  }
+  header h1 { font-size: 16px; font-weight: 600; }
+  header .sub { font-size: 12px; color: var(--dim); }
+  .badge {
+    padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600;
+    background: rgba(240,136,62,0.15); color: var(--accent); border: 1px solid rgba(240,136,62,0.4);
+  }
+  #container { flex: 1; position: relative; }
+  canvas { display: block; }
+  .toolbar {
+    position: absolute; top: 12px; left: 12px; display: flex; flex-direction: column;
+    gap: 8px; z-index: 10;
+  }
+  .toolbar button {
+    background: var(--panel); color: var(--fg); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; cursor: pointer; font-size: 12px;
+    text-align: left; transition: all .15s;
+  }
+  .toolbar button:hover { border-color: var(--accent); }
+  .toolbar button.active { background: rgba(240,136,62,0.15); border-color: var(--accent); color: var(--accent); }
+  .info {
+    position: absolute; bottom: 12px; left: 12px; background: var(--panel);
+    border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px;
+    font-size: 12px; line-height: 1.6; color: var(--dim); z-index: 10; max-width: 340px;
+  }
+  .info b { color: var(--fg); }
+  .legend {
+    position: absolute; bottom: 12px; right: 12px; background: var(--panel);
+    border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px;
+    font-size: 11px; color: var(--dim); z-index: 10; line-height: 1.8;
+  }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+  .hint { position: absolute; top: 12px; right: 12px; font-size: 11px; color: var(--dim); z-index: 10; text-align: right; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>最终结构 v9_sac_s2 · 交互式 3D 细节</h1>
+    <span class="badge">TRANSIENT-SAFE 工程推荐</span>
+    <span class="sub">稳态 band1 649.70 W · 细网格 623.14 W · 瞬态峰值 3142.8 K &lt; 3273 K</span>
+  </header>
+
+  <div id="container">
+    <div class="toolbar">
+      <button id="btnWhole" class="active">整体视图</button>
+      <button id="btnSlice">Z 轴剖面 (沿长轴切)</button>
+      <button id="btnSection">横截面 (看梳齿翅片)</button>
+      <button id="btnExplode">周期拆解 (翅片+柱)</button>
+      <button id="btnReset">重置视角</button>
+    </div>
+    <div class="hint">左键拖动旋转 · 滚轮缩放 · 右键平移</div>
+    <div class="info" id="info">加载中…</div>
+    <div class="legend">
+      <div><span class="dot" style="background:#f0883e"></span>钨翅片阵列（辐射面）</div>
+      <div><span class="dot" style="background:#58a6ff"></span>稀疏支撑柱（电/热路径）</div>
+      <div><span class="dot" style="background:#3fb950"></span>电极接触面（z 两端 1mm 圆盘）</div>
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    const container = document.getElementById('container');
+    const info = document.getElementById('info');
+
+    // Load surface voxel data
+    const resp = await fetch('surface_int.json');
+    const data = await resp.json();
+    const [nx, ny, nz] = data.grid;
+    const n = data.x.length;
+
+    info.innerHTML = `表面体素 <b>${n.toLocaleString()}</b> 个（总 296,400）<br>网格 <b>${nx}×${ny}×${nz}</b> = 80×80×150<br>物理尺寸 ≈ <b>8 × 8 × 15 mm</b>（0.1 mm/体素）<br>内部实心体素仅 <b>597</b> 个 → 极高比表面积`;
+
+    // Scene
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0d1117);
+
+    const camera = new THREE.PerspectiveCamera(50, container.clientWidth / container.clientHeight, 0.01, 100);
+    camera.position.set(1.6, 1.2, 2.2);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    container.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.target.set(0, 0, 0);
+
+    // Lights
+    scene.add(new THREE.AmbientLight(0xffffff, 0.5));
+    const dl = new THREE.DirectionalLight(0xffffff, 1.6);
+    dl.position.set(2, 3, 4);
+    scene.add(dl);
+    const dl2 = new THREE.DirectionalLight(0xffffff, 0.5);
+    dl2.position.set(-2, -1, -2);
+    scene.add(dl2);
+
+    // Geometry unit cube, centered at origin
+    const boxGeo = new THREE.BoxGeometry(1, 1, 1);
+
+    // Precompute per-voxel transforms
+    const scale = 1.0 / nz; // 0.1mm per voxel normalized
+    const cx = nx * scale / 2, cy = ny * scale / 2, cz = nz * scale / 2;
+
+    // Classify voxels: fin (thin wall in x-y, along z? actually fins run in x-y plane) vs pillar
+    // Determine "pillar" = sparse connectors (z-occupancy low). Use z-occupancy to label.
+    const zocc = new Array(nz).fill(0);
+    for (let i = 0; i < n; i++) zocc[data.z[i]]++;
+    const zMed = [...zocc].sort((a,b)=>a-b)[Math.floor(nz/2)];
+    const isPillar = (z) => zocc[z] < zMed * 0.3;
+
+    // Build instanced meshes: fins (orange), pillars (blue), electrode caps (green)
+    function makeInstanced(color, count) {
+      const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.45, metalness: 0.15 });
+      const m = new THREE.InstancedMesh(boxGeo, mat, count);
+      m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+      return m;
+    }
+
+    const finList = [], pillarList = [], capList = [];
+    const M = new THREE.Matrix4();
+    for (let i = 0; i < n; i++) {
+      const x = data.x[i], y = data.y[i], z = data.z[i];
+      M.makeTranslation(x * scale - cx, y * scale - cy, z * scale - cz);
+      M.scale(new THREE.Vector3(scale, scale, scale));
+      // electrode caps: z near ends AND near center axis (1mm radius = 10 voxels)
+      const r = Math.hypot(x - nx/2, y - ny/2);
+      const atEnd = (z < 2 || z >= nz - 2);
+      if (atEnd && r < 10) capList.push(M.clone());
+      else if (isPillar(z)) pillarList.push(M.clone());
+      else finList.push(M.clone());
+    }
+
+    function addInstances(list, color) {
+      const m = makeInstanced(color, list.length);
+      list.forEach((mat, i) => m.setMatrixAt(i, mat));
+      m.instanceMatrix.needsUpdate = true;
+      scene.add(m);
+      return m;
+    }
+    const finMesh = addInstances(finList, 0xf0883e);
+    const pillarMesh = addInstances(pillarList, 0x58a6ff);
+    const capMesh = addInstances(capList, 0x3fb950);
+
+    // ===== View modes =====
+    let currentGroup = null;
+    function clearGroup() {
+      if (currentGroup) { scene.remove(currentGroup); currentGroup = null; }
+      finMesh.visible = pillarMesh.visible = capMesh.visible = false;
+    }
+    function showWhole() {
+      clearGroup();
+      finMesh.visible = pillarMesh.visible = capMesh.visible = true;
+      camera.position.set(1.6, 1.2, 2.2);
+    }
+    function showSlice() {
+      clearGroup();
+      const g = new THREE.Group();
+      // slice: keep z in middle 40% band
+      const mat = new THREE.MeshStandardMaterial({ color: 0xf0883e, roughness: 0.45, metalness: 0.15 });
+      const m = new THREE.InstancedMesh(boxGeo, mat, n);
+      let k = 0;
+      for (let i = 0; i < n; i++) {
+        const z = data.z[i];
+        if (z >= nz*0.3 && z <= nz*0.7) {
+          const x = data.x[i], y = data.y[i];
+          M.makeTranslation(x*scale-cx, y*scale-cy, z*scale-cz);
+          M.scale(new THREE.Vector3(scale,scale,scale));
+          m.setMatrixAt(k++, M);
+        }
+      }
+      m.count = k; m.instanceMatrix.needsUpdate = true;
+      g.add(m); scene.add(g); currentGroup = g;
+      camera.position.set(1.2, 0.8, 1.8);
+    }
+    function showSection() {
+      clearGroup();
+      const g = new THREE.Group();
+      const mat = new THREE.MeshStandardMaterial({ color: 0xf0883e, roughness: 0.45, metalness: 0.15 });
+      const m = new THREE.InstancedMesh(boxGeo, mat, n);
+      let k = 0;
+      // cross section: thin slab at z center (few layers) + show full x-y
+      const zc = Math.floor(nz/2);
+      for (let i = 0; i < n; i++) {
+        const z = data.z[i];
+        if (z >= zc-2 && z <= zc+2) {
+          const x = data.x[i], y = data.y[i];
+          M.makeTranslation(x*scale-cx, y*scale-cy, z*scale-cz);
+          M.scale(new THREE.Vector3(scale,scale,scale));
+          m.setMatrixAt(k++, M);
+        }
+      }
+      m.count = k; m.instanceMatrix.needsUpdate = true;
+      g.add(m); scene.add(g); currentGroup = g;
+      camera.position.set(0.2, 0.3, 1.8);
+      controls.target.set(0,0,zc*scale-cz);
+    }
+    function showExplode() {
+      clearGroup();
+      const g = new THREE.Group();
+      const finMat = new THREE.MeshStandardMaterial({ color: 0xf0883e, roughness: 0.45, metalness: 0.15 });
+      const pilMat = new THREE.MeshStandardMaterial({ color: 0x58a6ff, roughness: 0.45, metalness: 0.15 });
+      const fm = new THREE.InstancedMesh(boxGeo, finMat, n);
+      const pm = new THREE.InstancedMesh(boxGeo, pilMat, n);
+      let kf=0, kp=0;
+      const sep = 0.35;
+      for (let i = 0; i < n; i++) {
+        const x = data.x[i], y = data.y[i], z = data.z[i];
+        if (isPillar(z)) {
+          M.makeTranslation(x*scale-cx, y*scale-cy, z*scale-cz + sep);
+          M.scale(new THREE.Vector3(scale,scale,scale));
+          pm.setMatrixAt(kp++, M);
+        } else {
+          M.makeTranslation(x*scale-cx, y*scale-cy, z*scale-cz - sep*0.3);
+          M.scale(new THREE.Vector3(scale,scale,scale));
+          fm.setMatrixAt(kf++, M);
+        }
+      }
+      fm.count=kf; pm.count=kp; fm.instanceMatrix.needsUpdate=true; pm.instanceMatrix.needsUpdate=true;
+      g.add(fm); g.add(pm); scene.add(g); currentGroup = g;
+      camera.position.set(1.6, 1.2, 2.2);
+    }
+
+    document.getElementById('btnWhole').onclick = () => { setActive('btnWhole'); showWhole(); };
+    document.getElementById('btnSlice').onclick = () => { setActive('btnSlice'); showSlice(); };
+    document.getElementById('btnSection').onclick = () => { setActive('btnSection'); showSection(); };
+    document.getElementById('btnExplode').onclick = () => { setActive('btnExplode'); showExplode(); };
+    document.getElementById('btnReset').onclick = () => { controls.reset(); };
+    function setActive(id) {
+      document.querySelectorAll('.toolbar button').forEach(b => b.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+
+    // grid helper
+    const grid = new THREE.GridHelper(2.4, 12, 0x30363d, 0x21262d);
+    grid.position.y = -0.85;
+    scene.add(grid);
+
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = container.clientWidth / container.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(container.clientWidth, container.clientHeight);
+    });
+  </script>
+</body>
+</html>

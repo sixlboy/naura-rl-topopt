@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>官方赛题核查 · 北方华创杯 2026 · 基于强化学习的半导体设备温控部件拓扑优化设计</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#16191d; --ink2:#4a5058; --ink3:#7b8288;
+    --line:#e3e6ea; --accent:#1f5fbf; --accent-soft:#eaf1fc;
+    --ok:#1a7f4b; --ok-soft:#e8f5ee;
+    --warn:#a8620a; --warn-soft:#fdf3e3;
+    --bad:#b42318; --bad-soft:#fdeceb;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;}
+  .wrap{max-width:1120px;margin:0 auto;padding:32px 24px 96px}
+  header.top{background:linear-gradient(135deg,#0f2d5c,#1f5fbf);color:#fff;padding:40px 0 32px;margin-bottom:28px}
+  header.top .wrap{padding-bottom:0}
+  h1{font-size:26px;line-height:1.35;margin:0 0 10px;font-weight:700;letter-spacing:.2px}
+  .sub{color:#c9dcf7;font-size:14.5px;margin:0}
+  .badges{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+  .badge{font-size:12.5px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.28);color:#e8f1ff}
+  .badge.b-warn{background:#fdf3e3;color:#8a5008;border-color:#f0d9b0}
+  .badge.b-bad{background:#fdeceb;color:#9c1f16;border-color:#f3c6c2}
+  h2{font-size:20px;margin:44px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--line);font-weight:700}
+  h3{font-size:16.5px;margin:26px 0 10px;font-weight:650}
+  p{margin:10px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:14px 0;
+    box-shadow:0 1px 2px rgba(16,24,40,.04)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;background:var(--card)}
+  th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+  th{background:#f0f3f7;font-weight:650;font-size:13.5px}
+  td code,p code,li code{font-family:var(--mono);font-size:12.6px;background:#f2f4f7;padding:1px 5px;border-radius:4px}
+  .qa{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:0 10px 10px 0;margin:14px 0}
+  .qa .q{font-weight:700;font-size:15.5px;margin-bottom:6px}
+  .qa .a{font-size:14.6px}
+  .ok{color:var(--ok)} .warn{color:var(--warn)} .bad{color:var(--bad)}
+  .pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;letter-spacing:.3px}
+  .p-keep{background:var(--ok-soft);color:var(--ok)}
+  .p-adapt{background:var(--warn-soft);color:var(--warn)}
+  .p-replace{background:var(--bad-soft);color:var(--bad)}
+  .p-unknown{background:#eef0f3;color:#5b636b}
+  figure{margin:16px 0}
+  figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;background:#fff}
+  figcaption{font-size:13px;color:var(--ink3);margin-top:7px;line-height:1.6}
+  .crop{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+  .crop img{width:100%;display:block}
+  .crop .meta{font-size:12.3px;color:var(--ink3);padding:7px 10px;border-top:1px solid var(--line);font-family:var(--mono)}
+  .crop .cap{font-size:13px;padding:9px 10px 3px;color:var(--ink2)}
+  .quote{border-left:3px solid #cfd6df;padding:6px 0 6px 14px;margin:10px 0;color:#2b3138;
+    background:#fafbfc;font-size:14.4px}
+  .kv{display:grid;grid-template-columns:170px 1fr;gap:6px 14px;font-size:14px}
+  .kv dt{color:var(--ink3)}
+  .kv dd{margin:0}
+  .small{font-size:13px;color:var(--ink3)}
+  .scroll{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .toc{columns:2;column-gap:28px;font-size:14px}
+  .toc a{color:var(--accent);text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  .note{font-size:13.4px;background:#fbfcfd;border:1px dashed var(--line);border-radius:10px;padding:12px 16px;color:var(--ink2)}
+  .hero-num{font-size:13px;color:#9fc0ee;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:8px}
+  footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="hero-num">OFFICIAL SOURCE REVIEW · 2026-11-23</div>
+    <h1>官方赛题核查：研究对象到底是什麼</h1>
+    <p class="sub">第十届集创赛企业命题"北方华创" ·《基于强化学习的半导体设备温控部件拓扑优化设计》<br>
+    逐图实读 26 张切图 · 原文逐字转录 · 形貌判定 · 评分口径 · 现有工程偏差审计</p>
+    <div class="badges">
+      <span class="badge">原图 2266 × 18417 px</span>
+      <span class="badge">SHA256 23dcf541…6962d9e</span>
+      <span class="badge">26 / 26 切图已实读</span>
+      <span class="badge b-warn">评分表版本 UNVERIFIED</span>
+      <span class="badge b-bad">100 V 与几何不自洽</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<div class="card">
+  <h3 style="margin-top:0">目录</h3>
+  <div class="toc">
+    <a href="#a1">1. 六问六答</a><br>
+    <a href="#a2">2. 原始材料与文件信息</a><br>
+    <a href="#a3">3. 关键图形：那条"螺旋"到底是什么</a><br>
+    <a href="#a4">4. 逐段切图与官方原文</a><br>
+    <a href="#a5">5. 评分要求</a><br>
+    <a href="#a6">6. 现有工程适配建议</a><br>
+    <a href="#a7">7. 不确定性与待补材料</a><br>
+    <a href="#a8">8. 文件清单</a>
+  </div>
+</div>
+
+<!-- ============================================================ 1 -->
+<h2 id="a1">1. 六问六答</h2>
+
+<div class="qa">
+  <div class="q">Q1 官方题目真正要求优化什么部件？</div>
+  <div class="a">一个 <strong>直径 5 mm、高 15 mm 的实心纯钨圆柱坯料</strong>，两端接电极，通 100 V 直流电靠自身欧姆热升温，向包围它的室温黑体辐射。
+  官方原文："给定一个初始的<strong>圆柱形钨金属坯料</strong>（代表某半导体设备热控部件的初始毛坯）"。<br>
+  <span class="small">依据：四.1（part_003，y≈2400）；四.2(2)（part_007，y≈6100）。具体属于哪类设备部件 → <strong>UNKNOWN</strong>，官方未指明。</span></div>
+</div>
+
+<div class="qa">
+  <div class="q">Q2 初始几何是不是圆柱？</div>
+  <div class="a"><strong>是，而且是实心圆柱。</strong>D = 5 mm，H = 15 mm，长径比 3:1，材料纯钨，初始无内腔/孔洞/肋/螺旋。V₀ = 294.52 mm³，表面积 274.89 mm²，质量 5.699 g。
+  离散分辨率被官方<strong>钉死为 0.1 mm</strong>。<br>
+  <span class="small">依据："初始圆柱坯料建议参数：直径 5 mm，高度 15 mm，材料为纯钨……固定体系/网格分辨率为 0.1mm"（part_007）。"建议"二字表明这是建议值而非强制值，但它是唯一给出的数值。</span></div>
+</div>
+
+<div class="qa">
+  <div class="q">Q3 盘旋结构到底是目标形貌、参考结果，还是示意图？</div>
+  <div class="a"><strong>三者都不是。它是"表面初始起伏（一维正弦型分布）"的失效机理示意图。</strong><br>
+  图 3 的题注直接命名为"<em>表面初始起伏</em>的不稳定性示意图"；正文说"表面原生的<em>起伏</em>……在特定的<em>凹点</em>……引起凹点被持续加剧并最终造成材料提前失效"；进阶任务 2 更把它参数化为"一维初始起伏分布（幅度 200 µm，空间周期 500 µm 的正弦型分布）"。
+  像素测量给出的幅度/周期比 <strong>0.402</strong>，官方 200/500 = <strong>0.400</strong>，吻合到 0.5 %。<br>
+  <span class="small">它既不是初始形状（初始是实心圆柱），也不是目标形状（官方目标只以性能给出，形状完全开放），也不是任何优化结果（全篇无参考结构图）。螺旋二字全篇只出现一次，在"动作空间"的举例里："或进行扭转、螺旋等"。</span></div>
+</div>
+
+<div class="qa">
+  <div class="q">Q4 允许强化学习修改哪些材料和结构自由度？</div>
+  <div class="a"><strong>材料不可改（纯钨固定）。结构可任意三维变形</strong>：增材/减材、生成内部流道或空腔、创建肋片或针状结构、调整局部厚度、扭转、螺旋等（官方措辞是"例如"，属开放举例）。
+  四条硬约束：① 材料体积<strong>严格相等</strong>；② 稳态<em>和</em>瞬态温度均 <strong>&lt; 3000 °C</strong>；③ 结构整体性（无孤立碎片）；④ 电极相对空间位置不变。<br>
+  <span class="small">注意：体积是<strong>等式</strong>不是上限 —— 这是与现有工程最直接的冲突（现用体分上限 0.15）。</span></div>
+</div>
+
+<div class="qa">
+  <div class="q">Q5 真正的评分指标和约束条件是什么？</div>
+  <div class="a">100 分六项：性能达成度 45（寿命档位 15 + 辐射效率提升 15 + 迭代次数 10 + 温度均匀性 5）、系统完整性 20、物理洞察 15、方法创新性 10、成果展示 5、团队协作 5。
+  主目标不是"温度最低"，而是<strong>净辐射功率最大 + 寿命最长</strong>；温度均匀性只值 5 分，且属于进阶任务。<br>
+  <span class="small">"方法创新性"明确分档：原创 RL 框架 8–10 / 改进型 RL 算法 5–7 / <strong>标准 RL 算法 0–4</strong>。</span></div>
+</div>
+
+<div class="qa">
+  <div class="q">Q6 现有八阶段工程有哪些部分偏离了题目？</div>
+  <div class="a"><strong>不是参数没对上，是物理问题不同。</strong>现有工程解二维平板稳态导热 + 双冷板 + 温升最小；官方要三维钨棒欧姆自发热 + 辐射 + 蒸发 + 辐射功率最大。
+  传热机制、驱动方式、几何维度、目标方向、约束类型全部不同。可迁移的是<strong>工程底座</strong>（模块化、审计、CLI、测试、评价协议），不可迁移的是<strong>物理内核与目标</strong>。<br>
+  <span class="small">详见 <a href="#a6">§6</a> 与 <code>project_gap_analysis.md</code>。另外：<code>grep -ri "radiation|stefan|view factor|evaporat|joule" src/</code> 命中 <strong>0</strong>。</span></div>
+</div>
+
+<!-- ============================================================ 2 -->
+<h2 id="a2">2. 原始材料与文件信息</h2>
+
+<div class="card">
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">来源</h3>
+      <dl class="kv">
+        <dt>网页</dt><dd><code>univ.ciciec.com/nd.jsp?id=1010</code></dd>
+        <dt>标题</dt><dd>第十届集创赛企业命题——"北方华创"企业命题</dd>
+        <dt>发布时间</dt><dd>2026-01-23 16:00</dd>
+        <dt>正文载体</dt><dd>单张长图（页面无 HTML 正文、无附件）</dd>
+        <dt>抓取方式</dt><dd>普通 HTTPS GET，常规浏览器 UA</dd>
+        <dt>抓取时间</dt><dd>2026-11-23（UTC+8）</dd>
+      </dl>
+    </div>
+    <div>
+      <h3 style="margin-top:0">正图文件</h3>
+      <dl class="kv">
+        <dt>本地路径</dt><dd><code>original/cdn_002.jpg</code></dd>
+        <dt>尺寸</dt><dd>2266 × 18417 px</dd>
+        <dt>大小</dt><dd>3 605 675 B</dd>
+        <dt>格式</dt><dd>JPEG（按魔数核验）</dd>
+        <dt>SHA256</dt><dd style="font-family:var(--mono);font-size:12.4px;word-break:break-all">23dcf541b2f02e61f10c0af9fe81d634f2d406cc81e87601ada61b63b6962d9e</dd>
+        <dt>URL 一致性</dt><dd class="ok">与此前记录的地址完全一致，无版本漂移</dd>
+      </dl>
+    </div>
+  </div>
+
+  <h3>页面内另外 3 张图（已逐张实读，均与赛题内容无关）</h3>
+  <table>
+    <tr><th>文件</th><th>尺寸</th><th>大小</th><th>实际内容</th><th>状态</th></tr>
+    <tr><td><code>cdn_001.webp</code></td><td>1556×383</td><td>17 606 B</td><td>站头 logo（集创赛 + 赛事全称）</td><td class="ok">READ · 无赛题内容</td></tr>
+    <tr><td><code>cdn_003.png</code></td><td>3552×1510</td><td>2 547 371 B</td><td>"报名入口"宣传横幅（第十届视觉）</td><td class="ok">READ · 无赛题内容</td></tr>
+    <tr><td><code>cdn_004.webp</code></td><td>1286×174</td><td>9 516 B</td><td>页脚 logo</td><td class="ok">READ · 无赛题内容</td></tr>
+  </table>
+
+  <h3>官方材料完整性（已穷尽检索）</h3>
+  <table>
+    <tr><th>材料</th><th>状态</th><th>依据</th></tr>
+    <tr><td>赛题正文图片</td><td class="ok">取得</td><td><code>cdn_002.jpg</code>，全文 11 个章节完整</td></tr>
+    <tr><td>赛题 PDF</td><td class="bad">NOT PROVIDED</td><td>HTML 中无任何 <code>.pdf</code> 链接；"文件下载"栏目仅含 2025 年第九届赛事通知</td></tr>
+    <tr><td>DOCX / 其它附件</td><td class="bad">NOT PROVIDED</td><td>页面无实际附件行（"附件下载"只是模板字段名）</td></tr>
+    <tr><td>几何模型附件（STEP/STL/IGES）</td><td class="bad">NOT PROVIDED</td><td>无任何模型文件链接</td></tr>
+    <tr><td>独立评分标准文件</td><td class="bad">NOT PROVIDED</td><td>评分表仅以图片表格形式存在于正图内</td></tr>
+    <tr><td>2026-07-02 评分修订细节</td><td class="bad">NOT OBTAINED</td><td>官网原文："调整细节说明见钉钉群相关说明"；群内说明需入群权限</td></tr>
+    <tr><td>钉钉群号（供人工入群核验）</td><td class="ok">取得</td><td>"北方华创"企业命题 <code>165455006855</code>（来源 <code>col.jsp?id=120</code>）</td></tr>
+  </table>
+
+  <figure>
+    <div class="scroll"><img src="original/cdn_002.jpg" alt="官方赛题原图（2266×18417）"></div>
+    <figcaption>官方赛题原图全文（2266 × 18417 px）。窗口内可滚动查看；细节分析请以 <code>crops/</code> 下的原分辨率切图为准，不用此处的缩放视图读字。</figcaption>
+  </figure>
+</div>
+
+<!-- ============================================================ 3 -->
+<h2 id="a3">3. 关键图形：那条"螺旋"到底是什么</h2>
+
+<p>这是本轮最关键的判定。图 2 / 图 3 / 图 4 的圆柱内部都画了一条蓝色点线正弦状曲线。历史讨论里它被读成"盘旋结构 / 螺旋线圈"，并由此推出"研究对象可能是盘绕的灯丝"。下面按原分辨率放大逐张看，并用像素测量给出量化判据。</p>
+
+<div class="grid2">
+  <figure>
+    <img src="crops/detail/fig2_working_condition_x2.png" alt="图 2 工况示意图（2×）">
+    <figcaption><strong>图 2 工况示意图</strong>（原图 y≈5340–5620）。圆柱为规则直筒，内部一条蓝色点线正弦曲线沿轴向起伏；两端 <code>电极 A / 电极 B</code>，<code>电流 in / out</code>，下方 <code>辐射热流↓</code>、<code>质量流↓</code>。</figcaption>
+  </figure>
+  <figure>
+    <img src="crops/detail/fig3_perturbation_x2.png" alt="图 3 表面初始起伏不稳定性（2×）">
+    <figcaption><strong>图 3 表面初始起伏的不稳定性示意图</strong>（y≈5650–6060）。同一圆柱，但上表面中右部出现一处<strong>向内凹陷</strong>（灰色阴影），该处曲线同步变形。题注直接把它命名为"<em>表面初始起伏</em>"。</figcaption>
+  </figure>
+</div>
+
+<figure>
+  <img src="crops/detail/fig4_bounding_sphere_x2.png" alt="图 4 外接球有效辐射示意（2×）">
+  <figcaption><strong>图 4 通过包围材料的外接表面的有效辐射示意图</strong>（y≈8230–8880）。虚线椭圆即"外接球"的三维投影 —— 它把"净辐射功率"的统计口径画了出来：只统计穿过该外接球的辐射，结构自身遮挡的部分要扣减。</figcaption>
+</figure>
+
+<h3>判定：不是螺旋，是表面起伏</h3>
+
+<table>
+  <tr><th style="width:32%">候选解释</th><th style="width:10%">判定</th><th>理由</th></tr>
+  <tr><td>A. 官方规定的初始形貌</td><td class="bad">否</td><td>初始形貌是实心圆柱。若初始即带螺旋，官方必须给出螺旋几何参数 —— 全篇没有任何螺旋参数。</td></tr>
+  <tr><td>B. 官方给出的目标形貌</td><td class="bad">否</td><td>官方从未给出任何目标形状；目标只以<strong>性能</strong>形式给出（净辐射功率、寿命、平均辐射功率），形状完全开放。</td></tr>
+  <tr><td>C. 优化方法得到的参考结果</td><td class="bad">否</td><td>全篇无"参考结果/示例方案"表述，也无任何优化后形状图。</td></tr>
+  <tr><td>D. 仅用于说明的示意图</td><td class="ok">是</td><td>且比一般"示意"更具体：它说明的是<strong>失效机理</strong>（凹点 → 局部蒸发加剧 → 更深 → 提前失效）。</td></tr>
+  <tr><td>E. 无法从图片确定</td><td class="warn">单图不足，但原文已给出答案</td><td>见下方三条文字证据 + 一条量化测量。</td></tr>
+</table>
+
+<div class="card">
+  <h3 style="margin-top:0">三条文字证据</h3>
+  <div class="quote"><strong>E10 图 3 题注：</strong>"图 3 <strong>表面初始起伏</strong>的不稳定性示意图"</div>
+  <div class="quote"><strong>E11 正文：</strong>"材料表面原生的<strong>起伏</strong>也会对寿命产生一定影响，如图所示，在特定的<strong>凹点</strong>，更大的表面积可能导致更加强烈的局部蒸发，从而引起凹点被持续加剧并最终造成材料提前失效。"</div>
+  <div class="quote"><strong>E12 进阶任务 2：</strong>"考虑材料表面的<strong>一维初始起伏分布</strong>（如<strong>幅度为 200 微米，空间周期为 500 微米的正弦型分布</strong>）对寿命的影响……"</div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">一条量化证据（<code>measure_curve.py</code>）</h3>
+  <table>
+    <tr><th>量</th><th>图 2</th><th>图 3</th><th>官方文字</th></tr>
+    <tr><td>曲线横向跨度</td><td>552 px</td><td>550 px</td><td>—</td></tr>
+    <tr><td>完整周期数</td><td>12.0</td><td>11.0</td><td>15 mm / 0.5 mm ≈ 30 个</td></tr>
+    <tr><td>周期 / 跨度</td><td>0.083</td><td>0.091</td><td>0.033</td></tr>
+    <tr><td><strong>幅度 / 周期</strong></td><td><strong>0.402</strong></td><td><strong>0.375</strong></td><td><strong>200 / 500 = 0.400</strong></td></tr>
+  </table>
+  <p class="small" style="margin-bottom:0">幅度/周期比与官方 200 µm : 500 µm 吻合到 0.5 %，而周期数差了 2.5 倍 —— 说明<strong>形状比例是照 200:500 画的，整体被放大约 2.5 倍以便肉眼看清</strong>。这正是"示意图"的典型做法，也说明不能拿图上的周期数当真实周期。</p>
+</div>
+
+<p class="note"><strong>保留的不确定性</strong>：图是二维线稿，一条沿轴向起伏的曲线在几何上也可以被读作"绕轴螺旋线的侧视投影"，单凭图形无法 100 % 排除。否定螺旋读法的依据是三条<strong>文字</strong>证据加一条<strong>图形</strong>证据（图 3 的局部凹点：螺旋不会因局部蒸发而在一处塌陷，表面起伏会）。按"官方原文优先于图形猜测"的原则判定为表面起伏，置信度<strong>高但非绝对</strong>。</p>
+
+<!-- ============================================================ 4 -->
+<h2 id="a4">4. 逐段切图与官方原文</h2>
+
+<p class="small">全部切图保持原始像素宽度（2266 px），仅在纵向按 1100 px 分段、相邻重叠 120 px。下面按阅读顺序列出 19 段正文切图与对应原文要点；完整逐字转录见 <code>official_transcription.md</code>。</p>
+
+<div class="grid2">
+
+  <div class="crop"><div class="cap"><strong>part_001</strong> 一、题目名称 / 二、参赛组别 / 三、背景</div>
+    <img src="crops/part_001.png" alt="part_001">
+    <div class="meta">原图 y 0–1100</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_002</strong> 三、赛题背景 (1)–(4)</div>
+    <img src="crops/part_002.png" alt="part_002">
+    <div class="meta">原图 y 980–2080</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_003</strong> 三(5) / <strong>四、赛题描述 1. 问题定义</strong>（对象定义句在此）</div>
+    <img src="crops/part_003.png" alt="part_003">
+    <div class="meta">原图 y 1960–3060</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_004</strong> 四.2(1) 多物理场仿真 / 物性 / 蒸发率公式</div>
+    <img src="crops/part_004.png" alt="part_004">
+    <div class="meta">原图 y 2940–4040</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_005</strong> 图 1 蒸发率–温度曲线</div>
+    <img src="crops/part_005.png" alt="part_005">
+    <div class="meta">原图 y 3920–5020</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_006</strong> 失效机理段落 + 图 2 + 图 3</div>
+    <img src="crops/part_006.png" alt="part_006">
+    <div class="meta">原图 y 4900–6000</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_007</strong> 四.2(2) 几何建模（D5/H15/0.1mm）/ (3) RL 智能体</div>
+    <img src="crops/part_007.png" alt="part_007">
+    <div class="meta">原图 y 5880–6980</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_008</strong> 四.2(4) 优化目标与约束 a–d / (5) 输出要求</div>
+    <img src="crops/part_008.png" alt="part_008">
+    <div class="meta">原图 y 6860–7960</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_009</strong> 输出要求续 + 3. 赛题示意图（图 4）+ 五、进阶任务</div>
+    <img src="crops/part_009.png" alt="part_009">
+    <div class="meta">原图 y 7840–8940</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_010</strong> 五、进阶任务 1–3 + 六、技术指标</div>
+    <img src="crops/part_010.png" alt="part_010">
+    <div class="meta">原图 y 8820–9920</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_011</strong> 七、提交内容 1. 初赛阶段 (1)–(4)</div>
+    <img src="crops/part_011.png" alt="part_011">
+    <div class="meta">原图 y 9800–10900</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_012</strong> 七.2 决赛阶段 (1) 技术报告 / (2) 技术数据</div>
+    <img src="crops/part_012.png" alt="part_012">
+    <div class="meta">原图 y 10780–11880</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_013</strong> 七.2 (3) PPT / (4) 演示视频 / (5) 阶段性指标</div>
+    <img src="crops/part_013.png" alt="part_013">
+    <div class="meta">原图 y 11760–12860</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_014</strong> 八、评分标准：表头 + 性能达成度 45 分 + 系统完整性</div>
+    <img src="crops/part_014.png" alt="part_014">
+    <div class="meta">原图 y 12740–13840</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_015</strong> 系统完整性 / 物理洞察 15 分 / 方法创新性 10 分</div>
+    <img src="crops/part_015.png" alt="part_015">
+    <div class="meta">原图 y 13720–14820</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_016</strong> 方法创新性 / 成果展示 5 分 / 团队协作 5 分</div>
+    <img src="crops/part_016.png" alt="part_016">
+    <div class="meta">原图 y 14700–15800</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_017</strong> 九、参考工具与资源</div>
+    <img src="crops/part_017.png" alt="part_017">
+    <div class="meta">原图 y 15680–16780</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_018</strong> 十、补充说明 + 十一、参赛注意事项 1–2</div>
+    <img src="crops/part_018.png" alt="part_018">
+    <div class="meta">原图 y 16660–17760</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_019</strong> 十一、注意事项 2–5（原文结束）</div>
+    <img src="crops/part_019.png" alt="part_019">
+    <div class="meta">原图 y 17640–18417</div></div>
+
+  <div class="crop"><div class="cap"><strong>part_020–024</strong> <code>cdn_003.png</code>："报名入口"宣传横幅（与赛题无关）</div>
+    <img src="crops/part_020.png" alt="part_020">
+    <div class="meta">3 552×1 510，已拆 5 段实读</div></div>
+
+</div>
+
+<h3>核心原文摘录</h3>
+
+<div class="card">
+  <div class="quote"><strong>研究对象：</strong>"给定一个初始的<strong>圆柱形钨金属坯料</strong>（代表某半导体设备热控部件的初始毛坯），要求构建一套集成了强化学习与多物理场耦合仿真的自动化优化系统……逐步对该坯料的<strong>三维形状</strong>进行迭代修改……综合辐射性能评价准则为要求优化后器件寿命最低不得低于器件初始形状寿命的 30%，在此硬约束条件下，最大化能量转换效率。"</div>
+  <div class="quote"><strong>几何：</strong>"初始圆柱坯料建议参数：<strong>直径 5 mm，高度 15 mm，材料为纯钨</strong>……固定体系/网格分辨率为 <strong>0.1mm</strong>。"</div>
+  <div class="quote"><strong>物理：</strong>"需模拟固定直流电压下的<strong>欧姆热</strong>在材料内的分布，并进一步建立包含<strong>热传导、热辐射及表面升华/蒸发</strong>的三维耦合仿真模型……<strong>忽略材料表面的气体对流</strong>和持续蒸发/生化引起的温度变化。"</div>
+  <div class="quote"><strong>目标与约束：</strong>"在施加规定直流电压 <strong>100V</strong> 的工况下，优化部件拓扑使得以下目标最优……约束条件：a) 优化后部件所用材料体积应与原材料体积<strong>严格相等</strong>；b) 材料稳态和瞬态温度均应<strong>小于 3000°C</strong>；c) 结构保持整体性，避免生成无法制造的孤立碎片；d) 电极……相对空间位置保持不变。"</div>
+  <div class="quote"><strong>动作空间（开放举例）：</strong>"定义一组能够改变部件局部或整体形状的操作，例如：在指定区域进行材料'增材'或'减材'、生成内部流道或空腔、创建肋片或针状结构、调整局部厚度或进行<strong>扭转、螺旋</strong>等。"</div>
+</div>
+
+<!-- ============================================================ 5 -->
+<h2 id="a5">5. 评分要求</h2>
+
+<p class="note" style="margin-bottom:14px"><strong>版本限制</strong>：官网 2026-11-23 页面载有更新日志——"7月2日，'北方华创'企业命题针对<strong>评分标准性能达成度</strong>部分要求进行微调，调整细节说明见钉钉群相关说明"。该说明位于钉钉群（<code>165455006855</code>）内，未取得。下表转录自官网当前内嵌图片，是否为调整后版本 <strong>无法判定</strong>，状态记为 <code>SCORING_VERSION_UNVERIFIED</code>。</p>
+
+<table>
+  <tr><th style="width:16%">内容</th><th style="width:8%">分值</th><th>评分要求（官方原文）</th></tr>
+  <tr><td><strong>性能达成度</strong></td><td><strong>45</strong></td><td>
+    温度均匀性提升目标的完成度，优化过程的收敛效率。<br>
+    优化设计寿命 ≥ 初始寿命的 <strong>50%</strong>、<strong>40%~50%</strong>、<strong>30%~40%</strong>（<strong>15 分、10 分、8 分</strong>）；<br>
+    辐射效率即有效辐射总量提升 <strong>30%</strong>、<strong>15%~30%</strong>、<strong>&lt;15%</strong>（<strong>15 分、10 分、8 分</strong>）；<br>
+    优化迭代过程 <strong>≤500 次</strong>、<strong>500~1000 次</strong>、<strong>≥1000 次</strong>（<strong>10 分、8 分、5 分</strong>）；<br>
+    温度分布均匀性 <strong>&lt;5%</strong>、<strong>5%~10%</strong>、<strong>&gt;10%</strong>（<strong>5 分、3 分、0 分</strong>）；
+  </td></tr>
+  <tr><td><strong>系统完整性 与工程化</strong></td><td><strong>20</strong></td><td>代码质量、模块化程度、仿真模型的准确性、系统运行的稳定性与自动化水平<br>
+    优秀（16-20）：系统高度模块化，接口清晰，代码质量优秀，多物理场仿真模型精确；<br>
+    良好（9-15）：系统模块化程度良好，代码质量较好，仿真模型基本准确；<br>
+    及格（0-8）：系统模块化程度有限，代码质量一般，仿真模型简化较多；</td></tr>
+  <tr><td><strong>物理洞察与解析深度</strong></td><td><strong>15</strong></td><td>对优化结果背后热力学与力学机理的阐释深度，能否提炼出普适性的设计洞察<br>
+    优秀（11-15）：深入阐释优化结果背后的热力学与蒸发机理；<br>
+    良好（6-10）：较好解释优化结果的物理机制；<br>
+    及格（0-5）：仅描述优化结果，物理机制解释不足；</td></tr>
+  <tr><td><strong>方法创新性</strong></td><td><strong>10</strong></td><td>RL 框架与算法设计的创新性，状态/动作/奖励函数与工程问题的贴合度与巧思<br>
+    优秀（8-10）：提出原创性 RL 框架；<br>
+    良好（5-7）：采用改进型 RL 算法；<br>
+    及格（0-4）：<strong>使用标准 RL 算法</strong>；</td></tr>
+  <tr><td><strong>成果展示与表达</strong></td><td><strong>5</strong></td><td>技术报告完整性、视频演示清晰度与表达力<br>
+    优秀（4-5）：技术报告结构严谨、逻辑清晰、图表专业；<br>
+    良好（2-3）：技术报告结构基本完整，有必要的图表与数据；<br>
+    及格（0-1）：技术报告结构松散，图表与数据不足；</td></tr>
+  <tr><td><strong>团队协作</strong></td><td><strong>5</strong></td><td>每个团队成员均在项目中发挥重要作用；团队能力互补、协作；评审现场会请每个成员简述自己的工作<br>
+    优秀（4-5）：成员都有明确且重要的贡献；良好（2-3）：大部分成员有明确贡献；及格（0-1）：部分成员贡献不明确；</td></tr>
+  <tr><td colspan="2"><strong>合计</strong></td><td><strong>100 分</strong>（45 + 20 + 15 + 10 + 5 + 5；性能达成度内部 15+15+10+5 = 45，无遗漏项）</td></tr>
+</table>
+
+<h3>三处口径歧义（必须向官方确认）</h3>
+<table>
+  <tr><th style="width:22%">歧义</th><th>为什么重要</th></tr>
+  <tr><td>"温度分布均匀性 &lt;5%" 的分母</td><td>5% 相对 2500 K ≈ 125 K；相对"温升"则完全不同。分母未定义 → <code>UNCLEAR</code></td></tr>
+  <tr><td>"有效辐射总量提升 30%" 的基准</td><td>目标①是"初始时刻（未考虑蒸发）"，评分若按生命周期平均则基准不同</td></tr>
+  <tr><td>"迭代 ≤500 次"中"一次"的定义</td><td>直接决定 500 次预算能否容纳 RL（通常需 10⁴ 次交互）。这是 RL 可行性的关键开关</td></tr>
+</table>
+
+<!-- ============================================================ 6 -->
+<h2 id="a6">6. 现有工程适配建议</h2>
+
+<p>审计对象为第八阶段结束的 v4 工程。<span class="pill p-keep">KEEP</span> 可直接迁移　<span class="pill p-adapt">ADAPT</span> 需改造　<span class="pill p-replace">REPLACE</span> 与题意冲突　<span class="pill p-unknown">UNKNOWN</span> 缺证据。</p>
+
+<table>
+  <tr><th style="width:30%">现有能力</th><th style="width:10%">判定</th><th>说明</th></tr>
+  <tr><td>v4 二维平板导热模型（120×80×5 mm）</td><td><span class="pill p-replace">REPLACE</span></td><td>官方要求三维；几何、尺度、机制全不同（板 120 mm vs 棒 15 mm；ΔT 2–6 K vs 2000–3000 K）</td></tr>
+  <tr><td>三热源 + 双 Robin 冷板 + 工况族</td><td><span class="pill p-replace">REPLACE</span></td><td>官方无冷板、无芯片、无外部热源；热量只能靠辐射离开（原文明确忽略气体对流）</td></tr>
+  <tr><td>边界纪律（禁 Dirichlet 钉点、Σg = h·A 网格不变）</td><td><span class="pill p-adapt">ADAPT</span></td><td>纪律正确且稀缺；边界要换成辐射 + 电学</td></tr>
+  <tr><td>FV 导热求解器（谐平均界面导率）</td><td><span class="pill p-adapt">ADAPT</span></td><td>离散骨架可留；需加欧姆热、辐射、蒸发、瞬态</td></tr>
+  <tr><td>SIMP 密度法（p=3，体分<strong>上限</strong> 0.15）</td><td><span class="pill p-adapt">ADAPT</span></td><td>骨架可留；体积约束必须改为<strong>等式</strong>，目标换成辐射 − 寿命罚</td></tr>
+  <tr><td>BESO 双向离散搜索 / 圆锥灵敏度平滑 / 成对交换</td><td><span class="pill p-adapt">ADAPT</span></td><td>第八阶段三条经验在三维同样成立，可直接迁移</td></tr>
+  <tr><td>多起点 / CMA-ES / 启发式规则族</td><td><span class="pill p-keep">KEEP</span></td><td>作为 RL 的对照基线，官方"物理洞察"与"方法创新"都需要对比证据</td></tr>
+  <tr><td>统一评价协议 UnifiedEvaluator</td><td><span class="pill p-adapt">ADAPT</span></td><td>协议思想正确且稀缺；指标全换（辐射 W / 寿命 h / 均匀性 % / 迭代数）</td></tr>
+  <tr><td>审计体系（18 项 + 网格嵌套族 + 能量守恒）</td><td><span class="pill p-keep">KEEP</span></td><td><strong>最值得保留的资产</strong>，直接兑现"仿真模型准确性 / 可复现"20 分</td></tr>
+  <tr><td>CLI（39 命令）/ 137 项单测 / 复现脚本 / 报告生成器</td><td><span class="pill p-keep">KEEP</span></td><td>换物理与指标即可复用</td></tr>
+  <tr><td>STL 导出 / STEP 导出</td><td><span class="pill p-replace">REPLACE</span></td><td>现有 STL 是二维拉伸；STEP 为 <code>BLOCKED_CAD_EXPORT</code>（无 CAD 内核，且拒绝改扩展名）。官方硬性交付 STEP + STL</td></tr>
+  <tr><td>拓扑演化动画</td><td><span class="pill p-replace">缺失</span></td><td>官方硬性交付；现有只有静态 PNG</td></tr>
+  <tr><td>SAC 动作空间（24 维 Gaussian RBF on 2D 晶格）</td><td><span class="pill p-replace">REPLACE</span></td><td>绑死 2D 晶格，无法表达三维形状，更无法满足"任意几何/任意体系"泛化</td></tr>
+  <tr><td>实体 RL 环境（奖励来自真实二值 PDE）</td><td><span class="pill p-adapt">ADAPT</span></td><td>设计思想正确；环境换成三维欧姆-辐射-蒸发</td></tr>
+  <tr><td>热–结构 FEM（CST 平面应力，DEMO）</td><td><span class="pill p-adapt">ADAPT</span></td><td>官方要报告对比应力场；需三维热弹性，材料换钨</td></tr>
+  <tr><td>COMSOL 接口</td><td><span class="pill p-keep">KEEP</span></td><td>现为 <code>BLOCKED</code>（无 MPh）；若有授权，是最省力的高保真路径</td></tr>
+  <tr><td>多工况族 + 鲁棒优化（五聚合）</td><td><span class="pill p-unknown">UNKNOWN</span></td><td>官方无多工况要求。不是错，但不是得分项</td></tr>
+  <tr><td>RL 准入判据 C1–C5（判 <code>RL UNNECESSARY</code>）</td><td><span class="pill p-adapt">ADAPT</span></td><td>方法论正确，但结论不可迁移：C3/C5 是在错误的物理问题上测的。新物理下单次评价贵 3 个数量级，成本结构反转</td></tr>
+</table>
+
+<h3>三处会让方案直接跑偏的量级问题</h3>
+
+<div class="grid3">
+  <div class="card" style="margin:0">
+    <h3 style="margin-top:0">① 100 V 与几何不自洽</h3>
+    <p class="small">R ≈ 6.49×10⁻⁴ Ω（ρ_e≈8.5×10⁻⁷ Ω·m，<em>文献估计</em>）<br>
+    100 V 下 P = V²/R ≈ <strong>1.54×10⁷ W</strong><br>
+    3000 °C 全表面辐射 ≈ <strong>6.3×10² W</strong><br>
+    比值 <strong class="bad">≈ 2.5×10⁴</strong><br>
+    100 V 平衡温度 ≈ 4.1×10⁴ K<br>
+    3273 K 平衡所需电压 ≈ <strong>0.64 V</strong></p>
+    <p class="small" style="margin-bottom:0">→ 必须向官方确认（回路电压？限流？笔误？）</p>
+  </div>
+  <div class="card" style="margin:0">
+    <h3 style="margin-top:0">② 寿命对温度极敏感</h3>
+    <p class="small">γ_e = A·exp(−B/T)，A=3.9×10⁸，B=1.023×10⁵ K<br>
+    2500 K：γ_e ≈ 6.6×10⁻¹⁰ → 减薄 20 % 需 ≈ <strong>3.1×10⁵ h</strong><br>
+    3000 K：γ_e ≈ 6.0×10⁻⁷ → 减薄 20 % 需 ≈ <strong>3.4×10² h</strong></p>
+    <p class="small" style="margin-bottom:0">→ 辐射要求高温、寿命要求低温，<strong>目标天然对抗</strong>；必须给 Pareto 前沿而非单点</p>
+  </div>
+  <div class="card" style="margin:0">
+    <h3 style="margin-top:0">③ 500 次预算 vs RL</h3>
+    <p class="small">0.1 mm 钉死 → 约 294 500 体素 / 27 500 面元<br>
+    视角因子矩阵 2.75×10⁴ ² ≈ <strong>7.6×10⁸</strong> 元素（稠密双精度 ≈ 6 GB）<br>
+    单次三维多物理场求解 10–60 s<br>
+    500 次 = 1.4–8.3 h（经典优化可行）<br>
+    RL 需 10⁴ 次 → <strong class="bad">28 h–7 天</strong></p>
+    <p class="small" style="margin-bottom:0">→ 纯 RL 直接搜三维形状几乎不可行；需代理模型或低维动作</p>
+  </div>
+</div>
+
+<h3>可以直接回答的三个问题</h3>
+<table>
+  <tr><th style="width:34%">问题</th><th>答案</th></tr>
+  <tr><td>二维多冷板模型是否偏离赛题真正研究对象？</td><td><strong>是，根本性偏离。</strong>空间维数、几何、热源、主导散热路径、温差尺度（差 3 个数量级）、目标方向、体积约束形式、失效机制，八项全部不同。</td></tr>
+  <tr><td>是否需要建立新的三维设计空间？</td><td><strong>需要，且不可绕过。</strong>官方明文指定 D5×H15 纯钨圆柱、0.1 mm 分辨率。新设计域：V₀ = 294.52 mm³，约 294 500 体素，体积<strong>等式</strong>约束，温度 &lt; 3000 °C（稳态+瞬态），电极锚定。0.1 mm 不能为算得快而放粗 —— 现有"网格嵌套族"经验在此失效。</td></tr>
+  <tr><td>是否引入焦耳热、热辐射或其他多物理场？</td><td><strong>欧姆热、热传导、热辐射（含自遮挡）、表面蒸发/升华、电–热耦合（ρ_e 随 T 变）、瞬态、热–结构 —— 七项均为官方明文要求。</strong>同时<strong>不得</strong>加入官方明确要求忽略的：气体对流、热膨胀几何畸变、蒸发潜热进能量方程、ε 随 T 变、等离子体/化学反应。</td></tr>
+</table>
+
+<!-- ============================================================ 7 -->
+<h2 id="a7">7. 不确定性与待补材料</h2>
+
+<div class="card">
+  <h3 style="margin-top:0">判定置信度</h3>
+  <table>
+    <tr><th style="width:38%">结论</th><th style="width:12%">置信度</th><th>说明</th></tr>
+    <tr><td>研究对象是 D5×H15 纯钨圆柱坯料</td><td class="ok">高</td><td>定义句 + 参数句 + 三张图互证</td></tr>
+    <tr><td>初始形貌为完整实心圆柱</td><td class="ok">高</td><td>"坯料"语义 + 体积等式约束反证 + 图中无内腔</td></tr>
+    <tr><td>蓝色曲线是表面起伏而非螺旋</td><td class="ok">高<br><span class="small warn">（非绝对）</span></td><td>三条文字证据 + 幅度/周期比 0.402 vs 0.400；二维线稿不能 100 % 排除螺旋投影读法</td></tr>
+    <tr><td>允许的几何自由度清单</td><td class="ok">高</td><td>"改变外轮廓""非轴对称"属"约束未禁止"的推论，措辞应写"官方未禁止"</td></tr>
+    <tr><td>RL 必须使用，但算法/动作空间自定</td><td class="ok">高</td><td>强制表述 + 全篇无算法名 + "例如"式开放举例 + 评分分档</td></tr>
+    <tr><td>评分表数值</td><td class="warn">中</td><td>逐格二次核读无 <code>UNCLEAR</code>，但<strong>版本可能为 7/2 调整前</strong></td></tr>
+    <tr><td>B 的符号为 +1.023×10⁵ K</td><td class="warn">中高</td><td>印刷符号形似负号但偏长；由图 1 三点（2000/2500/3000 K）反算唯一自洽</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">需要补充的官方材料（按优先级）</h3>
+  <table>
+    <tr><th style="width:8%">优先级</th><th style="width:42%">材料</th><th>现状 / 获取途径</th></tr>
+    <tr><td><strong>P0</strong></td><td>100 V 工况澄清（是否器件端电压、是否限流、对应稳态温度量级）</td><td class="bad">缺失 · 钉钉群 <code>165455006855</code> / 组委会答疑</td></tr>
+    <tr><td><strong>P0</strong></td><td>2026-07-02 "性能达成度"微调原文</td><td class="bad">缺失 · 同上（官网明示"见钉钉群相关说明"）</td></tr>
+    <tr><td>P1</td><td>钨的 k(T) / ρ_e(T) / c_p(T) 官方推荐拟合式</td><td class="bad">缺失 · 原文要求"自行搜寻"，可能不提供 → 需自建并声明来源</td></tr>
+    <tr><td>P1</td><td>"温度分布均匀性"的定义式</td><td class="bad">缺失 · 答疑</td></tr>
+    <tr><td>P2</td><td>寿命的积分/外推方法</td><td class="bad">缺失 · 答疑，或自行提出并声明</td></tr>
+    <tr><td>P2</td><td>官方初始几何 STEP 文件</td><td class="bad">缺失 · 官网无附件，可向官方索取</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">证据是否足够制定第九阶段技术路线？</h3>
+  <table>
+    <tr><th style="width:34%">层</th><th style="width:16%">是否足够</th><th>说明</th></tr>
+    <tr><td>研究对象 / 初始结构 / 材料 / 尺寸 / 分辨率</td><td class="ok">✅ 足够</td><td>全部有官方原文，可立即冻结为设计域规格</td></tr>
+    <tr><td>目标函数 / 约束 / 评分口径</td><td class="warn">⚠️ 基本足够</td><td>3 处口径 <code>UNCLEAR</code>，影响数值可比性</td></tr>
+    <tr><td>运行点（100 V 是否自洽）</td><td class="bad">❌ 不足</td><td>量级差 2.5×10⁴；不确认则任何温度/寿命/辐射数值都不可比</td></tr>
+  </table>
+  <p style="margin-bottom:0"><strong>因此</strong>：<span class="ok">可以</span>制定设计空间规格、物理场清单、约束形式、交付物清单、算法对比框架；<span class="bad">不可以</span>现在定性能目标值、500 次预算下 RL 可行性、代理模型 vs 直接 RL 的取舍；<span class="bad">不建议</span>现在写三维求解器 —— 物理标定点还不自洽，此时写码等于把错误固化进代码（v2 对流 bug、v3 功率随网格漂移 52 % 都是这么来的）。</p>
+</div>
+
+<!-- ============================================================ 8 -->
+<h2 id="a8">8. 文件清单</h2>
+
+<div class="card">
+  <table>
+    <tr><th style="width:40%">路径</th><th>内容</th></tr>
+    <tr><td><code>original/</code></td><td>4 张原始图片（正图 + 3 张站点素材），逐字节保存</td></tr>
+    <tr><td><code>raw/</code></td><td>页面 HTML、页面纯文本、<code>page_manifest.json</code>（URL / 尺寸 / SHA256 / 下载日期）</td></tr>
+    <tr><td><code>crops/part_001…026.png</code></td><td>26 张原分辨率切图</td></tr>
+    <tr><td><code>crops/detail/</code></td><td>24 张示意图与关键表格的原分辨率放大图（含 2×/3× 副本）</td></tr>
+    <tr><td><code>index/contact_sheet.png</code></td><td>总览缩略图（<strong>仅用于定位</strong>，不可用于读细节）</td></tr>
+    <tr><td><code>index/crop_index.json</code></td><td>每张切图的原图精确像素坐标</td></tr>
+    <tr><td><code>index/reading_log.md</code></td><td>逐张阅读状态（READ / PARTIAL / UNREADABLE / NOT_VIEWED）</td></tr>
+    <tr><td><code>index/curve_measurement.json</code></td><td>图中曲线的周期/幅度像素测量</td></tr>
+    <tr><td><code>index/sanity_check.json</code></td><td>几何、欧姆、蒸发三组量级自检</td></tr>
+    <tr><td><code>official_transcription.md</code></td><td>官方原文逐字转录（11 章节 + 16 字段提取）</td></tr>
+    <tr><td><code>morphology_analysis.md</code></td><td>形貌分析（5 个问题）</td></tr>
+    <tr><td><code>scoring_analysis.md</code></td><td>评分标准逐项分析</td></tr>
+    <tr><td><code>project_gap_analysis.md</code></td><td>现有工程偏差审计（20 项 KEEP/ADAPT/REPLACE）</td></tr>
+    <tr><td><code>fetch_official.py</code> · <code>crop_official.py</code> · <code>crop_detail.py</code> · <code>measure_curve.py</code> · <code>sanity_check.py</code></td><td>全部可复现脚本</td></tr>
+  </table>
+</div>
+
+<footer>
+  本报告全部结论均可回指到原图像素或官方原文句子；无法核实处标注 UNKNOWN。未取得的官方材料已在 §2 逐项列明，未作推测性补全。<br>
+  生成时间 2026-11-23 · 数据来源 <code>univ.ciciec.com/nd.jsp?id=1010</code> · 正图 SHA256 <code>23dcf541…6962d9e</code>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "image": ".\\runs\\official_rl_train\\voxel_edit_01_s0_smoke_abb5ce\\final_shape.png",
+  "mask": ".\\runs\\official_rl_train\\voxel_edit_01_s0_smoke_abb5ce\\best_screen_mask.npy",
+  "geometry_hash_sha256": "190e870ece362204d72f",
+  "shape": [
+    80,
+    80,
+    150
+  ],
+  "cells": 296400,
+  "camera": {
+    "elev": 35.264,
+    "azim": -45.0
+  },
+  "source": "sac_engineering seed 0 | 0.1 mm edit voxel",
+  "feasibility": "SCREEN_ONLY",
+  "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+}

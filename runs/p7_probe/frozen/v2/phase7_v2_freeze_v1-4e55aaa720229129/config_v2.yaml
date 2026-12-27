@@ -1,0 +1,382 @@
+{
+  "benchmark": {
+    "amortization_tasks": [
+      1,
+      5,
+      20
+    ],
+    "backend": "fast",
+    "beso_exchanges": 3,
+    "beso_iter": 6,
+    "cma_es_max_evals": 80,
+    "evaluate_binary": true,
+    "heat_load_cases": [
+      1.0,
+      0.7,
+      1.4
+    ],
+    "include_unseen_convection": true,
+    "include_unseen_position": true,
+    "methods": [
+      "Full Solid",
+      "Volume-Matched Baseline",
+      "Original",
+      "SIMP-MMA",
+      "MultiStart-MMA",
+      "SIMP+Binary",
+      "RobustSIMP",
+      "BESO",
+      "CMA-ES",
+      "Random Search",
+      "RandomSearch+Local",
+      "SAC",
+      "SAC+Local",
+      "SAC+MMA"
+    ],
+    "mma_local_iter": 15,
+    "n_seeds": 3,
+    "rl_max_evals": 80,
+    "robust_delta": 0.1,
+    "robust_iter": 8,
+    "sac_checkpoint": "",
+    "train_case_factor": 1.0,
+    "unseen_h_factor": 0.6,
+    "unseen_position_window": [
+      0.45,
+      0.85,
+      0.05,
+      0.2
+    ]
+  },
+  "comsol": {
+    "backend": "mph",
+    "cache_enabled": true,
+    "comsol_root": "",
+    "require_modules": [
+      "Heat Transfer",
+      "Solid Mechanics"
+    ],
+    "single_process": true,
+    "timeout_s": 300,
+    "version_expected": "6.0",
+    "workers": 1
+  },
+  "geometry": {
+    "clamp_window": [
+      0.0,
+      0.05,
+      0.0,
+      1.0
+    ],
+    "design_window": [
+      0.2,
+      0.8,
+      0.15,
+      0.85
+    ],
+    "eval_window": [
+      0.25,
+      0.75,
+      0.9,
+      0.98
+    ],
+    "fixed_solid_border": 0.04,
+    "kind": "rectangle",
+    "length": 0.12,
+    "nx": 41,
+    "ny": 29,
+    "source_window": [
+      0.3,
+      0.7,
+      0.05,
+      0.2
+    ],
+    "thickness": 0.005,
+    "width": 0.08
+  },
+  "phase6": {
+    "cold_band": 0.0057143,
+    "design_x": [
+      0.018,
+      0.102
+    ],
+    "eval_objective": "excess",
+    "insulation_factors": [
+      1.0,
+      0.1,
+      0.01,
+      0.0001,
+      1e-06
+    ],
+    "mesh_nx": [
+      21,
+      41,
+      61,
+      81,
+      121,
+      161
+    ],
+    "n_iter": 8,
+    "per_iter": 4,
+    "seed": 0,
+    "simp_iter": 10,
+    "source_rect": [
+      0.036,
+      0.084,
+      0.0114286,
+      0.0228571
+    ],
+    "target_sweep": [
+      300.0,
+      305.0,
+      310.0,
+      315.0,
+      320.0,
+      330.0,
+      340.0,
+      350.0,
+      360.0,
+      380.0
+    ],
+    "volume_cap_design": 0.35,
+    "volume_matched_seeds": 3,
+    "volume_sweep": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.65,
+      0.8,
+      1.0
+    ]
+  },
+  "phase7": {
+    "barrier_i": [
+      8,
+      10
+    ],
+    "barrier_j": [
+      4,
+      8
+    ],
+    "base_i": [
+      0,
+      27
+    ],
+    "base_j": [
+      0,
+      1
+    ],
+    "beso_iter": 30,
+    "boss_i": [
+      17,
+      21
+    ],
+    "boss_j": [
+      8,
+      13
+    ],
+    "clearance_i": [
+      26,
+      27
+    ],
+    "cmaes_evals": 240,
+    "cold_i": [
+      28,
+      30
+    ],
+    "design_i": [
+      1,
+      27
+    ],
+    "design_j": [
+      4,
+      19
+    ],
+    "device_i": [
+      1,
+      25
+    ],
+    "device_j": [
+      2,
+      3
+    ],
+    "displacement_limit_m": 0.0002,
+    "duct_i": [
+      24,
+      25
+    ],
+    "duct_j": [
+      15,
+      19
+    ],
+    "eval_on_device_top": true,
+    "finest_cells": 240,
+    "fixed_volume_design": 0.15,
+    "lattice_cells": [
+      30,
+      20
+    ],
+    "mesh_cells": [
+      30,
+      60,
+      120,
+      240
+    ],
+    "multistart_starts": 4,
+    "n_iter": 10,
+    "objective": "hotspot",
+    "per_iter": 5,
+    "power_ratio_sweep": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "power_scale_sweep": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "q_source1": 1875000.0,
+    "q_source2": 1875000.0,
+    "seed": 0,
+    "side_i": [
+      0,
+      0
+    ],
+    "side_j": [
+      2,
+      19
+    ],
+    "simp_iter": 45,
+    "source1_i": [
+      2,
+      7
+    ],
+    "source2_i": [
+      12,
+      17
+    ],
+    "trench_i": [
+      8,
+      10
+    ],
+    "uniformity_limit_K": 15.0,
+    "verify_cells": 120,
+    "volume_cap_design": 0.15,
+    "volume_caps": [
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "working_cells": 60
+  },
+  "physics": {
+    "E_solid": 200000000000.0,
+    "E_void": 200000000.0,
+    "T_ref": 300.0,
+    "alpha": 1.2e-05,
+    "ambient_T": 300.0,
+    "convection_enabled": true,
+    "convection_h": 250.0,
+    "dirichlet_T": 300.0,
+    "dirichlet_window": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "flux_value": 0.0,
+    "flux_window": null,
+    "k_solid": 180.0,
+    "k_void": 0.2,
+    "legacy_convection_row0": false,
+    "max_iter": 5000,
+    "poisson": 0.3,
+    "rtol": 1e-10,
+    "solver": "spsolve",
+    "source_area_weighting": false,
+    "structural_plane": "stress",
+    "target_T": 320.0,
+    "volumetric_heat": 500000.0
+  },
+  "provenance": "DEMO / NOT OFFICIAL",
+  "rl": {
+    "action_scale": 0.15,
+    "basis_kind": "gaussian_rbf",
+    "batch_size": 128,
+    "buffer_size": 100000,
+    "checkpoint_every": 2000,
+    "device": "auto",
+    "episode_length": 20,
+    "eval_cost": 0.01,
+    "eval_freq": 2000,
+    "gradient_steps": 1,
+    "learning_rate": 0.0003,
+    "n_basis": 24,
+    "seed": 0,
+    "solid_local_action": true,
+    "stress_limit": 200000000.0,
+    "tensorboard": true,
+    "terminal_bonus": 2.0,
+    "total_timesteps": 20000,
+    "train_freq": 1,
+    "use_solid_env": true,
+    "volume_tol": 0.02,
+    "w_improvement": 10.0,
+    "w_stress": 5.0,
+    "w_volume": 5.0,
+    "z_max": 1.0,
+    "z_min": -1.0
+  },
+  "simp": {
+    "beta_steps": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "continuation": true,
+    "filter_radius": 2.0,
+    "max_iter": 40,
+    "min_feature_cells": 2,
+    "mma_asymptote": 0.6,
+    "move_limit": 0.2,
+    "objective": "rmse",
+    "p_e": 3.0,
+    "p_k": 3.0,
+    "penalty_steps": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "projection_beta": 4.0,
+    "projection_eta": 0.5,
+    "volume_fraction": 0.45
+  },
+  "surrogate": {
+    "batch_size": 64,
+    "device": "auto",
+    "group_fraction": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "hidden": [
+      128,
+      128
+    ],
+    "lr": 0.001,
+    "max_epochs": 200,
+    "n_ensemble": 3,
+    "patience": 20,
+    "seed": 0,
+    "weight_decay": 1e-05
+  }
+}

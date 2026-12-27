@@ -1,0 +1,54 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "physical_model_version": "heat_fv_v1+thermoelastic_cst_v1",
+  "fixed_parameters": {
+    "p_eval": 3.0,
+    "beta_eval": 4.0,
+    "objective": "rmse",
+    "reference_full_volume_fraction": 0.27825396825396825,
+    "reference_source": "original_field_fallback",
+    "seed": 0
+  },
+  "rows": [
+    {
+      "design": "FullSolid",
+      "binary_rmse_K": 19.872228358170275,
+      "temperature_std_K": 0.0025401449820446204,
+      "temperature_range_K": 0.008288635821315893,
+      "max_von_mises_stress_Pa": 569305.910390866,
+      "max_displacement_m": 1.9276242389936202e-07,
+      "volume_fraction": 0.9873015873015873,
+      "feasibility_status": "FAIL",
+      "pde_calls": 2,
+      "wall_time_seconds": 0.40245980001054704,
+      "physics_backend": "fast_fv_python"
+    },
+    {
+      "design": "VolumeMatchedBaseline",
+      "binary_rmse_K": 43.28634170304441,
+      "temperature_std_K": 0.030165649475470683,
+      "temperature_range_K": 0.09855241473542264,
+      "max_von_mises_stress_Pa": 13386614.592551943,
+      "max_displacement_m": 9.335981391654833e-05,
+      "volume_fraction": 0.27936507936507937,
+      "feasibility_status": "FAIL",
+      "pde_calls": 2,
+      "wall_time_seconds": 0.008224100107327104,
+      "physics_backend": "fast_fv_python"
+    },
+    {
+      "design": "Original",
+      "binary_rmse_K": 33.40293592457372,
+      "temperature_std_K": 0.02504073980296779,
+      "temperature_range_K": 0.07023898647094029,
+      "max_von_mises_stress_Pa": 12898575.232723823,
+      "max_displacement_m": 7.907133277637518e-05,
+      "volume_fraction": 0.1111111111111111,
+      "feasibility_status": "PASS",
+      "pde_calls": 2,
+      "wall_time_seconds": 0.008214900037273765,
+      "physics_backend": "fast_fv_python"
+    }
+  ],
+  "note": "FullSolid / VolumeMatchedBaseline / Original evaluated with the SAME unified protocol (real binary PDE re-solve, fixed p_eval/beta_eval). VolumeMatched uses the optimised binary design's full-field volume so layout gains are not material gains. All metrics DEMO / NOT OFFICIAL."
+}

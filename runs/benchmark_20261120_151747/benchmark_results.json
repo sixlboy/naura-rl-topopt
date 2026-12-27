@@ -1,0 +1,62 @@
+[
+  {
+    "method": "Original",
+    "seed": 0,
+    "temperature_std_K": 0.01898492991824022,
+    "temperature_rmse_K": 43.15883816870856,
+    "temperature_range_K": 0.05344896262494103,
+    "volume_fraction": 0.27825396825396825,
+    "max_stress_Pa": null,
+    "max_displacement_m": null,
+    "feasible": true,
+    "fem_calls": 1,
+    "wall_time_s": 0.0031754999654367566,
+    "evaluation_precision": "FAST-DEMO",
+    "provenance": "DEMO / NOT OFFICIAL"
+  },
+  {
+    "method": "SIMP-MMA",
+    "seed": 0,
+    "temperature_std_K": 0.0362677492468488,
+    "temperature_rmse_K": 43.314283649972445,
+    "temperature_range_K": 0.10098607267099169,
+    "volume_fraction": 0.2631006519292619,
+    "max_stress_Pa": null,
+    "max_displacement_m": null,
+    "feasible": true,
+    "fem_calls": 1,
+    "wall_time_s": 0.13681380008347332,
+    "evaluation_precision": "FAST-DEMO",
+    "provenance": "DEMO / NOT OFFICIAL"
+  },
+  {
+    "method": "CMA-ES",
+    "seed": 0,
+    "temperature_std_K": 0.01479133322761972,
+    "temperature_rmse_K": 15.255776342545058,
+    "temperature_range_K": 0.0485096843528936,
+    "volume_fraction": 0.40362705504671,
+    "max_stress_Pa": null,
+    "max_displacement_m": null,
+    "feasible": true,
+    "fem_calls": 14,
+    "wall_time_s": 0.04003780009225011,
+    "evaluation_precision": "FAST-DEMO",
+    "provenance": "DEMO / NOT OFFICIAL"
+  },
+  {
+    "method": "SAC+MMA",
+    "seed": 0,
+    "temperature_std_K": 0.02609981099640734,
+    "temperature_rmse_K": 43.131986561280556,
+    "temperature_range_K": 0.0904301947484214,
+    "volume_fraction": 0.2534974453428282,
+    "max_stress_Pa": null,
+    "max_displacement_m": null,
+    "feasible": true,
+    "fem_calls": 13,
+    "wall_time_s": 0.0636287999805063,
+    "evaluation_precision": "FAST-DEMO",
+    "provenance": "DEMO / NOT OFFICIAL"
+  }
+]

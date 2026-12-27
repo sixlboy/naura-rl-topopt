@@ -1,0 +1,19 @@
+{
+  "items": {
+    "源码": false,
+    "配置文件": false,
+    "README": false,
+    "PROJECT_STATUS": false,
+    "MPH模型": false,
+    "STEP实体": false,
+    "STL网格": false,
+    "日志": false,
+    "曲线图": false,
+    "说明文档": false,
+    "视频素材": false
+  },
+  "n_present": 0,
+  "n_total": 11,
+  "provenance": "DEMO / NOT OFFICIAL",
+  "note": "MPH/STEP/视频 缺失属预期（COMSOL/CAD 未安装，BLOCKED）。"
+}

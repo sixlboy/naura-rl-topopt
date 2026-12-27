@@ -1,0 +1,165 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/v6_experiments
+
+# v6: same start, same physics, same 400-step budget and the SAME five real
+# 100 V re-checks as the v5 arms, so the only differences are (a) the action
+# mechanism and (b) the learning objective.
+#
+#   v6_sac_rad_*        radiation-sensitive action + v6 radiation objective
+#   v6_sac_rad_v5obj_*  radiation-sensitive action + v5 objective (ablation:
+#                       isolates how much of any gain is the ACTION alone)
+#
+# The v5 arms (local_random / sac_original / sac_topology) are reused from
+# runs/official_rl_train/v5_experiments_topology_fixed, v5_experiments_original_full,
+# v5_experiments_global_short and v5_experiments; the analysis script states
+# that reuse explicitly.
+compute:
+  root: runs
+  device: auto
+  lr: 0.0003
+  batch_size: 64
+  updates_per_step: 1
+  warmup_steps: 48
+  tau: 0.005
+  gamma: 0.99
+  aux_weight: 0.05
+  checkpoint_every: 100
+  thermal_period: 200
+  official_eval_period: 100
+  official_eval_n_rays: 16
+  official_eval_n_outer: 10
+  official_eval_tol_K: 0.5
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: true
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: true
+  max_pde_error_rate: 1.0
+  repeat_window: 400
+  # analysis needs the per-step log; a normal production run defaults to minimal
+  output_level: debug
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 400
+
+runs:
+  - name: v6_sac_rad_s0
+    method: sac_b2_v3
+    seed: 0
+    total_steps: 400
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    allow_topology_change: false
+    bridge_thresh: 8
+    v6_objective: true
+    v6_direction_model: data/radiation_dataset/direction_model.json
+    w_v6_band1: 2.0
+    w_v6_direction: 0.15
+    v6_margin_guard_K: 150
+    v6_use_heat_prior: true
+    v6_band1_scale_pct: 3.0
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+  - name: v6_sac_rad_s1
+    method: sac_b2_v3
+    seed: 1
+    total_steps: 400
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    allow_topology_change: false
+    bridge_thresh: 8
+    v6_objective: true
+    v6_direction_model: data/radiation_dataset/direction_model.json
+    w_v6_band1: 2.0
+    w_v6_direction: 0.15
+    v6_margin_guard_K: 150
+    v6_use_heat_prior: true
+    v6_band1_scale_pct: 3.0
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+  - name: v6_sac_rad_s2
+    method: sac_b2_v3
+    seed: 2
+    total_steps: 400
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    allow_topology_change: false
+    bridge_thresh: 8
+    v6_objective: true
+    v6_direction_model: data/radiation_dataset/direction_model.json
+    w_v6_band1: 2.0
+    w_v6_direction: 0.15
+    v6_margin_guard_K: 150
+    v6_use_heat_prior: true
+    v6_band1_scale_pct: 3.0
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+  - name: v6_sac_rad_v5obj_s0
+    method: sac_b2_v3
+    seed: 0
+    total_steps: 400
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    allow_topology_change: false
+    bridge_thresh: 8
+    v5_objective: true
+    w_band1: 1.0
+    w_uniformity: 0.25
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+  - name: v6_sac_rad_v5obj_s1
+    method: sac_b2_v3
+    seed: 1
+    total_steps: 400
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    allow_topology_change: false
+    bridge_thresh: 8
+    v5_objective: true
+    w_band1: 1.0
+    w_uniformity: 0.25
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+  - name: v6_sac_rad_v5obj_s2
+    method: sac_b2_v3
+    seed: 2
+    total_steps: 400
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    action_mode: radiation_sensitive
+    allow_topology_change: false
+    bridge_thresh: 8
+    v5_objective: true
+    w_band1: 1.0
+    w_uniformity: 0.25
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json

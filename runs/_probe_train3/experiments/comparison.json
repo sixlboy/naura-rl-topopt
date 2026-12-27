@@ -1,0 +1,318 @@
+{
+  "schema": "official_rl.comparison/1",
+  "equal_budget_steps": 24,
+  "fairness": {
+    "same_action_space": true,
+    "same_physics_evaluator": true,
+    "same_curriculum_proportions": true,
+    "same_step_budget_at_comparison": true,
+    "note": "all methods use the same 12-D hierarchical action space, the same L1 SCREEN_ONLY isothermal PDE and the same 300 W diagnostic / official 100 V re-checks; the 'equal_budget' table truncates every run at the same step count"
+  },
+  "equal_budget": [
+    {
+      "run": "smoke_sac_full",
+      "method": "sac_full",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.00024213000923237126,
+      "screen_R_median_Ohm": 0.00023417544232014775,
+      "valid_action_ratio": 0.6667,
+      "n_gradient_updates": 21,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 19.686,
+      "n_distinct_geometry_candidates": 16,
+      "device": "cuda",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 2.365,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 2.048,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:aee4ae3ac6d75db9c6fb77ba5a49b51d",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_sac_full\\best_design.npy"
+      },
+      "trained_weights": "runs\\_probe_train3\\official_rl_train\\smoke_sac_full\\checkpoints\\final.pt"
+    },
+    {
+      "run": "smoke_random",
+      "method": "random",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.0016091746270774307,
+      "screen_R_median_Ohm": 0.0009076131637760928,
+      "valid_action_ratio": 0.7083,
+      "n_gradient_updates": 0,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 15.132,
+      "n_distinct_geometry_candidates": 17,
+      "device": "cpu-numpy",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 1.5,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 1.582,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:9aa1aeedb77e28bf7a7d0469a3e25bcf",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_random\\best_design.npy"
+      },
+      "trained_weights": null
+    },
+    {
+      "run": "smoke_global",
+      "method": "global_search",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.00047208496633448086,
+      "screen_R_median_Ohm": 0.00015693245227516354,
+      "valid_action_ratio": 0.9583,
+      "n_gradient_updates": 0,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 38.726,
+      "n_distinct_geometry_candidates": 23,
+      "device": "cpu-numpy",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 2.602,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 2.797,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:bf6e3d05de0b7ee4b4063527b28d58a1",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_global\\best_design.npy"
+      },
+      "trained_weights": null
+    },
+    {
+      "run": "smoke_sac_standard",
+      "method": "sac_standard",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.00024213000923237126,
+      "screen_R_median_Ohm": 0.00023417544232014775,
+      "valid_action_ratio": 0.6667,
+      "n_gradient_updates": 21,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 17.673,
+      "n_distinct_geometry_candidates": 16,
+      "device": "cuda",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 1.913,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 2.059,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:aee4ae3ac6d75db9c6fb77ba5a49b51d",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_sac_standard\\best_design.npy"
+      },
+      "trained_weights": "runs\\_probe_train3\\official_rl_train\\smoke_sac_standard\\checkpoints\\final.pt"
+    }
+  ],
+  "final_budget": [
+    {
+      "run": "smoke_sac_full",
+      "method": "sac_full",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.00024213000923237126,
+      "screen_R_median_Ohm": 0.00023417544232014775,
+      "valid_action_ratio": 0.6667,
+      "n_gradient_updates": 21,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 19.686,
+      "n_distinct_geometry_candidates": 16,
+      "device": "cuda",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 2.365,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 2.048,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:aee4ae3ac6d75db9c6fb77ba5a49b51d",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_sac_full\\best_design.npy"
+      },
+      "trained_weights": "runs\\_probe_train3\\official_rl_train\\smoke_sac_full\\checkpoints\\final.pt"
+    },
+    {
+      "run": "smoke_random",
+      "method": "random",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.0016091746270774307,
+      "screen_R_median_Ohm": 0.0009076131637760928,
+      "valid_action_ratio": 0.7083,
+      "n_gradient_updates": 0,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 15.132,
+      "n_distinct_geometry_candidates": 17,
+      "device": "cpu-numpy",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 1.5,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 1.582,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:9aa1aeedb77e28bf7a7d0469a3e25bcf",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_random\\best_design.npy"
+      },
+      "trained_weights": null
+    },
+    {
+      "run": "smoke_global",
+      "method": "global_search",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.00047208496633448086,
+      "screen_R_median_Ohm": 0.00015693245227516354,
+      "valid_action_ratio": 0.9583,
+      "n_gradient_updates": 0,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 38.726,
+      "n_distinct_geometry_candidates": 23,
+      "device": "cpu-numpy",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 2.602,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 2.797,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:bf6e3d05de0b7ee4b4063527b28d58a1",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_global\\best_design.npy"
+      },
+      "trained_weights": null
+    },
+    {
+      "run": "smoke_sac_standard",
+      "method": "sac_standard",
+      "seed": 0,
+      "status": "TRAINED",
+      "stop_reason": null,
+      "steps": 24,
+      "best_screen_R_Ohm": 0.00024213000923237126,
+      "screen_R_median_Ohm": 0.00023417544232014775,
+      "valid_action_ratio": 0.6667,
+      "n_gradient_updates": 21,
+      "n_official_100v_evals": 3,
+      "n_official_feasible": 0,
+      "official_statuses": [
+        "OVER_TEMPERATURE"
+      ],
+      "pde_calls": 24,
+      "wall_seconds_to_budget": 17.673,
+      "n_distinct_geometry_candidates": 16,
+      "device": "cuda",
+      "physics_cost": {
+        "official_100v_solves": 3,
+        "official_100v_seconds": 1.913,
+        "diagnostic_300w_solves": 3,
+        "diagnostic_300w_seconds": 2.059,
+        "screen_pde_per_step": 1,
+        "n_env_steps": 24,
+        "note": "counts only solves actually executed by this runner; no surrogate calls are counted as physics"
+      },
+      "best_structure": {
+        "geometry_hash": "sha256:aee4ae3ac6d75db9c6fb77ba5a49b51d",
+        "n_cells": 296400,
+        "mask_npy": "runs\\_probe_train3\\official_rl_train\\smoke_sac_standard\\best_design.npy"
+      },
+      "trained_weights": "runs\\_probe_train3\\official_rl_train\\smoke_sac_standard\\checkpoints\\final.pt"
+    }
+  ],
+  "ranking_equal_budget_best_screen_R": [
+    "smoke_random",
+    "smoke_global",
+    "smoke_sac_full",
+    "smoke_sac_standard"
+  ],
+  "ranking_equal_budget_valid_action_ratio": [
+    "smoke_global",
+    "smoke_random",
+    "smoke_sac_full",
+    "smoke_sac_standard"
+  ],
+  "official_feasible_structures_total": 0,
+  "caveat": "best_screen_R is a SCREEN_ONLY coarse-lattice quantity, not an official performance metric. No official score is produced while radiation / lifetime are UNVERIFIED and no 100 V candidate converges below the 3000 degC limit.",
+  "generated_at": "2026-11-24 08:28:02"
+}

@@ -1,0 +1,362 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "physics_diag_version": "phase5_physics_diag_v1",
+  "physical_model": {
+    "k_solid": 180.0,
+    "k_void": 0.2,
+    "volumetric_heat": 500000.0,
+    "dirichlet_T": 300.0,
+    "dirichlet_window": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "convection_h": 250.0,
+    "ambient_T": 300.0,
+    "convection_enabled": true,
+    "flux_window": null,
+    "flux_value": 0.0,
+    "target_T": 320.0,
+    "E_solid": 200000000000.0,
+    "E_void": 200000000.0,
+    "poisson": 0.3,
+    "alpha": 1.2e-05,
+    "T_ref": 300.0,
+    "structural_plane": "stress",
+    "solver": "spsolve",
+    "rtol": 1e-10,
+    "max_iter": 5000
+  },
+  "geometry": {
+    "geometry_kind": "rectangle",
+    "provenance": "DEMO / NOT OFFICIAL",
+    "nx": 41,
+    "ny": 29,
+    "domain_m": [
+      0.12,
+      0.08
+    ],
+    "n_design_nodes": 475,
+    "n_fixed_solid": 126,
+    "n_fixed_void": 12,
+    "n_source": 68,
+    "n_eval": 42,
+    "n_clamp": 87
+  },
+  "target_T_K": 320.0,
+  "objective_decomposition": {
+    "Original": {
+      "continuous": {
+        "mean_K": 382.73910863225353,
+        "std_K": 0.023037865581619292,
+        "range_K": 0.08100518538356027,
+        "rmse_K": 62.73911286201745,
+        "bias_K": 62.73910863225353,
+        "volume_fraction": 0.285744322960471
+      },
+      "binary": {
+        "mean_K": 382.09210777910204,
+        "std_K": 0.01783518211606394,
+        "range_K": 0.06439333410793324,
+        "rmse_K": 62.09211034056856,
+        "bias_K": 62.09210777910204,
+        "volume_fraction": 0.10597140454163162
+      }
+    },
+    "FullSolid": {
+      "continuous": {
+        "mean_K": 300.14341260818793,
+        "std_K": 0.0026173912922620906,
+        "range_K": 0.009180256496279071,
+        "rmse_K": 19.85658756431752,
+        "bias_K": -19.85658739181207,
+        "volume_fraction": 0.9899074852817493
+      },
+      "binary": {
+        "mean_K": 300.14341260818793,
+        "std_K": 0.0026173912922620906,
+        "range_K": 0.009180256496279071,
+        "rmse_K": 19.85658756431752,
+        "bias_K": -19.85658739181207,
+        "volume_fraction": 0.9899074852817493
+      }
+    },
+    "VolumeMatched": {
+      "continuous": {
+        "mean_K": 382.2949849661828,
+        "std_K": 0.018881770010989205,
+        "range_K": 0.07179890251160259,
+        "rmse_K": 62.29498782773926,
+        "bias_K": 62.294984966182824,
+        "volume_fraction": 0.28595458368376786
+      },
+      "binary": {
+        "mean_K": 382.2949849661828,
+        "std_K": 0.018881770010989205,
+        "range_K": 0.07179890251160259,
+        "rmse_K": 62.29498782773926,
+        "bias_K": 62.294984966182824,
+        "volume_fraction": 0.28595458368376786
+      }
+    }
+  },
+  "eval_surface_audit": {
+    "n_eval_nodes": 42,
+    "n_in_fixed_solid": 0,
+    "n_in_fixed_void": 0,
+    "n_in_design": 0,
+    "n_in_free_design": 0,
+    "original_density_values_at_eval": [
+      0.0
+    ],
+    "optimiser_can_modify_eval_surface": false,
+    "interpretation": "eval nodes are background void (k_void~0.2), thermally isolated; adding material to the DESIGN domain conducts  MORE source heat onto this isolated surface -> hotter, so RMSE vs a cooler target worsens."
+  },
+  "full_field_density_scan": [
+    {
+      "mean_K": 409.9000986156023,
+      "std_K": 1.7682085048963565,
+      "range_K": 5.441830560431242,
+      "rmse_K": 89.91748602141752,
+      "bias_K": 89.9000986156023,
+      "volume_fraction": 0.04999999999999999,
+      "rho": 0.05
+    },
+    {
+      "mean_K": 364.3760517101426,
+      "std_K": 1.0357614195022455,
+      "range_K": 3.1876546970316326,
+      "rmse_K": 44.38813768451407,
+      "bias_K": 44.376051710142576,
+      "volume_fraction": 0.09999999999999998,
+      "rho": 0.1
+    },
+    {
+      "mean_K": 330.30399955315494,
+      "std_K": 0.4875681679756096,
+      "range_K": 1.500537605964496,
+      "rmse_K": 10.315528561825582,
+      "bias_K": 10.303999553154938,
+      "volume_fraction": 0.14999999999999997,
+      "rho": 0.15
+    },
+    {
+      "mean_K": 326.10896733688827,
+      "std_K": 0.4200733091302348,
+      "range_K": 1.2928157312429676,
+      "rmse_K": 6.123393136832821,
+      "bias_K": 6.10896733688827,
+      "volume_fraction": 0.16,
+      "rho": 0.16
+    },
+    {
+      "mean_K": 319.5820517096598,
+      "std_K": 0.315060230267701,
+      "range_K": 0.9696279509460624,
+      "rmse_K": 0.5233963336656147,
+      "bias_K": -0.41794829034017766,
+      "volume_fraction": 0.17999999999999997,
+      "rho": 0.18
+    },
+    {
+      "mean_K": 314.9231106198374,
+      "std_K": 0.24010143257281627,
+      "range_K": 0.7389350915125306,
+      "rmse_K": 5.082563770021057,
+      "bias_K": -5.076889380162584,
+      "volume_fraction": 0.19999999999999996,
+      "rho": 0.2
+    },
+    {
+      "mean_K": 304.8371828512262,
+      "std_K": 0.07782657126713433,
+      "range_K": 0.23951870651109175,
+      "rmse_K": 15.163016878653906,
+      "bias_K": -15.162817148773797,
+      "volume_fraction": 0.29999999999999993,
+      "rho": 0.3
+    },
+    {
+      "mean_K": 301.4742896170952,
+      "std_K": 0.0237201919968087,
+      "range_K": 0.07300115645313099,
+      "rmse_K": 18.525725568483836,
+      "bias_K": -18.525710382904776,
+      "volume_fraction": 0.4500000000000002,
+      "rho": 0.45
+    },
+    {
+      "mean_K": 300.6263327024225,
+      "std_K": 0.010077213990847378,
+      "range_K": 0.031013588560199423,
+      "rmse_K": 19.373669918409064,
+      "bias_K": -19.373667297577526,
+      "volume_fraction": 0.5999999999999999,
+      "rho": 0.6
+    },
+    {
+      "mean_K": 300.1358334691284,
+      "std_K": 0.0021854565952720336,
+      "range_K": 0.006725951411851838,
+      "rmse_K": 19.864166651093655,
+      "bias_K": -19.864166530871614,
+      "volume_fraction": 1.0,
+      "rho": 1.0
+    }
+  ],
+  "design_domain_fill_scan": [
+    {
+      "mean_K": 382.09210777910204,
+      "std_K": 0.01783518211606394,
+      "range_K": 0.06439333410793324,
+      "rmse_K": 62.09211034056856,
+      "bias_K": 62.09210777910204,
+      "volume_fraction": 0.10597140454163162,
+      "design_fill_fraction": 0.0,
+      "binary": true
+    },
+    {
+      "mean_K": 382.03934271488896,
+      "std_K": 0.0175666323914968,
+      "range_K": 0.07329084533972718,
+      "rmse_K": 62.039345201912234,
+      "bias_K": 62.03934271488896,
+      "volume_fraction": 0.14634146341463414,
+      "design_fill_fraction": 0.1,
+      "binary": true
+    },
+    {
+      "mean_K": 382.0667758185449,
+      "std_K": 0.017349873804894347,
+      "range_K": 0.07128601247472943,
+      "rmse_K": 62.06677824349858,
+      "bias_K": 62.0667758185449,
+      "volume_fraction": 0.18587047939444912,
+      "design_fill_fraction": 0.2,
+      "binary": true
+    },
+    {
+      "mean_K": 382.135572520092,
+      "std_K": 0.017638665867049357,
+      "range_K": 0.07097500178434757,
+      "rmse_K": 62.13557502367022,
+      "bias_K": 62.13557252009201,
+      "volume_fraction": 0.2253994953742641,
+      "design_fill_fraction": 0.3,
+      "binary": true
+    },
+    {
+      "mean_K": 382.19912811105155,
+      "std_K": 0.023527608040906853,
+      "range_K": 0.09521752977985898,
+      "rmse_K": 62.19913256085928,
+      "bias_K": 62.19912811105155,
+      "volume_fraction": 0.2657695542472666,
+      "design_fill_fraction": 0.4,
+      "binary": true
+    },
+    {
+      "mean_K": 382.2149318592371,
+      "std_K": 0.02396254094547017,
+      "range_K": 0.0961774472573893,
+      "rmse_K": 62.21493647391184,
+      "bias_K": 62.21493185923708,
+      "volume_fraction": 0.30613961312026916,
+      "design_fill_fraction": 0.5,
+      "binary": true
+    },
+    {
+      "mean_K": 382.54364092777257,
+      "std_K": 0.0279972370129355,
+      "range_K": 0.107941180913258,
+      "rmse_K": 62.54364719415901,
+      "bias_K": 62.54364092777257,
+      "volume_fraction": 0.38519764507989906,
+      "design_fill_fraction": 0.7,
+      "binary": true
+    },
+    {
+      "mean_K": 383.0019502239594,
+      "std_K": 0.015585055681130132,
+      "range_K": 0.057282951967749796,
+      "rmse_K": 63.00195215162957,
+      "bias_K": 63.0019502239594,
+      "volume_fraction": 0.5054667788057191,
+      "design_fill_fraction": 1.0,
+      "binary": true
+    }
+  ],
+  "gradient_sign_audit": [
+    {
+      "p": 1.0,
+      "mean_dJ_drho_design": 0.043979979338790255,
+      "frac_positive": 0.888421052631579,
+      "interpretation": "positive dJ/drho => adding material at that node RAISES J"
+    },
+    {
+      "p": 2.0,
+      "mean_dJ_drho_design": 8.795995867758053e-08,
+      "frac_positive": 0.888421052631579,
+      "interpretation": "positive dJ/drho => adding material at that node RAISES J"
+    },
+    {
+      "p": 3.0,
+      "mean_dJ_drho_design": 1.3193993801637089e-13,
+      "frac_positive": 0.888421052631579,
+      "interpretation": "positive dJ/drho => adding material at that node RAISES J"
+    }
+  ],
+  "continuity_objective_conflict": [
+    {
+      "design_fill": 0.1,
+      "J_p1_K": 62.75883620776259,
+      "J_p3_K": 62.11256985624348,
+      "gap_K": -0.6462663515191096
+    },
+    {
+      "design_fill": 0.3,
+      "J_p1_K": 62.92938019723266,
+      "J_p3_K": 62.45113325451395,
+      "gap_K": -0.4782469427187124
+    },
+    {
+      "design_fill": 0.5,
+      "J_p1_K": 62.970980406878844,
+      "J_p3_K": 62.80310934495061,
+      "gap_K": -0.1678710619282313
+    },
+    {
+      "design_fill": 0.7,
+      "J_p1_K": 62.98888940255884,
+      "J_p3_K": 62.94226097591418,
+      "gap_K": -0.04662842664465927
+    },
+    {
+      "design_fill": 1.0,
+      "J_p1_K": 63.00195215162957,
+      "J_p3_K": 63.00195215162957,
+      "gap_K": 0.0
+    }
+  ],
+  "target_reachability": {
+    "target_T_K": 320.0,
+    "uniform_full_field_best_rho": 0.18,
+    "uniform_full_field_mean_K": 319.5820517096598,
+    "note": "a UNIFORM full-field rho near this value reaches target, but it requires material on the eval surface itself, which is NOT in the design domain. Within the design domain the eval surface stays thermally isolated, so target is structurally unreachable."
+  },
+  "identical_protocol": {
+    "same_geometry": true,
+    "same_grid": true,
+    "same_material_interp": true,
+    "same_bc": true,
+    "same_eval_surface": true,
+    "same_rmse_definition": true,
+    "same_volume_statistic": true,
+    "p_eval": 3.0,
+    "beta_eval": 4.0,
+    "volume_constraint_kind": "UPPER BOUND (vol <= volume_fraction)",
+    "note": "all designs re-solved by this module with identical solver instance"
+  },
+  "wall_time_s": 0.8393720001913607
+}

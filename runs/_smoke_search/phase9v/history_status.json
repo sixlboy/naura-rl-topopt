@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "reason": "2 accepted designs animated",
+  "history": "runs\\_smoke_search\\search3d\\history.json",
+  "generated_frames": 2,
+  "artefacts": {
+    "mp4": {
+      "status": "OK",
+      "path": "runs\\_smoke_search\\phase9v\\history.mp4",
+      "fps": 4,
+      "bytes": 55729,
+      "encoder": "PyAV 17.1.0 / libx264"
+    },
+    "gif": {
+      "status": "OK",
+      "path": "runs\\_smoke_search\\phase9v\\history.gif",
+      "fps": 4,
+      "bytes": 86471,
+      "encoder": "Pillow"
+    },
+    "metrics_csv": "runs\\_smoke_search\\phase9v\\history_metrics.csv"
+  },
+  "what_would_unblock": []
+}

@@ -1,0 +1,127 @@
+{
+  "schema": "v9.physics_scan/1",
+  "records": [
+    {
+      "name": "v6best",
+      "status": "OK",
+      "R_Ohm": 31.53131346255984,
+      "P_in_W": 317.1450504375407,
+      "T_max_K": 1674.4512477086841,
+      "T_limit_K": 3273.15,
+      "band1_W": 240.92287991429546,
+      "n_solve_cells": 37249,
+      "path_hops": 31263,
+      "seconds": 60.5
+    },
+    {
+      "name": "thick_close_1",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 5.43293741893757e-05,
+      "P_in_W": 184062491.96141368,
+      "T_max_K": 22041861.482628126,
+      "T_limit_K": 3273.15,
+      "band1_W": 8.667659914187168e+16,
+      "n_solve_cells": 39174,
+      "path_hops": 186,
+      "seconds": 4.6
+    },
+    {
+      "name": "thick_close_2",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 6.464047810311847e-05,
+      "P_in_W": 154701826.0608758,
+      "T_max_K": 27143113.85329851,
+      "T_limit_K": 3273.15,
+      "band1_W": 7.422850988224843e+16,
+      "n_solve_cells": 38035,
+      "path_hops": 0,
+      "seconds": 4.4
+    },
+    {
+      "name": "thick_close_3",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 6.321925430016486e-05,
+      "P_in_W": 158179657.61697406,
+      "T_max_K": 28554941.11311945,
+      "T_limit_K": 3273.15,
+      "band1_W": 9.285429083188891e+16,
+      "n_solve_cells": 39278,
+      "path_hops": 0,
+      "seconds": 4.9
+    },
+    {
+      "name": "thick_close_4",
+      "status": "ERROR:ValueError",
+      "error": "electrode B is not connected to electrode A (open circuit): the structure does not conduct",
+      "path_hops": 0,
+      "seconds": 0.2
+    },
+    {
+      "name": "thick_close_6",
+      "status": "ERROR:ValueError",
+      "error": "electrode B is not connected to electrode A (open circuit): the structure does not conduct",
+      "path_hops": 0,
+      "seconds": 3.9
+    },
+    {
+      "name": "core_r10",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 5.074259209398247e-05,
+      "P_in_W": 197073101.4584169,
+      "T_max_K": 23014753.920522515,
+      "T_limit_K": 3273.15,
+      "band1_W": 1.5931039096194365e+17,
+      "n_solve_cells": 38025,
+      "path_hops": 167,
+      "seconds": 5.7
+    },
+    {
+      "name": "core_r14",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 5.171673364611881e-05,
+      "P_in_W": 193361012.86727223,
+      "T_max_K": 22545060.87050881,
+      "T_limit_K": 3273.15,
+      "band1_W": 1.5329555102902666e+17,
+      "n_solve_cells": 37050,
+      "path_hops": 168,
+      "seconds": 9.1
+    },
+    {
+      "name": "core_r18",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 5.058590071015148e-05,
+      "P_in_W": 197683541.45355213,
+      "T_max_K": 23014983.023501206,
+      "T_limit_K": 3273.15,
+      "band1_W": 1.615790899041785e+17,
+      "n_solve_cells": 38250,
+      "path_hops": 169,
+      "seconds": 9.8
+    },
+    {
+      "name": "core_r22",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 5.101698951617871e-05,
+      "P_in_W": 196013133.95470628,
+      "T_max_K": 22783540.934111927,
+      "T_limit_K": 3273.15,
+      "band1_W": 1.620282435928819e+17,
+      "n_solve_cells": 37725,
+      "path_hops": 170,
+      "seconds": 9.5
+    },
+    {
+      "name": "core_r26",
+      "status": "OVER_TEMPERATURE",
+      "R_Ohm": 5.08165272455741e-05,
+      "P_in_W": 196786371.32511908,
+      "T_max_K": 22289871.067375973,
+      "T_limit_K": 3273.15,
+      "band1_W": 1.4235705126919546e+17,
+      "n_solve_cells": 37947,
+      "path_hops": 171,
+      "seconds": 9.2
+    }
+  ]
+}

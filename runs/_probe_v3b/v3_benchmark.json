@@ -1,0 +1,815 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "bench_version": "phase7_v3_bench_v1",
+  "physical_model": "heat_fv_v3_dual_die+thermoelastic_cst_v1",
+  "condition": {
+    "power_ratio_die2_over_die1": 1.0,
+    "power_scale": 1.0,
+    "power_total_W": 1.5,
+    "die_flux_W_cm2": [
+      0.9375,
+      0.9375
+    ]
+  },
+  "grid": {
+    "search": {
+      "cells": 60,
+      "nx": 61,
+      "ny": 41
+    },
+    "evaluation": {
+      "cells": 120,
+      "nx": 121,
+      "ny": 81
+    },
+    "lattice": {
+      "cells": [
+        30,
+        20
+      ],
+      "nx": 31,
+      "ny": 21
+    }
+  },
+  "objective": "hotspot",
+  "objective_definition": "max(T_working_surface) - T_cold, working surface = die-attach interface of both dies",
+  "volume": {
+    "cap_design": 0.15,
+    "budget_nodes": 56.55,
+    "design_nodes": 377,
+    "cap_full_field": 0.29500199920031983,
+    "mode": "cap"
+  },
+  "budget": {
+    "simp_iter": 45,
+    "beso_iter": 30,
+    "per_iter": 5,
+    "cmaes_evals": 240,
+    "seed": 0
+  },
+  "best_heuristic": {
+    "name": "H8-stepped-slab",
+    "objective_K": 5.564423040272345,
+    "design_fill": 0.13262599469496023,
+    "selection_grid": "evaluation",
+    "search_grid_best": {
+      "name": "H8-stepped-slab",
+      "objective_K_search_grid": 5.586409587612991,
+      "objective_K_evaluation_grid": 5.564423040272345
+    },
+    "heuristic_reordering": {
+      "search_grid_ranking": [
+        "H8-stepped-slab",
+        "H7-slab-fit",
+        "H10-trunk-w2",
+        "H10-trunk-w3",
+        "H9-slab-plus-riser",
+        "H2-trace-die1",
+        "H3-two-traces",
+        "H5-dogleg",
+        "H4-L-route",
+        "H1-trace-die2",
+        "H6-Y-branch",
+        "H0-original"
+      ],
+      "evaluation_grid_ranking": [
+        "H8-stepped-slab",
+        "H7-slab-fit",
+        "H10-trunk-w2",
+        "H10-trunk-w3",
+        "H9-slab-plus-riser",
+        "H2-trace-die1",
+        "H3-two-traces",
+        "H5-dogleg",
+        "H4-L-route",
+        "H1-trace-die2",
+        "H6-Y-branch",
+        "H0-original"
+      ],
+      "rank_changed": 0,
+      "note": "a rule-generated layout that wins on the coarse grid does not necessarily win on the fine grid; the bar is taken on the evaluation grid so the comparison cannot be flattered by grid choice"
+    },
+    "evaluated_on_eval_grid_K": {
+      "H0-original": 9.0132541355743,
+      "H1-trace-die2": 7.257848851514154,
+      "H2-trace-die1": 7.0221450125882825,
+      "H3-two-traces": 7.0221450125882825,
+      "H4-L-route": 7.2064670642119495,
+      "H5-dogleg": 7.136972580090401,
+      "H6-Y-branch": 8.794411923476048,
+      "H7-slab-fit": 5.942315558150881,
+      "H8-stepped-slab": 5.564423040272345,
+      "H9-slab-plus-riser": 6.945897993161509,
+      "H10-trunk-w2": 5.999945630520074,
+      "H10-trunk-w3": 5.999945630520074
+    }
+  },
+  "best_optimiser": {
+    "name": "CMA-ES-RBF",
+    "objective_K": 5.181323727786662,
+    "design_fill": 0.15119363395225463,
+    "pde_calls": 247
+  },
+  "layout_gain_K": 0.3830993124856832,
+  "optimiser_spread_K": 0.20640869691112584,
+  "rows": [
+    {
+      "method": "H0-original",
+      "class": "heuristic",
+      "objective_K": 9.0132541355743,
+      "hotspot_rise_K": 9.0132541355743,
+      "mean_K": 307.8018607681864,
+      "std_K": 1.0966022390714538,
+      "R_th_max_K_W": 6.008836090382866,
+      "R_th_mean_K_W": 5.201240512124247,
+      "design_fill": 0.0,
+      "full_vf": 0.24742373227221712,
+      "stress_MPa": 44.84243820023439,
+      "displacement_um": 7.793112547898191,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 5.040264502061593e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 0.0,
+      "gain_vs_best_heuristic_K": -3.448831095301955
+    },
+    {
+      "method": "H1-trace-die2",
+      "class": "heuristic",
+      "objective_K": 7.257848851514154,
+      "hotspot_rise_K": 7.257848851514154,
+      "mean_K": 306.0544748002316,
+      "std_K": 1.0787955763765988,
+      "R_th_max_K_W": 4.838565901009436,
+      "R_th_mean_K_W": 4.036316533487744,
+      "design_fill": 0.03713527851458886,
+      "full_vf": 0.2702785430058157,
+      "stress_MPa": 35.99712659768853,
+      "displacement_um": 6.217752096669991,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 2.5267195743102393e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 1.7554052840601457,
+      "gain_vs_best_heuristic_K": -1.6934258112418092
+    },
+    {
+      "method": "H2-trace-die1",
+      "class": "heuristic",
+      "objective_K": 7.0221450125882825,
+      "hotspot_rise_K": 7.0221450125882825,
+      "mean_K": 305.9251468288477,
+      "std_K": 0.9804316552141702,
+      "R_th_max_K_W": 4.681430008392188,
+      "R_th_mean_K_W": 3.9500978858984577,
+      "design_fill": 0.05570291777188329,
+      "full_vf": 0.28170594837261503,
+      "stress_MPa": 35.55590521765066,
+      "displacement_um": 6.107628160309519,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 2.9946415717555886e-13,
+      "pde_calls": 0,
+      "gain_vs_original_K": 1.9911091229860176,
+      "gain_vs_best_heuristic_K": -1.4577219723159374
+    },
+    {
+      "method": "H3-two-traces",
+      "class": "heuristic",
+      "objective_K": 7.0221450125882825,
+      "hotspot_rise_K": 7.0221450125882825,
+      "mean_K": 305.9251468288477,
+      "std_K": 0.9804316552141702,
+      "R_th_max_K_W": 4.681430008392188,
+      "R_th_mean_K_W": 3.9500978858984577,
+      "design_fill": 0.05570291777188329,
+      "full_vf": 0.28170594837261503,
+      "stress_MPa": 35.55590521765066,
+      "displacement_um": 6.107628160309519,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 2.9946415717555886e-13,
+      "pde_calls": 0,
+      "gain_vs_original_K": 1.9911091229860176,
+      "gain_vs_best_heuristic_K": -1.4577219723159374
+    },
+    {
+      "method": "H4-L-route",
+      "class": "heuristic",
+      "objective_K": 7.2064670642119495,
+      "hotspot_rise_K": 7.2064670642119495,
+      "mean_K": 306.0200871410739,
+      "std_K": 1.0649292153734613,
+      "R_th_max_K_W": 4.804311376141299,
+      "R_th_mean_K_W": 4.013391427382581,
+      "design_fill": 0.10079575596816977,
+      "full_vf": 0.30945821854912764,
+      "stress_MPa": 35.85203483410117,
+      "displacement_um": 7.083587625660715,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 8.150961387324665e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 1.8067870713623506,
+      "gain_vs_best_heuristic_K": -1.6420440239396044
+    },
+    {
+      "method": "H5-dogleg",
+      "class": "heuristic",
+      "objective_K": 7.136972580090401,
+      "hotspot_rise_K": 7.136972580090401,
+      "mean_K": 305.95048294917143,
+      "std_K": 1.0650337775350727,
+      "R_th_max_K_W": 4.7579817200602665,
+      "R_th_mean_K_W": 3.966988632780953,
+      "design_fill": 0.11140583554376658,
+      "full_vf": 0.315988164473013,
+      "stress_MPa": 35.50145074023973,
+      "displacement_um": 7.007790401964122,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 9.851971090787021e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 1.8762815554838994,
+      "gain_vs_best_heuristic_K": -1.5725495398180556
+    },
+    {
+      "method": "H6-Y-branch",
+      "class": "heuristic",
+      "objective_K": 8.794411923476048,
+      "hotspot_rise_K": 8.794411923476048,
+      "mean_K": 307.6801820636709,
+      "std_K": 1.0106917558702482,
+      "R_th_max_K_W": 5.862941282317364,
+      "R_th_mean_K_W": 5.120121375780588,
+      "design_fill": 0.09283819628647215,
+      "full_vf": 0.30456075910621366,
+      "stress_MPa": 43.91261487213237,
+      "displacement_um": 8.527367134181553,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 1.0671019623487153e-11,
+      "pde_calls": 0,
+      "gain_vs_original_K": 0.21884221209825228,
+      "gain_vs_best_heuristic_K": -3.2299888832037027
+    },
+    {
+      "method": "H7-slab-fit",
+      "class": "heuristic",
+      "objective_K": 5.942315558150881,
+      "hotspot_rise_K": 5.942315558150881,
+      "mean_K": 304.9388511313465,
+      "std_K": 0.9185561750266743,
+      "R_th_max_K_W": 3.96154370543392,
+      "R_th_mean_K_W": 3.2925674208976634,
+      "design_fill": 0.1273209549071618,
+      "full_vf": 0.32578308335884093,
+      "stress_MPa": 30.491101535538736,
+      "displacement_um": 5.256869349302689,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 5.100364575127968e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 3.0709385774234192,
+      "gain_vs_best_heuristic_K": -0.3778925178785357
+    },
+    {
+      "method": "H8-stepped-slab",
+      "class": "heuristic",
+      "objective_K": 5.564423040272345,
+      "hotspot_rise_K": 5.564423040272345,
+      "mean_K": 304.4992790916524,
+      "std_K": 0.9664629331063633,
+      "R_th_max_K_W": 3.7096153601815627,
+      "R_th_mean_K_W": 2.999519394434931,
+      "design_fill": 0.13262599469496023,
+      "full_vf": 0.3290480563207836,
+      "stress_MPa": 28.374585038963755,
+      "displacement_um": 4.750334355270174,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 1.622405913318895e-13,
+      "pde_calls": 0,
+      "gain_vs_original_K": 3.448831095301955,
+      "gain_vs_best_heuristic_K": 0.0
+    },
+    {
+      "method": "H9-slab-plus-riser",
+      "class": "heuristic",
+      "objective_K": 6.945897993161509,
+      "hotspot_rise_K": 6.945897993161509,
+      "mean_K": 305.89007081589835,
+      "std_K": 0.9640016179770674,
+      "R_th_max_K_W": 4.630598662107672,
+      "R_th_mean_K_W": 3.9267138772655694,
+      "design_fill": 0.1246684350132626,
+      "full_vf": 0.3241505968778696,
+      "stress_MPa": 35.6418006489609,
+      "displacement_um": 6.8473062996770295,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 8.996951332089035e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 2.067356142412791,
+      "gain_vs_best_heuristic_K": -1.3814749528891639
+    },
+    {
+      "method": "H10-trunk-w2",
+      "class": "heuristic",
+      "objective_K": 5.999945630520074,
+      "hotspot_rise_K": 5.999945630520074,
+      "mean_K": 304.94855246342456,
+      "std_K": 0.9291882020872924,
+      "R_th_max_K_W": 3.9999637536800488,
+      "R_th_mean_K_W": 3.299034975616374,
+      "design_fill": 0.11140583554376658,
+      "full_vf": 0.315988164473013,
+      "stress_MPa": 30.334748132672853,
+      "displacement_um": 5.221631979488297,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 1.8360128232567754e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 3.0133085050542263,
+      "gain_vs_best_heuristic_K": -0.43552259024772866
+    },
+    {
+      "method": "H10-trunk-w3",
+      "class": "heuristic",
+      "objective_K": 5.999945630520074,
+      "hotspot_rise_K": 5.999945630520074,
+      "mean_K": 304.94855246342456,
+      "std_K": 0.9291882020872924,
+      "R_th_max_K_W": 3.9999637536800488,
+      "R_th_mean_K_W": 3.299034975616374,
+      "design_fill": 0.11140583554376658,
+      "full_vf": 0.315988164473013,
+      "stress_MPa": 30.334748132672853,
+      "displacement_um": 5.221631979488297,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 1.8360128232567754e-12,
+      "pde_calls": 0,
+      "gain_vs_original_K": 3.0133085050542263,
+      "gain_vs_best_heuristic_K": -0.43552259024772866
+    },
+    {
+      "method": "H11-full-solid",
+      "class": "reference",
+      "objective_K": 2.669706006915817,
+      "hotspot_rise_K": 2.669706006915817,
+      "mean_K": 302.2674265103456,
+      "std_K": 0.37841782388327666,
+      "R_th_max_K_W": 1.7798040046105443,
+      "R_th_mean_K_W": 1.5116176735637432,
+      "design_fill": 1.0,
+      "full_vf": 0.8628711355984083,
+      "stress_MPa": 14.227216154857746,
+      "displacement_um": 2.3228627303888105,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 1.315762313917427e-11,
+      "pde_calls": 0,
+      "gain_vs_original_K": 6.343548128658483,
+      "gain_vs_best_heuristic_K": 2.894717033356528
+    },
+    {
+      "method": "SIMP-MMA",
+      "class": "continuous",
+      "objective_K": 5.271979264016977,
+      "hotspot_rise_K": 5.271979264016977,
+      "mean_K": 304.1278885782269,
+      "std_K": 1.003153205553717,
+      "R_th_max_K_W": 3.514652842677984,
+      "R_th_mean_K_W": 2.751925718817915,
+      "design_fill": 0.14854111405835543,
+      "full_vf": 0.33884297520661155,
+      "stress_MPa": 25.99662944267081,
+      "displacement_um": 4.320166488552257,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 1.919057505498737e-12,
+      "pde_calls": 45,
+      "gain_vs_original_K": 3.741274871557323,
+      "gain_vs_best_heuristic_K": 0.292443776255368
+    },
+    {
+      "method": "BESO",
+      "class": "discrete",
+      "objective_K": 5.387732424697788,
+      "hotspot_rise_K": 5.387732424697788,
+      "mean_K": 304.26478258116094,
+      "std_K": 0.9827628762452328,
+      "R_th_max_K_W": 3.5918216164651913,
+      "R_th_mean_K_W": 2.8431883874406285,
+      "design_fill": 0.13262599469496023,
+      "full_vf": 0.3290480563207836,
+      "stress_MPa": 26.620492692982573,
+      "displacement_um": 4.452798326603018,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 3.8339701783722064e-14,
+      "pde_calls": 724,
+      "gain_vs_original_K": 3.6255217108765123,
+      "gain_vs_best_heuristic_K": 0.17669061557455734
+    },
+    {
+      "method": "MultiStart-BESO",
+      "class": "discrete",
+      "objective_K": 5.2231831020503705,
+      "hotspot_rise_K": 5.2231831020503705,
+      "mean_K": 304.11318169494376,
+      "std_K": 0.9675295909215281,
+      "R_th_max_K_W": 3.48212206803358,
+      "R_th_mean_K_W": 2.7421211299625075,
+      "design_fill": 0.14854111405835543,
+      "full_vf": 0.33884297520661155,
+      "stress_MPa": 25.791057605226552,
+      "displacement_um": 4.306419467569494,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 3.138230416273775e-13,
+      "pde_calls": 543,
+      "gain_vs_original_K": 3.7900710335239296,
+      "gain_vs_best_heuristic_K": 0.3412399382219746
+    },
+    {
+      "method": "CMA-ES-RBF",
+      "class": "low-dim",
+      "objective_K": 5.181323727786662,
+      "hotspot_rise_K": 5.181323727786662,
+      "mean_K": 304.075856311498,
+      "std_K": 0.9617203280403271,
+      "R_th_max_K_W": 3.4542158185244407,
+      "R_th_mean_K_W": 2.7172375409986667,
+      "design_fill": 0.15119363395225463,
+      "full_vf": 0.3404754616875829,
+      "stress_MPa": 25.580972539754846,
+      "displacement_um": 4.272433974868826,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 3.422447510577815e-13,
+      "pde_calls": 247,
+      "gain_vs_original_K": 3.831930407787638,
+      "gain_vs_best_heuristic_K": 0.3830993124856832
+    },
+    {
+      "method": "VolMatched-Random",
+      "class": "control",
+      "objective_K": 8.925675360174978,
+      "hotspot_rise_K": 8.925675360174978,
+      "mean_K": 307.7344470582417,
+      "std_K": 1.0753081464378678,
+      "R_th_max_K_W": 5.950450240116651,
+      "R_th_mean_K_W": 5.156298038827798,
+      "design_fill": 0.14854111405835543,
+      "full_vf": 0.33884297520661155,
+      "stress_MPa": 44.65234503613945,
+      "displacement_um": 7.89160454993743,
+      "thermal": "PASS",
+      "mechanical": "PASS",
+      "manufacturing": "PASS",
+      "feasible": "PASS",
+      "energy_balance_rel_error": 1.7382391822214533e-11,
+      "pde_calls": 3,
+      "gain_vs_original_K": 0.08757877539932224,
+      "gain_vs_best_heuristic_K": -3.3612523199026327
+    }
+  ],
+  "grid_refinement": {
+    "grids": {
+      "30": {
+        "nx": 31,
+        "ny": 21
+      },
+      "60": {
+        "nx": 61,
+        "ny": 41
+      },
+      "240": {
+        "nx": 241,
+        "ny": 161
+      }
+    },
+    "per_method": {
+      "30": {
+        "H0-original": {
+          "objective_K": 9.283011633309457,
+          "balance": 2.495781359357352e-13
+        },
+        "H1-trace-die2": {
+          "objective_K": 7.415071527284965,
+          "balance": 1.4949523100919275e-12
+        },
+        "H2-trace-die1": {
+          "objective_K": 7.204810456416283,
+          "balance": 2.5659474545136618e-12
+        },
+        "H3-two-traces": {
+          "objective_K": 7.204810456416283,
+          "balance": 2.5659474545136618e-12
+        },
+        "H4-L-route": {
+          "objective_K": 7.366874408661374,
+          "balance": 2.26973995154367e-12
+        },
+        "H5-dogleg": {
+          "objective_K": 7.285285025243411,
+          "balance": 1.875980852143281e-12
+        },
+        "H6-Y-branch": {
+          "objective_K": 9.086391434598738,
+          "balance": 1.6016817501925591e-12
+        },
+        "H7-slab-fit": {
+          "objective_K": 6.0632054015990775,
+          "balance": 2.3255471622481614e-12
+        },
+        "H8-stepped-slab": {
+          "objective_K": 5.6436968280225415,
+          "balance": 3.3573144264664734e-13
+        },
+        "H9-slab-plus-riser": {
+          "objective_K": 7.126655272565586,
+          "balance": 2.514729165644288e-12
+        },
+        "H10-trunk-w2": {
+          "objective_K": 6.121054679798078,
+          "balance": 2.0183854587685346e-12
+        },
+        "H10-trunk-w3": {
+          "objective_K": 6.121054679798078,
+          "balance": 2.0183854587685346e-12
+        },
+        "H11-full-solid": {
+          "objective_K": 2.679207327369795,
+          "balance": 3.1493326465200275e-12
+        },
+        "SIMP-MMA": {
+          "objective_K": 5.302968968980053,
+          "balance": 2.646327601496523e-12
+        },
+        "BESO": {
+          "objective_K": 5.4349336205442,
+          "balance": 2.066199063695725e-12
+        },
+        "MultiStart-BESO": {
+          "objective_K": 5.264741567641295,
+          "balance": 1.412795806269666e-12
+        },
+        "CMA-ES-RBF": {
+          "objective_K": 5.225276548376087,
+          "balance": 2.0124642693038672e-12
+        },
+        "VolMatched-Random": {
+          "objective_K": 9.24854083877949,
+          "balance": 8.15791878494565e-13
+        }
+      },
+      "60": {
+        "H0-original": {
+          "objective_K": 9.0972578288455,
+          "balance": 6.851704389039998e-12
+        },
+        "H1-trace-die2": {
+          "objective_K": 7.305367183211956,
+          "balance": 2.8947214995393243e-12
+        },
+        "H2-trace-die1": {
+          "objective_K": 7.077926652372071,
+          "balance": 3.209284689849785e-12
+        },
+        "H3-two-traces": {
+          "objective_K": 7.077926652372071,
+          "balance": 3.209284689849785e-12
+        },
+        "H4-L-route": {
+          "objective_K": 7.2553138562991535,
+          "balance": 6.354472503744545e-12
+        },
+        "H5-dogleg": {
+          "objective_K": 7.180423213426025,
+          "balance": 6.62684721911925e-12
+        },
+        "H6-Y-branch": {
+          "objective_K": 8.886486294880513,
+          "balance": 7.262486908151306e-12
+        },
+        "H7-slab-fit": {
+          "objective_K": 5.977298613397977,
+          "balance": 4.207449203856109e-12
+        },
+        "H8-stepped-slab": {
+          "objective_K": 5.586409587612991,
+          "balance": 5.522101294748911e-12
+        },
+        "H9-slab-plus-riser": {
+          "objective_K": 7.000762872170753,
+          "balance": 5.231814981243587e-12
+        },
+        "H10-trunk-w2": {
+          "objective_K": 6.036154556406984,
+          "balance": 6.301181798562538e-12
+        },
+        "H10-trunk-w3": {
+          "objective_K": 6.036154556406984,
+          "balance": 6.301181798562538e-12
+        },
+        "H11-full-solid": {
+          "objective_K": 2.6699020831712232,
+          "balance": 1.1660450383033092e-11
+        },
+        "SIMP-MMA": {
+          "objective_K": 5.278592992163112,
+          "balance": 6.180981652429788e-12
+        },
+        "BESO": {
+          "objective_K": 5.399682069718949,
+          "balance": 4.649910086603388e-12
+        },
+        "MultiStart-BESO": {
+          "objective_K": 5.233290664613548,
+          "balance": 5.881221435780995e-12
+        },
+        "CMA-ES-RBF": {
+          "objective_K": 5.192536148003455,
+          "balance": 4.3723543304470996e-12
+        },
+        "VolMatched-Random": {
+          "objective_K": 9.029715071950704,
+          "balance": 5.9444301333163204e-12
+        }
+      },
+      "240": {
+        "H0-original": {
+          "objective_K": 8.974424714086126,
+          "balance": 1.347218632948473e-12
+        },
+        "H1-trace-die2": {
+          "objective_K": 7.236799999342338,
+          "balance": 3.869497315160212e-12
+        },
+        "H2-trace-die1": {
+          "objective_K": 6.997717788880209,
+          "balance": 5.3711109633998896e-12
+        },
+        "H3-two-traces": {
+          "objective_K": 6.997717788880209,
+          "balance": 5.3711109633998896e-12
+        },
+        "H4-L-route": {
+          "objective_K": 7.184911846106218,
+          "balance": 1.3821536507900114e-12
+        },
+        "H5-dogleg": {
+          "objective_K": 7.118936299769018,
+          "balance": 1.164401908226864e-12
+        },
+        "H6-Y-branch": {
+          "objective_K": 8.752183430421951,
+          "balance": 6.251739866532564e-12
+        },
+        "H7-slab-fit": {
+          "objective_K": 5.9271201017182875,
+          "balance": 1.712097130734946e-11
+        },
+        "H8-stepped-slab": {
+          "objective_K": 5.555561352890095,
+          "balance": 1.889555178991031e-11
+        },
+        "H9-slab-plus-riser": {
+          "objective_K": 6.921242025690049,
+          "balance": 4.1233683134578306e-12
+        },
+        "H10-trunk-w2": {
+          "objective_K": 5.984876274539886,
+          "balance": 1.2716642553793158e-11
+        },
+        "H10-trunk-w3": {
+          "objective_K": 5.984876274539886,
+          "balance": 1.2716642553793158e-11
+        },
+        "H11-full-solid": {
+          "objective_K": 2.6713679088305184,
+          "balance": 1.229592723935487e-10
+        },
+        "SIMP-MMA": {
+          "objective_K": 5.27074220953034,
+          "balance": 3.306984316016799e-11
+        },
+        "BESO": {
+          "objective_K": 5.383871266729159,
+          "balance": 2.2831958546021266e-11
+        },
+        "MultiStart-BESO": {
+          "objective_K": 5.220257395304543,
+          "balance": 2.7064720834838827e-11
+        },
+        "CMA-ES-RBF": {
+          "objective_K": 5.177660894789824,
+          "balance": 3.068567622221962e-11
+        },
+        "VolMatched-Random": {
+          "objective_K": 8.877119969924877,
+          "balance": 2.0563994951316996e-11
+        }
+      }
+    },
+    "drift_K_0p5mm_minus_1mm": {
+      "H0-original": -0.03882942148817392,
+      "H1-trace-die2": -0.02104885217181618,
+      "H2-trace-die1": -0.024427223708073598,
+      "H3-two-traces": -0.024427223708073598,
+      "H4-L-route": -0.02155521810573191,
+      "H5-dogleg": -0.018036280321382492,
+      "H6-Y-branch": -0.042228493054096816,
+      "H7-slab-fit": -0.015195456432593346,
+      "H8-stepped-slab": -0.008861687382250238,
+      "H9-slab-plus-riser": -0.02465596747146037,
+      "H10-trunk-w2": -0.015069355980187993,
+      "H10-trunk-w3": -0.015069355980187993,
+      "H11-full-solid": 0.0016619019147015024,
+      "SIMP-MMA": -0.0012370544866371347,
+      "BESO": -0.0038611579686289588,
+      "MultiStart-BESO": -0.0029257067458274832,
+      "CMA-ES-RBF": -0.003662832996838006,
+      "VolMatched-Random": -0.04855539025010103
+    },
+    "drift_K_2mm_minus_1mm": {
+      "H0-original": 0.08400369327119961,
+      "H1-trace-die2": 0.04751833169780184,
+      "H2-trace-die1": 0.05578163978378825,
+      "H3-two-traces": 0.05578163978378825,
+      "H4-L-route": 0.048846792087203994,
+      "H5-dogleg": 0.043450633335623934,
+      "H6-Y-branch": 0.09207437140446473,
+      "H7-slab-fit": 0.03498305524709622,
+      "H8-stepped-slab": 0.021986547340645757,
+      "H9-slab-plus-riser": 0.054864879009244305,
+      "H10-trunk-w2": 0.03620892588691049,
+      "H10-trunk-w3": 0.03620892588691049,
+      "H11-full-solid": 0.0001960762554062967,
+      "SIMP-MMA": 0.006613728146135145,
+      "BESO": 0.01194964502116136,
+      "MultiStart-BESO": 0.010107562563177908,
+      "CMA-ES-RBF": 0.011212420216793362,
+      "VolMatched-Random": 0.10403971177572657
+    },
+    "drift_K_4mm_minus_1mm": {
+      "H0-original": 0.26975749773515645,
+      "H1-trace-die2": 0.15722267577081084,
+      "H2-trace-die1": 0.1826654438280002,
+      "H3-two-traces": 0.1826654438280002,
+      "H4-L-route": 0.16040734444942473,
+      "H5-dogleg": 0.14831244515301023,
+      "H6-Y-branch": 0.2919795111226904,
+      "H7-slab-fit": 0.12088984344819664,
+      "H8-stepped-slab": 0.07927378775019633,
+      "H9-slab-plus-riser": 0.1807572794040766,
+      "H10-trunk-w2": 0.12110904927800448,
+      "H10-trunk-w3": 0.12110904927800448,
+      "H11-full-solid": 0.009501320453978224,
+      "SIMP-MMA": 0.030989704963076292,
+      "BESO": 0.04720119584641225,
+      "MultiStart-BESO": 0.04155846559092424,
+      "CMA-ES-RBF": 0.043952820589424846,
+      "VolMatched-Random": 0.32286547860451265
+    }
+  },
+  "wall_time_s": 8.791304999962449,
+  "note": "Every row is a real re-solve of the same lattice design on the same grid through UnifiedEvaluator; heuristics are rule-based and evaluated, never searched. DEMO / NOT OFFICIAL."
+}

@@ -1,0 +1,25 @@
+[16:58:06] START method=sac_b2_v3 seed=2 total_steps=400 device=auto
+[16:58:06] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[16:58:06] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[16:59:03] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1557.1622204259636, "P_rad_band1_W": 209.82235400472752}
+[16:59:03] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[16:59:13] EVENT INDEPENDENT_EVAL: {"reward_mean": -0.6486449582109695, "success_rate": 0.0625, "physics_feasible_rate": 1.0}
+[16:59:13] step 0/400 stage=A_geometry_capability reward=-0.050 bestR=None updates=0 critic=None dt=0.20s
+[16:59:49] step 50/400 stage=A_geometry_capability reward=-0.050 bestR=4.9767513071762 updates=4 critic=0.8845542073249817 dt=0.28s
+[17:00:23] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[17:01:16] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1633.231838875721, "P_rad_band1_W": 229.73789330557753}
+[17:01:16] EVENT CHECKPOINT: {}
+[17:01:16] step 100/400 stage=B_electric_topology reward=2.521 bestR=4.9767513071762 updates=54 critic=0.31668439507484436 dt=53.38s
+[17:01:49] step 150/400 stage=B_electric_topology reward=-0.050 bestR=4.9767513071762 updates=104 critic=0.27882421016693115 dt=0.77s
+[17:02:19] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[17:04:06] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1632.4603413371979, "P_rad_band1_W": 229.70067171538193}
+[17:04:06] EVENT CHECKPOINT: {}
+[17:04:06] step 200/400 stage=C_thermal_constraint reward=2.045 bestR=4.9767513071762 updates=154 critic=0.40703946352005005 dt=57.82s
+[17:04:37] step 250/400 stage=C_thermal_constraint reward=0.039 bestR=4.9767513071762 updates=204 critic=0.1633472442626953 dt=0.29s
+[17:05:09] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[17:06:07] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1634.4865812627365, "P_rad_band1_W": 229.7182696161998}
+[17:06:07] EVENT CHECKPOINT: {}
+[17:06:07] step 300/400 stage=D_multi_physics reward=2.030 bestR=4.9767513071762 updates=254 critic=0.12568782269954681 dt=57.70s
+[17:06:38] step 350/400 stage=D_multi_physics reward=0.418 bestR=4.9767513071762 updates=304 critic=0.09336258471012115 dt=1.15s
+[17:07:56] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1634.7785662287292, "P_rad_band1_W": 229.78824594954966}
+[17:07:58] DONE status=TRAINED steps=400 stop_reason=None bestR=4.9767513071762 history=None

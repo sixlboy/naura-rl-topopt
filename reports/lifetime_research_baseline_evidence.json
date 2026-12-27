@@ -1,0 +1,332 @@
+{
+  "static_baselines": [
+    {
+      "candidate": "v6best_start",
+      "scope": "SCREEN_ONLY_ISOTHERMAL",
+      "evaluated_as": "v6best_start",
+      "mask": "data\\feasible_library\\v6best_start\\mask.npy",
+      "design_hash": "sha256:16111883f443db4ff273b77337256562",
+      "design_cells": 296400,
+      "design_volume_mm3": 296.40000000000003,
+      "components": 1,
+      "contact_cells_each_end": [
+        158,
+        158
+      ],
+      "solve_mm": 0.2,
+      "isothermal_T_K": 300.0,
+      "coarse_guard_rankable": true,
+      "phantom_edges": 0,
+      "cold_resistance_Ohm": 4.1547795483322725
+    },
+    {
+      "candidate": "s1_series_box",
+      "scope": "SCREEN_ONLY_ISOTHERMAL",
+      "evaluated_as": "s1_series_box",
+      "mask": "data\\feasible_library\\s1_series_box\\mask.npy",
+      "design_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+      "design_cells": 296400,
+      "design_volume_mm3": 296.40000000000003,
+      "components": 1,
+      "contact_cells_each_end": [
+        158,
+        158
+      ],
+      "solve_mm": 0.2,
+      "isothermal_T_K": 300.0,
+      "coarse_guard_rankable": true,
+      "phantom_edges": 0,
+      "cold_resistance_Ohm": 4.976302829398117
+    },
+    {
+      "candidate": "s1_base",
+      "scope": "SCREEN_ONLY_ISOTHERMAL",
+      "evaluated_as": "s1_series_box",
+      "mask": "data\\feasible_library\\s1_base\\mask.npy",
+      "design_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+      "design_cells": 296400,
+      "design_volume_mm3": 296.40000000000003,
+      "components": 1,
+      "contact_cells_each_end": [
+        158,
+        158
+      ],
+      "solve_mm": 0.2,
+      "isothermal_T_K": 300.0,
+      "coarse_guard_rankable": true,
+      "phantom_edges": 0,
+      "cold_resistance_Ohm": 4.976302829398117
+    },
+    {
+      "candidate": "branch_stubs",
+      "scope": "SCREEN_ONLY_ISOTHERMAL",
+      "evaluated_as": "branch_stubs",
+      "mask": "data\\feasible_library\\branch_stubs\\mask.npy",
+      "design_hash": "sha256:2b5bacb2257ca001c0173b9cf92f1a8a",
+      "design_cells": 296400,
+      "design_volume_mm3": 296.40000000000003,
+      "components": 1,
+      "contact_cells_each_end": [
+        158,
+        158
+      ],
+      "solve_mm": 0.2,
+      "isothermal_T_K": 300.0,
+      "coarse_guard_rankable": true,
+      "phantom_edges": 0,
+      "cold_resistance_Ohm": 4.437851859726927
+    }
+  ],
+  "selected_geometry": {
+    "selected_mask": "runs\\official_rl_train\\voxel_lifetime_02_s1\\best_feasible_mask.npy",
+    "design_hash": "sha256:ac702af2cdcb87cc0809f8e83a97e803",
+    "design_volume_mm3": 296.40000000000003,
+    "design_cell_mm": 0.1,
+    "occupied_bbox_xyz_mm": [
+      8.0,
+      8.0,
+      15.000000000000002
+    ],
+    "occupied_fraction_of_bbox": 0.30875,
+    "components": 1,
+    "added_cells_vs_start": 136,
+    "removed_cells_vs_start": 136,
+    "same_terminal_slices_as_start": true,
+    "steady_100V_screen": {
+      "step": 60,
+      "P_W": 398.9490801273021,
+      "R_Ohm": 25.065855515457546,
+      "T_max_K": 1960.0658150093768,
+      "P_rad_band1_W": 319.61189465345706,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm"
+    },
+    "starting_geometry_steady_100V_screen": {
+      "step": 0,
+      "P_W": 317.1450504375407,
+      "R_Ohm": 31.53131346255984,
+      "T_max_K": 1674.4512477086841,
+      "P_rad_band1_W": 240.92287991429546,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm"
+    },
+    "band1_change_vs_engineering_start_fraction": 0.32661495150296216
+  },
+  "archived_runs": {
+    "legacy_v11_recheck_coverage": {
+      "old_sac": {
+        "valid_move_rates": [
+          0.0444,
+          0.1056,
+          0.0667
+        ],
+        "recheck_steps": [
+          [
+            0,
+            90,
+            179
+          ],
+          [
+            0,
+            90,
+            179
+          ],
+          [
+            0,
+            90,
+            179
+          ]
+        ]
+      },
+      "new_sac": {
+        "valid_move_rates": [
+          0.0444,
+          0.1056,
+          0.0667
+        ],
+        "recheck_steps": [
+          [
+            0,
+            90,
+            179
+          ],
+          [
+            0,
+            90,
+            179
+          ],
+          [
+            0,
+            90,
+            179
+          ]
+        ]
+      },
+      "random": {
+        "valid_move_rates": [
+          0.05,
+          0.0833,
+          0.0778
+        ],
+        "recheck_steps": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      "cmaes": {
+        "valid_move_rates": [
+          0.05,
+          0.0056,
+          0.0167
+        ],
+        "recheck_steps": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    "same_trajectory_posthoc_selection": [
+      {
+        "seed": 0,
+        "edit_mm": 0.1,
+        "valid_rechecks": 7,
+        "passes": 7,
+        "unrestricted_band1_W": 240.92287991429546,
+        "unrestricted_peak_K": 1674.4512477086841,
+        "unrestricted_risk": 4.798057786219101e-05,
+        "screened_band1_W": 240.92287991429546,
+        "screened_risk": 4.798057786219101e-05,
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json"
+      },
+      {
+        "seed": 0,
+        "edit_mm": 0.2,
+        "valid_rechecks": 7,
+        "passes": 7,
+        "unrestricted_band1_W": 271.33079973393114,
+        "unrestricted_peak_K": 1782.3645404891122,
+        "unrestricted_risk": 0.0019332170355320674,
+        "screened_band1_W": 271.33079973393114,
+        "screened_risk": 0.0019332170355320674,
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\result.json"
+      },
+      {
+        "seed": 1,
+        "edit_mm": 0.1,
+        "valid_rechecks": 7,
+        "passes": 7,
+        "unrestricted_band1_W": 240.92287991429546,
+        "unrestricted_peak_K": 1674.4512477086841,
+        "unrestricted_risk": 4.798057786219101e-05,
+        "screened_band1_W": 240.92287991429546,
+        "screened_risk": 4.798057786219101e-05,
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s1\\result.json"
+      },
+      {
+        "seed": 1,
+        "edit_mm": 0.2,
+        "valid_rechecks": 7,
+        "passes": 3,
+        "unrestricted_band1_W": 423.6898495302977,
+        "unrestricted_peak_K": 2299.471645666429,
+        "unrestricted_risk": 0.8694993597240683,
+        "screened_band1_W": 319.61189465345706,
+        "screened_risk": 0.23201327622396345,
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s1\\result.json"
+      },
+      {
+        "seed": 2,
+        "edit_mm": 0.1,
+        "valid_rechecks": 7,
+        "passes": 7,
+        "unrestricted_band1_W": 240.92287991429546,
+        "unrestricted_peak_K": 1674.4512477086841,
+        "unrestricted_risk": 4.798057786219101e-05,
+        "screened_band1_W": 240.92287991429546,
+        "screened_risk": 4.798057786219101e-05,
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s2\\result.json"
+      },
+      {
+        "seed": 2,
+        "edit_mm": 0.2,
+        "valid_rechecks": 7,
+        "passes": 7,
+        "unrestricted_band1_W": 297.5077443774676,
+        "unrestricted_peak_K": 1871.633669810614,
+        "unrestricted_risk": 0.028666945073793394,
+        "screened_band1_W": 297.5077443774676,
+        "screened_risk": 0.028666945073793394,
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\result.json"
+      }
+    ],
+    "actual_policy_training_ablation_completed": false,
+    "fine_band1_mean_W": 240.92287991429546
+  },
+  "external_references": {
+    "manufactured_coiled_coil": {
+      "source": "https://patents.google.com/patent/US4012659A/en#description",
+      "context": "manufactured gas-filled coiled-coil incandescent lamp, nameplate values",
+      "nominal_V": 120,
+      "nominal_W": 60,
+      "wire_d_mm": 0.04572,
+      "wire_length_mm": 536.0,
+      "finished_coil_body_length_mm": 18,
+      "primary_TPI": 347,
+      "secondary_TPI": 49,
+      "wire_volume_mm3_derived": 0.8799684764998782,
+      "nominal_hot_resistance_Ohm_derived": 240.0,
+      "wire_d_in_design_cells": 0.45719999999999994,
+      "design_volume_to_lamp_wire_volume": 336.8302478049519
+    },
+    "nbs_material_reference": {
+      "source": "https://doi.org/10.6028/jres.077A.015",
+      "test_range_K": [
+        2600,
+        3100
+      ],
+      "assumed_alpha": 1.0,
+      "comparisons": [
+        {
+          "T_K": 2600.0,
+          "nbs_pressure_Pa": 2.6360119919009928e-05,
+          "nbs_vacuum_flux_kg_m2_s": 3.066716900850173e-08,
+          "figure_1_sign_to_nbs_flux_ratio": 1.0388992216786919,
+          "printed_sign_to_nbs_log10_flux_ratio": 34.19220841990706
+        },
+        {
+          "T_K": 2800.0,
+          "nbs_pressure_Pa": 0.0004653589179637342,
+          "nbs_vacuum_flux_kg_m2_s": 5.217014025350747e-07,
+          "figure_1_sign_to_nbs_flux_ratio": 1.0148070976908383,
+          "printed_sign_to_nbs_log10_flux_ratio": 31.7409017094306
+        },
+        {
+          "T_K": 3000.0,
+          "nbs_pressure_Pa": 0.005602518239324648,
+          "nbs_vacuum_flux_kg_m2_s": 6.0678610990329746e-06,
+          "figure_1_sign_to_nbs_flux_ratio": 0.9967520635492739,
+          "printed_sign_to_nbs_log10_flux_ratio": 29.617470809245447
+        },
+        {
+          "T_K": 3100.0,
+          "nbs_pressure_Pa": 0.017234315209287816,
+          "nbs_vacuum_flux_kg_m2_s": 1.8362261324684e-05,
+          "figure_1_sign_to_nbs_flux_ratio": 0.9895108039595409,
+          "printed_sign_to_nbs_log10_flux_ratio": 28.658856346021004
+        }
+      ]
+    }
+  }
+}

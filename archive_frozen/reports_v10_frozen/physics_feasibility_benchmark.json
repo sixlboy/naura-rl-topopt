@@ -1,0 +1,371 @@
+{
+  "schema": "official_rl.physics_feasibility_benchmark/1",
+  "spec_fingerprint": "afcea97219416c44",
+  "official_conditions": {
+    "voltage_V": 100.0,
+    "T_limit_K": 3273.15,
+    "analytic_volume_mm3": 294.524311,
+    "design_resolution_mm": 0.1,
+    "electrode": "fixed end faces; contact area UNVERIFIED"
+  },
+  "structures": [
+    {
+      "structure": "S0_initial_billet",
+      "basis": "OFFICIAL_D5_ENVELOPE",
+      "n_cells": 296400,
+      "official_target_cells": 296400,
+      "exact_integer_volume": true,
+      "analytic_volume_mm3": 294.524311,
+      "lattice_volume_mm3": 296.4,
+      "single_component": true,
+      "n_components": 1,
+      "electrode_ok": true,
+      "electrode_cells_per_face": [
+        1976,
+        1976
+      ],
+      "electrode_contact_blobs": {
+        "bottom": 1,
+        "top": 1
+      },
+      "no_parallel_electrode_contact": true,
+      "fixed_preserved": true,
+      "min_gap_cells": 9.0,
+      "min_width_cells": 2.0,
+      "tortuosity": 1.0,
+      "geodesic_min_cells": 149.0,
+      "envelope_status": "OFFICIAL",
+      "seconds": 0.219,
+      "resistance_0p1mm_design_lattice": {
+        "status": "NUMERICALLY_SOLVED",
+        "R_Ohm": 4.2226720647776485e-05,
+        "P_at_100V_W": 236816874.4007671,
+        "current_imbalance": 1.651721324032729e-14,
+        "power_imbalance": 7.613648769827119e-14,
+        "n_floating_cells": 0,
+        "seconds": 408.434
+      },
+      "coarse_checks": [
+        {
+          "factor": 2,
+          "resolution_mm": 0.2,
+          "cells": 37875,
+          "phantom_edges": 0,
+          "topology_preserved": true,
+          "electric": {
+            "status": "NUMERICALLY_SOLVED",
+            "R_Ohm": 4.1029702970299575e-05,
+            "P_at_100V_W": 243725868.72586876,
+            "current_imbalance": 1.5475814885433018e-14,
+            "power_imbalance": 6.223952416146542e-14,
+            "n_floating_cells": 0,
+            "seconds": 3.479
+          }
+        },
+        {
+          "factor": 5,
+          "resolution_mm": 0.5,
+          "cells": 2400,
+          "phantom_edges": 0,
+          "topology_preserved": true,
+          "electric": {
+            "status": "NUMERICALLY_SOLVED",
+            "R_Ohm": 4.060000000000066e-05,
+            "P_at_100V_W": 246305418.71921182,
+            "current_imbalance": 3.7811696529389035e-16,
+            "power_imbalance": 1.621365547180202e-14,
+            "n_floating_cells": 0,
+            "seconds": 0.01
+          }
+        }
+      ],
+      "theory_uniform_wire_R_Ohm": null,
+      "theory_wire_note": "R=rho L^2/V only for a UNIFORM cross-section; the integer-volume projection adds end reservoirs, so the measured 3-D R is expected to be below this upper bound"
+    },
+    {
+      "structure": "S1_series_path",
+      "basis": "D8_BOX_ENVELOPE_UNVERIFIED / ENDPOINT_CONTACT_UNVERIFIED",
+      "n_cells": 296400,
+      "official_target_cells": 296400,
+      "exact_integer_volume": true,
+      "analytic_volume_mm3": 294.524311,
+      "lattice_volume_mm3": 296.4,
+      "single_component": true,
+      "n_components": 1,
+      "electrode_ok": true,
+      "electrode_cells_per_face": [
+        5,
+        5
+      ],
+      "electrode_contact_blobs": {
+        "bottom": 1,
+        "top": 1
+      },
+      "no_parallel_electrode_contact": true,
+      "fixed_preserved": true,
+      "min_gap_cells": 2.0,
+      "min_width_cells": 2.0,
+      "tortuosity": 247.94630872483222,
+      "geodesic_min_cells": 36944.0,
+      "envelope_status": "UNVERIFIED",
+      "seconds": 0.231,
+      "resistance_0p1mm_design_lattice": {
+        "status": "NUMERICALLY_SOLVED",
+        "R_Ohm": 5.1891512645466245,
+        "P_at_100V_W": 1927.0974674938811,
+        "current_imbalance": 1.9094087191948427e-11,
+        "power_imbalance": 2.6035047061068954e-08,
+        "n_floating_cells": 0,
+        "seconds": 0.575
+      },
+      "coarse_checks": [
+        {
+          "factor": 2,
+          "resolution_mm": 0.2,
+          "cells": 37249,
+          "phantom_edges": 0,
+          "topology_preserved": true,
+          "electric": {
+            "status": "NUMERICALLY_SOLVED",
+            "R_Ohm": 5.15092920733913,
+            "P_at_100V_W": 1941.3972940525578,
+            "current_imbalance": 3.921385939883604e-11,
+            "power_imbalance": 2.4984473665930948e-09,
+            "n_floating_cells": 0,
+            "seconds": 0.049
+          }
+        },
+        {
+          "factor": 5,
+          "resolution_mm": 0.5,
+          "cells": 472,
+          "phantom_edges": 0,
+          "topology_preserved": false,
+          "electric": {
+            "status": "SOLVE_FAILED",
+            "note": "ValueError: electrode B is not connected to electrode A (open circuit): the structure does not conduct",
+            "seconds": 0.0
+          }
+        }
+      ],
+      "theory_uniform_wire_R_Ohm": 7.564760222754344,
+      "theory_wire_note": "R=rho L^2/V only for a UNIFORM cross-section; the integer-volume projection adds end reservoirs, so the measured 3-D R is expected to be below this upper bound"
+    },
+    {
+      "structure": "S2_barrel",
+      "basis": "D8_BOX_ENVELOPE_UNVERIFIED / ENDPOINT_CONTACT_UNVERIFIED",
+      "n_cells": 296400,
+      "official_target_cells": 296400,
+      "exact_integer_volume": true,
+      "analytic_volume_mm3": 294.524311,
+      "lattice_volume_mm3": 296.4,
+      "single_component": true,
+      "n_components": 1,
+      "electrode_ok": true,
+      "electrode_cells_per_face": [
+        1976,
+        1976
+      ],
+      "electrode_contact_blobs": {
+        "bottom": 1,
+        "top": 1
+      },
+      "no_parallel_electrode_contact": true,
+      "fixed_preserved": true,
+      "min_gap_cells": 9.0,
+      "min_width_cells": 2.0,
+      "tortuosity": 1.0,
+      "geodesic_min_cells": 149.0,
+      "envelope_status": "UNVERIFIED",
+      "seconds": 0.32,
+      "resistance_0p1mm_design_lattice": {
+        "status": "NUMERICALLY_SOLVED",
+        "R_Ohm": 4.2226720647776485e-05,
+        "P_at_100V_W": 236816874.4007671,
+        "current_imbalance": 1.651721324032729e-14,
+        "power_imbalance": 7.613648769827119e-14,
+        "n_floating_cells": 0,
+        "seconds": 444.908
+      },
+      "coarse_checks": [
+        {
+          "factor": 2,
+          "resolution_mm": 0.2,
+          "cells": 37500,
+          "phantom_edges": 0,
+          "topology_preserved": true,
+          "electric": {
+            "status": "NUMERICALLY_SOLVED",
+            "R_Ohm": 4.14400000000027e-05,
+            "P_at_100V_W": 241312741.31274134,
+            "current_imbalance": 7.332861423492882e-15,
+            "power_imbalance": 6.5208435058598e-14,
+            "n_floating_cells": 0,
+            "seconds": 3.424
+          }
+        },
+        {
+          "factor": 5,
+          "resolution_mm": 0.5,
+          "cells": 2400,
+          "phantom_edges": 0,
+          "topology_preserved": true,
+          "electric": {
+            "status": "NUMERICALLY_SOLVED",
+            "R_Ohm": 4.060000000000066e-05,
+            "P_at_100V_W": 246305418.71921182,
+            "current_imbalance": 3.7811696529389035e-16,
+            "power_imbalance": 1.621365547180202e-14,
+            "n_floating_cells": 0,
+            "seconds": 0.01
+          }
+        }
+      ],
+      "theory_uniform_wire_R_Ohm": null,
+      "theory_wire_note": "R=rho L^2/V only for a UNIFORM cross-section; the integer-volume projection adds end reservoirs, so the measured 3-D R is expected to be below this upper bound"
+    }
+  ],
+  "coupled_100v_case": {
+    "available": true,
+    "structure": "S1_series_path / D8 box / endpoint pads (UNVERIFIED)",
+    "mesh_mm": 0.2,
+    "radiation_model": {
+      "type": "sparse_view_factors",
+      "n_rays": 4,
+      "far_field_cells": 4,
+      "facets": 124634,
+      "sparse_nnz": 315424,
+      "validation_basis": "phase9_radiation_objective_audit.md §4.3: cylinder 0.0015% and parallel plates 0.0937% sparse-vs-dense on validated cases",
+      "build_seconds": 44.86,
+      "grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+    },
+    "official_target_cells": 296400,
+    "integer_volume_projection": {
+      "target_cells": 296400,
+      "cells_before": 247752,
+      "cells_after": 296400,
+      "removed": 0,
+      "added": 48648,
+      "sweeps": 18,
+      "exact": true,
+      "n_components": 1
+    },
+    "coarse_guard": {
+      "phantom_edges": 0,
+      "topology_preserved": true,
+      "shortcut_flag": "NONE"
+    },
+    "steady": {
+      "voltage_V": 100.0,
+      "status": "OK",
+      "resistance_Ohm": 35.20347940087762,
+      "current_A": 2.840628304414336,
+      "power_W": 284.062830496624,
+      "T_max_K": 1658.5278123773912,
+      "T_max_C": 1385.3778123773914,
+      "T_min_K": 1458.590085721252,
+      "T_mean_K": 1484.2105306228318,
+      "T_std_K": 16.302622342114624,
+      "P_rad_W": 284.06118541125943,
+      "P_rad_band1_W": 206.7757624983269,
+      "occlusion_loss_W": 43.41979400783771,
+      "occlusion_loss_fraction": 0.17354342584724472,
+      "q_in_W": 284.062830496624,
+      "q_out_W": 284.06118541125943,
+      "energy_imbalance": 5.791272873215019e-06,
+      "volume_m3": 2.9799200000000004e-07,
+      "area_m2": 0.004636624827980995,
+      "eps_eff": 0.19526425864154778,
+      "n_components": 1,
+      "n_floating_cells": 0,
+      "seconds": 10.69819139991887,
+      "outer_iterations": 5,
+      "q_unit": "W_per_m3",
+      "note": "",
+      "label": "OFFICIAL_VOLTAGE"
+    },
+    "transient": {
+      "t_cap_s": null,
+      "T_max_K": 1653.3823167188518,
+      "steps": 1001,
+      "steady_reached": false,
+      "energy_imbalance": 0.00045905087586906664,
+      "T_init_K": 300.0,
+      "t_end_s": 10.009999999999831,
+      "source_model": "FIXED_Q_FROM_100V_COUPLED_STEADY_NOT_RECOUPLED_EACH_STEP",
+      "seconds": 391.77,
+      "grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION_FIXED_Q_SNAPSHOT_TRANSIENT"
+    }
+  },
+  "straight_wire_scaling": {
+    "label": "NUMERICALLY_SOLVED",
+    "rows": [
+      {
+        "length_cells": 20,
+        "side_cells": 1,
+        "R_solved_Ohm": 0.0021279999999999966,
+        "R_analytic_Ohm": 0.0022400000000000002,
+        "relative_error": -0.0500000000000016
+      },
+      {
+        "length_cells": 40,
+        "side_cells": 1,
+        "R_solved_Ohm": 0.004367999999999981,
+        "R_analytic_Ohm": 0.0044800000000000005,
+        "relative_error": -0.02500000000000424
+      },
+      {
+        "length_cells": 20,
+        "side_cells": 2,
+        "R_solved_Ohm": 0.0005319999999999988,
+        "R_analytic_Ohm": 0.0005600000000000001,
+        "relative_error": -0.050000000000002154
+      },
+      {
+        "length_cells": 40,
+        "side_cells": 2,
+        "R_solved_Ohm": 0.001091999999999991,
+        "R_analytic_Ohm": 0.0011200000000000001,
+        "relative_error": -0.025000000000008127
+      }
+    ],
+    "checks": {
+      "R_20_2_over_R_20_1": 0.24999999999999983,
+      "R_40_1_over_R_20_1": 2.052631578947363
+    },
+    "passes": true
+  },
+  "theory_scan": {
+    "label": "THEORY_NECESSARY_CONDITION",
+    "n_feasible": 24,
+    "n_total": 48,
+    "best_margin_case": {
+      "envelope": "box",
+      "wire_m": 0.0005,
+      "eta": 0.5,
+      "path_length_m": 1.1780972450961724,
+      "pitch_m": 0.00090270333367641,
+      "gap_voxels": 4.0270333367641,
+      "packable": true,
+      "R_Ohm": 4.245952006717233,
+      "P_100V_W": 2355.184416634874,
+      "T_equilibrium_K": 3212.015649888567,
+      "P_over_capacity": 0.9250616264412385,
+      "feasible": true
+    },
+    "note": "a 'feasible' row is a NECESSARY condition met: the energy balance closes at 100 V and the path is packable at the design resolution. It is not a manufacturable design, and nothing here has been solved as a 3-D field"
+  },
+  "findings": [
+    "S1: a 3-D series conductor with exact official integer volume, one connected component and one contact blob per electrode was NUMERICALLY_SOLVED at 100 V; R = 5.189 Ohm.",
+    "S1 topology survives 0.2 mm coarsening (0 phantom edges, R=5.151 Ohm), but NOT 0.5 mm (False, SOLVE_FAILED).",
+    "Straight-wire R~L/A check: PASS",
+    "S1 at the 0.2 mm solver mesh has a CREDIBLE 100 V coupled steady state under the explicitly UNVERIFIED D8/endpoint assumptions: R=35.203 Ohm, P=284.063 W, T_max=1658.5 K < 3273.15 K, radiative energy imbalance=5.79e-06. This is NUMERICALLY_SOLVED with approximate sparse radiation, not an official-domain proof.",
+    "Fixed-Q snapshot transient from ambient: T_max=1653.3823167188518 K, t_cap=None, steady_reached=False, source=FIXED_Q_FROM_100V_COUPLED_STEADY_NOT_RECOUPLED_EACH_STEP; it is not a fully recoupled transient."
+  ],
+  "verdict": {
+    "official_domain_feasible": "UNVERIFIED",
+    "expanded_domain_series_path": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+    "official_100v_steady_state": "PHYSICALLY_FEASIBLE_ONLY_UNDER_UNVERIFIED_ASSUMPTIONS",
+    "reason": "D8 envelope and endpoint contact are not official, so no official-domain feasibility claim is made. Under those explicit assumptions the S1 0.2 mm model has a real 100 V coupled steady state below 3273.15 K with sparse-radiation approximation; it is PHYSICALLY_FEASIBLE only conditionally. The fixed-Q transient is a snapshot, not a fully recoupled transient proof."
+  }
+}

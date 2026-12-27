@@ -1,0 +1,7 @@
+{
+  "status": "LAUNCH_READY",
+  "course": "A_geometry_capability",
+  "total_env_steps": 10,
+  "authorised_by": "user training task book (2026-11-23): formal RL training, data collection, physics simulation and repeated experiments are explicitly authorised; the earlier 'manual launch only' restriction is revoked for this campaign",
+  "note": "gate passed; call run_real_training(...) to execute the real SAC loop"
+}

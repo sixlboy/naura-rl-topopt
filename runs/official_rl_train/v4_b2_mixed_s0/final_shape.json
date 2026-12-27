@@ -1,0 +1,18 @@
+{
+  "image": ".\\runs\\official_rl_train\\v4_b2_mixed_s0\\final_shape.png",
+  "mask": ".\\runs\\official_rl_train\\v4_b2_mixed_s0\\best_screen_mask.npy",
+  "geometry_hash_sha256": "4502a5a6220a3853486f",
+  "shape": [
+    80,
+    80,
+    150
+  ],
+  "cells": 296400,
+  "camera": {
+    "elev": 35.264,
+    "azim": -45.0
+  },
+  "source": "sac_b2_v3 seed 0",
+  "feasibility": "SCREEN_ONLY",
+  "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+}

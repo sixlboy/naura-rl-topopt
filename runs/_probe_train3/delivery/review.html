@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>SAC 三维训练交付 · smoke_sac_full</title>
+<style>
+:root{--ink:#1c1c1c;--mute:#5a5a5a;--line:#d8d8d8;--bg:#fff;--accent:#1F4E79;--red:#B23A3A;--green:#2F6B3A}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:26px;margin:0 0 6px} h2{font-size:19px;margin:34px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.meta{color:var(--mute);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left} th{background:#f6f7f9}
+.warn{color:var(--red)} .ok{color:var(--green)}
+figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+figure img{display:block;width:100%;height:auto}
+figcaption{padding:6px 10px;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+video{width:100%;border:1px solid var(--line);border-radius:8px;background:#000}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:13px}
+.note{background:#fbf7ee;border-left:4px solid #c9a227;padding:10px 14px;font-size:13px}
+ul{margin:8px 0 0 18px}
+</style></head><body><main>
+<h1>三维纯钨结构 · 真实 SAC 训练交付</h1>
+<p class="meta">run <code>smoke_sac_full</code> · 生成于 2026-11-24 08:38:25 · 物理口径 100 V / 3000 °C / 等体积（未修改）</p>
+
+<div class="note"><b>口径声明</b>：本页所有数字来自真实训练遥测与真实 PDE 求解。
+<code>best_screen_R</code> 是 0.5 mm <b>SCREEN_ONLY</b> 等温电学量，不是官方性能；
+官方 100 V 若无稳态解，温度一律为 <code>null</code>；辐射与寿命仍为 <code>UNVERIFIED</code>，
+正式 reward 与官方评分均为 <code>None</code>。动画为真实训练历史（<b>按 stride 抽样，零插值</b>）。</div>
+
+<h2>1. 训练结果</h2>
+<table><tbody>
+<tr><th>状态</th><td>TRAINED（stop_reason=None）</td></tr>
+<tr><th>执行步数 / 计划</th><td>24 / 24</td></tr>
+<tr><th>梯度更新次数</th><td>21（权重确已改变：True）</td></tr>
+<tr><th>设备</th><td>cuda</td></tr>
+<tr><th>最佳 SCREEN_ONLY R</th><td>2.421e-04 Ω</td></tr>
+<tr><th>去重几何候选</th><td>16</td></tr>
+<tr><th>官方 100 V 复评次数</th><td>3</td></tr>
+<tr><th>官方可行结构</th><td class="warn">0</td></tr>
+<tr><th>训练墙钟</th><td>2e+01 s</td></tr>
+</tbody></table>
+<p class="meta">3 REAL 100 V coupled solves on accepted designs: OVER_TEMPERATURE=3; feasible=0. A result below the official 3000 C limit additionally requires an equal-volume design lattice, single connectivity and a rankable coarse guard. Radiation/lifetime remain UNVERIFIED, so formal reward stays None (AGENTS #55/#68/#87)</p>
+
+<h2>2. 公平对照（等步数预算 24）</h2>
+<table><thead><tr><th>run</th><th>方法</th><th>seed</th><th>步数</th><th>最佳 R [Ω]</th>
+<th>合法动作比</th><th>梯度步</th><th>PDE 调用</th><th>100 V 复评</th><th>官方可行</th><th>墙钟 [s]</th></tr></thead>
+<tbody><tr><td>smoke_sac_full</td><td>sac_full</td><td>0</td><td>24</td><td>2.421e-04</td><td>0.6667</td><td>21</td><td>24</td><td>3</td><td>0</td><td>2e+01</td></tr><tr><td>smoke_random</td><td>random</td><td>0</td><td>24</td><td>0.001609</td><td>0.7083</td><td>0</td><td>24</td><td>3</td><td>0</td><td>2e+01</td></tr><tr><td>smoke_global</td><td>global_search</td><td>0</td><td>24</td><td>4.721e-04</td><td>0.9583</td><td>0</td><td>24</td><td>3</td><td>0</td><td>4e+01</td></tr><tr><td>smoke_sac_standard</td><td>sac_standard</td><td>0</td><td>24</td><td>2.421e-04</td><td>0.6667</td><td>21</td><td>24</td><td>3</td><td>0</td><td>2e+01</td></tr></tbody></table>
+<p class="meta">best_screen_R is a SCREEN_ONLY coarse-lattice quantity, not an official performance metric. No official score is produced while radiation / lifetime are UNVERIFIED and no 100 V candidate converges below the 3000 degC limit.</p>
+<h3 style="font-size:15px;margin:18px 0 6px">扩展预算运行（不与等预算表混比）</h3>
+<table><thead><tr><th>run</th><th>方法</th><th>seed</th><th>步数</th><th>最佳 R [Ω]</th>
+<th>合法比</th><th>梯度步</th><th>PDE 调用</th><th>100 V 复评</th><th>官方可行</th><th>墙钟 [s]</th></tr></thead>
+<tbody><tr><td colspan="11">—</td></tr></tbody></table>
+<p class="meta">课程按进度比例映射四阶段，所以长运行的“前 2000 步”不等于 2000 步运行的课程暴露；
+等预算表只收录计划长度等于预算的运行。</p>
+
+<h2>3. 真实训练历史动画</h2>
+<p class="meta">状态 <code>OK</code> · 帧数 3 ·
+标注 <b>—</b> · 来源 <code>runs\_probe_train3\official_rl_train\smoke_sac_full\history_render.json</code></p>
+<video controls loop muted autoplay src="phase9v/history.mp4"></video>
+<p class="meta">中间帧不插值；被省略的步仍在 <code>telemetry.jsonl</code>。
+渲染子集：存 5 帧 →
+渲染 3 帧
+（every 2th stored real frame (+ last)），仍是真实帧、零插值。</p>
+
+<h2>4. 最佳结构（真实设计格）</h2>
+<table><tbody>
+<tr><th>设计格数 / 官方格数</th><td>296400 / 296400（等体积：True）</td></tr>
+<tr><th>体积</th><td>296.4 mm³（解析 294.5 mm³）</td></tr>
+<tr><th>STL</th><td><code>runs\_probe_train3\delivery\best_structure.stl</code> · 108684 三角面 · 5434284 B</td></tr>
+<tr><th>STL 签名体积 / 水密</th><td>296.4 mm³ / False（坏边 95）</td></tr>
+</tbody></table>
+
+<h2>5. 物理结果</h2>
+<table><thead><tr><th>工况</th><th>status</th><th>R [Ω]</th><th>P [W]</th><th>T_max [K]</th><th>T_std [K]</th><th>P(0–3 µm) [W]</th></tr></thead>
+<tbody>
+<tr><td>OFFICIAL 100 V DC</td><td>OVER_TEMPERATURE</td><td>2.419e-04</td>
+<td>4.133e+07</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>DIAGNOSTIC 300 W</td><td>OK</td><td>—</td><td>300</td>
+<td>2744</td><td>48.59</td><td>279.3</td></tr>
+</tbody></table>
+<p class="meta">100 V 若为 <code>OVER_TEMPERATURE</code>，其 T_max 必须是 <code>null</code>：迭代发散值不是温度。</p>
+
+<h2>6. 学习曲线与场图</h2>
+<div class="grid">
+<figure><img src="learning_curves.png" alt="learning curves"><figcaption>学习曲线（真实遥测）</figcaption></figure>
+<figure><img src="fields/geometry.png" alt="geometry"><figcaption>geometry</figcaption></figure><figure><img src="fields/temperature_surface_100v.png" alt="temperature_surface_100v"><figcaption>temperature_surface_100v</figcaption></figure><figure><img src="fields/temperature_surface_300w.png" alt="temperature_surface_300w"><figcaption>temperature_surface_300w</figcaption></figure><figure><img src="fields/temperature_cut_300w.png" alt="temperature_cut_300w"><figcaption>temperature_cut_300w</figcaption></figure><figure><img src="fields/joule_cut_300w.png" alt="joule_cut_300w"><figcaption>joule_cut_300w</figcaption></figure><figure><img src="fields/potential_current_100v.png" alt="potential_current_100v"><figcaption>potential_current_100v</figcaption></figure>
+</div>
+
+<h2>7. 数据完整性</h2>
+<ul>
+<li>官方电压 / 温度上限 / 材料物性 / 等体积约束：<b>均未修改</b>。</li>
+<li>正式 reward：<code>None</code>；官方评分：<b>未产出</b>。</li>
+<li>无稳态解时不写温度；不把 300 W 诊断温度当官方温度。</li>
+<li>训练历史按 stride 抽样，<b>零插值</b>；完整逐步记录在 telemetry.jsonl。</li>
+
+</ul>
+</main></body></html>

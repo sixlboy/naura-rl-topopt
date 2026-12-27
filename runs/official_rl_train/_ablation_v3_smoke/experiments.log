@@ -1,0 +1,7 @@
+[2026-11-25 22:47:05] START smoke_c1 method=sac_c1_v3 seed=0 steps=8 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 2, 'D_multi_physics': 2}
+[2026-11-25 22:47:15] DONE smoke_c1 status=TRAINED stop=None steps=8 bestR=4.9441902237321715e-05 official_evals=2 official_feasible=0 wall=10.2s
+[2026-11-25 22:47:15] START smoke_c2 method=sac_c2_v3 seed=0 steps=8 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 2, 'D_multi_physics': 2}
+[2026-11-25 22:47:24] DONE smoke_c2 status=TRAINED stop=None steps=8 bestR=4.9441902237321715e-05 official_evals=2 official_feasible=0 wall=8.5s
+[2026-11-25 22:47:24] START smoke_b2 method=sac_b2_v3 seed=0 steps=8 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 2, 'D_multi_physics': 2}
+[2026-11-25 22:47:32] DONE smoke_b2 status=TRAINED stop=None steps=8 bestR=4.9441902237321715e-05 official_evals=2 official_feasible=0 wall=8.6s
+[2026-11-25 22:47:32] COMPARISON written for 3 runs (equal budget 8)

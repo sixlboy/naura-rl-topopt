@@ -1,0 +1,9 @@
+{
+  "status": "SEARCH_COMPLETED_NO_FEASIBLE_CLAIM",
+  "reason": "every frame is a real design-lattice action; SCREEN_ONLY resistances and 300 W proxy temperatures are never official 100 V verdicts",
+  "n_steps": 7,
+  "n_accepted": 2,
+  "n_pde_calls": 25,
+  "cumulative_cost_s": 99.57430709968321,
+  "best_feasible": false
+}

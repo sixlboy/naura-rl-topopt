@@ -1,0 +1,13 @@
+{
+  "best_screen_candidate": {
+    "step": 14,
+    "geometry_hash": "sha256:cad95615dee07abb66e8b7c85245aa58",
+    "R_cold_Ohm": 4.113892408244051e-05,
+    "basis": "SCREEN_ONLY / isothermal electric PDE",
+    "volume_mm3": 300.00000000000006,
+    "n_cells": 2400,
+    "is_official_initial_shape": false
+  },
+  "best_feasible": null,
+  "note": "No candidate is claimed feasible: the 0.5 mm solve lattice cannot adjudicate the 0.1 mm equal-volume constraint and the radiation/lifetime verdicts are UNVERIFIED."
+}

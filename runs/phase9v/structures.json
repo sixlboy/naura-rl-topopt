@@ -1,0 +1,962 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "h_mm": 0.5,
+  "diag_power_W": 300.0,
+  "structures": [
+    {
+      "name": "initial_barrel",
+      "display_name": "initial billet  D5 x H15",
+      "role": "OFFICIAL INITIAL SHAPE",
+      "source": "official3d.voxel.solid_cylinder",
+      "description": "the raw tungsten billet D5 x H15, the shape the problem starts from",
+      "geometry_hash": "sha256:60587d464545d045486464b8ce1d6169",
+      "h_mm": 0.5,
+      "shape": [
+        16,
+        16,
+        30
+      ],
+      "n_cells": 2400,
+      "volume_mm3": 300.00000000000006,
+      "volume_error_vs_official_pct": 1.2145748987854477,
+      "design_cells": 296400,
+      "design_cells_source": "rebuilt at 0.10 mm from the same generator",
+      "design_volume_mm3": 296.4000000000001,
+      "design_volume_error_vs_official_pct": 0.0,
+      "solve_vs_design_volume_pct": 1.2145748987854255,
+      "n_components": 1,
+      "surface_area_mm2": 229.90783327259123,
+      "R_cold_Ohm": 4.060000000000066e-05,
+      "design_path_length_m": NaN,
+      "design_shape": [
+        80,
+        80,
+        150
+      ],
+      "design_block_expanded_cells": 300000,
+      "area_m2": 0.00022990783327259123,
+      "n_facets": 1200,
+      "official_status": "OVER_TEMPERATURE",
+      "official_voltage_V": 100.0,
+      "official_power_W": null,
+      "official_R_Ohm": null,
+      "official_T_max_K": null,
+      "official_T_max_C": null,
+      "official_T_mean_K": null,
+      "official_P_rad_all_W": null,
+      "official_P_band1_W": null,
+      "official_band1_share": null,
+      "official_occlusion_loss_W": null,
+      "official_occlusion_loss_fraction": null,
+      "diag_status": "OK",
+      "diag_voltage_V": 0.4181150520392106,
+      "diag_power_W": 300.0,
+      "diag_R_Ohm": 0.0005827339891391727,
+      "diag_T_max_K": 2913.8642415750273,
+      "diag_T_max_C": 2640.7142415750272,
+      "diag_T_mean_K": 2906.3306826657085,
+      "diag_P_rad_all_W": 299.99835174752184,
+      "diag_P_band1_W": 283.5822240219653,
+      "diag_band1_share": 0.945279273602902,
+      "diag_occlusion_loss_W": 1.072291825076718,
+      "diag_occlusion_loss_fraction": 0.003766993900960664,
+      "solver_status": "ABORTED_OVER_TEMPERATURE",
+      "thermal_constraint_status": "VIOLATED",
+      "volume_constraint_status": "PASS",
+      "connectivity_status": "PASS",
+      "electrode_status": "PASS",
+      "radiation_validation_status": "BLOCKED_RADIATION_GEOMETRY",
+      "overall_feasibility": "INFEASIBLE",
+      "detail": {
+        "T_limit_K": 3273.15,
+        "T_max_K": null,
+        "T_margin_K": null,
+        "last_iterate_T_K": 23473402.932621066,
+        "thermal": "no steady state exists below the 8000 K abort temperature, therefore none below the 3273.15 K limit; the diverging iterate had already passed 2.35e+07 K, which is not a temperature",
+        "solver": "peak temperature reached 23473403 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+        "volume_design_cells": 296400,
+        "volume_allowed_cells": 296400,
+        "volume_design_mm3": 296.4000000000001,
+        "volume_solve_mm3": 300.00000000000006,
+        "volume_source": "rebuilt at 0.10 mm from the same generator",
+        "volume": "296400 design cells vs 296400 allowed (+0.00 %)",
+        "n_components": 1,
+        "connectivity": "one 6-connected body, no floating material",
+        "electrode_cells": 160,
+        "electrode_faces": [
+          0,
+          29
+        ],
+        "electrode_per_face_cells": [
+          80,
+          80
+        ],
+        "electrode": "80 + 80 contact cells on faces z=0 / z=29",
+        "radiation": "The same analytic cylinder, sampled at four lattice phases, gives 0-3 um escape powers that differ by more than 2 % at every resolution tested. A convex body cannot absorb its own emission, so this spread is a pure staircase artefact, and it is larger than the differences the phase-9 report used to rank shapes (0.55 %). The occlusion machinery itself is verified (reciprocity, row sums, analytic plate view factors, shield -> 0); what is not converged is the emission area of a curved voxel surface.",
+        "rho_e_at_T_limit_Ohm_m": 9.01019e-07,
+        "gating_checks": [
+          "thermal_constraint_status",
+          "volume_constraint_status",
+          "connectivity_status",
+          "electrode_status"
+        ]
+      }
+    },
+    {
+      "name": "candidate_meander",
+      "display_name": "meander  w=0.5 mm  p=1.0 mm",
+      "role": "CONSTRUCTED DIAGNOSTIC (not an optimisation result)",
+      "source": "official3d.feasibility.boustrophedon",
+      "description": "densest single-voxel meander that fits the envelope; the closest 3-D proxy of the 0-D feasible design point",
+      "geometry_hash": "sha256:307911669fe8e14304c9e49acf644c66",
+      "h_mm": 0.5,
+      "shape": [
+        16,
+        16,
+        31
+      ],
+      "n_cells": 2175,
+      "volume_mm3": 271.875,
+      "volume_error_vs_official_pct": -8.274291497975705,
+      "design_cells": 246225,
+      "design_cells_source": "rebuilt at 0.10 mm from the same generator",
+      "design_volume_mm3": 246.22500000000005,
+      "design_volume_error_vs_official_pct": -16.928137651821864,
+      "solve_vs_design_volume_pct": 10.417301248857758,
+      "n_components": 1,
+      "surface_area_mm2": 1835.73504909873,
+      "R_cold_Ohm": 0.21862400000000745,
+      "wire_mm": 0.5,
+      "pitch_mm": 1.0,
+      "path_length_m": 1.087,
+      "design_path_length_m": 1.1382,
+      "design_shape": [
+        80,
+        80,
+        155
+      ],
+      "design_block_expanded_cells": 271875,
+      "area_m2": 0.00183573504909873,
+      "n_facets": 8622,
+      "official_status": "OK",
+      "official_voltage_V": 100.0,
+      "official_power_W": 3295.495928067617,
+      "official_R_Ohm": 3.0344446536380314,
+      "official_T_max_K": 3553.5928395127066,
+      "official_T_max_C": 3280.4428395127065,
+      "official_T_mean_K": 3256.850144782763,
+      "official_P_rad_all_W": 3295.6154007650484,
+      "official_P_band1_W": 3152.764781408595,
+      "official_band1_share": 0.9566543416069447,
+      "official_occlusion_loss_W": 924.2039521861843,
+      "official_occlusion_loss_fraction": 0.22668899679573637,
+      "diag_status": "OK",
+      "diag_voltage_V": 24.433844341200796,
+      "diag_power_W": 300.0,
+      "diag_R_Ohm": 1.990042497633434,
+      "diag_T_max_K": 1936.1438348832382,
+      "diag_T_max_C": 1662.9938348832384,
+      "diag_T_mean_K": 1878.3005460302047,
+      "diag_P_rad_all_W": 299.98538147045815,
+      "diag_P_band1_W": 249.1644354295841,
+      "diag_band1_share": 0.8305885913781477,
+      "diag_occlusion_loss_W": 69.45326192710314,
+      "diag_occlusion_loss_fraction": 0.21798306403975848,
+      "solver_status": "CONVERGED",
+      "thermal_constraint_status": "VIOLATED",
+      "volume_constraint_status": "PASS",
+      "connectivity_status": "PASS",
+      "electrode_status": "PASS",
+      "radiation_validation_status": "UNVERIFIED",
+      "overall_feasibility": "INFEASIBLE",
+      "detail": {
+        "T_limit_K": 3273.15,
+        "T_max_K": 3553.5928395127066,
+        "T_margin_K": 280.44283951270654,
+        "last_iterate_T_K": null,
+        "thermal": "T_max 3553.6 K exceeds 3273.15 K by 280.4 K",
+        "solver": "",
+        "volume_design_cells": 246225,
+        "volume_allowed_cells": 296400,
+        "volume_design_mm3": 246.22500000000005,
+        "volume_solve_mm3": 271.875,
+        "volume_source": "rebuilt at 0.10 mm from the same generator",
+        "volume": "246225 design cells vs 296400 allowed (-16.93 %)",
+        "n_components": 1,
+        "connectivity": "one 6-connected body, no floating material",
+        "electrode_cells": 80,
+        "electrode_faces": [
+          0,
+          30
+        ],
+        "electrode_per_face_cells": [
+          40,
+          40
+        ],
+        "electrode": "40 + 40 contact cells on faces z=0 / z=30",
+        "radiation": "rectilinear faces avoid the curved-staircase emission spread that blocks the billet, but no independent benchmark exists for the self-occlusion of a folded conductor; the absolute 0-3 um output is therefore UNVERIFIED, not wrong and not confirmed",
+        "rho_e_at_T_limit_Ohm_m": 9.01019e-07,
+        "gating_checks": [
+          "thermal_constraint_status",
+          "volume_constraint_status",
+          "connectivity_status",
+          "electrode_status"
+        ]
+      }
+    },
+    {
+      "name": "candidate_compare_1",
+      "display_name": "meander  w=1.0 mm  p=1.5 mm",
+      "role": "CONSTRUCTED COMPARISON",
+      "source": "official3d.feasibility.boustrophedon",
+      "description": "wider wire (2 cells): lower R, so 100 V drives more current -- the wrong direction",
+      "geometry_hash": "sha256:740a5b02ac46c18490099ff615f68497",
+      "h_mm": 0.5,
+      "shape": [
+        16,
+        18,
+        32
+      ],
+      "n_cells": 4418,
+      "volume_mm3": 552.25,
+      "volume_error_vs_official_pct": 86.31916329284752,
+      "design_cells": 491590,
+      "design_cells_source": "rebuilt at 0.10 mm from the same generator",
+      "design_volume_mm3": 491.5900000000001,
+      "design_volume_error_vs_official_pct": 65.85357624831309,
+      "solve_vs_design_volume_pct": 12.339551252059632,
+      "n_components": 1,
+      "surface_area_mm2": 1571.4699402451515,
+      "R_cold_Ohm": 0.028318908700933555,
+      "wire_mm": 1.0,
+      "pitch_mm": 1.5,
+      "path_length_m": 0.5925,
+      "design_path_length_m": 0.6189,
+      "design_shape": [
+        80,
+        90,
+        160
+      ],
+      "design_block_expanded_cells": 552250,
+      "area_m2": 0.0015714699402451515,
+      "n_facets": 8934,
+      "official_status": "OVER_TEMPERATURE",
+      "official_voltage_V": 100.0,
+      "official_power_W": null,
+      "official_R_Ohm": null,
+      "official_T_max_K": null,
+      "official_T_max_C": null,
+      "official_T_mean_K": null,
+      "official_P_rad_all_W": null,
+      "official_P_band1_W": null,
+      "official_band1_share": null,
+      "official_occlusion_loss_W": null,
+      "official_occlusion_loss_fraction": null,
+      "diag_status": "OK",
+      "diag_voltage_V": 8.870333711992158,
+      "diag_power_W": 300.0,
+      "diag_R_Ohm": 0.2622760672070153,
+      "diag_T_max_K": 1917.9130072256744,
+      "diag_T_max_C": 1644.7630072256743,
+      "diag_T_mean_K": 1901.0629129383321,
+      "diag_P_rad_all_W": 300.0001543278627,
+      "diag_P_band1_W": 252.73859083243002,
+      "diag_band1_share": 0.8424615360571392,
+      "diag_occlusion_loss_W": 36.653742620975606,
+      "diag_occlusion_loss_fraction": 0.1266576145386282,
+      "solver_status": "ABORTED_OVER_TEMPERATURE",
+      "thermal_constraint_status": "VIOLATED",
+      "volume_constraint_status": "VIOLATED",
+      "connectivity_status": "PASS",
+      "electrode_status": "PASS",
+      "radiation_validation_status": "UNVERIFIED",
+      "overall_feasibility": "INFEASIBLE",
+      "detail": {
+        "T_limit_K": 3273.15,
+        "T_max_K": null,
+        "T_margin_K": null,
+        "last_iterate_T_K": 14534.451570082285,
+        "thermal": "no steady state exists below the 8000 K abort temperature, therefore none below the 3273.15 K limit; the diverging iterate had already passed 1.45e+04 K, which is not a temperature",
+        "solver": "peak temperature reached 14534 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+        "volume_design_cells": 491590,
+        "volume_allowed_cells": 296400,
+        "volume_design_mm3": 491.5900000000001,
+        "volume_solve_mm3": 552.25,
+        "volume_source": "rebuilt at 0.10 mm from the same generator",
+        "volume": "491590 design cells vs 296400 allowed (+65.85 %)",
+        "n_components": 1,
+        "connectivity": "one 6-connected body, no floating material",
+        "electrode_cells": 108,
+        "electrode_faces": [
+          0,
+          31
+        ],
+        "electrode_per_face_cells": [
+          54,
+          54
+        ],
+        "electrode": "54 + 54 contact cells on faces z=0 / z=31",
+        "radiation": "rectilinear faces avoid the curved-staircase emission spread that blocks the billet, but no independent benchmark exists for the self-occlusion of a folded conductor; the absolute 0-3 um output is therefore UNVERIFIED, not wrong and not confirmed",
+        "rho_e_at_T_limit_Ohm_m": 9.01019e-07,
+        "gating_checks": [
+          "thermal_constraint_status",
+          "volume_constraint_status",
+          "connectivity_status",
+          "electrode_status"
+        ]
+      }
+    },
+    {
+      "name": "candidate_compare_2",
+      "display_name": "meander  w=0.5 mm  p=1.5 mm",
+      "role": "CONSTRUCTED COMPARISON",
+      "source": "official3d.feasibility.boustrophedon",
+      "description": "same 1-cell wire, sparser pitch (3 cells): shorter path, so less resistance",
+      "geometry_hash": "sha256:5d2a5cbc5ddfc79889e3fb571d4928e1",
+      "h_mm": 0.5,
+      "shape": [
+        16,
+        18,
+        31
+      ],
+      "n_cells": 1186,
+      "volume_mm3": 148.25000000000003,
+      "volume_error_vs_official_pct": -49.983130904183525,
+      "design_cells": 127870,
+      "design_cells_source": "rebuilt at 0.10 mm from the same generator",
+      "design_volume_mm3": 127.87000000000003,
+      "design_volume_error_vs_official_pct": -56.85897435897436,
+      "solve_vs_design_volume_pct": 15.938062094314542,
+      "n_components": 1,
+      "surface_area_mm2": 980.1709093153477,
+      "R_cold_Ohm": 0.11614400000001654,
+      "wire_mm": 0.5,
+      "pitch_mm": 1.5,
+      "path_length_m": 0.5925,
+      "design_path_length_m": 0.6189,
+      "design_shape": [
+        80,
+        90,
+        155
+      ],
+      "design_block_expanded_cells": 148250,
+      "area_m2": 0.0009801709093153477,
+      "n_facets": 4694,
+      "official_status": "OVER_TEMPERATURE",
+      "official_voltage_V": 100.0,
+      "official_power_W": null,
+      "official_R_Ohm": null,
+      "official_T_max_K": null,
+      "official_T_max_C": null,
+      "official_T_mean_K": null,
+      "official_P_rad_all_W": null,
+      "official_P_band1_W": null,
+      "official_band1_share": null,
+      "official_occlusion_loss_W": null,
+      "official_occlusion_loss_fraction": null,
+      "diag_status": "OK",
+      "diag_voltage_V": 19.683552607148506,
+      "diag_power_W": 300.0,
+      "diag_R_Ohm": 1.2914741441279427,
+      "diag_T_max_K": 2315.594823535656,
+      "diag_T_max_C": 2042.4448235356558,
+      "diag_T_mean_K": 2258.6841252112226,
+      "diag_P_rad_all_W": 299.9353933403735,
+      "diag_P_band1_W": 264.25588561936627,
+      "diag_band1_share": 0.8810426894817401,
+      "diag_occlusion_loss_W": 138.93205593186713,
+      "diag_occlusion_loss_fraction": 0.3445838568418915,
+      "solver_status": "ABORTED_OVER_TEMPERATURE",
+      "thermal_constraint_status": "VIOLATED",
+      "volume_constraint_status": "PASS",
+      "connectivity_status": "PASS",
+      "electrode_status": "PASS",
+      "radiation_validation_status": "UNVERIFIED",
+      "overall_feasibility": "INFEASIBLE",
+      "detail": {
+        "T_limit_K": 3273.15,
+        "T_max_K": null,
+        "T_margin_K": null,
+        "last_iterate_T_K": 9697.433589490025,
+        "thermal": "no steady state exists below the 8000 K abort temperature, therefore none below the 3273.15 K limit; the diverging iterate had already passed 9.7e+03 K, which is not a temperature",
+        "solver": "peak temperature reached 9697 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+        "volume_design_cells": 127870,
+        "volume_allowed_cells": 296400,
+        "volume_design_mm3": 127.87000000000003,
+        "volume_solve_mm3": 148.25000000000003,
+        "volume_source": "rebuilt at 0.10 mm from the same generator",
+        "volume": "127870 design cells vs 296400 allowed (-56.86 %)",
+        "n_components": 1,
+        "connectivity": "one 6-connected body, no floating material",
+        "electrode_cells": 52,
+        "electrode_faces": [
+          0,
+          30
+        ],
+        "electrode_per_face_cells": [
+          26,
+          26
+        ],
+        "electrode": "26 + 26 contact cells on faces z=0 / z=30",
+        "radiation": "rectilinear faces avoid the curved-staircase emission spread that blocks the billet, but no independent benchmark exists for the self-occlusion of a folded conductor; the absolute 0-3 um output is therefore UNVERIFIED, not wrong and not confirmed",
+        "rho_e_at_T_limit_Ohm_m": 9.01019e-07,
+        "gating_checks": [
+          "thermal_constraint_status",
+          "volume_constraint_status",
+          "connectivity_status",
+          "electrode_status"
+        ]
+      }
+    }
+  ],
+  "panels": [
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_surface.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "the coupled solve has no fixed point below the abort temperature; no field is invented",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\joule_heat_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\radiation_metric.png",
+      "status": "DATA UNAVAILABLE",
+      "note": "no radiation artefact for these structures",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 8",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 8",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_surface.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_cut.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\joule_heat_cut.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\radiation_metric.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_surface.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "the coupled solve has no fixed point below the abort temperature; no field is invented",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\joule_heat_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\radiation_metric.png",
+      "status": "DATA UNAVAILABLE",
+      "note": "no radiation artefact for these structures",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_surface.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "the coupled solve has no fixed point below the abort temperature; no field is invented",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\joule_heat_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\radiation_metric.png",
+      "status": "DATA UNAVAILABLE",
+      "note": "no radiation artefact for these structures",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\compare_radiation_300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "all",
+      "condition": "diag300W (all)"
+    }
+  ],
+  "official_volume_mm3": 296.4,
+  "official_cells_design_lattice": 296400,
+  "conditions": {
+    "official": "OFFICIAL 100 V DC",
+    "diag": "DIAGNOSTIC 300 W (prescribed power, NOT the official input)"
+  },
+  "feasibility_vocabulary": {
+    "solver_status": [
+      "CONVERGED",
+      "NOT_SOLVED",
+      "ABORTED_<reason>"
+    ],
+    "constraint_status": [
+      "PASS",
+      "VIOLATED",
+      "UNVERIFIED"
+    ],
+    "overall_feasibility": [
+      "FEASIBLE",
+      "INFEASIBLE",
+      "UNDETERMINED"
+    ],
+    "note": "A converged solve is not a feasible design. overall_feasibility is FEASIBLE only if thermal, volume, connectivity and electrode checks all PASS."
+  }
+}

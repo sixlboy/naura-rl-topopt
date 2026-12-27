@@ -1,0 +1,1086 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "n_conditions": 15,
+  "seed": 0,
+  "geometry_version": "demo_2d_v4_three_die_dual_sink",
+  "T_coolant_K": 300.0,
+  "total_power_nominal_W": 1.5,
+  "conditions": [
+    {
+      "id": "A1-left",
+      "family": "source_position",
+      "sources_W": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 1,
+      "sink_state": "both",
+      "note": "only the left die is energised",
+      "hash": "b19c7a01a718249d",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        2.34375,
+        0.0,
+        0.0
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "A2-right",
+      "family": "source_position",
+      "sources_W": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 1,
+      "sink_state": "both",
+      "note": "only the right die is energised (mirror of A1-left)",
+      "hash": "e1a3fd1016f8d2c8",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.0,
+        0.0,
+        2.34375
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "A3-center",
+      "family": "source_position",
+      "sources_W": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 1,
+      "sink_state": "both",
+      "note": "only the centre die is energised",
+      "hash": "ae59804359321370",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.0,
+        2.34375,
+        0.0
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "A4-ends",
+      "family": "source_position",
+      "sources_W": [
+        0.75,
+        0.0,
+        0.75
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 2,
+      "sink_state": "both",
+      "note": "both end dies, centre die off",
+      "hash": "1d9f162b1402297d",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.171875,
+        0.0,
+        1.171875
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "A5-uneven",
+      "family": "source_position",
+      "sources_W": [
+        1.0,
+        0.3,
+        0.2
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "uneven 10:3:2 split, total still 1.5 W",
+      "hash": "3d387dcac74c5435",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.5625,
+        0.46875,
+        0.3125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "A6-uniform",
+      "family": "source_position",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "reference load: three equal dies, both walls nominal",
+      "hash": "6e7936e1a2daf890",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "A7-tilt",
+      "family": "source_position",
+      "sources_W": [
+        0.8999999999999999,
+        0.6000000000000001,
+        0.0
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 2,
+      "sink_state": "both",
+      "note": "left+centre biased, right off (validation)",
+      "hash": "fcc36625729116f4",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.4062499999999998,
+        0.9375000000000001,
+        0.0
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "A8-centre-heavy",
+      "family": "source_position",
+      "sources_W": [
+        0.19995000000000002,
+        1.1001,
+        0.19995000000000002
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "centre-dominant with symmetric ends (held-out distribution)",
+      "hash": "9c727ece6212b7f0",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.312421875,
+        1.71890625,
+        0.312421875
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875
+    },
+    {
+      "id": "B1-low",
+      "family": "total_power",
+      "sources_W": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 0.75,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "0.75 W total, equal split",
+      "hash": "b493c9a1f15134dd",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.390625,
+        0.390625,
+        0.390625
+      ],
+      "mean_flux_W_cm2": 0.39062499999999994,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.234375
+    },
+    {
+      "id": "B2-mid",
+      "family": "total_power",
+      "sources_W": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.125,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "1.125 W total, equal split (validation)",
+      "hash": "17865fa968dc443b",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.5859375,
+        0.5859375,
+        0.5859375
+      ],
+      "mean_flux_W_cm2": 0.5859375,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.3515625
+    },
+    {
+      "id": "B3-high",
+      "family": "total_power",
+      "sources_W": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 2.25,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "2.25 W total, equal split (extrapolation beyond training)",
+      "hash": "10a0496f78962038",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.171875,
+        1.171875,
+        1.171875
+      ],
+      "mean_flux_W_cm2": 1.171875,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.703125
+    },
+    {
+      "id": "C1-left-only",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 0.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "left_only",
+      "note": "right wall switched OFF (h=0 on a real surface)",
+      "hash": "f1a56a508ccf2210",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 0.0,
+      "total_sink_conductance_W_K": 1.6,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.9375
+    },
+    {
+      "id": "C2-right-only",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 0.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "right_only",
+      "note": "left wall switched OFF (mirror of C1)",
+      "hash": "7e0e247fa85d396e",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 0.0,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 1.6,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.9375
+    },
+    {
+      "id": "C3-asym",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 8000.0,
+      "sink_right_h": 1200.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "asymmetric",
+      "note": "strong left / weak right cooling, 6.7:1",
+      "hash": "7d87be53cb5e7845",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 3.2,
+      "wall_conductance_right_W_K": 0.48000000000000004,
+      "total_sink_conductance_W_K": 3.68,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.4076086956521739
+    },
+    {
+      "id": "C4-weak",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 1200.0,
+      "sink_right_h": 1200.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "both walls weak (below any trained strength)",
+      "hash": "4a5f46e7f99b736c",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 0.48000000000000004,
+      "wall_conductance_right_W_K": 0.48000000000000004,
+      "total_sink_conductance_W_K": 0.9600000000000001,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 1.5624999999999998
+    }
+  ],
+  "splits": {
+    "train": [
+      "A1-left",
+      "A2-right",
+      "A3-center",
+      "A4-ends",
+      "A6-uniform",
+      "B1-low",
+      "C1-left-only"
+    ],
+    "validation": [
+      "A5-uneven",
+      "A7-tilt",
+      "B2-mid"
+    ],
+    "test_id": [
+      "C2-right-only",
+      "A8-centre-heavy"
+    ],
+    "test_ood": [
+      "B3-high",
+      "C3-asym",
+      "C4-weak"
+    ]
+  },
+  "split_sizes": {
+    "train": 7,
+    "validation": 3,
+    "test_id": 2,
+    "test_ood": 3
+  },
+  "family_check": {
+    "ok": true,
+    "families": {
+      "source_position": {
+        "n": 8,
+        "total_power_W": [
+          1.5
+        ],
+        "constant_total": true
+      },
+      "total_power": {
+        "n": 3,
+        "total_power_W": [
+          0.75,
+          1.125,
+          2.25
+        ],
+        "constant_shape": true
+      },
+      "sink_switch": {
+        "n": 4,
+        "loads": [
+          [
+            0.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "constant_load": true
+      }
+    },
+    "violations": []
+  },
+  "leakage": {
+    "disjoint": true,
+    "note": "load_splits() raises if an id appears twice"
+  },
+  "hash": "d5b81a2ff7ff469d",
+  "rows": [
+    {
+      "id": "A1-left",
+      "family": "source_position",
+      "sources_W": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 1,
+      "sink_state": "both",
+      "note": "only the left die is energised",
+      "hash": "b19c7a01a718249d",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        2.34375,
+        0.0,
+        0.0
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "train"
+    },
+    {
+      "id": "A2-right",
+      "family": "source_position",
+      "sources_W": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 1,
+      "sink_state": "both",
+      "note": "only the right die is energised (mirror of A1-left)",
+      "hash": "e1a3fd1016f8d2c8",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.0,
+        0.0,
+        2.34375
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "train"
+    },
+    {
+      "id": "A3-center",
+      "family": "source_position",
+      "sources_W": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 1,
+      "sink_state": "both",
+      "note": "only the centre die is energised",
+      "hash": "ae59804359321370",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.0,
+        2.34375,
+        0.0
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "train"
+    },
+    {
+      "id": "A4-ends",
+      "family": "source_position",
+      "sources_W": [
+        0.75,
+        0.0,
+        0.75
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 2,
+      "sink_state": "both",
+      "note": "both end dies, centre die off",
+      "hash": "1d9f162b1402297d",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.171875,
+        0.0,
+        1.171875
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "train"
+    },
+    {
+      "id": "A5-uneven",
+      "family": "source_position",
+      "sources_W": [
+        1.0,
+        0.3,
+        0.2
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "uneven 10:3:2 split, total still 1.5 W",
+      "hash": "3d387dcac74c5435",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.5625,
+        0.46875,
+        0.3125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "validation"
+    },
+    {
+      "id": "A6-uniform",
+      "family": "source_position",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "reference load: three equal dies, both walls nominal",
+      "hash": "6e7936e1a2daf890",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "train"
+    },
+    {
+      "id": "A7-tilt",
+      "family": "source_position",
+      "sources_W": [
+        0.8999999999999999,
+        0.6000000000000001,
+        0.0
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 2,
+      "sink_state": "both",
+      "note": "left+centre biased, right off (validation)",
+      "hash": "fcc36625729116f4",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.4062499999999998,
+        0.9375000000000001,
+        0.0
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "validation"
+    },
+    {
+      "id": "A8-centre-heavy",
+      "family": "source_position",
+      "sources_W": [
+        0.19995000000000002,
+        1.1001,
+        0.19995000000000002
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "centre-dominant with symmetric ends (held-out distribution)",
+      "hash": "9c727ece6212b7f0",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.312421875,
+        1.71890625,
+        0.312421875
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.46875,
+      "split": "test_id"
+    },
+    {
+      "id": "B1-low",
+      "family": "total_power",
+      "sources_W": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 0.75,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "0.75 W total, equal split",
+      "hash": "b493c9a1f15134dd",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.390625,
+        0.390625,
+        0.390625
+      ],
+      "mean_flux_W_cm2": 0.39062499999999994,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.234375,
+      "split": "train"
+    },
+    {
+      "id": "B2-mid",
+      "family": "total_power",
+      "sources_W": [
+        0.375,
+        0.375,
+        0.375
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.125,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "1.125 W total, equal split (validation)",
+      "hash": "17865fa968dc443b",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.5859375,
+        0.5859375,
+        0.5859375
+      ],
+      "mean_flux_W_cm2": 0.5859375,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.3515625,
+      "split": "validation"
+    },
+    {
+      "id": "B3-high",
+      "family": "total_power",
+      "sources_W": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 2.25,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "2.25 W total, equal split (extrapolation beyond training)",
+      "hash": "10a0496f78962038",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        1.171875,
+        1.171875,
+        1.171875
+      ],
+      "mean_flux_W_cm2": 1.171875,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 3.2,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.703125,
+      "split": "test_ood"
+    },
+    {
+      "id": "C1-left-only",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 4000.0,
+      "sink_right_h": 0.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "left_only",
+      "note": "right wall switched OFF (h=0 on a real surface)",
+      "hash": "f1a56a508ccf2210",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 1.6,
+      "wall_conductance_right_W_K": 0.0,
+      "total_sink_conductance_W_K": 1.6,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.9375,
+      "split": "train"
+    },
+    {
+      "id": "C2-right-only",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 0.0,
+      "sink_right_h": 4000.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "right_only",
+      "note": "left wall switched OFF (mirror of C1)",
+      "hash": "7e0e247fa85d396e",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 0.0,
+      "wall_conductance_right_W_K": 1.6,
+      "total_sink_conductance_W_K": 1.6,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.9375,
+      "split": "test_id"
+    },
+    {
+      "id": "C3-asym",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 8000.0,
+      "sink_right_h": 1200.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "asymmetric",
+      "note": "strong left / weak right cooling, 6.7:1",
+      "hash": "7d87be53cb5e7845",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 3.2,
+      "wall_conductance_right_W_K": 0.48000000000000004,
+      "total_sink_conductance_W_K": 3.68,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 0.4076086956521739,
+      "split": "test_ood"
+    },
+    {
+      "id": "C4-weak",
+      "family": "sink_switch",
+      "sources_W": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "sink_left_h": 1200.0,
+      "sink_right_h": 1200.0,
+      "total_power_W": 1.5,
+      "n_active_dies": 3,
+      "sink_state": "both",
+      "note": "both walls weak (below any trained strength)",
+      "hash": "4a5f46e7f99b736c",
+      "slot_area_mm2": [
+        64.0,
+        64.0,
+        64.0
+      ],
+      "slot_flux_W_cm2": [
+        0.78125,
+        0.78125,
+        0.78125
+      ],
+      "mean_flux_W_cm2": 0.7812499999999999,
+      "total_slot_volume_m3": 9.600000000000001e-07,
+      "wall_conductance_left_W_K": 0.48000000000000004,
+      "wall_conductance_right_W_K": 0.48000000000000004,
+      "total_sink_conductance_W_K": 0.9600000000000001,
+      "T_coolant_K": 300.0,
+      "expected_wall_dT_K": 1.5624999999999998,
+      "split": "test_ood"
+    }
+  ]
+}

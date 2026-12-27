@@ -1,0 +1,3 @@
+[S1] peak=2137.3 steady=1654.7 imbalance_all=0.0000 steady=True sec=31
+[v6_best] peak=2453.7 steady=1775.4 imbalance_all=0.0000 steady=True sec=54
+updated .\reports\v7_high_fidelity.json

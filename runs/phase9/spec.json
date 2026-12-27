@@ -1,0 +1,224 @@
+{
+  "diameter_m": 0.005,
+  "height_m": 0.015,
+  "design_resolution_m": 0.0001,
+  "envelope_diameter_m": 0.008,
+  "electrode_radius_m": 0.0025,
+  "voltage_V": 100.0,
+  "T_limit_C": 3000.0,
+  "T_env_K": 300.0,
+  "material": "pure tungsten (W)",
+  "density_kg_m3": 19350.0,
+  "solve_resolution_m": 0.0005,
+  "convergence_resolutions_m": [
+    0.001,
+    0.0005,
+    0.0002
+  ],
+  "max_iterations": 500,
+  "T_limit_K": 3273.15,
+  "volume_m3": 2.945243112740431e-07,
+  "mass_kg": 0.005699045423152734,
+  "lateral_area_m2": 0.0002356194490192345,
+  "free_area_m2": 0.0002356194490192345,
+  "fingerprint": "afcea97219416c44",
+  "unverified": [
+    {
+      "key": "V100_CIRCUIT",
+      "question": "100 V 是否为器件端电压？是否有串联限流/母线条件？",
+      "impact": "按 5x15 mm 实心钨棒读，100 V 对应 P = V^2/R ~ 1.5e7 W，而 3273 K 全表面辐射只能耗散 ~6.2e2 W，差 2.4e4 倍。任何在此条件下的温度/寿命/辐射数字都不可与官方口径比较。",
+      "handling": "按官方原文保留 100 V 不变；把它作为 OVER_TEMPERATURE 如实上报；另设 DIAGNOSTIC 低电压/给定功率工况做数值验证，绝不冒充官方工况。"
+    },
+    {
+      "key": "ENVELOPE",
+      "question": "优化后的外形允许扩展到多大空间范围？",
+      "impact": "官方只给初始坯料 D5xH15，未给外扩边界。若把设计域限制在初始圆柱内部，则只能减材，无法满足'体积严格相等'，也无法表达电阻重构。",
+      "handling": "默认设计包络取同心圆柱 D8xH15（外扩 1.5 mm），并显式标记 ENVELOPE_UNVERIFIED；同时提供 confined 变体（包络=初始圆柱，仅减材）做敏感性对照。"
+    },
+    {
+      "key": "EVAP_SIGN",
+      "question": "蒸发公式 B 的符号冲突：印刷为 B ~= -1.023e5，但只有 +1.023e5 能复现官方图 1。",
+      "impact": "符号决定蒸发率 1e30 倍量级差，直接决定寿命结论。",
+      "handling": "保留 official_literal 与 physical_sign 两种来源并列出数值差异；在官方确认前不宣布任何绝对寿命或寿命评分可信（见 evaporate.py）。"
+    },
+    {
+      "key": "SCORING_2026_07_02",
+      "question": "2026-07-02 对'性能达成度'的评分微调原文。",
+      "impact": "分值权重与阈值可能已变，影响方案排序而非物理。",
+      "handling": "评分表标 SCORING_VERSION_UNVERIFIED；本阶段报告不引用分值得出结论。"
+    },
+    {
+      "key": "LIFETIME_METHOD",
+      "question": "寿命的完整判定方法：特征尺度 L_i 如何选取、如何从有限时长外推到失效。",
+      "impact": "官方只给失效判据 [L_i(t)-L_i(0)]/L_i(0) >= 20 %，未给 L_i 的定义集合。",
+      "handling": "实现多个候选 L_i（直径、高度、最小截面、表面积当量直径）并给区间；标 LIFETIME_DEFINITION_AMBIGUOUS。"
+    },
+    {
+      "key": "ELECTRODE_AREA",
+      "question": "电极接触面积与接触热阻。",
+      "impact": "电极覆盖端面比例决定电流注入面与端面是否能辐射。",
+      "handling": "默认电极盘 r <= 2.5 mm、厚度 1 个设计体素，端面视为被电极覆盖（绝热、不辐射）；标 ELECTRODE_AREA_UNVERIFIED。"
+    },
+    {
+      "key": "UNIFORMITY_DEF",
+      "question": "'温度分布均匀性'的定义式（标准答案可能用 std/mean 或 (Tmax-Tmin)）。",
+      "impact": "进阶任务 1 的度量口径。",
+      "handling": "同时输出 std、std/mean、(Tmax-Tmin)、以及体积加权版本。"
+    },
+    {
+      "key": "ITERATION_DEF",
+      "question": "'迭代次数 <= 500 次'中'一次'的定义（一次 PDE 求解？一次动作？）。",
+      "impact": "直接决定 RL 与经典优化器的可行性边界。",
+      "handling": "不假设；在 readiness 报告里给出两种口径下的预算表。"
+    }
+  ],
+  "frozen_values": [
+    {
+      "key": "object",
+      "value": "圆柱形钨金属坯料",
+      "unit": "-",
+      "source": "给定一个初始的圆柱形钨金属坯料",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "diameter",
+      "value": 0.005,
+      "unit": "m",
+      "source": "初始圆柱坯料建议参数：直径 5 mm",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "height",
+      "value": 0.015,
+      "unit": "m",
+      "source": "初始圆柱坯料建议参数：...高度 15 mm",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "resolution",
+      "value": 0.0001,
+      "unit": "m",
+      "source": "固定体系/网格分辨率为 0.1mm",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "voltage",
+      "value": 100.0,
+      "unit": "V",
+      "source": "在施加规定直流电压 100V 的工况下",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "T_limit",
+      "value": 3000.0,
+      "unit": "degC",
+      "source": "材料稳态和瞬态温度均应小于 3000°C",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "volume_constraint",
+      "value": "equality",
+      "unit": "-",
+      "source": "优化后部件所用材料体积应与原材料体积严格相等",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "connectivity",
+      "value": "single_component",
+      "unit": "-",
+      "source": "结构保持整体性，避免生成无法制造的孤立碎片",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "electrode",
+      "value": "both end faces, fixed",
+      "unit": "-",
+      "source": "电极（与外部电路的连接点）的相对空间位置保持不变",
+      "status": "OFFICIAL"
+    },
+    {
+      "key": "volume",
+      "value": 2.94524e-07,
+      "unit": "m3",
+      "source": "derived from D5xH15",
+      "status": "DERIVED"
+    },
+    {
+      "key": "mass",
+      "value": 0.005699045,
+      "unit": "kg",
+      "source": "derived from volume and official density",
+      "status": "DERIVED"
+    },
+    {
+      "key": "envelope_diameter",
+      "value": 0.008,
+      "unit": "m",
+      "source": "no official statement on how far the shape may grow",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "electrode_radius",
+      "value": 0.0025,
+      "unit": "m",
+      "source": "electrode contact area is not specified",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "provenance": "DEMO / NOT OFFICIAL",
+  "material_properties": {
+    "density_kg_m3": 19350.0,
+    "emissivity_0_3um": 0.35,
+    "emissivity_above_3um": 0.15,
+    "band_split_m": 3e-06,
+    "provenance": "LITERATURE_NOT_OFFICIAL (k, cp, rho_e); OFFICIAL (density, emissivities, evaporation A/B)",
+    "T_table_K": [
+      300.0,
+      500.0,
+      800.0,
+      1000.0,
+      1500.0,
+      2000.0,
+      2500.0,
+      3000.0,
+      3500.0,
+      4000.0
+    ],
+    "k_W_mK": [
+      174.0,
+      158.0,
+      142.0,
+      133.0,
+      120.0,
+      112.0,
+      106.0,
+      101.0,
+      97.0,
+      94.0
+    ],
+    "cp_J_kgK": [
+      134.0,
+      138.0,
+      144.0,
+      148.0,
+      156.0,
+      163.0,
+      171.0,
+      179.0,
+      187.0,
+      195.0
+    ],
+    "rho_e_Ohm_m": [
+      5.6e-08,
+      9.4e-08,
+      1.65e-07,
+      2.35e-07,
+      3.9e-07,
+      5.5e-07,
+      6.9e-07,
+      8.3e-07,
+      9.6e-07,
+      1.08e-06
+    ]
+  }
+}

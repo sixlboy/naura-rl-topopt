@@ -1,0 +1,1028 @@
+{
+  "schema": "official_rl.v5_fair_comparison/2",
+  "budget_steps": 400,
+  "matched_physical_budget": {
+    "official_100v_rechecks_per_run": 5,
+    "solve_lattice_m": 0.0002,
+    "common_start": "s1_series_box",
+    "note": "Global search needs ~200 s per proposal step at the 0.1 mm design lattice; it uses 5 steps with a 100 V re-check at every step.  Other arms use 400 steps with five 100 V re-checks.  The matched budget is the FULL 100 V coupled solves, not the cheap proposal count."
+  },
+  "source_dirs": [
+    "runs\\official_rl_train\\v5_experiments_topology_fixed",
+    "runs\\official_rl_train\\v5_experiments_original_full",
+    "runs\\official_rl_train\\v5_experiments_global_short",
+    "runs\\official_rl_train\\v5_experiments"
+  ],
+  "common_start": "s1_series_box",
+  "arms": {
+    "local_random": {
+      "description": "ordinary local random perturbation",
+      "n_runs": 3,
+      "n_with_feasible": 3,
+      "executed_steps": {
+        "values": [
+          400,
+          400,
+          400
+        ],
+        "mean": 400.0,
+        "min": 400,
+        "max": 400
+      },
+      "planned_steps": {
+        "values": [
+          400
+        ]
+      },
+      "n_100v_rechecks": {
+        "values": [
+          5,
+          5,
+          5
+        ],
+        "mean": 5.0
+      },
+      "status_counts": {
+        "TRAINED": 3
+      },
+      "stop_reasons": {},
+      "feasible_recheck_fraction": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "n_new_feasible_after_step0": {
+        "total": 15,
+        "values": [
+          5,
+          5,
+          5
+        ]
+      },
+      "best_band1_W": {
+        "mean": 208.43911465348924,
+        "std": 0.0469654476508862,
+        "values": [
+          208.48136174760856,
+          208.3736062307575,
+          208.46237598210172
+        ]
+      },
+      "best_new_band1_W": {
+        "mean": 208.43911465348924,
+        "values": [
+          208.48136174760856,
+          208.3736062307575,
+          208.46237598210172
+        ]
+      },
+      "best_band1_margin_K": {
+        "mean": 1600.284243459657
+      },
+      "n_rejected": {
+        "mean": 0.0
+      },
+      "rejection_counts": {},
+      "failed_physics_checks": {},
+      "total_pde": {
+        "mean": 406.0
+      },
+      "wall_seconds": {
+        "mean": 720.8633333333333
+      },
+      "runs": [
+        {
+          "failed_check_counts": {},
+          "run": "v5_local_random_s0",
+          "seed": 0,
+          "method": "local_search",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 5,
+          "feasible_recheck_fraction": 1.0,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 5,
+          "n_new_feasible_after_step0": 5,
+          "new_feasible_hashes": [
+            "3a109c449185a610cf7d",
+            "63fc96257c8a541c748c",
+            "71644e57f9f92733e5be",
+            "83b441f4138953344c34",
+            "d33ead75e0d98c32b3c9"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 5,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": 208.48136174760856,
+          "best_new_band1_W": 208.48136174760856,
+          "best_band1_T_max_K": 1674.701263789795,
+          "best_band1_margin_K": 1598.4487362102052,
+          "best_band1_step": 399,
+          "best_band1_geometry_hash": "sha256:83b441f4138953344c3415be3a1d16d9",
+          "total_pde": 406,
+          "wall_seconds": 711.51,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_local_random_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_local_random_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "16606f6d4b5c8a42ad37",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {},
+          "run": "v5_local_random_s1",
+          "seed": 1,
+          "method": "local_search",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 5,
+          "feasible_recheck_fraction": 1.0,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 5,
+          "n_new_feasible_after_step0": 5,
+          "new_feasible_hashes": [
+            "13a1088e4966e3673a95",
+            "3eff29ba2f2faa8ac497",
+            "5e82abbb1211b145258e",
+            "77d926d9589b8d91ae32",
+            "ff01abb0991f6849bce7"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 5,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": 208.3736062307575,
+          "best_new_band1_W": 208.3736062307575,
+          "best_band1_T_max_K": 1670.6614883633424,
+          "best_band1_margin_K": 1602.4885116366577,
+          "best_band1_step": 300,
+          "best_band1_geometry_hash": "sha256:13a1088e4966e3673a953eb378eedc64",
+          "total_pde": 406,
+          "wall_seconds": 708.66,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_local_random_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_local_random_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "35d1529c783adcdb70fb",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {},
+          "run": "v5_local_random_s2",
+          "seed": 2,
+          "method": "local_search",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 5,
+          "feasible_recheck_fraction": 1.0,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 5,
+          "n_new_feasible_after_step0": 5,
+          "new_feasible_hashes": [
+            "42c56542446b638cce39",
+            "5152dc83546b9ba325f5",
+            "76d9b488c6a835d96828",
+            "a7613da15a5f1cc49d18",
+            "d84d82b54df871c4f085"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 5,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": 208.46237598210172,
+          "best_new_band1_W": 208.46237598210172,
+          "best_band1_T_max_K": 1673.2345174678915,
+          "best_band1_margin_K": 1599.9154825321086,
+          "best_band1_step": 399,
+          "best_band1_geometry_hash": "sha256:d84d82b54df871c4f08584b6fb535918",
+          "total_pde": 406,
+          "wall_seconds": 742.42,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_local_random_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_local_random_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "b10a81378fe4cbe2606c",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ],
+      "best_new_gain_vs_s1_pct": 2.0610067251635833
+    },
+    "global_search": {
+      "description": "existing global search",
+      "n_runs": 3,
+      "n_with_feasible": 3,
+      "executed_steps": {
+        "values": [
+          5,
+          5,
+          5
+        ],
+        "mean": 5.0,
+        "min": 5,
+        "max": 5
+      },
+      "planned_steps": {
+        "values": [
+          5
+        ]
+      },
+      "n_100v_rechecks": {
+        "values": [
+          5,
+          5,
+          5
+        ],
+        "mean": 5.0
+      },
+      "status_counts": {
+        "TRAINED": 3
+      },
+      "stop_reasons": {},
+      "feasible_recheck_fraction": {
+        "mean": 0.5333333333333333,
+        "std": 0.339934634239519
+      },
+      "n_new_feasible_after_step0": {
+        "total": 4,
+        "values": [
+          0,
+          4,
+          0
+        ]
+      },
+      "best_band1_W": {
+        "mean": 204.18194512722482,
+        "std": 0.0,
+        "values": [
+          null,
+          204.18194512722482,
+          204.18194512722482
+        ]
+      },
+      "best_new_band1_W": {
+        "mean": 204.18194512722482,
+        "values": [
+          null,
+          204.18194512722482,
+          null
+        ]
+      },
+      "best_band1_margin_K": {
+        "mean": 1618.5731863702442
+      },
+      "n_rejected": {
+        "mean": 0.0
+      },
+      "rejection_counts": {},
+      "failed_physics_checks": {
+        "T_below_official_limit": 7,
+        "steady_converged": 7
+      },
+      "total_pde": {
+        "mean": 12.666666666666666
+      },
+      "wall_seconds": {
+        "mean": 490.90333333333336
+      },
+      "runs": [
+        {
+          "failed_check_counts": {
+            "steady_converged": 4,
+            "T_below_official_limit": 4
+          },
+          "run": "v5_global_search_s0",
+          "seed": 0,
+          "method": "global_search",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 5,
+          "steps_planned": 5,
+          "n_rechecks": 5,
+          "n_feasible": 1,
+          "feasible_recheck_fraction": 0.2,
+          "n_feasible_baseline_recorded": 1,
+          "recheck_label_semantics": "explicit pre-action baseline",
+          "n_new_feasible_after_start": 0,
+          "n_new_feasible_after_step0": 0,
+          "new_feasible_hashes": [],
+          "n_feasible_post_action_rechecks_including_repeats": 0,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": null,
+          "best_new_band1_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_margin_K": null,
+          "best_band1_step": null,
+          "best_band1_geometry_hash": null,
+          "total_pde": 13,
+          "wall_seconds": 254.51,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_global_search_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_global_search_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "global_search seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {},
+          "run": "v5_global_search_s1",
+          "seed": 1,
+          "method": "global_search",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 5,
+          "steps_planned": 5,
+          "n_rechecks": 5,
+          "n_feasible": 5,
+          "feasible_recheck_fraction": 1.0,
+          "n_feasible_baseline_recorded": 1,
+          "recheck_label_semantics": "explicit pre-action baseline",
+          "n_new_feasible_after_start": 4,
+          "n_new_feasible_after_step0": 4,
+          "new_feasible_hashes": [
+            "38e64cc9125235cb1be5",
+            "75ccd57a98f4e2be1a14",
+            "bfca198616040305daf3",
+            "eff627a7b596609481eb"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 4,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": 204.18194512722482,
+          "best_new_band1_W": 204.18194512722482,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_margin_K": 1618.5731863702442,
+          "best_band1_step": 1,
+          "best_band1_geometry_hash": "sha256:eff627a7b596609481ebe0502bbf6a7f",
+          "total_pde": 11,
+          "wall_seconds": 650.96,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_global_search_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_global_search_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "global_search seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {
+            "steady_converged": 3,
+            "T_below_official_limit": 3
+          },
+          "run": "v5_global_search_s2",
+          "seed": 2,
+          "method": "global_search",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 5,
+          "steps_planned": 5,
+          "n_rechecks": 5,
+          "n_feasible": 2,
+          "feasible_recheck_fraction": 0.4,
+          "n_feasible_baseline_recorded": 1,
+          "recheck_label_semantics": "explicit pre-action baseline",
+          "n_new_feasible_after_start": 0,
+          "n_new_feasible_after_step0": 0,
+          "new_feasible_hashes": [],
+          "n_feasible_post_action_rechecks_including_repeats": 1,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": 204.18194512722482,
+          "best_new_band1_W": null,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_margin_K": 1618.5731863702442,
+          "best_band1_step": 1,
+          "best_band1_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+          "total_pde": 14,
+          "wall_seconds": 567.24,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_global_search_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_global_search_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "global_search seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ],
+      "best_new_gain_vs_s1_pct": -0.023491706776779253
+    },
+    "sac_original": {
+      "description": "original SAC action mechanism",
+      "n_runs": 3,
+      "n_with_feasible": 2,
+      "executed_steps": {
+        "values": [
+          400,
+          400,
+          400
+        ],
+        "mean": 400.0,
+        "min": 400,
+        "max": 400
+      },
+      "planned_steps": {
+        "values": [
+          400
+        ]
+      },
+      "n_100v_rechecks": {
+        "values": [
+          5,
+          5,
+          5
+        ],
+        "mean": 5.0
+      },
+      "status_counts": {
+        "TRAINED": 3
+      },
+      "stop_reasons": {},
+      "feasible_recheck_fraction": {
+        "mean": 0.13333333333333333,
+        "std": 0.09428090415820634
+      },
+      "n_new_feasible_after_step0": {
+        "total": 2,
+        "values": [
+          1,
+          0,
+          1
+        ]
+      },
+      "best_band1_W": {
+        "mean": 204.18194512722482,
+        "std": 0.0,
+        "values": [
+          204.18194512722482,
+          null,
+          204.18194512722482
+        ]
+      },
+      "best_new_band1_W": {
+        "mean": 204.18194512722482,
+        "values": [
+          204.18194512722482,
+          null,
+          204.18194512722482
+        ]
+      },
+      "best_band1_margin_K": {
+        "mean": 1618.5731863702442
+      },
+      "n_rejected": {
+        "mean": 0.0
+      },
+      "rejection_counts": {},
+      "failed_physics_checks": {
+        "T_below_official_limit": 13,
+        "coarse_guard_rankable": 12,
+        "single_connectivity": 12,
+        "steady_converged": 13
+      },
+      "total_pde": {
+        "mean": 406.0
+      },
+      "wall_seconds": {
+        "mean": 638.3233333333334
+      },
+      "runs": [
+        {
+          "failed_check_counts": {
+            "steady_converged": 4,
+            "T_below_official_limit": 4,
+            "single_connectivity": 4,
+            "coarse_guard_rankable": 4
+          },
+          "run": "v5_sac_original_s0",
+          "seed": 0,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 1,
+          "feasible_recheck_fraction": 0.2,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 1,
+          "n_new_feasible_after_step0": 1,
+          "new_feasible_hashes": [
+            "71644e57f9f92733e5be"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 1,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": 204.18194512722482,
+          "best_new_band1_W": 204.18194512722482,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_margin_K": 1618.5731863702442,
+          "best_band1_step": 0,
+          "best_band1_geometry_hash": "sha256:71644e57f9f92733e5be1d243f9efb23",
+          "total_pde": 406,
+          "wall_seconds": 539.18,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_original_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_original_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "b96941681bf10b15126a",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {
+            "steady_converged": 5,
+            "T_below_official_limit": 5,
+            "single_connectivity": 4,
+            "coarse_guard_rankable": 4
+          },
+          "run": "v5_sac_original_s1",
+          "seed": 1,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 0,
+          "feasible_recheck_fraction": 0.0,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 0,
+          "n_new_feasible_after_step0": 0,
+          "new_feasible_hashes": [],
+          "n_feasible_post_action_rechecks_including_repeats": 0,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": null,
+          "best_new_band1_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_margin_K": null,
+          "best_band1_step": null,
+          "best_band1_geometry_hash": null,
+          "total_pde": 406,
+          "wall_seconds": 250.86,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_original_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_original_s1\\best_screen_mask.npy",
+            "geometry_hash_sha256": "4c92fb930614720c7374",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {
+            "steady_converged": 4,
+            "T_below_official_limit": 4,
+            "single_connectivity": 4,
+            "coarse_guard_rankable": 4
+          },
+          "run": "v5_sac_original_s2",
+          "seed": 2,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "original",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 1,
+          "feasible_recheck_fraction": 0.2,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 1,
+          "n_new_feasible_after_step0": 1,
+          "new_feasible_hashes": [
+            "9e4b54faff3668f21173"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 1,
+          "rejection_counts": {},
+          "n_rejected": 0,
+          "best_band1_W": 204.18194512722482,
+          "best_new_band1_W": 204.18194512722482,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_margin_K": 1618.5731863702442,
+          "best_band1_step": 0,
+          "best_band1_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+          "total_pde": 406,
+          "wall_seconds": 1124.93,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_original_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_original_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ],
+      "best_new_gain_vs_s1_pct": -0.023491706776779253
+    },
+    "sac_topology": {
+      "description": "topology-preserving SAC actions",
+      "n_runs": 3,
+      "n_with_feasible": 3,
+      "executed_steps": {
+        "values": [
+          400,
+          400,
+          400
+        ],
+        "mean": 400.0,
+        "min": 400,
+        "max": 400
+      },
+      "planned_steps": {
+        "values": [
+          400
+        ]
+      },
+      "n_100v_rechecks": {
+        "values": [
+          5,
+          5,
+          5
+        ],
+        "mean": 5.0
+      },
+      "status_counts": {
+        "TRAINED": 3
+      },
+      "stop_reasons": {},
+      "feasible_recheck_fraction": {
+        "mean": 0.20000000000000004,
+        "std": 0.0
+      },
+      "n_new_feasible_after_step0": {
+        "total": 3,
+        "values": [
+          1,
+          1,
+          1
+        ]
+      },
+      "best_band1_W": {
+        "mean": 204.1738371915051,
+        "std": 0.01146635265766548,
+        "values": [
+          204.18194512722482,
+          204.18194512722482,
+          204.1576213200657
+        ]
+      },
+      "best_new_band1_W": {
+        "mean": 204.1738371915051,
+        "values": [
+          204.18194512722482,
+          204.18194512722482,
+          204.1576213200657
+        ]
+      },
+      "best_band1_margin_K": {
+        "mean": 1618.2109203659231
+      },
+      "n_rejected": {
+        "mean": 250.66666666666666
+      },
+      "rejection_counts": {
+        "DISCONNECTED": 525,
+        "MIN_GAP": 82,
+        "SHORTCUT_BRIDGE": 145
+      },
+      "failed_physics_checks": {
+        "coarse_guard_rankable": 12,
+        "single_connectivity": 12
+      },
+      "total_pde": {
+        "mean": 406.0
+      },
+      "wall_seconds": {
+        "mean": 697.3833333333333
+      },
+      "runs": [
+        {
+          "failed_check_counts": {
+            "single_connectivity": 4,
+            "coarse_guard_rankable": 4
+          },
+          "run": "v5_sac_topology_s0",
+          "seed": 0,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "topology_safe",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 1,
+          "feasible_recheck_fraction": 0.2,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 1,
+          "n_new_feasible_after_step0": 1,
+          "new_feasible_hashes": [
+            "37b3487e1b356eb6757e"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 1,
+          "rejection_counts": {
+            "SHORTCUT_BRIDGE": 47,
+            "DISCONNECTED": 180,
+            "MIN_GAP": 23
+          },
+          "n_rejected": 250,
+          "best_band1_W": 204.18194512722482,
+          "best_new_band1_W": 204.18194512722482,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_margin_K": 1618.5731863702442,
+          "best_band1_step": 0,
+          "best_band1_geometry_hash": "sha256:37b3487e1b356eb6757ea73feef6dfa6",
+          "total_pde": 406,
+          "wall_seconds": 696.7,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_topology_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_topology_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "47e572c024e446985db5",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {
+            "single_connectivity": 4,
+            "coarse_guard_rankable": 4
+          },
+          "run": "v5_sac_topology_s1",
+          "seed": 1,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "topology_safe",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 1,
+          "feasible_recheck_fraction": 0.2,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 1,
+          "n_new_feasible_after_step0": 1,
+          "new_feasible_hashes": [
+            "55021f13dd959440da9f"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 1,
+          "rejection_counts": {
+            "DISCONNECTED": 163,
+            "SHORTCUT_BRIDGE": 50,
+            "MIN_GAP": 40
+          },
+          "n_rejected": 253,
+          "best_band1_W": 204.18194512722482,
+          "best_new_band1_W": 204.18194512722482,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_margin_K": 1618.5731863702442,
+          "best_band1_step": 0,
+          "best_band1_geometry_hash": "sha256:55021f13dd959440da9fcf50d3784d87",
+          "total_pde": 406,
+          "wall_seconds": 714.72,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_topology_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_topology_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "d881f95e86d24b2f11f3",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "failed_check_counts": {
+            "single_connectivity": 4,
+            "coarse_guard_rankable": 4
+          },
+          "run": "v5_sac_topology_s2",
+          "seed": 2,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "action_mode": "topology_safe",
+          "init": "s1_series_box",
+          "steps": 400,
+          "steps_planned": 400,
+          "n_rechecks": 5,
+          "n_feasible": 1,
+          "feasible_recheck_fraction": 0.2,
+          "n_feasible_baseline_recorded": 0,
+          "recheck_label_semantics": "legacy v5: step_00000 is the FIRST POST-ACTION re-check",
+          "n_new_feasible_after_start": 1,
+          "n_new_feasible_after_step0": 1,
+          "new_feasible_hashes": [
+            "c46cfd757bf3902e1e96"
+          ],
+          "n_feasible_post_action_rechecks_including_repeats": 1,
+          "rejection_counts": {
+            "DISCONNECTED": 182,
+            "SHORTCUT_BRIDGE": 48,
+            "MIN_GAP": 19
+          },
+          "n_rejected": 249,
+          "best_band1_W": 204.1576213200657,
+          "best_new_band1_W": 204.1576213200657,
+          "best_band1_T_max_K": 1655.6636116427185,
+          "best_band1_margin_K": 1617.4863883572816,
+          "best_band1_step": 0,
+          "best_band1_geometry_hash": "sha256:c46cfd757bf3902e1e964d7615a34b7f",
+          "total_pde": 406,
+          "wall_seconds": 680.73,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_topology_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_topology_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "8206c0bb27ad748ca8d7",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ],
+      "best_new_gain_vs_s1_pct": -0.027461710599685496
+    }
+  },
+  "structured_perturbation_prior": {
+    "source": "structured physics perturbation (s1_response_surface)",
+    "candidate": "branch_stubs",
+    "band1_W": 221.48729152825877,
+    "T_max_K": 1735.952541050395,
+    "not_an_rl_result": true,
+    "note": "branch_stubs was produced by the v4 response surface, never by an RL step. It is reported only as a prior fact.",
+    "gain_over_s1_pct": 8.449971051656814
+  },
+  "rules": {
+    "feasible": "REAL 100 V coupled solve, status OK, T<3273.15 K, exact 296400 cells, single connectivity, rankable coarse guard",
+    "metric": "verified 0-3 um band1 net power, relative ranking only",
+    "never_counted_as_rl": [
+      "step-0 S1 start",
+      "response-surface branch_stubs",
+      "cold screen resistance",
+      "300 W diagnostic temperature"
+    ]
+  }
+}

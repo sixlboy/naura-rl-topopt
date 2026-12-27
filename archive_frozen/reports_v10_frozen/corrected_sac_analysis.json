@@ -1,0 +1,1734 @@
+{
+  "schema": "official_rl.corrected_analysis/1",
+  "generated_at": "2026-11-25 22:02:12",
+  "equal_budget_steps": 2000,
+  "fairness": {
+    "same_action_space": true,
+    "same_physics_evaluator": true,
+    "same_curriculum_proportions": true,
+    "same_planned_budget": true,
+    "improved_models_min_seeds": 3,
+    "note": "Only runs whose PLANNED length equals the budget enter this table. Model A historical 20k is reported under extended separately; it is never mixed into the equal-budget statistic."
+  },
+  "by_method": {
+    "global_search": {
+      "label": "Global search",
+      "seeds": [
+        0
+      ],
+      "n_runs": 1,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 1,
+          "mean": 0.00748354,
+          "std": 0.0,
+          "min": 0.00748354,
+          "max": 0.00748354
+        },
+        "valid_action_ratio": {
+          "n": 1,
+          "mean": 0.8895,
+          "std": 0.0,
+          "min": 0.8895,
+          "max": 0.8895
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 1,
+          "mean": 1779.0,
+          "std": 0.0,
+          "min": 1779.0,
+          "max": 1779.0
+        },
+        "n_official_100v_evals": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 1,
+          "mean": 6616.0,
+          "std": 0.0,
+          "min": 6616.0,
+          "max": 6616.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 1,
+          "mean": 3488.74,
+          "std": 0.0,
+          "min": 3488.74,
+          "max": 3488.74
+        },
+        "screen_R_median_Ohm": {
+          "n": 1,
+          "mean": 0.00493128,
+          "std": 0.0,
+          "min": 0.00493128,
+          "max": 0.00493128
+        }
+      },
+      "per_run": [
+        {
+          "run": "global_search_s0_2000",
+          "method": "global_search",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.007483538936009378,
+          "screen_R_median_Ohm": 0.004931280056282154,
+          "valid_action_ratio": 0.8895,
+          "n_distinct_geometry_candidates": 1779,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 6616,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 6616,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 40.738,
+            "diagnostic_300w_seconds": 94.715
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 3488.74,
+          "n_gradient_updates": 0,
+          "corrected": {
+            "method": null,
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": null,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": null,
+            "transient_seconds": null,
+            "final_lambda": null
+          }
+        }
+      ]
+    },
+    "random": {
+      "label": "Random search",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0048489,
+          "std": 0.00074598,
+          "min": 0.00419195,
+          "max": 0.00565988
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.59683333,
+          "std": 0.08996851,
+          "min": 0.5275,
+          "max": 0.6985
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1193.66666667,
+          "std": 179.93702602,
+          "min": 1055.0,
+          "max": 1397.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1314.934,
+          "std": 121.79217286,
+          "min": 1217.523,
+          "max": 1451.484
+        },
+        "screen_R_median_Ohm": {
+          "n": 3,
+          "mean": 0.00293979,
+          "std": 0.0006533,
+          "min": 0.00219228,
+          "max": 0.0034014
+        }
+      },
+      "per_run": [
+        {
+          "run": "random_s0_2000",
+          "method": "random",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005659879546068343,
+          "screen_R_median_Ohm": 0.003225678424566929,
+          "valid_action_ratio": 0.5645,
+          "n_distinct_geometry_candidates": 1129,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 58.353,
+            "diagnostic_300w_seconds": 120.334
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1451.484,
+          "n_gradient_updates": 0,
+          "corrected": {
+            "method": null,
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": null,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": null,
+            "transient_seconds": null,
+            "final_lambda": null
+          }
+        },
+        {
+          "run": "random_s1_2000",
+          "method": "random",
+          "seed": 1,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004694880586937518,
+          "screen_R_median_Ohm": 0.003401399936436535,
+          "valid_action_ratio": 0.5275,
+          "n_distinct_geometry_candidates": 1055,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 29.4,
+            "diagnostic_300w_seconds": 81.916
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1275.795,
+          "n_gradient_updates": 0,
+          "corrected": {
+            "method": "random",
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": 0,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 0,
+            "transient_seconds": 0.0,
+            "final_lambda": null
+          }
+        },
+        {
+          "run": "random_s2_2000",
+          "method": "random",
+          "seed": 2,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004191954826739509,
+          "screen_R_median_Ohm": 0.0021922768373833714,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 20.168,
+            "diagnostic_300w_seconds": 67.987
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1217.523,
+          "n_gradient_updates": 0,
+          "corrected": {
+            "method": "random",
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": 0,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 0,
+            "transient_seconds": 0.0,
+            "final_lambda": null
+          }
+        }
+      ]
+    },
+    "sac_full": {
+      "label": "Model A (original SAC)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.00552539,
+          "std": 0.00135025,
+          "min": 0.00409405,
+          "max": 0.00677644
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6985,
+          "std": 0.07546025,
+          "min": 0.62,
+          "max": 0.7705
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1397.0,
+          "std": 150.92050888,
+          "min": 1240.0,
+          "max": 1541.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1572.64766667,
+          "std": 19.01892335,
+          "min": 1558.685,
+          "max": 1594.309
+        },
+        "screen_R_median_Ohm": {
+          "n": 3,
+          "mean": 0.00449874,
+          "std": 0.00075946,
+          "min": 0.003896,
+          "max": 0.00535175
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_full_s0_2000",
+          "method": "sac_full",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004094045107676301,
+          "screen_R_median_Ohm": 0.0038959960268305097,
+          "valid_action_ratio": 0.7705,
+          "n_distinct_geometry_candidates": 1541,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 40.51,
+            "diagnostic_300w_seconds": 116.453
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1594.309,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": null,
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": null,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": null,
+            "transient_seconds": null,
+            "final_lambda": null
+          }
+        },
+        {
+          "run": "sac_full_s1_2000",
+          "method": "sac_full",
+          "seed": 1,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.0057056731964115585,
+          "screen_R_median_Ohm": 0.005351751952966814,
+          "valid_action_ratio": 0.62,
+          "n_distinct_geometry_candidates": 1240,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 44.555,
+            "diagnostic_300w_seconds": 140.521
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1564.949,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": null,
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": null,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": null,
+            "transient_seconds": null,
+            "final_lambda": null
+          }
+        },
+        {
+          "run": "sac_full_s2_2000",
+          "method": "sac_full",
+          "seed": 2,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00677643764796929,
+          "screen_R_median_Ohm": 0.004248473252600013,
+          "valid_action_ratio": 0.705,
+          "n_distinct_geometry_candidates": 1410,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 35.615,
+            "diagnostic_300w_seconds": 95.087
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1558.685,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": null,
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": null,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": null,
+            "transient_seconds": null,
+            "final_lambda": null
+          }
+        }
+      ]
+    },
+    "sac_standard": {
+      "label": "SAC-standard (geometry+electric only)",
+      "seeds": [
+        0
+      ],
+      "n_runs": 1,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 1,
+          "mean": 0.00508531,
+          "std": 0.0,
+          "min": 0.00508531,
+          "max": 0.00508531
+        },
+        "valid_action_ratio": {
+          "n": 1,
+          "mean": 0.842,
+          "std": 0.0,
+          "min": 0.842,
+          "max": 0.842
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 1,
+          "mean": 1684.0,
+          "std": 0.0,
+          "min": 1684.0,
+          "max": 1684.0
+        },
+        "n_official_100v_evals": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 1,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 1,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 1,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 1,
+          "mean": 1533.126,
+          "std": 0.0,
+          "min": 1533.126,
+          "max": 1533.126
+        },
+        "screen_R_median_Ohm": {
+          "n": 1,
+          "mean": 0.00321293,
+          "std": 0.0,
+          "min": 0.00321293,
+          "max": 0.00321293
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_standard_s0_2000",
+          "method": "sac_standard",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005085307990586982,
+          "screen_R_median_Ohm": 0.0032129267719368305,
+          "valid_action_ratio": 0.842,
+          "n_distinct_geometry_candidates": 1684,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 32.851,
+            "diagnostic_300w_seconds": 84.378
+          },
+          "high_fidelity_100v_solves": 21,
+          "wall_seconds_to_budget": 1533.126,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": null,
+            "pbrs_enabled": false,
+            "pbrs_reward_version": null,
+            "pbrs_noop_shaping_suppressed": null,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": null,
+            "transient_seconds": null,
+            "final_lambda": null
+          }
+        }
+      ]
+    },
+    "sac_pbrs": {
+      "label": "Model B v1 (SAC-PBRS, pre-fix)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.00494824,
+          "std": 0.0013263,
+          "min": 0.00386045,
+          "max": 0.00642574
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.7625,
+          "std": 0.03401103,
+          "min": 0.728,
+          "max": 0.796
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1525.0,
+          "std": 68.02205525,
+          "min": 1456.0,
+          "max": 1592.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1554.55933333,
+          "std": 62.39702304,
+          "min": 1489.751,
+          "max": 1614.227
+        },
+        "screen_R_median_Ohm": {
+          "n": 3,
+          "mean": 0.00401588,
+          "std": 0.00064595,
+          "min": 0.00352921,
+          "max": 0.00474873
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_pbrs_s0_2000",
+          "method": "sac_pbrs",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004558545253870231,
+          "screen_R_median_Ohm": 0.0035292136821325876,
+          "valid_action_ratio": 0.728,
+          "n_distinct_geometry_candidates": 1456,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 61.125,
+            "diagnostic_300w_seconds": 177.574
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1614.227,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_pbrs",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1781,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 40,
+            "transient_seconds": 107.568,
+            "final_lambda": null,
+            "pbrs_shaping_mean": 0.000399,
+            "pbrs_shaping_abs_max": 0.216868,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 0.0
+          }
+        },
+        {
+          "run": "sac_pbrs_s1_2000",
+          "method": "sac_pbrs",
+          "seed": 1,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.006425738614120494,
+          "screen_R_median_Ohm": 0.004748728610762672,
+          "valid_action_ratio": 0.7635,
+          "n_distinct_geometry_candidates": 1527,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 46.506,
+            "diagnostic_300w_seconds": 129.021
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1489.751,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_pbrs",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1741,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 40,
+            "transient_seconds": 87.998,
+            "final_lambda": null,
+            "pbrs_shaping_mean": 0.000363,
+            "pbrs_shaping_abs_max": 0.330141,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 0.0
+          }
+        },
+        {
+          "run": "sac_pbrs_s2_2000",
+          "method": "sac_pbrs",
+          "seed": 2,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.0038604460546475786,
+          "screen_R_median_Ohm": 0.0037697011141885426,
+          "valid_action_ratio": 0.796,
+          "n_distinct_geometry_candidates": 1592,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 34.032,
+            "diagnostic_300w_seconds": 93.064
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1559.7,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_pbrs",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1807,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 40,
+            "transient_seconds": 67.664,
+            "final_lambda": null,
+            "pbrs_shaping_mean": 0.000344,
+            "pbrs_shaping_abs_max": 0.152515,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 0.0
+          }
+        }
+      ]
+    },
+    "sac_physics": {
+      "label": "Model C v1 (SAC-Physics, pre-fix)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.00577251,
+          "std": 0.00124215,
+          "min": 0.0044695,
+          "max": 0.0069432
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.672,
+          "std": 0.04807026,
+          "min": 0.6225,
+          "max": 0.7185
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1344.0,
+          "std": 96.14052215,
+          "min": 1245.0,
+          "max": 1437.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1492.97733333,
+          "std": 40.28308422,
+          "min": 1463.584,
+          "max": 1538.895
+        },
+        "screen_R_median_Ohm": {
+          "n": 3,
+          "mean": 0.00442225,
+          "std": 0.00035541,
+          "min": 0.00414081,
+          "max": 0.00482163
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_physics_s0_2000",
+          "method": "sac_physics",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00446950281674795,
+          "screen_R_median_Ohm": 0.004140807238285446,
+          "valid_action_ratio": 0.7185,
+          "n_distinct_geometry_candidates": 1437,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 37.97,
+            "diagnostic_300w_seconds": 110.027
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1538.895,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_physics",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1802,
+            "constraint_critic_enabled": true,
+            "constraint_cost_valid_rate": 1.0,
+            "physics_aux_enabled": true,
+            "n_transient_solves": 40,
+            "transient_seconds": 81.576,
+            "final_lambda": [
+              3.283014174450029,
+              50.0
+            ],
+            "pbrs_shaping_mean": 0.000351,
+            "pbrs_shaping_abs_max": 0.216868,
+            "lambda_hard_final": 3.283014174450029,
+            "lambda_thermal_final": 50.0,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 1.0,
+            "aux_tasks_trained_mean": 5.5054
+          }
+        },
+        {
+          "run": "sac_physics_s1_2000",
+          "method": "sac_physics",
+          "seed": 1,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.0069432027909310315,
+          "screen_R_median_Ohm": 0.004821633514725894,
+          "valid_action_ratio": 0.675,
+          "n_distinct_geometry_candidates": 1350,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 38.964,
+            "diagnostic_300w_seconds": 106.389
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1476.453,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_physics",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1818,
+            "constraint_critic_enabled": true,
+            "constraint_cost_valid_rate": 1.0,
+            "physics_aux_enabled": true,
+            "n_transient_solves": 40,
+            "transient_seconds": 86.907,
+            "final_lambda": [
+              1.0395447960104598,
+              50.0
+            ],
+            "pbrs_shaping_mean": 0.000364,
+            "pbrs_shaping_abs_max": 0.330141,
+            "lambda_hard_final": 1.0395447960104598,
+            "lambda_thermal_final": 50.0,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 1.0,
+            "aux_tasks_trained_mean": 5.5049
+          }
+        },
+        {
+          "run": "sac_physics_s2_2000",
+          "method": "sac_physics",
+          "seed": 2,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005904817657507322,
+          "screen_R_median_Ohm": 0.004304298703833836,
+          "valid_action_ratio": 0.6225,
+          "n_distinct_geometry_candidates": 1245,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 41.49,
+            "diagnostic_300w_seconds": 126.648
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1463.584,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_physics",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1805,
+            "constraint_critic_enabled": true,
+            "constraint_cost_valid_rate": 1.0,
+            "physics_aux_enabled": true,
+            "n_transient_solves": 40,
+            "transient_seconds": 94.372,
+            "final_lambda": [
+              0.5569174179691126,
+              50.0
+            ],
+            "pbrs_shaping_mean": 0.000372,
+            "pbrs_shaping_abs_max": 0.196616,
+            "lambda_hard_final": 0.5569174179691126,
+            "lambda_thermal_final": 50.0,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 1.0,
+            "aux_tasks_trained_mean": 5.5028
+          }
+        }
+      ]
+    },
+    "sac_pbrs_v2": {
+      "label": "Model B (SAC-PBRS, curriculum+aux fixed)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0057793,
+          "std": 0.00117179,
+          "min": 0.00460964,
+          "max": 0.00695322
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.70566667,
+          "std": 0.03825681,
+          "min": 0.6715,
+          "max": 0.747
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1411.33333333,
+          "std": 76.51361535,
+          "min": 1343.0,
+          "max": 1494.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1550.10733333,
+          "std": 88.64792429,
+          "min": 1490.821,
+          "max": 1652.016
+        },
+        "screen_R_median_Ohm": {
+          "n": 3,
+          "mean": 0.00487289,
+          "std": 0.00034243,
+          "min": 0.00448545,
+          "max": 0.00513495
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_pbrs_v2_s0_2000",
+          "method": "sac_pbrs_v2",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004609644747797696,
+          "screen_R_median_Ohm": 0.00448544575665482,
+          "valid_action_ratio": 0.747,
+          "n_distinct_geometry_candidates": 1494,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 32.521,
+            "diagnostic_300w_seconds": 85.809
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1490.821,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_pbrs_v2",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1801,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 40,
+            "transient_seconds": 73.487,
+            "final_lambda": null,
+            "pbrs_shaping_mean": 0.000402,
+            "pbrs_shaping_abs_max": 0.216868,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 0.0
+          }
+        },
+        {
+          "run": "sac_pbrs_v2_s1_2000",
+          "method": "sac_pbrs_v2",
+          "seed": 1,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.005775035121324713,
+          "screen_R_median_Ohm": 0.004998285364824261,
+          "valid_action_ratio": 0.6715,
+          "n_distinct_geometry_candidates": 1343,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 33.63,
+            "diagnostic_300w_seconds": 94.912
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1507.485,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_pbrs_v2",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1771,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 40,
+            "transient_seconds": 78.219,
+            "final_lambda": null,
+            "pbrs_shaping_mean": 0.000373,
+            "pbrs_shaping_abs_max": 0.330141,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 0.0
+          }
+        },
+        {
+          "run": "sac_pbrs_v2_s2_2000",
+          "method": "sac_pbrs_v2",
+          "seed": 2,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.00695321874656334,
+          "screen_R_median_Ohm": 0.005134946638206145,
+          "valid_action_ratio": 0.6985,
+          "n_distinct_geometry_candidates": 1397,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 41.006,
+            "diagnostic_300w_seconds": 121.535
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1652.016,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_pbrs_v2",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1785,
+            "constraint_critic_enabled": false,
+            "constraint_cost_valid_rate": null,
+            "physics_aux_enabled": false,
+            "n_transient_solves": 40,
+            "transient_seconds": 97.754,
+            "final_lambda": null,
+            "pbrs_shaping_mean": 0.00034,
+            "pbrs_shaping_abs_max": 0.152515,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 0.0
+          }
+        }
+      ]
+    },
+    "sac_physics_v2": {
+      "label": "Model C (SAC-Physics, curriculum+aux fixed)",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n_runs": 3,
+      "stats": {
+        "best_screen_R_Ohm": {
+          "n": 3,
+          "mean": 0.0043569,
+          "std": 0.00030279,
+          "min": 0.00417554,
+          "max": 0.00470645
+        },
+        "valid_action_ratio": {
+          "n": 3,
+          "mean": 0.6155,
+          "std": 0.04596738,
+          "min": 0.5865,
+          "max": 0.6685
+        },
+        "n_distinct_geometry_candidates": {
+          "n": 3,
+          "mean": 1231.0,
+          "std": 91.93475948,
+          "min": 1173.0,
+          "max": 1337.0
+        },
+        "n_official_100v_evals": {
+          "n": 3,
+          "mean": 21.0,
+          "std": 0.0,
+          "min": 21.0,
+          "max": 21.0
+        },
+        "n_official_feasible": {
+          "n": 3,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pde_calls": {
+          "n": 3,
+          "mean": 2000.0,
+          "std": 0.0,
+          "min": 2000.0,
+          "max": 2000.0
+        },
+        "high_fidelity_100v_solves": {
+          "n": 3,
+          "mean": 61.0,
+          "std": 0.0,
+          "min": 61.0,
+          "max": 61.0
+        },
+        "wall_seconds_to_budget": {
+          "n": 3,
+          "mean": 1604.32766667,
+          "std": 80.05992966,
+          "min": 1526.823,
+          "max": 1686.719
+        },
+        "screen_R_median_Ohm": {
+          "n": 3,
+          "mean": 0.00382854,
+          "std": 0.00024614,
+          "min": 0.00364354,
+          "max": 0.00410789
+        }
+      },
+      "per_run": [
+        {
+          "run": "sac_physics_v2_s0_2000",
+          "method": "sac_physics_v2",
+          "seed": 0,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004175542200468804,
+          "screen_R_median_Ohm": 0.003734178542256851,
+          "valid_action_ratio": 0.6685,
+          "n_distinct_geometry_candidates": 1337,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 42.46,
+            "diagnostic_300w_seconds": 114.533
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1686.719,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_physics_v2",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1785,
+            "constraint_critic_enabled": true,
+            "constraint_cost_valid_rate": 1.0,
+            "physics_aux_enabled": true,
+            "n_transient_solves": 40,
+            "transient_seconds": 91.359,
+            "final_lambda": [
+              3.1682616182154373,
+              50.0
+            ],
+            "pbrs_shaping_mean": 0.000363,
+            "pbrs_shaping_abs_max": 0.216868,
+            "lambda_hard_final": 3.1682616182154373,
+            "lambda_thermal_final": 50.0,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 5.5054,
+            "aux_tasks_trained_mean": 5.5054
+          }
+        },
+        {
+          "run": "sac_physics_v2_s1_2000",
+          "method": "sac_physics_v2",
+          "seed": 1,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004188714094968825,
+          "screen_R_median_Ohm": 0.0036435380546083846,
+          "valid_action_ratio": 0.5915,
+          "n_distinct_geometry_candidates": 1183,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 42.356,
+            "diagnostic_300w_seconds": 108.621
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1599.441,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_physics_v2",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1854,
+            "constraint_critic_enabled": true,
+            "constraint_cost_valid_rate": 1.0,
+            "physics_aux_enabled": true,
+            "n_transient_solves": 40,
+            "transient_seconds": 88.22,
+            "final_lambda": [
+              1.1833422948098529,
+              50.0
+            ],
+            "pbrs_shaping_mean": 0.000356,
+            "pbrs_shaping_abs_max": 0.330141,
+            "lambda_hard_final": 1.1833422948098529,
+            "lambda_thermal_final": 50.0,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 5.5049,
+            "aux_tasks_trained_mean": 5.5047
+          }
+        },
+        {
+          "run": "sac_physics_v2_s2_2000",
+          "method": "sac_physics_v2",
+          "seed": 2,
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 2000,
+          "best_screen_R_Ohm": 0.004706454922483246,
+          "screen_R_median_Ohm": 0.0041078949241695325,
+          "valid_action_ratio": 0.5865,
+          "n_distinct_geometry_candidates": 1173,
+          "n_official_100v_evals": 21,
+          "n_official_feasible": 0,
+          "official_statuses": [
+            "OVER_TEMPERATURE"
+          ],
+          "pde_calls": 2000,
+          "pde_by_fidelity": {
+            "screen_l1_solves": 2000,
+            "diagnostic_300w_solves": 50,
+            "official_100v_solves": 21,
+            "official_100v_seconds": 38.217,
+            "diagnostic_300w_seconds": 95.865
+          },
+          "high_fidelity_100v_solves": 61,
+          "wall_seconds_to_budget": 1526.823,
+          "n_gradient_updates": 1953,
+          "corrected": {
+            "method": "sac_physics_v2",
+            "pbrs_enabled": true,
+            "pbrs_reward_version": "pbrs-v1-23e52d8dbc",
+            "pbrs_noop_shaping_suppressed": 1856,
+            "constraint_critic_enabled": true,
+            "constraint_cost_valid_rate": 1.0,
+            "physics_aux_enabled": true,
+            "n_transient_solves": 40,
+            "transient_seconds": 77.903,
+            "final_lambda": [
+              0.5443622182565965,
+              50.0
+            ],
+            "pbrs_shaping_mean": 0.000374,
+            "pbrs_shaping_abs_max": 0.196616,
+            "lambda_hard_final": 0.5443622182565965,
+            "lambda_thermal_final": 50.0,
+            "transient_risk_last": 1.0,
+            "transient_state_last": "CONFIRMED_OVER_TEMPERATURE",
+            "transient_censored_rate": 0.0,
+            "transient_overtemp_rate": 1.0,
+            "aux_tasks_trained_mean_panel": 5.5028,
+            "aux_tasks_trained_mean": 5.5028
+          }
+        }
+      ]
+    }
+  },
+  "screen_R_per_1000_pde": {
+    "global_search": {
+      "n": 1,
+      "mean": 0.00113113,
+      "std": 0.0,
+      "min": 0.00113113,
+      "max": 0.00113113
+    },
+    "random": {
+      "n": 3,
+      "mean": 0.00242445,
+      "std": 0.00037299,
+      "min": 0.00209598,
+      "max": 0.00282994
+    },
+    "sac_full": {
+      "n": 3,
+      "mean": 0.00276269,
+      "std": 0.00067513,
+      "min": 0.00204702,
+      "max": 0.00338822
+    },
+    "sac_standard": {
+      "n": 1,
+      "mean": 0.00254265,
+      "std": 0.0,
+      "min": 0.00254265,
+      "max": 0.00254265
+    },
+    "sac_pbrs": {
+      "n": 3,
+      "mean": 0.00247412,
+      "std": 0.00066315,
+      "min": 0.00193022,
+      "max": 0.00321287
+    },
+    "sac_physics": {
+      "n": 3,
+      "mean": 0.00288625,
+      "std": 0.00062107,
+      "min": 0.00223475,
+      "max": 0.0034716
+    },
+    "sac_pbrs_v2": {
+      "n": 3,
+      "mean": 0.00288965,
+      "std": 0.0005859,
+      "min": 0.00230482,
+      "max": 0.00347661
+    },
+    "sac_physics_v2": {
+      "n": 3,
+      "mean": 0.00217845,
+      "std": 0.0001514,
+      "min": 0.00208777,
+      "max": 0.00235323
+    }
+  },
+  "screen_R_per_1000_pde_note": "best_screen_R per 1000 total PDE is a SCREEN_ONLY ranking rate, not a physical resistance; used only to compare how much learning signal each method extracts per physics euro.",
+  "extended_long_runs": [
+    {
+      "run": "random_s0_20000",
+      "method": "random",
+      "steps": 20000,
+      "best_screen_R_Ohm": 0.00940158275396651,
+      "n_official_100v_evals": 201,
+      "official_feasible_structures": 0
+    },
+    {
+      "run": "random_s0_6000",
+      "method": "random",
+      "steps": 6000,
+      "best_screen_R_Ohm": 0.006753335492962441,
+      "n_official_100v_evals": 61,
+      "official_feasible_structures": 0
+    },
+    {
+      "run": "sac_full_s0_20000_resume",
+      "method": "sac_full",
+      "steps": 20002,
+      "best_screen_R_Ohm": 0.008037866666714688,
+      "n_official_100v_evals": 201,
+      "official_feasible_structures": 0
+    },
+    {
+      "run": "sac_full_s0_6000",
+      "method": "sac_full",
+      "steps": 6000,
+      "best_screen_R_Ohm": 0.007577260263985964,
+      "n_official_100v_evals": 61,
+      "official_feasible_structures": 0
+    }
+  ],
+  "five_questions": {
+    "q1_effective_information": {
+      "question": "修正后的学习信号是否真正增加了有效经验信息？",
+      "evidence": {
+        "ModelA_valid_action_ratio": 0.6985,
+        "ModelB_valid_action_ratio": 0.70566667,
+        "ModelC_valid_action_ratio": 0.6155,
+        "ModelA_distinct_geometries": 1397.0,
+        "ModelB_distinct_geometries": 1411.33333333,
+        "ModelC_distinct_geometries": 1231.0,
+        "post_fix_metric_gains_vs_model_a": {
+          "sac_pbrs_v2": {
+            "valid_action_ratio_up": true,
+            "distinct_geometries_up": true
+          },
+          "sac_physics_v2": {
+            "valid_action_ratio_up": false,
+            "distinct_geometries_up": false
+          }
+        },
+        "aux_tasks_trained_per_update": {
+          "sac_full": null,
+          "sac_pbrs": null,
+          "sac_physics": 5.5054,
+          "sac_pbrs_v2": null,
+          "sac_physics_v2": 5.5054
+        },
+        "pbrs_shaping_abs_max": {
+          "sac_pbrs": 0.216868,
+          "sac_physics": 0.216868,
+          "sac_pbrs_v2": 0.216868,
+          "sac_physics_v2": 0.216868
+        },
+        "pbrs_noop_suppressed": {
+          "sac_pbrs": 1781,
+          "sac_physics": 1802,
+          "sac_pbrs_v2": 1801,
+          "sac_physics_v2": 1785
+        },
+        "v1_prefix_note": "sac_pbrs / sac_physics are the PRE-FIX runs: the dense learning signal never left stage A (screen_R = 0, thermal = 0) and the auxiliary temperature head regressed raw kelvin.  They are reported for transparency but the verdicts use the v2 runs."
+      },
+      "verdict": "SUPPORTED",
+      "rule": "SUPPORTED only if a post-fix improved model raises BOTH the valid-action ratio and the distinct-geometry count over Model A at equal budget; PARTIAL_SUPPORT if only one of them rises, NOT_SUPPORTED if neither rises. v1 results are void and never enter this verdict."
+    },
+    "q2_beats_random": {
+      "question": "SAC是否学会了比随机搜索更有效的拓扑修改策略？",
+      "evidence": {
+        "random_best_screen_R": 0.0048489,
+        "ModelA_best_screen_R_mean": 0.00552539,
+        "ModelB_best_screen_R_mean": 0.0057793,
+        "ModelB_std": 0.00117179,
+        "ModelC_best_screen_R_mean": 0.0043569,
+        "ModelC_std": 0.00030279,
+        "ModelB_v1_pre_fix_best_screen_R_mean": 0.00494824,
+        "ModelC_v1_pre_fix_best_screen_R_mean": 0.00577251,
+        "ModelB_beats_random_conservative": false,
+        "ModelC_beats_random_conservative": false
+      },
+      "verdict": "NOT_SUPPORTED",
+      "rule": "SUPPORT only if an improved model's multi-seed mean minus its seed std still exceeds the random baseline's measured best screen R at equal budget."
+    },
+    "q3_lower_100v_risk": {
+      "question": "是否降低了100 V下的真实物理风险？",
+      "evidence": {
+        "ModelB_transient_overtemp_rate": 1.0,
+        "ModelC_transient_overtemp_rate": 1.0,
+        "ModelA_official_feasible_mean": 0.0,
+        "ModelB_official_feasible_mean": 0.0,
+        "ModelC_official_feasible_mean": 0.0,
+        "ModelC_lambda_thermal_final": 50.0,
+        "ModelB_v1_pre_fix_transient_overtemp_rate": 1.0,
+        "ModelC_v1_pre_fix_transient_overtemp_rate": 1.0,
+        "degenerate_thermal_label_note": "if transient_overtemp_rate == 1.0 the thermal constraint cost is a constant 1.0 for every design; lambda_thermal then saturates. This provides NO discrimination between designs and is NOT evidence of reduced risk."
+      },
+      "verdict": "NOT_SUPPORTED",
+      "rule": "LOWER REAL RISK requires more official 100 V converged-below-limit designs, not a later censored t_hit. A confirmed over-temp rate of 1.0 with zero feasible designs is NOT a risk reduction."
+    },
+    "q4_official_feasible_structure": {
+      "question": "是否发现了满足官方硬约束的结构？",
+      "evidence": {
+        "total_official_feasible_across_all_runs": 0,
+        "official_statuses_all": [
+          "OVER_TEMPERATURE"
+        ],
+        "formal_reward": null
+      },
+      "verdict": "NO",
+      "rule": "YES only if at least one REAL 100 V coupled solve converged below 3273.15 K and produced a feasible verdict."
+    },
+    "q5_supported_vs_not": {
+      "question": "哪些改进被实验支持，哪些没有？",
+      "experimentally_supported": [
+        "PBRS/constraint learning signal (effective-info metrics)"
+      ],
+      "not_supported": [
+        "no multi-seed evidence that corrected SAC beats random",
+        "no reduction in real 100 V risk",
+        "no official feasible structure found"
+      ]
+    }
+  },
+  "caveat": "screen_R is a 0.5 mm L1 SCREEN_ONLY isothermal quantity. No official score exists while radiation/lifetime are UNVERIFIED and no 100 V design converges below the limit. A later t_hit is NOT engineering acceptance."
+}

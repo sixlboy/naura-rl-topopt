@@ -1,0 +1,18 @@
+[2026-11-27 09:26:34] START v5_global_search_s0 method=global_search seed=0 steps=3 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 0}
+[2026-11-27 09:26:34] START v5_global_search_s1 method=global_search seed=1 steps=3 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 0}
+[2026-11-27 09:26:34] START v5_global_search_s2 method=global_search seed=2 steps=3 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 0}
+[2026-11-27 09:28:56] DONE v5_global_search_s0 status=TRAINED stop=None steps=3 bestR=0.04983427346017747 official_evals=3 official_feasible=1 wall=142.0s
+[2026-11-27 09:28:56] COMPARISON written for 1 runs (equal budget 3)
+[2026-11-27 09:32:06] DONE v5_global_search_s1 status=TRAINED stop=None steps=3 bestR=5.15092920733913 official_evals=3 official_feasible=3 wall=331.8s
+[2026-11-27 09:32:06] COMPARISON written for 2 runs (equal budget 3)
+[2026-11-27 09:34:08] DONE v5_global_search_s2 status=TRAINED stop=None steps=3 bestR=7.708725607482666e-05 official_evals=3 official_feasible=2 wall=453.5s
+[2026-11-27 09:34:08] COMPARISON written for 3 runs (equal budget 3)
+[2026-11-27 09:34:57] START v5_global_search_s0 method=global_search seed=0 steps=5 stages={'A_geometry_capability': 2, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 09:34:57] START v5_global_search_s1 method=global_search seed=1 steps=5 stages={'A_geometry_capability': 2, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 09:34:57] START v5_global_search_s2 method=global_search seed=2 steps=5 stages={'A_geometry_capability': 2, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-27 09:39:14] DONE v5_global_search_s0 status=TRAINED stop=None steps=5 bestR=0.04983427346017747 official_evals=5 official_feasible=1 wall=256.7s
+[2026-11-27 09:39:14] COMPARISON written for 3 runs (equal budget 5)
+[2026-11-27 09:44:27] DONE v5_global_search_s2 status=TRAINED stop=None steps=5 bestR=7.770349659530977e-05 official_evals=5 official_feasible=2 wall=569.4s
+[2026-11-27 09:44:27] COMPARISON written for 3 runs (equal budget 5)
+[2026-11-27 09:45:51] DONE v5_global_search_s1 status=TRAINED stop=None steps=5 bestR=5.15092920733913 official_evals=5 official_feasible=5 wall=653.1s
+[2026-11-27 09:45:51] COMPARISON written for 3 runs (equal budget 5)

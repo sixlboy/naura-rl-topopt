@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Runtime outputs (keep directories, ignore contents)
+runs/*
+!runs/.gitkeep
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+figures/*
+!figures/.gitkeep
+exports/*
+!exports/.gitkeep
+reports/generated/*
+*.log
+
+# COMSOL / binary artifacts
+*.mph
+comsol_models/validated/*
+!comsol_models/validated/.gitkeep
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment and locally restored model archives
+.pytest*/
+.godot/
+.workbuddy/
+.wbapp_*
+.env
+.env.*
+*.pt
+*.zip
+*.pkl

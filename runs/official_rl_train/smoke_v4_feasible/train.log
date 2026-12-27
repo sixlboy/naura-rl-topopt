@@ -1,0 +1,78 @@
+[10:23:57] START method=sac_b2_v3 seed=1 total_steps=4 device=cpu
+[10:23:57] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[10:23:59] INIT strategy=feasible candidate=s1_series_box grading=UNVERIFIED
+[10:23:59] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:24:00] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:24:00] step 0/4 stage=A_geometry_capability reward=-3.000 bestR=None updates=0 critic=None dt=0.27s
+[10:24:00] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:24:00] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:24:00] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:24:01] EVENT OFFICIAL_100V_RECHECK: {"status": "OPEN_CIRCUIT", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:24:01] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None
+[10:24:56] START method=sac_b2_v3 seed=1 total_steps=4 device=cpu
+[10:24:56] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[10:24:57] INIT strategy=feasible candidate=s1_series_box grading=UNVERIFIED
+[10:24:57] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:24:58] EVENT OFFICIAL_100V_RECHECK: {"status": "SOLVE_FAILED_ValueError", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:24:58] step 0/4 stage=A_geometry_capability reward=-3.000 bestR=None updates=0 critic=None dt=0.25s
+[10:24:58] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:24:58] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:24:58] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:24:59] EVENT OFFICIAL_100V_RECHECK: {"status": "SOLVE_FAILED_ValueError", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:24:59] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None
+[10:26:03] START method=sac_b2_v3 seed=1 total_steps=4 device=cpu
+[10:26:03] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[10:26:04] INIT strategy=feasible candidate=s1_series_box grading=UNVERIFIED
+[10:26:05] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:34:15] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1614.7454463903157, "P_rad_band1_W": 250.12891462576667}
+[10:34:16] step 0/4 stage=A_geometry_capability reward=-3.000 bestR=None updates=0 critic=None dt=0.27s
+[10:34:16] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:34:16] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:34:16] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:36:10] START method=sac_b2_v3 seed=1 total_steps=4 device=cpu
+[10:36:10] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[10:36:11] INIT strategy=feasible candidate=s1_series_box grading=UNVERIFIED
+[10:36:12] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:36:57] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1614.1315961648427, "P_rad_band1_W": 249.76707716867486}
+[10:36:57] step 0/4 stage=A_geometry_capability reward=-3.000 bestR=None updates=0 critic=None dt=0.28s
+[10:36:57] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:36:57] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:36:57] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:37:42] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1614.1315961648427, "P_rad_band1_W": 249.76707716867486}
+[10:37:44] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None
+[10:39:14] START method=sac_b2_v3 seed=1 total_steps=4 device=cpu
+[10:39:14] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[10:39:15] INIT strategy=feasible candidate=s1_series_box grading=UNVERIFIED
+[10:39:15] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:40:05] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1561.338051291382, "P_rad_band1_W": 211.66919935017904}
+[10:40:05] step 0/4 stage=A_geometry_capability reward=-3.000 bestR=None updates=0 critic=None dt=0.27s
+[10:40:05] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:40:05] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:40:05] EVENT EXCEPTION: {"error": "float() argument must be a string or a real number, not 'NoneType'", "trace": "obs2, reward, term, trunc, info = env.step(\n                                      ^^^^^^^^^\n  File \".\\src\\
+[10:40:06] Traceback (most recent call last):
+  File ".\src\naura_topopt\official_rl\train_runner.py", line 1139, in run
+    obs2, reward, term, trunc, info = env.step(
+                                      ^^^^^^^^^
+  File ".\src\naura_topopt\official_rl\env.py", line 198, in step
+    ev = (evaluate(grid_next, name=f"step_{self._step_i:04d}",
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\src\naura_topopt\official_rl\evaluation.py", line 293, in evaluate
+    hc, ss, notes = _l0_constraints(grid, cfg)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\src\naura_topopt\official_rl\evaluation.py", line 230, in _l0_constraints
+    ss.add(Signal.real("tortuosity", float(path["tortuosity"]), "-",
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+[10:40:07] DONE status=FAILED steps=2 stop_reason=FAILED_TypeError bestR=None history=None
+[10:42:42] START method=sac_b2_v3 seed=1 total_steps=4 device=cpu
+[10:42:42] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[10:42:43] INIT strategy=feasible candidate=s1_series_box grading=UNVERIFIED
+[10:42:43] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:43:30] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[10:43:30] step 0/4 stage=A_geometry_capability reward=-2.670 bestR=None updates=0 critic=None dt=2.68s
+[10:43:30] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:43:31] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:43:32] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:44:19] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[10:44:21] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None

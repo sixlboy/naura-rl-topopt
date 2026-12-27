@@ -1,0 +1,528 @@
+{
+  "panels": [
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_surface.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "the coupled solve has no fixed point below the abort temperature; no field is invented",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\joule_heat_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\radiation_metric.png",
+      "status": "DATA UNAVAILABLE",
+      "note": "no radiation artefact for these structures",
+      "structure": "initial_barrel",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 8",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 8",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\initial_barrel\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "initial_barrel",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_surface.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_cut.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\joule_heat_cut.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\radiation_metric.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 14",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_meander\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_meander",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_surface.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "the coupled solve has no fixed point below the abort temperature; no field is invented",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\joule_heat_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\radiation_metric.png",
+      "status": "DATA UNAVAILABLE",
+      "note": "no radiation artefact for these structures",
+      "structure": "candidate_compare_1",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_1\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_1",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\geometry.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_00.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_01.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_02.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_03.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_04.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "geometry",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\turntable_05.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_surface.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "the coupled solve has no fixed point below the abort temperature; no field is invented",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\joule_heat_cut.png",
+      "status": "NO STEADY STATE SOLUTION",
+      "note": "no converged field to cut",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\potential_or_current.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\radiation_metric.png",
+      "status": "DATA UNAVAILABLE",
+      "note": "no radiation artefact for these structures",
+      "structure": "candidate_compare_2",
+      "condition": "official"
+    },
+    {
+      "key": "temperature_surface",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_surface_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "temperature_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\temperature_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "joule_heat_cut",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\joule_heat_cut_diag300W.png",
+      "status": "OK",
+      "note": "y-slice index 15",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "potential_or_current",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\potential_or_current_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\candidate_compare_2\\radiation_metric_diag300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "candidate_compare_2",
+      "condition": "_diag300W"
+    },
+    {
+      "key": "radiation_metric",
+      "path": "runs\\phase9v\\fields\\compare_radiation_300W.png",
+      "status": "OK",
+      "note": "",
+      "structure": "all",
+      "condition": "diag300W (all)"
+    }
+  ]
+}

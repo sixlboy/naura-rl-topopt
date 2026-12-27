@@ -1,0 +1,135 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "current_variant": "CCSA one-sided, fixed-asymptote, fixed-move variant of Svanberg MMA (upper rational term only; no lower-asymptote term; L/U band does not adapt from x_k - x_{k-1})",
+  "is_standard_mma": false,
+  "reference_variant": "two-sided adaptive MMA (Svanberg 1995/2002, alpha=beta fixed)",
+  "subproblem_gradient_checks": [
+    {
+      "implementation": "current",
+      "variant": "CCSA one-sided, fixed-asymptote, fixed-move variant of Svanberg MMA (upper rational term only; no lower-asymptote term; L/U band does not adapt from x_k - x_{k-1})",
+      "max_gradient_error_abs": 3.0230362657590604e-10,
+      "max_gradient_error_relative": 2.3182792646739256e-10,
+      "passed": true,
+      "value_match_error": 0.0
+    },
+    {
+      "implementation": "reference",
+      "variant": "two-sided adaptive MMA (Svanberg 1995/2002, alpha=beta fixed)",
+      "max_gradient_error_abs": 1.467279631128804e-10,
+      "max_gradient_error_relative": 1.1252144021071499e-10,
+      "passed": true,
+      "value_match_error": 4.440892098500626e-16
+    }
+  ],
+  "benchmarks": [
+    {
+      "case": "quadratic_1d_active",
+      "n": 1,
+      "current": {
+        "final_objective": 0.0049999999999999975,
+        "constraint_violation": 0.0,
+        "x": [
+          0.6
+        ]
+      },
+      "reference": {
+        "final_objective": 0.0049999999999999975,
+        "constraint_violation": 0.0,
+        "x": [
+          0.6
+        ]
+      },
+      "slsqp": {
+        "final_objective": 0.0049999999999999975,
+        "constraint_violation": 0.0,
+        "x": [
+          0.6
+        ]
+      },
+      "current_vs_reference_objective_gap": 0.0,
+      "current_vs_slsqp_objective_gap": 0.0
+    },
+    {
+      "case": "convex_qp_6d",
+      "n": 6,
+      "current": {
+        "final_objective": 0.2471692876283181,
+        "constraint_violation": 0.0,
+        "x": [
+          0.5242565311291122,
+          0.3927753881485655,
+          0.0,
+          0.0,
+          0.3831471319800117,
+          0.5317570451578207
+        ]
+      },
+      "reference": {
+        "final_objective": 0.04436259467794733,
+        "constraint_violation": 0.0,
+        "x": [
+          0.4585824427193547,
+          0.34703715966360926,
+          0.24281670042257736,
+          0.23068662560305112,
+          0.5332447166890372,
+          0.5876321819131753
+        ]
+      },
+      "slsqp": {
+        "final_objective": 0.033024593622600885,
+        "constraint_violation": 0.0,
+        "x": [
+          0.4942912289083904,
+          0.3107037421295984,
+          0.19629714721576058,
+          0.18407420301192778,
+          0.5824455048477993,
+          0.6321881738865242
+        ]
+      },
+      "current_vs_reference_objective_gap": 0.2028066929503708,
+      "current_vs_slsqp_objective_gap": 0.21414469400571723
+    },
+    {
+      "case": "rosenbrock_4d",
+      "n": 4,
+      "current": {
+        "final_objective": 13.119374999999998,
+        "constraint_violation": 0.0,
+        "x": [
+          0.35,
+          0.35,
+          0.35,
+          0.0
+        ]
+      },
+      "reference": {
+        "final_objective": 4.845352703198262,
+        "constraint_violation": 0.0,
+        "x": [
+          0.1909711505486968,
+          0.193988090134888,
+          0.009533429069501597,
+          0.0
+        ]
+      },
+      "slsqp": {
+        "final_objective": 0.5281820335497891,
+        "constraint_violation": 0.0,
+        "x": [
+          0.7971531516221351,
+          0.6365330188560724,
+          0.40484710138417584,
+          0.16146672813761592
+        ]
+      },
+      "current_vs_reference_objective_gap": 8.274022296801736,
+      "current_vs_slsqp_objective_gap": 12.591192966450208
+    }
+  ],
+  "all_solutions_in_box": true,
+  "all_final_constraints_satisfied": true,
+  "all_gradient_checks_passed": true,
+  "conclusion": "The shipped MMA is a valid conservative separable-convex CCSA variant (first-order consistent, box-constrained and constraint-satisfying on independent benchmarks), but it is NOT textbook two-sided adaptive MMA. Label it accurately as a variant; ReferenceMMA is provided as an independent oracle, not as a production replacement."
+}

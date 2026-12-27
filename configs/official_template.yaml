@@ -1,0 +1,63 @@
+# OFFICIAL competition input template — DO NOT GUESS ANY VALUE
+# ---------------------------------------------------------------------------
+# Only uncomment / fill fields that appear VERBATIM in the official 2026 NAURA
+# problem statement or its attachments.  Until then the project runs DEMO.
+# The official scoring revision has NOT been verified:
+#   OFFICIAL_SCORING_UNVERIFIED
+#
+# --- geometry (copy from official drawing) ---------------------------------
+# geometry:
+#   kind: rectangle | disc
+#   length: <FROM PDF>           # m, x extent
+#   width: <FROM PDF>            # m, y extent
+#   thickness: <FROM PDF>        # m, out-of-plane thickness
+#   nx: <FROM PDF / MESH STUDY>
+#   ny: <FROM PDF / MESH STUDY>
+#   design_window: [<FROM PDF>]  # x0,x1,y0,y1 fractions
+#   fixed_solid_border: <FROM PDF>
+#   eval_window: [<FROM PDF>]    # working surface / scoring strip
+#   source_window: [<FROM PDF>]  # heat-load window
+#   clamp_window: [<FROM PDF>]   # mechanical clamps
+#
+# --- material parameters (copy from official material table) ---------------
+# physics:
+#   k_solid: <FROM MATERIAL TABLE>       # W/(m*K)
+#   k_void: <FROM MATERIAL TABLE>
+#   E_solid: <FROM MATERIAL TABLE>       # Pa
+#   E_void: <FROM MATERIAL TABLE>
+#   poisson: <FROM MATERIAL TABLE>
+#   alpha: <FROM MATERIAL TABLE>         # 1/K
+#   T_ref: <FROM MATERIAL TABLE>         # K
+#   structural_plane: stress | strain
+#
+# --- heat load / cooling / boundary conditions ------------------------------
+#   volumetric_heat: <FROM PDF>          # W/m^3
+#   heat_load_positions: [<FROM PDF>]    # allowed positions for RL randomisation
+#   dirichlet_T: <FROM PDF>              # K
+#   dirichlet_window: [<FROM PDF>]
+#   convection_h: <FROM PDF>             # W/(m^2*K), range if randomised
+#   ambient_T: <FROM PDF>                # K
+#   target_T: <FROM PDF>                 # K
+#   flux_window: <FROM PDF>              # optional prescribed flux
+#   flux_value: <FROM PDF>
+#
+# --- strength / displacement / volume / manufacturing constraints -----------
+# rl:
+#   stress_limit: <FROM PDF>             # Pa
+#   displacement_limit: <FROM PDF>       # m (add to config if official)
+#   volume_tol: <FROM PDF>
+# simp:
+#   volume_fraction: <FROM PDF>          # design-domain target
+#   min_feature_cells: <FROM PDF>        # manufacturing minimum feature
+#   filter_radius: <FROM PDF / MESH>
+#
+# --- scoring standard (UNVERIFIED — do not fill from memory) ----------------
+# scoring:
+#   formula: <FROM LATEST OFFICIAL REVISION>
+#   temperature_rmse_weight: <FROM LATEST OFFICIAL REVISION>
+#   stress_weight: <FROM LATEST OFFICIAL REVISION>
+#   volume_weight: <FROM LATEST OFFICIAL REVISION>
+#   thresholds: <FROM LATEST OFFICIAL REVISION>
+#
+# --- provenance (mandatory) -------------------------------------------------
+provenance: "OFFICIAL_SCORING_UNVERIFIED / no official input loaded"

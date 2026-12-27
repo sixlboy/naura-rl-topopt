@@ -1,0 +1,49 @@
+{
+  "dim": 12,
+  "n_seeds": 2,
+  "eval_budget": 200,
+  "seed_grid_cells": 296400,
+  "results": {
+    "CMA_ES": [
+      {
+        "seed": 0,
+        "best_fitness": 1000000000.0,
+        "best_R_Ohm": null,
+        "n_evals": 400,
+        "n_legal": 0,
+        "best_R_observed": 0.0,
+        "seconds": 18.72
+      },
+      {
+        "seed": 1,
+        "best_fitness": 1000000000.0,
+        "best_R_Ohm": null,
+        "n_evals": 400,
+        "n_legal": 0,
+        "best_R_observed": 0.0,
+        "seconds": 17.62
+      }
+    ],
+    "random_search": [
+      {
+        "seed": 0,
+        "best_fitness": 1000000000.0,
+        "best_R_Ohm": null,
+        "n_evals": 200,
+        "n_legal": 0,
+        "best_R_observed": 0.0,
+        "seconds": 15.98
+      },
+      {
+        "seed": 1,
+        "best_fitness": 1000000000.0,
+        "best_R_Ohm": null,
+        "n_evals": 200,
+        "n_legal": 0,
+        "best_R_observed": 0.0,
+        "seconds": 15.41
+      }
+    ]
+  },
+  "SAC_reference": "see reports/final_algorithm_comparison.json (mean +170.56% vs v6best)"
+}

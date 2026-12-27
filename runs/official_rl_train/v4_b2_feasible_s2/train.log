@@ -1,0 +1,65 @@
+[11:06:26] START method=sac_b2_v3 seed=2 total_steps=600 device=auto
+[11:06:26] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[11:06:28] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[11:06:29] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[11:07:51] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[11:08:04] EVENT INDEPENDENT_EVAL: {"reward_mean": -0.6486449582109695, "success_rate": 0.0625, "physics_feasible_rate": 1.0}
+[11:08:04] step 0/600 stage=A_geometry_capability reward=-2.670 bestR=None updates=0 critic=None dt=1.22s
+[11:24:10] step 50/600 stage=A_geometry_capability reward=-1.200 bestR=0.006299261613308737 updates=4 critic=3.7848992347717285 dt=34.84s
+[11:32:45] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[11:32:45] EVENT CHECKPOINT: {}
+[11:32:45] step 100/600 stage=A_geometry_capability reward=-1.200 bestR=0.006299261613308737 updates=54 critic=2.7011852264404297 dt=0.26s
+[11:41:56] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[11:41:57] step 150/600 stage=B_electric_topology reward=-0.800 bestR=0.0062992622235473255 updates=104 critic=9.068653106689453 dt=1.24s
+[11:51:47] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[11:51:47] EVENT CHECKPOINT: {}
+[11:51:47] step 200/600 stage=B_electric_topology reward=0.520 bestR=0.0062992622235473255 updates=154 critic=5.215466499328613 dt=3.74s
+[11:54:18] step 250/600 stage=B_electric_topology reward=-0.800 bestR=0.011574147178003926 updates=204 critic=1.1709275245666504 dt=0.29s
+[11:57:09] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[11:57:19] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[11:57:19] EVENT CHECKPOINT: {}
+[11:57:19] step 300/600 stage=C_thermal_constraint reward=0.390 bestR=0.01157414720522945 updates=254 critic=8.13913345336914 dt=3.65s
+[12:00:33] step 350/600 stage=C_thermal_constraint reward=0.390 bestR=0.01157414720522945 updates=304 critic=1.3944926261901855 dt=4.11s
+[12:03:44] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[12:03:44] EVENT CHECKPOINT: {}
+[12:03:44] step 400/600 stage=C_thermal_constraint reward=0.433 bestR=0.01157414720522945 updates=354 critic=1.2082760334014893 dt=3.62s
+[12:08:05] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[12:08:09] step 450/600 stage=D_multi_physics reward=0.386 bestR=0.01157414720522945 updates=404 critic=1.0278569459915161 dt=3.06s
+[12:10:52] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[12:10:52] EVENT CHECKPOINT: {}
+[12:10:52] step 500/600 stage=D_multi_physics reward=0.386 bestR=0.011574147907262055 updates=454 critic=0.6568940877914429 dt=3.27s
+[12:13:19] step 550/600 stage=D_multi_physics reward=0.386 bestR=0.011574147907262055 updates=504 critic=0.6325134038925171 dt=3.18s
+[12:15:41] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[12:15:43] DONE status=TRAINED steps=600 stop_reason=None bestR=0.01157415945484325 history=None
+[13:03:31] START method=sac_b2_v3 seed=2 total_steps=600 device=auto
+[13:03:31] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[13:03:31] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[13:03:32] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[13:04:19] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[13:04:19] step 0/600 stage=A_geometry_capability reward=-2.670 bestR=None updates=0 critic=None dt=0.80s
+[13:16:01] step 50/600 stage=A_geometry_capability reward=-1.200 bestR=0.006299261613308737 updates=4 critic=3.7848992347717285 dt=25.01s
+[13:21:44] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[13:21:44] EVENT CHECKPOINT: {}
+[13:21:44] step 100/600 stage=A_geometry_capability reward=-1.200 bestR=0.006299261613308737 updates=54 critic=2.7011852264404297 dt=0.24s
+[13:28:17] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[13:28:18] step 150/600 stage=B_electric_topology reward=-0.800 bestR=0.0062992622235473255 updates=104 critic=9.068653106689453 dt=0.91s
+[13:35:08] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[13:35:08] EVENT CHECKPOINT: {}
+[13:35:08] step 200/600 stage=B_electric_topology reward=0.520 bestR=0.0062992622235473255 updates=154 critic=5.215466499328613 dt=2.51s
+[13:36:37] step 250/600 stage=B_electric_topology reward=-0.800 bestR=0.011574147178003926 updates=204 critic=1.1709275245666504 dt=0.23s
+[13:38:24] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[13:38:30] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[13:38:30] EVENT CHECKPOINT: {}
+[13:38:30] step 300/600 stage=C_thermal_constraint reward=0.390 bestR=0.01157414720522945 updates=254 critic=8.13913345336914 dt=2.28s
+[13:40:17] step 350/600 stage=C_thermal_constraint reward=0.390 bestR=0.01157414720522945 updates=304 critic=1.3944926261901855 dt=2.20s
+[13:42:17] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[13:42:17] EVENT CHECKPOINT: {}
+[13:42:17] step 400/600 stage=C_thermal_constraint reward=0.433 bestR=0.01157414720522945 updates=354 critic=1.2082760334014893 dt=2.21s
+[13:45:15] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[13:45:18] step 450/600 stage=D_multi_physics reward=0.386 bestR=0.01157414720522945 updates=404 critic=1.0278569459915161 dt=2.20s
+[13:47:14] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[13:47:14] EVENT CHECKPOINT: {}
+[13:47:14] step 500/600 stage=D_multi_physics reward=0.386 bestR=0.011574147907262055 updates=454 critic=0.6568940877914429 dt=2.42s
+[13:49:03] step 550/600 stage=D_multi_physics reward=0.386 bestR=0.011574147907262055 updates=504 critic=0.6325134038925171 dt=2.41s
+[13:50:55] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[13:50:57] DONE status=TRAINED steps=600 stop_reason=None bestR=0.01157415945484325 history=None

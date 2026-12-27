@@ -1,0 +1,30 @@
+# SAC reinforcement learning (formal training launched by USER only)
+rl:
+  n_basis: 24
+  basis_kind: gaussian_rbf
+  episode_length: 20
+  action_scale: 0.15
+  z_min: -1.0
+  z_max: 1.0
+  w_improvement: 10.0
+  w_volume: 5.0
+  w_stress: 5.0
+  eval_cost: 0.01
+  terminal_bonus: 2.0
+  stress_limit: 200000000.0
+  volume_tol: 0.02
+  total_timesteps: 20000
+  batch_size: 128
+  learning_rate: 0.0003
+  buffer_size: 100000
+  train_freq: 1
+  gradient_steps: 1
+  eval_freq: 2000
+  device: auto
+  seed: 0
+  checkpoint_every: 2000
+  tensorboard: true
+geometry:
+  nx: 41
+  ny: 29
+provenance: "DEMO / NOT OFFICIAL"

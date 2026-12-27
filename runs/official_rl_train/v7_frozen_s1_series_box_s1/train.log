@@ -1,0 +1,20 @@
+[16:23:26] START method=sac_b2_v3 seed=1 total_steps=200 device=auto
+[16:23:26] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[16:23:27] [FROZEN POLICY] loaded .\runs\current\best_model.pt -> LOADED n_updates=54; deterministic=True
+[16:23:27] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[16:24:16] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1654.5768136297559, "P_rad_band1_W": 204.18194512722482}
+[16:24:16] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[16:24:26] EVENT INDEPENDENT_EVAL: {"reward_mean": -0.6492673236650055, "success_rate": 0.0625, "physics_feasible_rate": 1.0}
+[16:24:26] step 0/200 stage=A_geometry_capability reward=0.926 bestR=5.150878549169324 updates=54 critic=None dt=1.13s
+[16:24:59] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[16:25:51] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1656.4893249964116, "P_rad_band1_W": 204.14812083145637}
+[16:25:51] step 50/200 stage=B_electric_topology reward=-0.017 bestR=5.1510993627494575 updates=54 critic=None dt=52.78s
+[16:26:22] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[16:27:14] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1656.4893249964116, "P_rad_band1_W": 204.14812083145637}
+[16:27:14] EVENT CHECKPOINT: {}
+[16:27:14] step 100/200 stage=C_thermal_constraint reward=-0.017 bestR=5.1510993627494575 updates=54 critic=None dt=51.54s
+[16:27:45] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[16:28:51] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1655.121432601204, "P_rad_band1_W": 204.12371210936107}
+[16:28:51] step 150/200 stage=D_multi_physics reward=-0.025 bestR=5.1510993627494575 updates=54 critic=None dt=65.93s
+[16:30:27] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1655.121432601204, "P_rad_band1_W": 204.12371210936107}
+[16:30:29] DONE status=TRAINED steps=200 stop_reason=None bestR=5.1510993627494575 history=None

@@ -1,0 +1,26 @@
+[2026-11-26 10:23:57] START smoke_v4_feasible method=sac_b2_v3 seed=1 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:24:01] DONE smoke_v4_feasible status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=0 wall=4.1s
+[2026-11-26 10:24:01] START smoke_v4_local method=local_search seed=0 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:24:04] DONE smoke_v4_local status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=0 wall=3.1s
+[2026-11-26 10:24:04] COMPARISON written for 2 runs (equal budget 4)
+[2026-11-26 10:24:55] START smoke_v4_feasible method=sac_b2_v3 seed=1 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:24:59] DONE smoke_v4_feasible status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=0 wall=3.3s
+[2026-11-26 10:24:59] START smoke_v4_local method=local_search seed=0 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:25:18] DONE smoke_v4_local status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=0 wall=19.0s
+[2026-11-26 10:25:18] COMPARISON written for 2 runs (equal budget 4)
+[2026-11-26 10:26:03] START smoke_v4_feasible method=sac_b2_v3 seed=1 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:36:10] START smoke_v4_feasible method=sac_b2_v3 seed=1 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:37:44] DONE smoke_v4_feasible status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=2 wall=94.1s
+[2026-11-26 10:37:44] START smoke_v4_local method=local_search seed=0 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:38:04] DONE smoke_v4_local status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=0 wall=19.7s
+[2026-11-26 10:38:04] COMPARISON written for 2 runs (equal budget 4)
+[2026-11-26 10:39:13] START smoke_v4_feasible method=sac_b2_v3 seed=1 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:40:07] DONE smoke_v4_feasible status=FAILED stop=FAILED_TypeError steps=2 bestR=None official_evals=1 official_feasible=1 wall=54.0s
+[2026-11-26 10:40:07] START smoke_v4_local method=local_search seed=0 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:40:30] DONE smoke_v4_local status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=0 wall=22.3s
+[2026-11-26 10:40:30] COMPARISON written for 2 runs (equal budget 4)
+[2026-11-26 10:42:41] START smoke_v4_feasible method=sac_b2_v3 seed=1 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:44:21] DONE smoke_v4_feasible status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=2 wall=99.6s
+[2026-11-26 10:44:21] START smoke_v4_local method=local_search seed=0 steps=4 stages={'A_geometry_capability': 1, 'B_electric_topology': 1, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-26 10:44:42] DONE smoke_v4_local status=TRAINED stop=None steps=4 bestR=None official_evals=2 official_feasible=0 wall=21.3s
+[2026-11-26 10:44:42] COMPARISON written for 2 runs (equal budget 4)

@@ -1,0 +1,89 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "freeze_version": "phase7_v2_freeze_v1",
+  "created_utc": "2026-11-21T03:40:11Z",
+  "geometry_hash": "4e55aaa720229129",
+  "model_versions": {
+    "v2_geometry": "demo_2d_v2_physical",
+    "v2_physics": "heat_fv_v2",
+    "phase6_eval_objective": "excess"
+  },
+  "structures": {
+    "BESO-from-Fins": "7a1fd4cb438552ab",
+    "BESO-from-SIMP": "201e6acb4882899e",
+    "Fins-4": "f05e71c3a41e2a6c",
+    "MultiStart": "4fa68f4293b10b39",
+    "Original": "9cacd01145a22c99",
+    "SIMP-MMA": "abfd689c6e0f701d",
+    "Uniform-Grey": "7f577ba758304884",
+    "VolMatched-Random": "20ba9d51012a81de"
+  },
+  "files": {
+    "config_v2.yaml": {
+      "sha256_16": "0fec9b95193c5306",
+      "bytes": 6597
+    },
+    "design_BESO-from-Fins.npy": {
+      "sha256_16": "7a1fd4cb438552ab",
+      "bytes": 21112
+    },
+    "design_BESO-from-SIMP.npy": {
+      "sha256_16": "201e6acb4882899e",
+      "bytes": 21112
+    },
+    "design_Fins-4.npy": {
+      "sha256_16": "f05e71c3a41e2a6c",
+      "bytes": 21112
+    },
+    "design_MultiStart.npy": {
+      "sha256_16": "4fa68f4293b10b39",
+      "bytes": 21112
+    },
+    "design_Original.npy": {
+      "sha256_16": "9cacd01145a22c99",
+      "bytes": 21112
+    },
+    "design_SIMP-MMA.npy": {
+      "sha256_16": "abfd689c6e0f701d",
+      "bytes": 21112
+    },
+    "design_Uniform-Grey.npy": {
+      "sha256_16": "7f577ba758304884",
+      "bytes": 21112
+    },
+    "design_VolMatched-Random.npy": {
+      "sha256_16": "20ba9d51012a81de",
+      "bytes": 21112
+    },
+    "diagnostics.json": {
+      "sha256_16": "ac7b3c5dda6aa56c",
+      "bytes": 4265
+    },
+    "diagnostics.log": {
+      "sha256_16": "b878e55a944fffb6",
+      "bytes": 393
+    },
+    "geometry.json": {
+      "sha256_16": "9326dc0a202a6fcf",
+      "bytes": 989
+    },
+    "masks.npz": {
+      "sha256_16": "f06de4e9567b1eee",
+      "bytes": 1274
+    },
+    "physics.json": {
+      "sha256_16": "824a930dc027473f",
+      "bytes": 536
+    },
+    "solver.json": {
+      "sha256_16": "5b233dbfe1c65c75",
+      "bytes": 274
+    },
+    "v2_benchmark.json": {
+      "sha256_16": "411e6efcc5f8408e",
+      "bytes": 8813
+    }
+  },
+  "immutable": true,
+  "policy": "v3 must never overwrite this directory. Files are set read-only; re-freeze with --force only on purpose."
+}

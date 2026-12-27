@@ -1,0 +1,50 @@
+{
+  "history": [
+    {
+      "iter": 0,
+      "objective": 43.37820853398976,
+      "best_objective": 43.37820853398976,
+      "volume_fraction": 0.26031746031746034,
+      "exchanges": 3,
+      "design_solid_nodes": 47,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.01746049989014864
+    },
+    {
+      "iter": 1,
+      "objective": 43.115531164870816,
+      "best_objective": 43.115531164870816,
+      "volume_fraction": 0.26031746031746034,
+      "exchanges": 3,
+      "design_solid_nodes": 47,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.03970289998687804
+    },
+    {
+      "iter": 2,
+      "objective": 42.00360582961451,
+      "best_objective": 42.00360582961451,
+      "volume_fraction": 0.26031746031746034,
+      "exchanges": 2,
+      "design_solid_nodes": 47,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.061823599971830845
+    },
+    {
+      "iter": 3,
+      "objective": 41.99473460564344,
+      "best_objective": 41.99473460564344,
+      "volume_fraction": 0.26031746031746034,
+      "exchanges": 1,
+      "design_solid_nodes": 47,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.0824112999252975
+    }
+  ],
+  "algorithm": "BESO-inspired Bidirectional Discrete Search (thermal adjoint sensitivity)",
+  "provenance": "DEMO / NOT OFFICIAL"
+}

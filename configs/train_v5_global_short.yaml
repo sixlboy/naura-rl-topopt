@@ -1,0 +1,76 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/v5_experiments_global_short
+
+# Existing GLOBAL search under a matched FULL-physics budget.  Its proposal
+# cost is ~200 s/step at the 0.1 mm design lattice; 400 steps would need
+# ~22 h and would not be a matched budget.  We therefore give every arm the
+# SAME five genuine 100 V re-checks (start plus 4 post-action steps) and report the
+# extra cost per step explicitly.  This is an equal PHYSICS budget, not an
+# equal cheap-proposal count.
+compute:
+  root: runs
+  device: auto
+  lr: 0.0003
+  batch_size: 64
+  updates_per_step: 1
+  warmup_steps: 4
+  tau: 0.005
+  gamma: 0.99
+  aux_weight: 0.05
+  checkpoint_every: 10
+  thermal_period: 3
+  official_eval_period: 1
+  official_eval_n_rays: 16
+  official_eval_n_outer: 10
+  official_eval_tol_K: 0.5
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: true
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: true
+  max_pde_error_rate: 1.0
+  repeat_window: 100
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 5
+
+runs:
+  - name: v5_global_search_s0
+    method: global_search
+    seed: 0
+    total_steps: 5
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    v5_objective: true
+    action_mode: original
+  - name: v5_global_search_s1
+    method: global_search
+    seed: 1
+    total_steps: 5
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    v5_objective: true
+    action_mode: original
+  - name: v5_global_search_s2
+    method: global_search
+    seed: 2
+    total_steps: 5
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    feasible_library: data/feasible_library
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    v5_objective: true
+    action_mode: original

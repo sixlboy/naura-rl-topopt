@@ -1,0 +1,2 @@
+=== transient-only solve ===
+  k=1 dt=0.01 horizon=2.0 peak_T=3289.9 @t=0.760s (1222.5s) -> .\reports\v11_transient_0p1mm_full_2s.json

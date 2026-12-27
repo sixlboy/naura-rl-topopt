@@ -1,0 +1,19 @@
+{
+  "image": ".\\runs\\official_rl_train\\voxel_edit_02_s0\\final_shape.png",
+  "mask": ".\\runs\\official_rl_train\\voxel_edit_02_s0\\best_feasible_mask.npy",
+  "geometry_hash_sha256": "f6fac5b659df6cfbb9a7",
+  "shape": [
+    80,
+    80,
+    150
+  ],
+  "cells": 296400,
+  "camera": {
+    "elev": 35.264,
+    "azim": -45.0
+  },
+  "source": "sac_engineering seed 0 | 0.2 mm edit voxel",
+  "feasibility": "SCREEN_ONLY",
+  "renderer": "visualization/field_views.py::render_geometry (Phase 9v)",
+  "selection": "BEST_100V_STEADY_SCREEN"
+}

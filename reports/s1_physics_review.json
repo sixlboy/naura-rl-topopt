@@ -1,0 +1,736 @@
+{
+  "schema": "official_rl.s1_physics_review/1",
+  "generated_at": "2026-11-26 08:53:06",
+  "interpreter": "E:\\Apps\\Python312\\python.exe",
+  "scope": "v4 part 1: S1 真实性复核（实际运行）",
+  "final_verdict": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+  "official_feasible_claim": false,
+  "checks": {
+    "check_1_geometry": {
+      "value": {
+        "hash_recomputed": "6da96cdebb6f3aa4910f",
+        "hash_stored": "6da96cdebb6f3aa4910f",
+        "hash_match": true,
+        "shape": [
+          80,
+          80,
+          150
+        ],
+        "mesh_m": 0.0001,
+        "mesh_mm": 0.1,
+        "n_cells": 296400,
+        "n_cells_expected": 296400,
+        "analytic_cylinder_volume_m3": 2.945243112740431e-07,
+        "analytic_cylinder_cells": 294524.31127404305,
+        "official_design_cells": 296400,
+        "design_equals_analytic_lattice_count": false,
+        "regen_mask_bit_identical": true,
+        "regen_hash": "6da96cdebb6f3aa4910f",
+        "volume_projection": {
+          "target_cells": 296400,
+          "cells_before": 247752,
+          "cells_after": 296400,
+          "removed": 0,
+          "added": 48648,
+          "sweeps": 18,
+          "exact": true,
+          "n_components": 1
+        },
+        "origin_m": [
+          -0.004,
+          -0.004,
+          0.0
+        ]
+      },
+      "evidence": [
+        "data/feasible_library/s1_series_box/mask.npy",
+        "data/feasible_library/s1_series_box/meta.json",
+        "feasible_library.geometry_hash(mask,h,origin)",
+        "feasible_library.build_s1_design_grid()",
+        "multires3d.design_grid(spec).n_cells",
+        "spec.volume_m3 = pi*(D/2)^2*H"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "从 mask.npy 重建的几何与规范生成函数逐位一致；296400 是 D5xH15 圆柱在 0.1mm 设计格上的栅格化整数体积（解析圆柱仅 294524.3 格）。"
+    },
+    "check_2_coarsen_guard": {
+      "value": {
+        "k": 2,
+        "coarse_pitch_mm": 0.2,
+        "coarse_shape": [
+          40,
+          40,
+          75
+        ],
+        "coarse_cells": 37249,
+        "phantom_edges": 0,
+        "topology_preserved": true,
+        "shortcut_flag": "NONE",
+        "rankable_by_coarse_resistance": true,
+        "coarse_edges": 49428,
+        "design_components": 1,
+        "coarse_components": 1,
+        "min_gap_design_cells": 2.0,
+        "gap_resolved_by_coarse": false,
+        "electrode_cells_per_face": [
+          2,
+          2
+        ],
+        "verdict": "RANKABLE"
+      },
+      "evidence": [
+        "multires3d.coarsen_guard(design,k=2,spec=spec)",
+        "src/naura_topopt/official3d/multires3d.py:388-506"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "在 0.2mm 求解格上实测 phantom_edges/topology/shortcut；注意这不能替代设计格上的非物理接触检查（见 check_7）。"
+    },
+    "check_3_coupled_steady": {
+      "value": {
+        "radiation_model": {
+          "n_rays": 4,
+          "far_field_cells": 4,
+          "n_facets": 124634,
+          "sparse_nnz": 315424,
+          "row_sum_error": 0.757302157881182,
+          "build_seconds": 38.33803950017318
+        },
+        "run_n5_tol1": {
+          "voltage_V": 100.0,
+          "status": "OK",
+          "resistance_Ohm": 35.20347940087762,
+          "current_A": 2.840628304414336,
+          "power_W": 284.062830496624,
+          "T_max_K": 1658.5278123773912,
+          "T_max_C": 1385.3778123773914,
+          "T_min_K": 1458.590085721252,
+          "T_mean_K": 1484.2105306228318,
+          "T_std_K": 16.302622342114624,
+          "P_rad_W": 284.06118541125943,
+          "P_rad_band1_W": 206.7757624983269,
+          "occlusion_loss_W": 43.41979400783771,
+          "occlusion_loss_fraction": 0.17354342584724472,
+          "q_in_W": 284.062830496624,
+          "q_out_W": 284.06118541125943,
+          "energy_imbalance": 5.791272873215019e-06,
+          "volume_m3": 2.9799200000000004e-07,
+          "area_m2": 0.004636624827980995,
+          "eps_eff": 0.19526425864154778,
+          "n_components": 1,
+          "n_floating_cells": 0,
+          "seconds": 5.086502299876884,
+          "outer_iterations": 5,
+          "q_unit": "W_per_m3",
+          "note": "",
+          "label": "OFFICIAL_VOLTAGE",
+          "outer_history": [
+            {
+              "outer_call": 1,
+              "dT_K": 2313.382450271993,
+              "inner_iterations": 4,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 6.688048297372184e-05,
+              "T_max_K": 2613.382450271993
+            },
+            {
+              "outer_call": 2,
+              "dT_K": 1167.1968885322394,
+              "inner_iterations": 6,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 8.435098936550485e-05,
+              "T_max_K": 1447.8611747099117
+            },
+            {
+              "outer_call": 3,
+              "dT_K": 259.2656306462111,
+              "inner_iterations": 4,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 0.00010455689421887127,
+              "T_max_K": 1707.0035406400432
+            },
+            {
+              "outer_call": 4,
+              "dT_K": 69.1642186899237,
+              "inner_iterations": 3,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 0.00011104660084557821,
+              "T_max_K": 1637.9337175804883
+            },
+            {
+              "outer_call": 5,
+              "dT_K": 20.61100431422983,
+              "inner_iterations": 3,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 1.1377721758482756e-05,
+              "T_max_K": 1658.5278123773912
+            }
+          ]
+        },
+        "run_n12_tol02": {
+          "voltage_V": 100.0,
+          "status": "OK",
+          "resistance_Ohm": 35.57803053217854,
+          "current_A": 2.810723317288601,
+          "power_W": 281.07233173501584,
+          "T_max_K": 1654.709548070526,
+          "T_max_C": 1381.559548070526,
+          "T_min_K": 1455.2784057910962,
+          "T_mean_K": 1480.7173645740174,
+          "T_std_K": 16.241152716373957,
+          "P_rad_W": 281.0685749519629,
+          "P_rad_band1_W": 204.2299222217036,
+          "occlusion_loss_W": 42.88082704978291,
+          "occlusion_loss_fraction": 0.17352878082479603,
+          "q_in_W": 281.07233173501584,
+          "q_out_W": 281.0685749519629,
+          "energy_imbalance": 1.3365894215768759e-05,
+          "volume_m3": 2.9799200000000004e-07,
+          "area_m2": 0.004636624827980995,
+          "eps_eff": 0.1946919808045154,
+          "n_components": 1,
+          "n_floating_cells": 0,
+          "seconds": 7.972327600000426,
+          "outer_iterations": 9,
+          "q_unit": "W_per_m3",
+          "note": "",
+          "label": "OFFICIAL_VOLTAGE",
+          "outer_history": [
+            {
+              "outer_call": 1,
+              "dT_K": 2313.382450271993,
+              "inner_iterations": 4,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 6.688048297372184e-05,
+              "T_max_K": 2613.382450271993
+            },
+            {
+              "outer_call": 2,
+              "dT_K": 1167.1855685413918,
+              "inner_iterations": 7,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 5.2116332787295605e-06,
+              "T_max_K": 1447.872451151802
+            },
+            {
+              "outer_call": 3,
+              "dT_K": 259.2772839815682,
+              "inner_iterations": 5,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 7.16592970866764e-06,
+              "T_max_K": 1707.0264448190076
+            },
+            {
+              "outer_call": 4,
+              "dT_K": 69.15079873500486,
+              "inner_iterations": 4,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 7.2899937845691265e-06,
+              "T_max_K": 1637.9700487198427
+            },
+            {
+              "outer_call": 5,
+              "dT_K": 20.600230560272166,
+              "inner_iterations": 3,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 1.138731608373196e-05,
+              "T_max_K": 1658.5533843249018
+            },
+            {
+              "outer_call": 6,
+              "dT_K": 5.108547698952179,
+              "inner_iterations": 3,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 4.6176419814681485e-06,
+              "T_max_K": 1653.4510637826093
+            },
+            {
+              "outer_call": 7,
+              "dT_K": 1.5117675594362936,
+              "inner_iterations": 2,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 1.7388530469166982e-05,
+              "T_max_K": 1654.9614833151252
+            },
+            {
+              "outer_call": 8,
+              "dT_K": 0.3670152625263654,
+              "inner_iterations": 2,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 4.686717997118631e-06,
+              "T_max_K": 1654.5949311718814
+            },
+            {
+              "outer_call": 9,
+              "dT_K": 0.11508236527060944,
+              "inner_iterations": 1,
+              "inner_converged": true,
+              "inner_status": "OK",
+              "inner_residual_K": 4.650384586274425e-06,
+              "T_max_K": 1654.709548070526
+            }
+          ]
+        },
+        "v3_reference": {
+          "resistance_Ohm": 35.20347940087762,
+          "current_A": 2.840628304414336,
+          "power_W": 284.062830496624,
+          "T_max_K": 1658.5278123773912,
+          "energy_imbalance": 5.791272873215019e-06,
+          "outer_iterations": 5,
+          "status": "OK"
+        },
+        "delta_R_vs_v3_Ohm": 0.3745511313009189,
+        "delta_P_vs_v3_W": -2.990498761608137,
+        "delta_Tmax_vs_v3_K": -3.8182643068653306
+      },
+      "evidence": [
+        "official3d/radiation.py::RadiationModel(grid,cg,n_rays=4,far_field_cells=4)",
+        "official3d/coupled.py::solve_operating_point(cg,spec,rad=rad,n_outer=12,tol_K=0.2)",
+        "reports/coupled_series_case.json steady (n_outer=5,tol_K=1.0)",
+        "外层 dT 由 spy 包装 thermal.solve_steady 的 T_init/输出 T 实测"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "实际重算 100V 稳态：n5/tol1.0 R=35.203479Ω P=284.062830W Tmax=1658.5278K；n12/tol0.2 R=35.578031Ω P=281.072332W Tmax=1654.7095K（v3 Tmax=1658.5278K）。"
+    },
+    "check_4_electric_recheck": {
+      "value": {
+        "I_A": 2.8105321183657335,
+        "R_Ohm": 35.580450885630846,
+        "P_W": 281.0532117938817,
+        "voltage_V": 100.0,
+        "i_in_A": 2.810532119516179,
+        "i_out_A": 2.8105321172152875,
+        "power_imbalance": 1.5189872472486346e-10,
+        "current_imbalance": 8.18667561694015e-10,
+        "n_floating_cells": 0,
+        "n_active": 37249,
+        "q_joule_integral_W": 281.0532117938817,
+        "I_times_U_W": 281.0532118365733,
+        "integral_vs_IU_relative": 1.5189872472486346e-10,
+        "q_unit": "W_per_cell",
+        "series_resistance_Ohm": 0.015019542091368533,
+        "three_d_excess": 2367.9437846496203,
+        "compare_coupled_power_W": 281.07233173501584,
+        "delta_power_W": -0.019119941134135843
+      },
+      "evidence": [
+        "official3d/electric.py::solve_electric(cg,100,T=op.T)",
+        "ElectricSolution.power_imbalance / current_imbalance",
+        "ElectricSolution.joule_integral_W(grid)",
+        "electric.py:256-278 逐面焦耳热 q += 0.5*G*(dV)^2"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "独立复算 I=2.810532118A，ΣQjoule=281.053211794W ≈ I·U=281.053211837W，power_imbalance=1.519e-10，floating=0。"
+    },
+    "check_5_temperature_extremes": {
+      "value": {
+        "T_max_full_grid_K": 1654.709548070526,
+        "T_max_material_mask_K": 1654.709548070526,
+        "T_min_full_grid_K": 300.0,
+        "T_min_material_K": 1455.2784057910962,
+        "T_mean_material_K": 1480.7173645740174,
+        "T_std_material_K": 16.241152716373957,
+        "T_mean_full_grid_K": 666.5045092751465,
+        "T_std_full_grid_K": 546.3465575510228,
+        "hotspot_ijk": [
+          4,
+          0,
+          0
+        ],
+        "hotspot_T_K": 1654.709548070526,
+        "hotspot_in_material": true,
+        "hotspot_in_electrode_pad": false,
+        "reported_T_max_K": 1654.709548070526,
+        "material_max_minus_reported_K": 0.0
+      },
+      "evidence": [
+        "OperatingPoint.T (full-grid field, non-material = T_env)",
+        "thermal.solve_steady: T_max_K = T3.max() (full grid)",
+        "np.argmax(op.T) 与 coarse.meta['fixed'] 比较"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "T_max 来自整个实体场；非材料填 T_env=300K 不会抬高峰值。热点位置给出 ijk，并核对是否在电极斑块内。"
+    },
+    "check_6_electrode_contact": {
+      "value": {
+        "design_grid": {
+          "contact_cells_bottom_top": [
+            5,
+            5
+          ],
+          "electrode_blobs_3x3_bottom_top": {
+            "bottom": 1,
+            "top": 1
+          },
+          "n_components": 1,
+          "n_floating_cells": 0,
+          "single_contact_each_face": true
+        },
+        "coarse_grid_0p2mm": {
+          "contact_cells_bottom_top": [
+            2,
+            2
+          ],
+          "electrode_blobs_3x3_bottom_top": {
+            "bottom": 1,
+            "top": 1
+          },
+          "n_components": 1,
+          "n_floating_cells": 0,
+          "single_contact_each_face": true
+        },
+        "electrode_basis": "PATH_ENDPOINT_PADS_UNVERIFIED_AREA"
+      },
+      "evidence": [
+        "scripts/physics_feasibility_benchmark.py::electrode_blobs (3x3 连通)",
+        "official3d/electric.py::_active_and_pads",
+        "VoxelGrid.label_components() (6-邻接)"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "端面接触斑块：设计格 {'bottom': 1, 'top': 1}，粗格 {'bottom': 1, 'top': 1}；端点斑块面积/位置本身是未验证假设。"
+    },
+    "check_7_envelope_projection": {
+      "value": {
+        "D8_cylinder": {
+          "radius_m": 0.004,
+          "cells_outside_D8": 74556,
+          "volume_outside_D8_m3": 7.455600000000001e-08,
+          "fraction_of_material_outside_D8": 0.25153846153846154
+        },
+        "box_envelope": {
+          "half_side_m": 0.004,
+          "cells_outside_box": 0
+        },
+        "serpentine_gap_design_cells": {
+          "before_projection": 2,
+          "after_projection": 2,
+          "before_projection_mm": 0.2,
+          "after_projection_mm": 0.2
+        },
+        "volume_projection": {
+          "cells_before": 247752,
+          "cells_after": 296400,
+          "added": 48648,
+          "added_cells_in_any_preexisting_void": 48648,
+          "added_cells_in_inplane_gap_channel_x_or_y_le4": 46208,
+          "xy_layer_components_before_z_step10": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "xy_layer_components_after_z_step10": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "components_before": 1,
+          "components_after": 1,
+          "gap_resolved_by_coarse_guard": false,
+          "coarse_guard_k2_before": {
+            "phantom_edges": 0,
+            "topology_preserved": true,
+            "shortcut_flag": "NONE"
+          },
+          "coarse_guard_k2_after": {
+            "phantom_edges": 0,
+            "topology_preserved": true,
+            "shortcut_flag": "NONE"
+          },
+          "isothermal_R_300K_Ohm_before_projection": 8.72368000042421,
+          "isothermal_R_300K_Ohm_after_projection": 5.15092920733913,
+          "isothermal_R_change_pct": -40.954629157779124
+        }
+      },
+      "evidence": [
+        "official3d/feasibility.py::boustrophedon (投影前原始几何)",
+        "official3d/multires3d.py::_min_separation_cells(mask,max_r=16)",
+        "official3d/multires3d.py::coarsen_guard(k=2)",
+        "official3d/electric.py::solve_electric(cg,100,T=None) 等温 R"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "S1 为 8x8x15mm box 包络而非官方默认 D8 圆柱；74556 格实体落在 D8 外。投影新增 48648 格，其中 46208 格填入 x/y 面内折返趟间隙通道；投影前/后最小间隙 2/2 设计格（未缩短），3D 分量 1/1，但等温冷态 R 从 8.724 降到 5.151 Ω (-41.0%)，说明粗格电阻含明显并联/加粗效应；0.2mm 粗格无法分辨 2 格间隙（gap_resolved_by_coarse=False）。"
+    },
+    "check_8_surface_area": {
+      "value": {
+        "design_0p1mm": {
+          "exposed_facets": 498552,
+          "area_subcell_m2": 0.003657449036836624,
+          "area_raw_m2": 0.00498552,
+          "cell_face_area_m2": 1e-08
+        },
+        "coarse_0p2mm": {
+          "exposed_facets": 124638,
+          "area_subcell_m2": 0.004636738449335098,
+          "area_raw_m2": 0.00498552
+        },
+        "radiation_mesh": {
+          "all_facets": 124638,
+          "radiating_facets": 124634,
+          "blocked_facets": 4,
+          "total_radiating_area_m2": 0.004636624827980995,
+          "sparse_view_factor_nnz": 315424,
+          "view_factor_density": 2.0305873106927743e-05,
+          "row_sum_error": 0.757302157881182,
+          "hit_fraction": 0.3341323394900268
+        }
+      },
+      "evidence": [
+        "VoxelGrid.facets(area_model='subcell'/'raw')",
+        "official3d/radiation.py::radiating_facets / build_view_factors",
+        "RadiationModel.F.nnz / vf.row_sum_error"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "设计格暴露面 498552 个、面积 0.003657449 m²；0.2mm 粗格 124638 个、0.004636738 m²；辐射面 124634，稀疏视因子 nnz=315424。注意稀疏远场截断的视因子行和误差达 0.7573，辐射包围并非严格闭合，属近似模型。"
+    },
+    "check_9_steady_convergence": {
+      "value": {
+        "outer_settings": {
+          "v3_like": {
+            "n_outer": 5,
+            "tol_K": 1.0,
+            "used_iterations": 5,
+            "T_max_K": 1658.5278123773912
+          },
+          "tight": {
+            "n_outer": 12,
+            "tol_K": 0.2,
+            "used_iterations": 9,
+            "T_max_K": 1654.709548070526
+          }
+        },
+        "delta_Tmax_K": 3.8182643068653306,
+        "delta_R_Ohm": 0.3745511313009189,
+        "delta_P_W": 2.990498761608137,
+        "both_outer_loops_exhausted": false,
+        "last_outer_dT_K": {
+          "v3_like": 20.61100431422983,
+          "tight": 0.11508236527060944
+        },
+        "inner_status_history": {
+          "v3_like": [
+            "OK",
+            "OK",
+            "OK",
+            "OK",
+            "OK"
+          ],
+          "tight": [
+            "OK",
+            "OK",
+            "OK",
+            "OK",
+            "OK",
+            "OK",
+            "OK",
+            "OK",
+            "OK"
+          ]
+        },
+        "outer_history_n12_tol02": [
+          {
+            "outer_call": 1,
+            "dT_K": 2313.382450271993,
+            "inner_iterations": 4,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 6.688048297372184e-05,
+            "T_max_K": 2613.382450271993
+          },
+          {
+            "outer_call": 2,
+            "dT_K": 1167.1855685413918,
+            "inner_iterations": 7,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 5.2116332787295605e-06,
+            "T_max_K": 1447.872451151802
+          },
+          {
+            "outer_call": 3,
+            "dT_K": 259.2772839815682,
+            "inner_iterations": 5,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 7.16592970866764e-06,
+            "T_max_K": 1707.0264448190076
+          },
+          {
+            "outer_call": 4,
+            "dT_K": 69.15079873500486,
+            "inner_iterations": 4,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 7.2899937845691265e-06,
+            "T_max_K": 1637.9700487198427
+          },
+          {
+            "outer_call": 5,
+            "dT_K": 20.600230560272166,
+            "inner_iterations": 3,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 1.138731608373196e-05,
+            "T_max_K": 1658.5533843249018
+          },
+          {
+            "outer_call": 6,
+            "dT_K": 5.108547698952179,
+            "inner_iterations": 3,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 4.6176419814681485e-06,
+            "T_max_K": 1653.4510637826093
+          },
+          {
+            "outer_call": 7,
+            "dT_K": 1.5117675594362936,
+            "inner_iterations": 2,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 1.7388530469166982e-05,
+            "T_max_K": 1654.9614833151252
+          },
+          {
+            "outer_call": 8,
+            "dT_K": 0.3670152625263654,
+            "inner_iterations": 2,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 4.686717997118631e-06,
+            "T_max_K": 1654.5949311718814
+          },
+          {
+            "outer_call": 9,
+            "dT_K": 0.11508236527060944,
+            "inner_iterations": 1,
+            "inner_converged": true,
+            "inner_status": "OK",
+            "inner_residual_K": 4.650384586274425e-06,
+            "T_max_K": 1654.709548070526
+          }
+        ]
+      },
+      "evidence": [
+        "coupled.solve_operating_point 外层 dT<tol_K 判据",
+        "spy 记录的 dT_K / inner_iterations / inner_status"
+      ],
+      "grading": "NUMERICALLY_SOLVED",
+      "note": "两层设置 T_max 差 3.818264 K；外层使用 5/5 与 9/12 次。v3_like 的 5/5 外层已用尽，无法确认该设置完全收敛；紧设置 9/12 在预算内以 dT<0.2K 停止。"
+    },
+    "check_10_transient_snapshot": {
+      "value": {
+        "source_model_from_v3": "FIXED_Q_FROM_100V_COUPLED_STEADY_NOT_RECOUPLED_EACH_STEP",
+        "source_code_evidence": "80:         # Fixed Joule source taken from the converged 100 V coupled field.\n81:         # The electric solve is NOT repeated inside each thermal step, so this\n82:         # is an electro-thermal snapshot transient, not a fully recoupled one.\n83:         # Start from the official ambient temperature: starting from a uniform\n84:         # T_max field makes q_out >> q_in and would not test the heating path.\n85:         tr = TH.solve_transient(cg, q, rad, T_env=spec.T_env_K,\n86:                                 t_end=10.0, dt=1.0e-2,\n87:                                 T_init=spec.T_env_K,\n88:                                 T_cap_K=spec.T_limit_K, max_steps=1200,\n89:                                 inner_max=6, q_unit=EL.W_PER_M3)\n90:         hist = {k: [float(x) for x in v] for k, v in tr[\"history\"].items()}",
+        "electric_resolved_each_step": false,
+        "v3_transient": {
+          "t_cap_s": null,
+          "T_max_K": 1653.3823167188518,
+          "steps": 1001,
+          "steady_reached": false,
+          "energy_imbalance": 0.00045905087586906664,
+          "t_end_s": 10.009999999999831,
+          "grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION_FIXED_Q_SNAPSHOT_TRANSIENT"
+        },
+        "resistivity_model": {
+          "rho_e_300K_Ohm_m": 5.6e-08,
+          "rho_e_at_Tmean_1480.7K_Ohm_m": 3.8402238301794543e-07,
+          "rho_ratio_hot_over_300": 6.857542553891883,
+          "provenance": "materials.py LITERATURE_NOT_OFFICIAL"
+        },
+        "fixed_voltage_estimate": {
+          "R_300K_Ohm": 5.15092920733913,
+          "R_hot_Ohm": 35.57803053217854,
+          "P_at_300K_W": 1941.3972892020788,
+          "P_at_hot_W": 281.07233172886015,
+          "P_cold_over_P_hot": 6.90710920303202,
+          "formula": "P(T)=U^2/R(T), R(T) ~ rho_e(T)*L/A"
+        },
+        "direction": "全耦合瞬态从冷态 P~1941.4W 开始（高于快照恒定 281.1W），初期升温更快；快照低估早期温度、高估到限温时间。两者稳态不动点相同（若稳定）。"
+      },
+      "evidence": [
+        "scripts/coupled_series_case.py:80-89 (q 在循环外算一次)",
+        "official3d/thermal.py::solve_transient (只接受 q_volumetric)",
+        "reports/coupled_series_case.json transient.source_model",
+        "official3d/materials.py::rho_e (LITERATURE_NOT_OFFICIAL)"
+      ],
+      "grading": "THEORETICAL",
+      "note": "固定 Q 快照由源码确认；冷热电阻率/功率差异仅为理论估算，未运行全耦合电-热瞬态 PDE，不得冒充实算结果。"
+    },
+    "check_11_electrode_conduction": {
+      "value": {
+        "upper_bound_W": 10455.4,
+        "upper_bound_source": "reports/phase9_radiation_objective_audit.md:35",
+        "verbatim_line": "**电极导热是一个被忽略的大通道。** 若电极块被当成热沉（300 K）、接触长度 1 mm，取该温度下钨的导热系数（约 100 W/(m·K) 量级），两个电极的导热上界为 **10,455.4 W**——是 300 W 输入的数倍。",
+        "assumption": "300K 热沉, 接触长度 1mm, k~100 W/(m K), 两电极",
+        "modelled_in_this_solver": false,
+        "model_value_W": 0.0,
+        "P_rad_W": 281.0685749519629,
+        "P_electric_W": 281.07233173501584,
+        "upper_bound_over_P_rad": 37.19875123637326,
+        "status": "NOT_MODELED"
+      },
+      "evidence": [
+        "reports/phase9_radiation_objective_audit.md:35",
+        "official3d/radiation.py:27-30 电极面绝热且遮挡辐射",
+        "official3d/thermal.py 无电极导热边界条件"
+      ],
+      "grading": "UNVERIFIED",
+      "note": "电极导热按绝热 NOT_MODELED；上界 10455.4W 远超辐射 284W，故辐射主导的功率收支不保守，不能据此宣称辐射目标可行。"
+    }
+  },
+  "runtime_seconds": {
+    "check_1": 0.16,
+    "check_2": 0.26,
+    "radiation_build": 38.338,
+    "op_n5_tol1": 5.087,
+    "op_n12_tol02": 7.972,
+    "check_3": 51.401,
+    "check_4": 0.025,
+    "check_5": 0.001,
+    "check_6": 0.012,
+    "check_7": 0.297,
+    "check_8": 0.179,
+    "check_9": 0.0,
+    "check_10": 0.026,
+    "check_11": 0.0
+  },
+  "total_seconds": 52.452,
+  "failed_checks": []
+}

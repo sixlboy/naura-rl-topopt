@@ -1,0 +1,31 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "morph": {
+    "label": "DEMO MORPH / NOT TRUE OPTIMIZATION TRAJECTORY",
+    "frames": 48,
+    "endpoint_check": "PASS",
+    "mp4": "OK",
+    "gif": "OK"
+  },
+  "history": "OK",
+  "structures": [
+    "initial_barrel",
+    "candidate_meander",
+    "candidate_compare_1",
+    "candidate_compare_2"
+  ],
+  "feasibility": {
+    "initial_barrel": "INFEASIBLE",
+    "candidate_meander": "INFEASIBLE",
+    "candidate_compare_1": "INFEASIBLE",
+    "candidate_compare_2": "INFEASIBLE"
+  },
+  "n_feasible": 0,
+  "n_panels": 69,
+  "n_panels_ok": 57,
+  "audit": "runs\\phase9v\\consistency_audit.json",
+  "R_ratio_9b_over_9v": 1.2437681883072853,
+  "html": "runs\\phase9v\\review.html",
+  "report": "reports\\phase9_visualization.md",
+  "root": "runs\\phase9v"
+}

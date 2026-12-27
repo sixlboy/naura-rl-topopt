@@ -1,0 +1,17 @@
+root: runs
+study: topology_policy_pilot
+initial_candidate: v6best_start
+seeds: [0, 1, 2]
+methods: [active_search, hierarchical_rl]
+rechecks: 4
+moves_per_round: 3
+candidate_attempts: 48
+edit_voxel_cells: 2
+bridge_thresh: 400
+solve_resolution_m: 0.0002
+official_eval_n_rays: 8
+official_eval_n_outer: 16
+official_eval_tol_K: 0.5
+lifetime_cost_budget: 0.5
+policy_rate: 0.35
+exploration_weight: 0.15

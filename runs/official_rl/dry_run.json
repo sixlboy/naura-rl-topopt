@@ -1,0 +1,181 @@
+{
+  "status": "DRY_RUN_OK",
+  "plan": {
+    "schema": "official_rl.training_plan/1",
+    "physics_hash": "afcea97219416c44",
+    "config_hash": "sha256:9b9db87cbf906fabaae1b738",
+    "total_env_steps": 200000,
+    "courses": [
+      {
+        "course": "A_geometry_capability",
+        "available": true,
+        "fidelity": "L0_GEOMETRY_TOPOLOGY",
+        "required_signals": [
+          "n_components",
+          "tortuosity",
+          "volume_error_cells"
+        ],
+        "blocked_reason": "",
+        "task_version": "courseA/1",
+        "note": "code and interfaces are delivered regardless; a blocked course refuses a FORMAL launch, not a configuration or a dry-run"
+      },
+      {
+        "course": "B_electric_feasibility",
+        "available": true,
+        "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+        "required_signals": [
+          "R_cold_screen_Ohm"
+        ],
+        "blocked_reason": "",
+        "task_version": "courseB/1",
+        "note": "code and interfaces are delivered regardless; a blocked course refuses a FORMAL launch, not a configuration or a dry-run"
+      },
+      {
+        "course": "C_temperature_feasibility",
+        "available": false,
+        "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+        "required_signals": [
+          "T_steady_max_K"
+        ],
+        "blocked_reason": "every real 100 V solve is OVER_TEMPERATURE so far; V100_CIRCUIT unresolved -- the course exists but is BLOCKED from formal launch",
+        "task_version": "courseC/1",
+        "note": "code and interfaces are delivered regardless; a blocked course refuses a FORMAL launch, not a configuration or a dry-run"
+      },
+      {
+        "course": "D_effective_radiation",
+        "available": false,
+        "fidelity": "L4_HIGH_PRECISION_SPECTRAL_RADIATION_LIFETIME",
+        "required_signals": [
+          "P_net_band1_W"
+        ],
+        "blocked_reason": "L4 spectral radiation unverified (area-model spread ~11%, sparse far-field fallback UNVERIFIED)",
+        "task_version": "courseD/1",
+        "note": "code and interfaces are delivered regardless; a blocked course refuses a FORMAL launch, not a configuration or a dry-run"
+      },
+      {
+        "course": "E_lifetime_multi_objective",
+        "available": false,
+        "fidelity": "L4_HIGH_PRECISION_SPECTRAL_RADIATION_LIFETIME",
+        "required_signals": [
+          "lifetime_h",
+          "evaporation_rate_kg_s"
+        ],
+        "blocked_reason": "EVAP_SIGN unresolved (1e30 magnitude swing) and LIFETIME_DEFINITION ambiguous",
+        "task_version": "courseE/1",
+        "note": "code and interfaces are delivered regardless; a blocked course refuses a FORMAL launch, not a configuration or a dry-run"
+      },
+      {
+        "course": "F_generalisation_refinement",
+        "available": true,
+        "fidelity": "L2_MEDIUM_GRID_ELECTRIC_DIAGNOSTIC_THERMAL",
+        "required_signals": [
+          "n_components",
+          "tortuosity",
+          "R_cold_screen_Ohm"
+        ],
+        "blocked_reason": "",
+        "task_version": "courseF/1",
+        "note": "code and interfaces are delivered regardless; a blocked course refuses a FORMAL launch, not a configuration or a dry-run"
+      }
+    ],
+    "sequence": [
+      "A_geometry_capability",
+      "B_electric_feasibility",
+      "F_generalisation_refinement",
+      "C_temperature_feasibility (BLOCKED: every real 100 V solve is OVER_TEMPERATURE so far; V100_CIRC)",
+      "D_effective_radiation (BLOCKED: L4 spectral radiation unverified (area-model spread ~11%, sp)",
+      "E_lifetime_multi_objective (BLOCKED: EVAP_SIGN unresolved (1e30 magnitude swing) and LIFETIME_DEF)"
+    ],
+    "checkpoint_policy": {
+      "every_env_steps": 5000,
+      "keep_last": 5,
+      "resume": "checkpoint dir + manifest.json"
+    },
+    "monitoring": [
+      "actor/critic loss",
+      "entropy coefficient",
+      "lambda (temperature constraint)",
+      "reward",
+      "PDE calls by level",
+      "cumulative cost",
+      "best screen R",
+      "accepted steps",
+      "GPU/ETA"
+    ],
+    "launch": {
+      "by": "USER, from PowerShell",
+      "codex_may": [
+        "dry-run",
+        "interface validation",
+        "smoke env steps",
+        "single probe update"
+      ],
+      "codex_may_not": [
+        "formal training",
+        "large sweeps",
+        "COMSOL"
+      ]
+    }
+  },
+  "offline_experience": {
+    "n_samples": 35,
+    "splits": {
+      "train": 12,
+      "validation": 16,
+      "test": 7
+    },
+    "leak_audit": {
+      "n_cross_split_geometry_hashes": 0,
+      "leaked": [],
+      "passed": true
+    },
+    "sources_read": [
+      "search3d/history.json",
+      "search3d_global/history.json",
+      "search3d_s3/history.json"
+    ]
+  },
+  "baselines": {
+    "baselines": [
+      "random_3d_search",
+      "phase9s3_search",
+      "simp_beso_3d",
+      "sac_standard",
+      "sac_multiscale_action",
+      "sac_multi_physics",
+      "sac_multi_fidelity",
+      "constraint_aware_rl_full"
+    ],
+    "ablations": [
+      "no_spatial_encoder",
+      "no_thermal_signal",
+      "no_auxiliary_prediction",
+      "no_hierarchical_action",
+      "no_multi_fidelity",
+      "no_constraint_mechanism",
+      "no_offline_pretraining"
+    ],
+    "fairness": "one shared BudgetLedger per run; identical metric rows; identical physics configuration hash; equal PDE budgets reported, never assumed",
+    "status": "entries delivered; large runs are manual user launches"
+  },
+  "fairness": {
+    "framework_ready": true,
+    "ledger_shared": true,
+    "objective_comparison_possible_today": false,
+    "reasons": [
+      "every real 100 V coupled solve is OVER_TEMPERATURE: no method has a verified feasible candidate class to compare on",
+      "L4 radiation (the official objective) is UNVERIFIED (~11% area-model spread, sparse far-field fallback)",
+      "the official iteration definition (<=500) is unresolved, so 'equal budget' lacks an official unit"
+    ],
+    "what_is_comparable_today": [
+      "screen resistance improvement per PDE call at L2 (labelled SCREEN_ONLY)",
+      "structural diversity per candidate (unique topology hashes)",
+      "first-constraint-violation-reduction cost"
+    ],
+    "note": "the framework is delivered so the comparison becomes objective the moment the physics gates open"
+  },
+  "networks": {
+    "status": "BLOCKED_NO_TORCH (definitions delivered)"
+  },
+  "note": "configuration validated; nothing expensive was computed"
+}

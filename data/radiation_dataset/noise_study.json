@@ -1,0 +1,66 @@
+{
+  "schema": "official_rl.v6_noise_study/1",
+  "note": "same geometry, same PDE settings, only the Monte-Carlo view-factor seed differs; this bounds what a real change is",
+  "rows": [
+    {
+      "candidate": "s1_series_box",
+      "runs": [
+        {
+          "rad_seed": 0,
+          "P_band1_W": 204.18194512722482,
+          "T_max_K": 1654.5768136297559,
+          "R_Ohm": 35.58741288010053,
+          "seconds": 46.76
+        },
+        {
+          "rad_seed": 1,
+          "P_band1_W": 204.20437022829188,
+          "T_max_K": 1654.8066924717423,
+          "R_Ohm": 35.582979782422335,
+          "seconds": 56.49
+        },
+        {
+          "rad_seed": 2,
+          "P_band1_W": 204.1794298564711,
+          "T_max_K": 1654.4238643495278,
+          "R_Ohm": 35.587903455738676,
+          "seconds": 46.68
+        }
+      ],
+      "band1_mean_W": 204.18858173732926,
+      "band1_std_W": 0.013730949781368556,
+      "band1_range_pct": 0.012214381239426754,
+      "band1_rel_std_pct": 0.0067246413411266165
+    },
+    {
+      "candidate": "branch_stubs",
+      "runs": [
+        {
+          "rad_seed": 0,
+          "P_band1_W": 221.42821395566926,
+          "T_max_K": 1735.795114832246,
+          "R_Ohm": 33.79543013645961,
+          "seconds": 13.44
+        },
+        {
+          "rad_seed": 1,
+          "P_band1_W": 221.45536821193434,
+          "T_max_K": 1737.5248135739002,
+          "R_Ohm": 33.792504023269615,
+          "seconds": 12.43
+        },
+        {
+          "rad_seed": 2,
+          "P_band1_W": 221.40209220599817,
+          "T_max_K": 1733.0504086702574,
+          "R_Ohm": 33.80062558509521,
+          "seconds": 12.62
+        }
+      ],
+      "band1_mean_W": 221.4285581245339,
+      "band1_std_W": 0.026639670442466748,
+      "band1_range_pct": 0.024060133158707645,
+      "band1_rel_std_pct": 0.01203081963234584
+    }
+  ]
+}

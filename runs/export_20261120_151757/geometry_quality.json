@@ -1,0 +1,11 @@
+{
+  "threshold": 0.5,
+  "n_solid_cells": 470,
+  "n_components": 68,
+  "n_isolated_removed": 0,
+  "min_feature_cells": 2,
+  "holes_detected": false,
+  "valid": false,
+  "notes": "2D DEMO extrusion; not a true 3D topology optimisation.",
+  "provenance": "DEMO / NOT OFFICIAL"
+}

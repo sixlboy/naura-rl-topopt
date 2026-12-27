@@ -1,0 +1,12 @@
+{
+  "schema": "v9.transient_control/1",
+  "note": "v6-best control: transient converges to steady, no overshoot — confirms v9 cap is a real thermal-limit signal, solver consistent.",
+  "v6best_control": {
+    "band1_W": 240.92287991429546,
+    "R_Ohm": 31.53131346255984,
+    "T_max_K": 1674.4512477086841,
+    "transient": "OK",
+    "T_peak_K": 1674.4512477086841,
+    "lifetime": "LOW"
+  }
+}

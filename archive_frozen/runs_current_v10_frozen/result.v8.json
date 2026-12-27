@@ -1,0 +1,578 @@
+{
+  "candidate": "v8_best:v8_sac_fixed_s1",
+  "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_RADIATION",
+  "electrode": {
+    "source": "GLOBAL_ELECTRODE_PAD_1MM",
+    "pad_hash": "5a7000d397b4d36b",
+    "radius_m": 0.001,
+    "pad_cells_per_face": 316,
+    "pad_area_per_face_mm2": 3.16,
+    "dirichlet_cells_A": 158,
+    "dirichlet_cells_B": 158,
+    "contact_cells_A": 158,
+    "contact_cells_B": 158,
+    "contact_fraction_A": 0.5,
+    "contact_fraction_B": 0.5,
+    "contact_centroid_A_mm": [
+      1.2648110407122036e-17,
+      0.018354430379746847
+    ],
+    "fixed_preserved": true,
+    "coordinate_frame": "V8_GLOBAL_FIXED_ELECTRODE_CANONICAL_AXIS"
+  },
+  "geometry": {
+    "n_cells": 296400,
+    "official_integer_cells": 296400,
+    "volume_equal": true,
+    "single_component": true,
+    "n_components_6conn": 1,
+    "envelope": "D8_BOX_PROJECT_ASSUMPTION"
+  },
+  "physics": {
+    "status": "OK",
+    "R_Ohm": 31.53131346255984,
+    "I_A": 3.171450504868426,
+    "i_in_A": 3.171450505369396,
+    "i_out_A": 3.1714505043674555,
+    "current_imbalance": 3.1592507935756487e-10,
+    "power_imbalance": 1.5545533098506383e-10,
+    "P_in_W": 317.1450504375407,
+    "T_max_K": 1674.4512477086841,
+    "T_limit_K": 3273.15,
+    "temperature_ok": true,
+    "P_rad_band1_W": 240.92287991429546,
+    "n_solve_cells": 37249,
+    "solve_h_m": 0.0002
+  },
+  "wall_seconds": 60.21,
+  "checkpoint": {
+    "source": "runs\\official_rl_train\\v8_sac_fixed_s1\\best_model.pt",
+    "copied_to": "runs/current/best_model.pt"
+  },
+  "final_shape": {
+    "image": ".\\runs\\current\\final_shape.png",
+    "mask": ".\\runs\\current\\best_shape.npy",
+    "geometry_hash_sha256": "3d9aaaa8c98224e4d0bb",
+    "shape": [
+      80,
+      80,
+      150
+    ],
+    "cells": 296400,
+    "camera": {
+      "elev": 35.264,
+      "azim": -45.0
+    },
+    "source": "v8 fixed-electrode SAC (v8_sac_fixed_s1)",
+    "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+    "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+  },
+  "provenance": {
+    "source_run": "runs\\official_rl_train\\v8_sac_fixed_s1",
+    "mask_source": "runs\\official_rl_train\\v8_sac_fixed_s1\\best_feasible_mask.npy",
+    "method": "sac_b2_v3",
+    "seed": 1,
+    "budget_steps": 400,
+    "fixed_electrode_pad_hash": "5a7000d397b4d36b",
+    "D8_envelope": "PROJECT_ASSUMPTION",
+    "official_feasibility": "NOT_CLAIMED (envelope/contact area/thermal contact unverified)"
+  },
+  "gain_vs_v8_s1_pct": 14.822312930903081,
+  "v8_summary": {
+    "sac": {
+      "method": "sac",
+      "n_runs": 3,
+      "best_gain_pct": [
+        14.475095022489034,
+        14.822312930903074,
+        9.51561717030984
+      ],
+      "best_gain_mean_pct": 12.937675041233982,
+      "n_runs_with_credible_discovery": 3,
+      "max_new_gain_pct": [
+        14.475095022489034,
+        14.77071316523633,
+        9.51561717030984
+      ],
+      "n_runs_beating_v6best": 0,
+      "max_beats_v6best_pct": [
+        null,
+        null,
+        null
+      ],
+      "max_band1_W": 240.92287991429546
+    },
+    "local_search": {
+      "method": "local",
+      "n_runs": 3,
+      "best_gain_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "best_gain_mean_pct": 0.0,
+      "n_runs_with_credible_discovery": 0,
+      "max_new_gain_pct": [
+        null,
+        null,
+        null
+      ],
+      "n_runs_beating_v6best": 0,
+      "max_beats_v6best_pct": [
+        null,
+        null,
+        null
+      ],
+      "max_band1_W": 209.82235400472752
+    }
+  },
+  "v7_electrode_boundary_audit": {
+    "question": "Does axis re-anchoring change the electrode contact relative to the tungsten structure?",
+    "cases": {
+      "corner_original": {
+        "origin_mm": [
+          -4.0,
+          -4.0,
+          0.0
+        ],
+        "padA_n_cells": 5,
+        "padB_n_cells": 5,
+        "padA_centroid_mm": [
+          -3.87,
+          -3.91,
+          0.05
+        ],
+        "padB_centroid_mm": [
+          -3.87,
+          -3.91,
+          14.95
+        ],
+        "padA_cells_hash": "92c08ef7ef11a1ea",
+        "padB_cells_hash": "c771201b8e764342",
+        "contact_area_mm2": 0.09999999999999999,
+        "structure_centroid_mm": [
+          -0.0115,
+          -0.0779,
+          7.5012
+        ],
+        "padA_offset_from_structure_mm": [
+          -3.8585,
+          -3.8321,
+          -7.4512
+        ],
+        "padB_offset_from_structure_mm": [
+          -3.8585,
+          -3.8321,
+          7.4488
+        ],
+        "solve": {
+          "status": "OK",
+          "R_Ohm": 32.32141990300153,
+          "I_A": 3.0939234817067396,
+          "i_in_A": 3.093923482080747,
+          "i_out_A": 3.093923481332732,
+          "current_imbalance": 2.4176906365641214e-10,
+          "power_imbalance": 5.347547356898035e-11,
+          "P_in_W": 309.3923481872189,
+          "T_max_K": 1775.3193962992332,
+          "T_mean_K": 1463.0393806546847,
+          "P_rad_band1_W": 233.5329370650104,
+          "n_active": 37249,
+          "V_hash": "b9e772694727c47d",
+          "q_hash": "58f8f471a3df7a7f",
+          "T_hash": "8991b46a8e3e5982"
+        }
+      },
+      "corner_anchored": {
+        "origin_mm": [
+          -0.13,
+          -0.09,
+          0.0
+        ],
+        "padA_n_cells": 5,
+        "padB_n_cells": 5,
+        "padA_centroid_mm": [
+          -0.0,
+          0.0,
+          0.05
+        ],
+        "padB_centroid_mm": [
+          -0.0,
+          0.0,
+          14.95
+        ],
+        "padA_cells_hash": "92c08ef7ef11a1ea",
+        "padB_cells_hash": "c771201b8e764342",
+        "contact_area_mm2": 0.09999999999999999,
+        "structure_centroid_mm": [
+          3.8585,
+          3.8321,
+          7.5012
+        ],
+        "padA_offset_from_structure_mm": [
+          -3.8585,
+          -3.8321,
+          -7.4512
+        ],
+        "padB_offset_from_structure_mm": [
+          -3.8585,
+          -3.8321,
+          7.4488
+        ],
+        "solve": {
+          "status": "OK",
+          "R_Ohm": 32.32141990300153,
+          "I_A": 3.0939234817067396,
+          "i_in_A": 3.093923482080747,
+          "i_out_A": 3.093923481332732,
+          "current_imbalance": 2.4176906365641214e-10,
+          "power_imbalance": 5.347547356898035e-11,
+          "P_in_W": 309.3923481872189,
+          "T_max_K": 1775.3193962992332,
+          "T_mean_K": 1463.0393806546847,
+          "P_rad_band1_W": 233.5329370650104,
+          "n_active": 37249,
+          "V_hash": "b9e772694727c47d",
+          "q_hash": "58f8f471a3df7a7f",
+          "T_hash": "8991b46a8e3e5982"
+        }
+      }
+    },
+    "verdict": {
+      "mask_bitwise_identical": true,
+      "fixed_pad_cells_identical": true,
+      "electrode_relative_to_structure_identical": true,
+      "R_I_J_T_band1_fields_identical": true,
+      "pad_world_translation_mm": [
+        3.87,
+        3.91,
+        0.0
+      ],
+      "classification": "COORDINATE_TRANSLATION_ONLY"
+    },
+    "axis_relative_candidate": {
+      "construction": "v6-best tungsten mask unchanged; Dirichlet pads moved to a 1 mm-radius disc at the STRUCTURE centroid on both end faces; independent 100 V re-solve",
+      "padA_n_cells": 156,
+      "padB_n_cells": 156,
+      "floating_cells": 0,
+      "legal_single_connected_conductor": true,
+      "solve": {
+        "status": "OK",
+        "R_Ohm": 31.53545339431662,
+        "I_A": 3.171034161126797,
+        "i_in_A": 3.171034161812293,
+        "i_out_A": 3.1710341604413013,
+        "current_imbalance": 4.3234846885924475e-10,
+        "power_imbalance": 1.4825127367935293e-10,
+        "P_in_W": 317.10341615969065,
+        "T_max_K": 1674.806159723679,
+        "T_mean_K": 1462.1726021039362,
+        "P_rad_band1_W": 240.88505040243285,
+        "n_active": 37249,
+        "V_hash": "6e42be8832155502",
+        "q_hash": "be033f3dc24e3df2",
+        "T_hash": "547fb3306571bd9a"
+      }
+    },
+    "like_for_like_gains": {
+      "corner_pad_model": {
+        "start_band1_W": 204.18194512722482,
+        "best_band1_W": 233.5329370650104,
+        "gain_pct": 14.37492032877692,
+        "start_status": "OK",
+        "best_status": "OK"
+      },
+      "axis_relative_pad_model": {
+        "start_band1_W": 209.804830219774,
+        "best_band1_W": 240.88505040243285,
+        "gain_pct": 14.813872564374142,
+        "start_status": "OK",
+        "best_status": "OK",
+        "note": "same structure-centroid pad definition for start and best; no result copied from the corner-pad model"
+      }
+    }
+  },
+  "v7_geometry_normalization": {
+    "mask_identical_to_frozen_v6": true,
+    "coordinate_change_only": true,
+    "gain_vs_s1_axis_pct": 14.37492032877692,
+    "official_answers": {
+      "explicit_ban_on_outside_initial_cylinder": false,
+      "ban_status": "UNSPECIFIED",
+      "final_design_domain": "UNSPECIFIED; must be separated from initial material domain",
+      "project_envelope": "PROJECT_ASSUMPTION (not official permission)",
+      "axis_electrode_fix": "re-solved; gain survives under project assumptions",
+      "retraining_required": false
+    },
+    "domains": {
+      "initial_material_domain": {
+        "kind": "solid_cylinder",
+        "diameter_m": 0.005,
+        "height_m": 0.015,
+        "status": "CONFIRMED",
+        "note": "官方写出的初始/建议坯料，不自动等于最终设计域"
+      },
+      "design_space_domain": {
+        "kind": "box_corner_anchored_at_electrode_axis",
+        "lx_m": 0.008,
+        "ly_m": 0.008,
+        "lz_m": 0.015,
+        "status": "PROJECT_ASSUMPTION",
+        "note": "官方未给最终边界；D8 类盒仅为本项目的可设计空间假设"
+      },
+      "electrode_fixed_region": {
+        "kind": "axis_centered_end_pads",
+        "centers_xy_m": [
+          0.0,
+          0.0
+        ],
+        "z_m": [
+          0.0,
+          0.015
+        ],
+        "radius_m": 0.001,
+        "position_status": "CONFIRMED",
+        "area_status": "PROJECT_ASSUMPTION",
+        "note": "轴线端面连接点与图示一致；接触面积/热阻未给"
+      },
+      "status_register": [
+        {
+          "key": "initial_billet",
+          "question": "官方是否定义了初始圆柱坯料？",
+          "official_text": "给定一个初始的圆柱形钨金属坯料；初始圆柱坯料建议参数：直径 5 mm，高度 15 mm。",
+          "locator": "official_transcription.md §四.1 / §四.2(2)，part_003、part_007",
+          "status": "CONFIRMED",
+          "interpretation": "D5×H15 是官方写出的初始/建议坯料；'建议参数'不是把 D5 定为最终设计域。"
+        },
+        {
+          "key": "grid_resolution",
+          "question": "网格分辨率是否固定？",
+          "official_text": "固定体系/网格分辨率为 0.1mm。",
+          "locator": "official_transcription.md §四.2(2)，part_007",
+          "status": "CONFIRMED",
+          "interpretation": "0.1 mm 是固定的设计/离散分辨率；求解网格可以是其整数粗化。"
+        },
+        {
+          "key": "final_design_domain",
+          "question": "最终设计域是否等同初始坯料域？",
+          "official_text": "几何模型应支持参数化驱动变形或基于体系/网格的直接变形；参赛团队需要自主选择体系/网格形状。",
+          "locator": "official_transcription.md §四.2(2)，part_007",
+          "status": "UNSPECIFIED",
+          "interpretation": "官方没有写'最终结构必须留在初始圆柱内'，也没有给最终空间边界；把二者等同是额外解释。"
+        },
+        {
+          "key": "outer_envelope",
+          "question": "是否存在明确的优化后空间边界？",
+          "official_text": "全文未出现外扩边界、D8、最大包络尺寸等表述。",
+          "locator": "official_transcription.md §四.2(2)–§四.2(4)，part_007–part_008",
+          "status": "UNSPECIFIED",
+          "interpretation": "没有明确边界不等于明确禁止外扩；也不能从沉默推出某个具体包络是官方许可。"
+        },
+        {
+          "key": "additive_redistribution",
+          "question": "是否允许材料重新分布到初始圆柱之外？",
+          "official_text": "动作空间：定义一组能够改变部件局部或整体形状的操作，例如：在指定区域进行材料'增材'或'减材'、生成内部流道或空腔、创建肋片或针状结构、调整局部厚度或进行扭转、螺旋等。",
+          "locator": "official_transcription.md §四.2(3)，part_007",
+          "status": "UNSPECIFIED",
+          "interpretation": "原文明确把'增材'列为开放示例，因此项目外扩方案不与文字直接冲突；但外扩到多大仍未核准。"
+        },
+        {
+          "key": "electrode_relative_position",
+          "question": "电极固定的是中心、相对位置、接触面还是完整端面？",
+          "official_text": "电极（与外部电路的连接点）的相对空间位置保持不变。",
+          "locator": "official_transcription.md §四.2(4) 约束 d，part_008",
+          "status": "CONFIRMED",
+          "interpretation": "CONFIRMED 的对象只有'相对空间位置不变'；电极面积、形状、热阻、是否覆盖完整端面均未给。"
+        },
+        {
+          "key": "electrode_axis_and_area",
+          "question": "电极是否明确为端面轴心/完整端面覆盖？",
+          "official_text": "图 2/图 4 在圆柱两端画出电极 A/B 连接块；正文未给接触面积或覆盖比例。",
+          "locator": "official_transcription.md §四.2 图 2/图 4，part_006、part_009",
+          "status": "UNSPECIFIED",
+          "interpretation": "图示支持'端面轴心附近连接点'这一解释；'完整端面覆盖'和接触热边界都是项目假设。"
+        },
+        {
+          "key": "equal_volume",
+          "question": "等体积的精确含义是什么？",
+          "official_text": "优化后部件所用材料体积应与原材料体积严格相等。",
+          "locator": "official_transcription.md §四.2(4) 约束 a，part_008",
+          "status": "CONFIRMED",
+          "interpretation": "严格相等是官方约束；工程上必须同时报告解析体积与 0.1 mm 离散格体积，二者不可混用。"
+        },
+        {
+          "key": "manufacturing_constraints",
+          "question": "是否有其他制造/尺寸约束？",
+          "official_text": "结构保持整体性，避免生成无法制造的孤立碎片；输出 STEP 与 STL。",
+          "locator": "official_transcription.md §四.2(4) 约束 c / §四.2(5)，part_008–part_009",
+          "status": "UNSPECIFIED",
+          "interpretation": "除单连通、可导出 CAD/STL 外，未给最小特征、壁厚、最大外接尺寸等制造限值。"
+        },
+        {
+          "key": "confined_impossibility",
+          "question": "若设计域=初始圆柱且体积严格相等，能否做非平凡减材拓扑优化？",
+          "official_text": "数学推导：D_final=D_initial 且 V_final=V_initial、材料不可压缩时，体素集合必须等于初始集合（允许测度为零的边界差），因此没有非平凡拓扑自由度。",
+          "locator": "DERIVED from §四.2(2) + §四.2(4)a；不是官方原文",
+          "status": "DERIVED",
+          "interpretation": "因此'留在初始圆柱内 + 等体积 + 非平凡拓扑优化'三者不能同时成立；外扩或换设计域不是由 D5 包络直接推翻，而是让约束组有解的必要建模选择。"
+        }
+      ]
+    },
+    "solutions": {
+      "initial_axis": {
+        "structure": "initial_axis",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OVER_TEMPERATURE",
+        "solve_resolution_mm": 0.2,
+        "n_rays": 4,
+        "radiation_mode": "dense",
+        "R_Ohm": 5.118748276707688e-05,
+        "P_in_W": 195360261.1307227,
+        "T_max_K": 22745059.729963023,
+        "T_limit_K": 3273.15,
+        "safety_margin_K": -22741786.579963025,
+        "P_rad_all_W": 1.6253387819206643e+17,
+        "P_rad_band1_W": 1.6253387819190035e+17,
+        "energy_imbalance": 0.9999659083915987,
+        "official_comparable": false,
+        "note": "OVER_TEMPERATURE: the official 100 V point has no finite steady state for the initial D5 cylinder; the huge band1 value is diagnostic only and is NOT an official baseline."
+      },
+      "s1_axis": {
+        "structure": "s1_axis",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "solve_resolution_mm": 0.2,
+        "n_rays": 4,
+        "radiation_mode": "sparse_far_field_4",
+        "R_Ohm": 35.58741288010053,
+        "P_in_W": 280.9982291807165,
+        "T_max_K": 1654.5768136297559,
+        "T_limit_K": 3273.15,
+        "safety_margin_K": 1618.5731863702442,
+        "P_rad_all_W": 281.01219345869316,
+        "P_rad_band1_W": 204.18194512722482,
+        "energy_imbalance": -0.0009693645350994862,
+        "official_comparable": true,
+        "note": "Real 100 V re-solve after electrode-axis re-anchoring."
+      },
+      "v6_best_axis": {
+        "structure": "v6_best_axis",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "solve_resolution_mm": 0.2,
+        "n_rays": 4,
+        "radiation_mode": "sparse_far_field_4",
+        "R_Ohm": 32.32141990300153,
+        "P_in_W": 309.3923481872189,
+        "T_max_K": 1775.3193962992332,
+        "T_limit_K": 3273.15,
+        "safety_margin_K": 1497.830603700767,
+        "P_rad_all_W": 309.4143729140889,
+        "P_rad_band1_W": 233.5329370650104,
+        "energy_imbalance": -0.0011355758137584,
+        "official_comparable": true,
+        "note": "Real 100 V re-solve after electrode-axis re-anchoring."
+      }
+    },
+    "geometry": {
+      "initial_axis": {
+        "structure": "initial_axis",
+        "shape": [
+          80,
+          80,
+          150
+        ],
+        "origin_mm": [
+          -4.0,
+          -4.0,
+          0.0
+        ],
+        "n_cells": 296400,
+        "volume_mm3": 296.40000000000003,
+        "geometry_hash": "7df7e7539997ffef8b0f",
+        "mask_only_sha256_20": "2aa3833108c160a42795",
+        "fixed_centroid_xy_mm": [
+          4.3917050024729293e-17,
+          1.0155817818218649e-16
+        ],
+        "fixed_cells_z0": 316,
+        "fixed_cells_zlast": 316,
+        "fraction_outside_official_D5_pct": 0.0,
+        "n_components_6conn": 1
+      },
+      "s1_axis": {
+        "structure": "s1_axis",
+        "shape": [
+          80,
+          80,
+          150
+        ],
+        "origin_mm": [
+          -0.13,
+          -0.09000000000000001,
+          0.0
+        ],
+        "n_cells": 296400,
+        "volume_mm3": 296.40000000000003,
+        "geometry_hash": "4895294b54cb0861f5e8",
+        "mask_only_sha256_20": "82a5f8fadd8a552c8d45",
+        "fixed_centroid_xy_mm": [
+          -1.0842021724855044e-17,
+          1.3552527156068805e-18
+        ],
+        "fixed_cells_z0": 5,
+        "fixed_cells_zlast": 5,
+        "fraction_outside_official_D5_pct": 89.61538461538461,
+        "n_components_6conn": 1
+      },
+      "v6_best_axis": {
+        "structure": "v6_best_axis",
+        "shape": [
+          80,
+          80,
+          150
+        ],
+        "origin_mm": [
+          -0.13,
+          -0.09000000000000001,
+          0.0
+        ],
+        "n_cells": 296400,
+        "volume_mm3": 296.40000000000003,
+        "geometry_hash": "ecbd7da0928aa321635f",
+        "mask_only_sha256_20": "3d9aaaa8c98224e4d0bb",
+        "fixed_centroid_xy_mm": [
+          -1.0842021724855044e-17,
+          1.3552527156068805e-18
+        ],
+        "fixed_cells_z0": 5,
+        "fixed_cells_zlast": 5,
+        "fraction_outside_official_D5_pct": 89.73684210526316,
+        "n_components_6conn": 1
+      }
+    }
+  },
+  "geometry_hash": "3d9aaaa8c98224e4d0bb",
+  "design_geometry_hash": "3d9aaaa8c98224e4d0bb",
+  "same_geometry_as_v6best": true,
+  "discovery_claim": "RE_DISCOVERY_OF_V6BEST",
+  "best_feasible": {
+    "structure": "v8_best_real_3d_mask",
+    "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_RADIATION",
+    "status": "OK",
+    "voltage_V": 100.0,
+    "R_Ohm": 31.53131346255984,
+    "P_in_W": 317.1450504375407,
+    "T_max_K": 1674.4512477086841,
+    "T_limit_K": 3273.15,
+    "P_rad_band1_W": 240.92287991429546,
+    "energy_imbalance": 1.5545533098506383e-10,
+    "geometry_hash": "3d9aaaa8c98224e4d0bb",
+    "design_geometry_hash": "3d9aaaa8c98224e4d0bb",
+    "ranking_basis": "VERIFIED_BAND1_NET_POWER_FIXED_ELECTRODE",
+    "official_claim_status": "NOT_CLAIMED_UNDER_UNVERIFIED_ASSUMPTIONS"
+  }
+}

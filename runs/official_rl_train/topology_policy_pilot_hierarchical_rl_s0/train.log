@@ -1,0 +1,4 @@
+[09:51:59] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1674.4512477086841, "P_rad_band1_W": 240.92287991429546}
+[09:54:07] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1727.1812341815312, "P_rad_band1_W": 263.72006822091214}
+[09:55:41] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1868.2349090738649, "P_rad_band1_W": 302.9147998925789}
+[09:57:32] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 2060.05905729013, "P_rad_band1_W": 358.91739759485745}

@@ -1,0 +1,684 @@
+{
+  "settings": {
+    "scope": "DIAGNOSTIC_UNVERIFIED_MOUNT",
+    "bore_mm": 8.0,
+    "radial_clearance_mm": 0.0,
+    "sensitivity_radial_clearances_mm": [
+      0.0,
+      0.1,
+      0.25
+    ],
+    "baseline": {
+      "in_use_part": null,
+      "measured_bore_mm": null,
+      "contact_drawing": null,
+      "manufacturing_process": null,
+      "thermal_acceptance_metric": null
+    }
+  },
+  "rows": [
+    {
+      "name": "reference_billet",
+      "geometry_hash": "sha256:54f4ba2149bde302a2b4e1c44de729a8",
+      "source": "multires3d.design_grid",
+      "category": "REFERENCE_BILLET",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": false,
+      "radial_check": {
+        "body_diameter_mm": 5.12640224719052,
+        "required_bore_mm": 5.12640224719052,
+        "outside_cells": 0,
+        "fits_geometrically": true,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 5.12640224719052,
+        "0.1": 5.32640224719052,
+        "0.25": 5.62640224719052
+      },
+      "eligible_for_cold_screen": true,
+      "diagnostic_cold_screen": {
+        "basis": "ISOTHERMAL_300_K_NOT_OPERATING",
+        "solve_mm": 0.2,
+        "resistance_Ohm": 4.14400000000027e-05
+      }
+    },
+    {
+      "name": "branch_stubs",
+      "geometry_hash": "sha256:2b5bacb2257ca001c0173b9cf92f1a8a",
+      "source": "data\\feasible_library\\branch_stubs\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 75040,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 221360,
+        "volume_mm3": 221.36000000000004,
+        "components": 174
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "local_thick_mid",
+      "geometry_hash": "sha256:9df7993c45f83154f36e562465167998",
+      "source": "data\\feasible_library\\local_thick_mid\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 3,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 60332,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 236068,
+        "volume_mm3": 236.06800000000004,
+        "components": 158
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "local_thick_top",
+      "geometry_hash": "sha256:a3e50ef5a32941ffaab1c19b0cb8d9eb",
+      "source": "data\\feasible_library\\local_thick_top\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 3,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 61154,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 235246,
+        "volume_mm3": 235.24600000000004,
+        "components": 158
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "pitch_0p6",
+      "geometry_hash": "sha256:e510e8dda2a708c10f267d5c731e3de9",
+      "source": "data\\feasible_library\\pitch_0p6\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 14.6,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": false,
+      "radial_check": {
+        "body_diameter_mm": 11.600000000000001,
+        "required_bore_mm": 11.600000000000001,
+        "outside_cells": 65012,
+        "fits_geometrically": false,
+        "allowed_design_cells": 710144
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.600000000000001,
+        "0.1": 11.8,
+        "0.25": 12.100000000000001
+      },
+      "direct_crop_only": {
+        "retained_cells": 231388,
+        "volume_mm3": 231.38800000000003,
+        "components": 1
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "pitch_0p8",
+      "geometry_hash": "sha256:b19606ea9e07aa3b5c3c55fa6396d2ee",
+      "source": "data\\feasible_library\\pitch_0p8\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 14.6,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": false,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 41878,
+        "fits_geometrically": false,
+        "allowed_design_cells": 710144
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 254522,
+        "volume_mm3": 254.52200000000005,
+        "components": 1
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "s1_base",
+      "geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+      "source": "data\\feasible_library\\s1_base\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [
+        {
+          "name": "s1_series_box",
+          "mask": "data\\feasible_library\\s1_series_box\\mask.npy"
+        }
+      ],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82536,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 213864,
+        "volume_mm3": 213.86400000000003,
+        "components": 190
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "v6best_start",
+      "geometry_hash": "sha256:16111883f443db4ff273b77337256562",
+      "source": "data\\feasible_library\\v6best_start\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [
+        {
+          "name": "voxel_lifetime_01_s0",
+          "mask": "runs\\official_rl_train\\voxel_lifetime_01_s0\\best_feasible_mask.npy"
+        },
+        {
+          "name": "voxel_lifetime_01_s1",
+          "mask": "runs\\official_rl_train\\voxel_lifetime_01_s1\\best_feasible_mask.npy"
+        },
+        {
+          "name": "voxel_lifetime_01_s2",
+          "mask": "runs\\official_rl_train\\voxel_lifetime_01_s2\\best_feasible_mask.npy"
+        }
+      ],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82368,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214032,
+        "volume_mm3": 214.03200000000004,
+        "components": 182
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "wire_0p3_pitch_0p6",
+      "geometry_hash": "sha256:f186fae844fbd349b3ea5bc8dfa056c8",
+      "source": "data\\feasible_library\\wire_0p3_pitch_0p6\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 14.6,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": false,
+      "radial_check": {
+        "body_diameter_mm": 11.600000000000001,
+        "required_bore_mm": 11.600000000000001,
+        "outside_cells": 87392,
+        "fits_geometrically": false,
+        "allowed_design_cells": 710144
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.600000000000001,
+        "0.1": 11.8,
+        "0.25": 12.100000000000001
+      },
+      "direct_crop_only": {
+        "retained_cells": 209008,
+        "volume_mm3": 209.00800000000004,
+        "components": 75
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "wire_0p3_pitch_0p8",
+      "geometry_hash": "sha256:ad301c228664cfe66d4c65ab1cfd706e",
+      "source": "data\\feasible_library\\wire_0p3_pitch_0p8\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 14.6,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": false,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 54698,
+        "fits_geometrically": false,
+        "allowed_design_cells": 710144
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 241702,
+        "volume_mm3": 241.70200000000006,
+        "components": 1
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "wire_0p6_pitch_0p8",
+      "geometry_hash": "sha256:a0bb20447ecb30eb12473409dd4ccfc5",
+      "source": "data\\feasible_library\\wire_0p6_pitch_0p8\\mask.npy",
+      "category": "LIBRARY",
+      "source_aliases": [],
+      "height_mm": 14.8,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 194,
+      "shared_project_contact": false,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 15504,
+        "fits_geometrically": false,
+        "allowed_design_cells": 719872
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 280896,
+        "volume_mm3": 280.896,
+        "components": 190
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "current",
+      "geometry_hash": "sha256:6a5aa40782fdf4330382e9a57a11fda9",
+      "source": "runs\\current\\best_shape.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82058,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214342,
+        "volume_mm3": 214.34200000000004,
+        "components": 169
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "voxel_lifetime_02_s0",
+      "geometry_hash": "sha256:8bc4a17ffe26c219fdbc8fb3250ddf9f",
+      "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [
+        {
+          "name": "voxel_lifetime_w4_02_s0",
+          "mask": "runs\\official_rl_train\\voxel_lifetime_w4_02_s0\\best_feasible_mask.npy"
+        }
+      ],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82320,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214080,
+        "volume_mm3": 214.08000000000004,
+        "components": 177
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "voxel_lifetime_02_s1",
+      "geometry_hash": "sha256:ac702af2cdcb87cc0809f8e83a97e803",
+      "source": "runs\\official_rl_train\\voxel_lifetime_02_s1\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [
+        {
+          "name": "voxel_lifetime_w4_02_s1",
+          "mask": "runs\\official_rl_train\\voxel_lifetime_w4_02_s1\\best_feasible_mask.npy"
+        }
+      ],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82296,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214104,
+        "volume_mm3": 214.10400000000004,
+        "components": 171
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "voxel_lifetime_02_s2",
+      "geometry_hash": "sha256:258e56b1aa858c59ff32c917dc03d3a7",
+      "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [
+        {
+          "name": "voxel_lifetime_w4_02_s2",
+          "mask": "runs\\official_rl_train\\voxel_lifetime_w4_02_s2\\best_feasible_mask.npy"
+        }
+      ],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82318,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214082,
+        "volume_mm3": 214.08200000000005,
+        "components": 174
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "topology_policy_pilot_active_search_s0",
+      "geometry_hash": "sha256:99196d49f66ea4f9a9b7fe4860f3ea90",
+      "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s0\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82356,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214044,
+        "volume_mm3": 214.04400000000004,
+        "components": 180
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "topology_policy_pilot_active_search_s1",
+      "geometry_hash": "sha256:f5775599d60f07e64348d697bdb83cf4",
+      "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s1\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82366,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214034,
+        "volume_mm3": 214.03400000000005,
+        "components": 175
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "topology_policy_pilot_active_search_s2",
+      "geometry_hash": "sha256:c65f0d127084b504999f5fe9bfdb718b",
+      "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s2\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82368,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214032,
+        "volume_mm3": 214.03200000000004,
+        "components": 177
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "topology_policy_pilot_hierarchical_rl_s0",
+      "geometry_hash": "sha256:b2b45b11e9165216650eade8c84ed5b4",
+      "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s0\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82342,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214058,
+        "volume_mm3": 214.05800000000005,
+        "components": 175
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "topology_policy_pilot_hierarchical_rl_s1",
+      "geometry_hash": "sha256:cdf6821f8fc2e670d244fedaff350111",
+      "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82334,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214066,
+        "volume_mm3": 214.06600000000003,
+        "components": 174
+      },
+      "eligible_for_cold_screen": false
+    },
+    {
+      "name": "topology_policy_pilot_hierarchical_rl_s2",
+      "geometry_hash": "sha256:9251c20742d8a1f3618e05e5c8b8cf92",
+      "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\best_feasible_mask.npy",
+      "category": "RUN_ARCHIVE",
+      "source_aliases": [],
+      "height_mm": 15.000000000000002,
+      "design_cells": 296400,
+      "volume_mm3": 296.40000000000003,
+      "components": 1,
+      "shared_project_contact": true,
+      "radial_check": {
+        "body_diameter_mm": 11.31370849898476,
+        "required_bore_mm": 11.31370849898476,
+        "outside_cells": 82368,
+        "fits_geometrically": false,
+        "allowed_design_cells": 729600
+      },
+      "required_bore_by_radial_clearance_mm": {
+        "0.0": 11.31370849898476,
+        "0.1": 11.513708498984759,
+        "0.25": 11.81370849898476
+      },
+      "direct_crop_only": {
+        "retained_cells": 214032,
+        "volume_mm3": 214.03200000000004,
+        "components": 177
+      },
+      "eligible_for_cold_screen": false
+    }
+  ]
+}

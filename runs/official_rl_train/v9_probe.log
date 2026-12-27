@@ -1,0 +1,3 @@
+[2026-12-02 10:46:42] START v9_probe_sac method=sac_b2_v3 seed=0 steps=500 stages={'A_geometry_capability': 125, 'B_electric_topology': 125, 'C_thermal_constraint': 125, 'D_multi_physics': 125}
+[2026-12-02 11:10:07] DONE v9_probe_sac status=TRAINED stop=None steps=500 bestR=4.154714272833465 official_evals=6 official_feasible=6 wall=1405.2s
+[2026-12-02 11:10:07] COMPARISON written for 1 runs (equal budget 500)

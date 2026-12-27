@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "reason": "6 structures actually produced by the searcher animated (every history step, accepted and rejected, is a real evaluated design; none is interpolated)",
+  "history": "runs\\official_rl\\history.json",
+  "generated_frames": 6,
+  "artefacts": {
+    "mp4": {
+      "status": "OK",
+      "path": "runs\\phase9v\\history.mp4",
+      "fps": 4,
+      "bytes": 107894,
+      "encoder": "PyAV 17.1.0 / libx264"
+    },
+    "gif": {
+      "status": "OK",
+      "path": "runs\\phase9v\\history.gif",
+      "fps": 4,
+      "bytes": 279998,
+      "encoder": "Pillow"
+    },
+    "metrics_csv": "runs\\phase9v\\history_metrics.csv"
+  },
+  "what_would_unblock": []
+}

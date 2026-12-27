@@ -1,0 +1,20 @@
+[15:06:18] START method=sac_b2_v3 seed=0 total_steps=6 device=auto
+[15:06:20] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[15:07:21] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1653.4802133082505, "P_rad_band1_W": 203.54145416254835}
+[15:07:21] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[15:07:22] step 0/6 stage=A_geometry_capability reward=0.939 bestR=5.15316920804643 updates=0 critic=None dt=1.33s
+[15:07:24] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[15:07:26] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[15:07:27] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[15:08:34] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1651.868225331006, "P_rad_band1_W": 203.44419019349078}
+[15:08:37] DONE status=TRAINED steps=6 stop_reason=None bestR=5.153729208291862 history=None
+[07:56:46] START method=sac_b2_v3 seed=0 total_steps=6 device=auto
+[07:56:47] INIT strategy=feasible candidate=s1_series_box grading=PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS
+[07:57:31] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1653.4802133082505, "P_rad_band1_W": 203.54145416254835}
+[07:57:31] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[07:57:32] step 0/6 stage=A_geometry_capability reward=1.060 bestR=5.1506211885766895 updates=0 critic=None dt=0.93s
+[07:57:33] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[07:57:35] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[07:57:35] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[07:58:18] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1653.9460309731826, "P_rad_band1_W": 203.30763160121813}
+[07:58:20] DONE status=TRAINED steps=6 stop_reason=None bestR=5.1506211885766895 history=None

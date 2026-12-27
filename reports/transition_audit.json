@@ -1,0 +1,128 @@
+{
+  "schema": "official_rl.transition_audit_report/1",
+  "generated_at": "2026-11-25 14:59:08",
+  "audits": [
+    {
+      "schema": "official_rl.transition_audit/1",
+      "telemetry": ".\\runs\\official_rl_train\\sac_physics_s0_2000\\telemetry.jsonl",
+      "n_transitions": 2000,
+      "coverage": {
+        "state_before": 1.0,
+        "raw_action": 1.0,
+        "executed_action": 1.0,
+        "candidate_geometry_hash": 1.0,
+        "actual_next_state": 1.0,
+        "accepted": 1.0,
+        "reward_components": 1.0,
+        "physics_status": 1.0,
+        "fidelity": 1.0,
+        "terminated": 1.0,
+        "truncated": 1.0
+      },
+      "all_required_fields_present": true,
+      "n_distinct_raw_actions": 2000,
+      "n_distinct_geometry_hashes": 1438,
+      "distinct_action_to_geometry_ratio": 0.719,
+      "valid_action_rate": 0.7185,
+      "accepted_rate": 0.999,
+      "mean_cells_moved": 48992.43,
+      "max_cells_moved": 401088,
+      "shortcut_flag_rate": 0.0,
+      "hard_constraint_status_counts": {
+        "UNVERIFIED": 6000,
+        "PASS": 10000
+      },
+      "hard_constraint_per_gate": {
+        "cad_volume_analytic_equality": {
+          "UNVERIFIED": 2000
+        },
+        "discrete_equal_volume": {
+          "PASS": 2000
+        },
+        "electrode": {
+          "PASS": 2000
+        },
+        "connectivity": {
+          "PASS": 2000
+        },
+        "geometry_valid": {
+          "PASS": 2000
+        },
+        "minimum_manufacturing_scale": {
+          "PASS": 2000
+        },
+        "steady_temperature": {
+          "UNVERIFIED": 2000
+        },
+        "transient_temperature": {
+          "UNVERIFIED": 2000
+        }
+      },
+      "raw_action_vs_screen_R_correlation": 0.0234,
+      "cells_moved_semantics": "cells_moved is the SYMMETRIC DIFFERENCE of the projected mask and the current mask, i.e. voxels whose occupancy flipped (added + removed). It can therefore exceed the 296400 design cells while the FILLED cell count stays exactly 296400 (discrete_equal_volume PASS on every step).",
+      "note": "projection modification fraction and actual_next_state hash are reported from the richer raw action record when present; absent fields are shown as low coverage, never fabricated",
+      "run_dir": ".\\runs\\official_rl_train\\sac_physics_s0_2000"
+    },
+    {
+      "schema": "official_rl.transition_audit/1",
+      "telemetry": ".\\runs\\official_rl_train\\sac_pbrs_s0_2000\\telemetry.jsonl",
+      "n_transitions": 2000,
+      "coverage": {
+        "state_before": 1.0,
+        "raw_action": 1.0,
+        "executed_action": 1.0,
+        "candidate_geometry_hash": 1.0,
+        "actual_next_state": 1.0,
+        "accepted": 1.0,
+        "reward_components": 1.0,
+        "physics_status": 1.0,
+        "fidelity": 1.0,
+        "terminated": 1.0,
+        "truncated": 1.0
+      },
+      "all_required_fields_present": true,
+      "n_distinct_raw_actions": 2000,
+      "n_distinct_geometry_hashes": 1457,
+      "distinct_action_to_geometry_ratio": 0.7285,
+      "valid_action_rate": 0.728,
+      "accepted_rate": 0.999,
+      "mean_cells_moved": 13887.07,
+      "max_cells_moved": 410454,
+      "shortcut_flag_rate": 0.0,
+      "hard_constraint_status_counts": {
+        "UNVERIFIED": 6000,
+        "PASS": 10000
+      },
+      "hard_constraint_per_gate": {
+        "cad_volume_analytic_equality": {
+          "UNVERIFIED": 2000
+        },
+        "discrete_equal_volume": {
+          "PASS": 2000
+        },
+        "electrode": {
+          "PASS": 2000
+        },
+        "connectivity": {
+          "PASS": 2000
+        },
+        "geometry_valid": {
+          "PASS": 2000
+        },
+        "minimum_manufacturing_scale": {
+          "PASS": 2000
+        },
+        "steady_temperature": {
+          "UNVERIFIED": 2000
+        },
+        "transient_temperature": {
+          "UNVERIFIED": 2000
+        }
+      },
+      "raw_action_vs_screen_R_correlation": 0.0379,
+      "cells_moved_semantics": "cells_moved is the SYMMETRIC DIFFERENCE of the projected mask and the current mask, i.e. voxels whose occupancy flipped (added + removed). It can therefore exceed the 296400 design cells while the FILLED cell count stays exactly 296400 (discrete_equal_volume PASS on every step).",
+      "note": "projection modification fraction and actual_next_state hash are reported from the richer raw action record when present; absent fields are shown as low coverage, never fabricated",
+      "run_dir": ".\\runs\\official_rl_train\\sac_pbrs_s0_2000"
+    }
+  ]
+}

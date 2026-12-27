@@ -1,0 +1,28 @@
+{
+  "schema": "v11.engineering/1",
+  "candidate": "v9_sac_s2",
+  "fine_transient": {
+    "solve_h_m": 0.0001,
+    "design_h_m": 0.0001,
+    "coarsen_k": 1,
+    "dt_s": 0.01,
+    "horizon_s": 7.0,
+    "t_start_s": 4.999999999999938,
+    "segment_steps": 201,
+    "n_steps": 701,
+    "n_recorded_points": 177,
+    "peak_T_K": 3289.871987724434,
+    "t_at_peak_s": 0.7600000000000005,
+    "final_T_max_K": 3132.890308925301,
+    "final_t_s": 7.009999999999895,
+    "steady_reached": false,
+    "energy_imbalance_all_bands": 0.03143984917382987,
+    "tail_T_max_spread_K": 0.6345052800161284,
+    "P_in_W": 699.5957388730978,
+    "P_rad_all_W": 677.6005543602736,
+    "P_electrode_W": 0.0,
+    "linear_solver": "cg",
+    "cg_fallbacks": 0,
+    "wall_seconds": 1071.0
+  }
+}

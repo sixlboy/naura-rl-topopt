@@ -1,0 +1,291 @@
+{
+  "schema": "official_rl.v6_best_structure/1",
+  "source_run": "v6_sac_rad_fb_s1",
+  "result_json": "runs\\official_rl_train\\v6_experiments\\v6_sac_rad_fb_s1.json",
+  "best_shape_npy": "runs\\official_rl_train\\v6_sac_rad_fb_s1\\best_shape.npy",
+  "geometry_hash": "sha256:16111883f443db4ff273b77337256562",
+  "claimed_band1_gain_pct": 14.374920328776922,
+  "n_design_cells_designed": 296400,
+  "n_design_cells_S1": 296400,
+  "legal_volume": true,
+  "electrodes_unchanged": true,
+  "mask_identical_to_S1": false,
+  "structures": {
+    "s1_series_box": {
+      "candidate": "s1_series_box",
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "settings": {
+        "k_coarsen": 2,
+        "h_solve_m": 0.0002,
+        "n_rays": 4,
+        "far_field_cells": 4,
+        "n_outer": 10,
+        "tol_K": 0.5,
+        "radiation_model": "sparse_far_field_4",
+        "n_outer_used": 8
+      },
+      "status": "OK",
+      "electrical": {
+        "voltage_V": 100.0,
+        "resistance_Ohm": 35.58741288010053,
+        "current_A": 2.8099822916859787,
+        "P_in_W": 280.9982291807165,
+        "joule_integral_W": 280.9982291807165,
+        "three_d_excess_over_series": 2367.9546334804527,
+        "j_rms_A_per_m2": 49374688.19675994,
+        "j_p95_A_per_m2": 70257089.51831472,
+        "j_max_A_per_m2": 70258238.42811139,
+        "j_max_over_rms": 1.422960650366636
+      },
+      "thermal": {
+        "T_max_K": 1654.5768136297559,
+        "T_mean_volume_K": 1480.6512173269043,
+        "T_std_volume_K": 16.23689310497525,
+        "T_p05_K": 1463.0369765960997,
+        "T_p95_K": 1506.873489618791,
+        "T_facet_area_weighted_mean_K": 1481.9630170011492,
+        "T_facet_area_weighted_p95_K": 1508.8185698906898,
+        "T_eff_T4_weighted_K": 1482.2216607608523,
+        "T_std_over_T_mean": 0.010966048529841177,
+        "safety_margin_K": 1618.5731863702442,
+        "energy_imbalance": -4.9695252590576674e-05
+      },
+      "radiation": {
+        "area_total_m2": 0.004636624827980995,
+        "n_radiation_facets": 124634,
+        "band1": {
+          "P_net_W": 204.18194512722482,
+          "P_unoccluded_ref_W": 247.05303990054824,
+          "occlusion_loss_W": 42.87109477332345,
+          "occlusion_fraction_lambda": 0.17352992211948215,
+          "eps_eff_band1": 0.19468119118283414,
+          "emitted_W": 247.05310476717835
+        },
+        "band2": {
+          "P_net_W": 76.83024833146835
+        },
+        "band1_share_of_net": 0.7265946100564428,
+        "planck_band1_fraction_at_T_eff": 0.5560949524494099,
+        "mean_ray_hit_fraction": 0.3349060109914663,
+        "mean_view_to_environment": 0.6655186903028778,
+        "hot_1pct_facet_area_fraction": 0.008172222413122654,
+        "hot_1pct_facet_band1_fraction": 0.011735468092787436,
+        "cold_1pct_facet_area_fraction": 0.010219494812190533,
+        "cold_1pct_facet_band1_fraction": 0.01065322601711561,
+        "occlusion_loss_by_orientation_W": {
+          "up_+z": 11.72277842971273,
+          "down_-z": 11.674088280946247,
+          "lateral_xy": 19.474228062664473
+        },
+        "by_orientation": {
+          "up_+z": {
+            "area_m2": 0.0013635142240673304,
+            "area_fraction": 0.29407474398612976,
+            "P_net_band1_W": 60.55006234685581
+          },
+          "down_-z": {
+            "area_m2": 0.0013635142240673304,
+            "area_fraction": 0.29407474398612976,
+            "P_net_band1_W": 60.59867556116724
+          },
+          "lateral_xy": {
+            "area_m2": 0.0019095966126769781,
+            "area_fraction": 0.41185057163238525,
+            "P_net_band1_W": 83.03320721920176
+          },
+          "up_over_down_area": 1.0
+        }
+      },
+      "efficiency": {
+        "eta_band1": 0.7266307183591205,
+        "U_W_per_m2_unoccluded": 53282.94806378086,
+        "P_in_W": 280.9982291807165,
+        "one_minus_lambda": 0.8264700778805179
+      },
+      "joule_allocation": {
+        "frac_within_2pct_layers_of_bottom_electrode": 0.02727296202773442,
+        "frac_within_2pct_layers_of_top_electrode": 0.02722564311766443,
+        "P_density_max_W_per_cell": 0.017354293359015362,
+        "P_mean_W_per_cell": 0.007543779139861916,
+        "P_max_over_mean": 2.3004773916714933,
+        "hottest_cell_mm": [
+          0.8,
+          0.0,
+          0.0
+        ]
+      },
+      "geometry": {
+        "n_cells": 37249,
+        "volume_m3": 2.9799200000000004e-07,
+        "n_components": 1,
+        "min_gap_cells_coarse": 0,
+        "guard_verdict": "RANKABLE",
+        "coarse_shape": [
+          40,
+          40,
+          75
+        ]
+      },
+      "seconds": 44.45
+    },
+    "v6_sac_rad_fb_s1": {
+      "candidate": "v6_sac_rad_fb_s1",
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "settings": {
+        "k_coarsen": 2,
+        "h_solve_m": 0.0002,
+        "n_rays": 4,
+        "far_field_cells": 4,
+        "n_outer": 10,
+        "tol_K": 0.5,
+        "radiation_model": "sparse_far_field_4",
+        "n_outer_used": 8
+      },
+      "status": "OK",
+      "electrical": {
+        "voltage_V": 100.0,
+        "resistance_Ohm": 32.32141990300153,
+        "current_A": 3.0939234817067396,
+        "P_in_W": 309.3923481872189,
+        "joule_integral_W": 309.3923481872189,
+        "three_d_excess_over_series": 2646.791928500389,
+        "j_rms_A_per_m2": 49843156.08556284,
+        "j_p95_A_per_m2": 77358076.62924005,
+        "j_max_A_per_m2": 77372181.989332,
+        "j_max_over_rms": 1.5523130569122006
+      },
+      "thermal": {
+        "T_max_K": 1775.3193962992332,
+        "T_mean_volume_K": 1463.0393806546847,
+        "T_std_volume_K": 265.99394658534965,
+        "T_p05_K": 827.3658655070469,
+        "T_p95_K": 1607.6095599681603,
+        "T_facet_area_weighted_mean_K": 1463.5618059737099,
+        "T_facet_area_weighted_p95_K": 1609.0618648444663,
+        "T_eff_T4_weighted_K": 1518.797483579063,
+        "T_std_over_T_mean": 0.18180915025426178,
+        "safety_margin_K": 1497.830603700767,
+        "energy_imbalance": -7.118704453770634e-05
+      },
+      "radiation": {
+        "area_total_m2": 0.004523433744907379,
+        "n_radiation_facets": 126414,
+        "band1": {
+          "P_net_W": 233.5329370650104,
+          "P_unoccluded_ref_W": 282.94183657556994,
+          "occlusion_loss_W": 49.40889951055961,
+          "occlusion_fraction_lambda": 0.1746256407626136,
+          "eps_eff_band1": 0.2073088380511753,
+          "emitted_W": 282.9418998586412
+        },
+        "band2": {
+          "P_net_W": 75.88143584907857
+        },
+        "band1_share_of_net": 0.754757882982548,
+        "planck_band1_fraction_at_T_eff": 0.5728078354597401,
+        "mean_ray_hit_fraction": 0.33467709721285593,
+        "mean_view_to_environment": 0.6657734902259242,
+        "hot_1pct_facet_area_fraction": 0.008441420271992683,
+        "hot_1pct_facet_band1_fraction": 0.014185629866575988,
+        "cold_1pct_facet_area_fraction": 0.01020750030875206,
+        "cold_1pct_facet_band1_fraction": -0.00012983203535305574,
+        "occlusion_loss_by_orientation_W": {
+          "up_+z": 13.30094250449411,
+          "down_-z": 13.40745619844768,
+          "lateral_xy": 22.700500807617814
+        },
+        "by_orientation": {
+          "up_+z": {
+            "area_m2": 0.0012959260493516922,
+            "area_fraction": 0.28649166226387024,
+            "P_net_band1_W": 67.46637499500171
+          },
+          "down_-z": {
+            "area_m2": 0.0012959274463355541,
+            "area_fraction": 0.2864919602870941,
+            "P_net_band1_W": 67.36090444148925
+          },
+          "lateral_xy": {
+            "area_m2": 0.0019315797835588455,
+            "area_fraction": 0.4270162582397461,
+            "P_net_band1_W": 98.70565762851942
+          },
+          "up_over_down_area": 0.9999989220200052
+        }
+      },
+      "efficiency": {
+        "eta_band1": 0.7548116119655791,
+        "U_W_per_m2_unoccluded": 62550.2334137456,
+        "P_in_W": 309.3923481872189,
+        "one_minus_lambda": 0.8253743592373863
+      },
+      "joule_allocation": {
+        "frac_within_2pct_layers_of_bottom_electrode": 0.032309546881489216,
+        "frac_within_2pct_layers_of_top_electrode": 0.03128544909691264,
+        "P_density_max_W_per_cell": 0.02288947862944972,
+        "P_mean_W_per_cell": 0.008306057832081905,
+        "P_max_over_mean": 2.7557571945911303,
+        "hottest_cell_mm": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "geometry": {
+        "n_cells": 37249,
+        "volume_m3": 2.9799200000000004e-07,
+        "n_components": 1,
+        "min_gap_cells_coarse": 0,
+        "guard_verdict": "RANKABLE",
+        "coarse_shape": [
+          40,
+          40,
+          75
+        ]
+      },
+      "seconds": 63.6
+    }
+  },
+  "decomposition": {
+    "P_band1_S1_W": 204.18194512722482,
+    "P_band1_branch_W": 233.5329370650104,
+    "abs_gain_W": 29.35099193778558,
+    "relative_gain_pct": 14.374920328776922,
+    "level1_input_power_effect_W": 21.03212491425485,
+    "level1_conversion_effect_W": 8.318867023530723,
+    "level1_share_of_gain_from_extra_input_power_pct": 71.65728830847017,
+    "level1_share_of_gain_from_conversion_pct": 28.342711691529804,
+    "P_in_S1_W": 280.9982291807165,
+    "P_in_branch_W": 309.3923481872189,
+    "P_in_change_pct": 10.104732364075307,
+    "eta_S1": 0.7266307183591205,
+    "eta_branch": 0.7548116119655791,
+    "eta_change_pct": 3.878296484643088,
+    "level2_area_effect_W": -5.414450082143268,
+    "level2_temperature_effect_W": 35.055804653388336,
+    "level2_occlusion_effect_W": -0.29036263345951907,
+    "level2_closure_error_W": 3.197442310920451e-14,
+    "area_change_pct": -2.441238773310558,
+    "U_change_pct": 17.392591226130346,
+    "lambda_change_abs": 0.0010957186431314603,
+    "note": "level1 is the exact product split dP_in*eta_bar + P_in_bar*deta; level2 is the exact identity dP = dA*U_bar*(1-lam_bar) + A_bar*dU*(1-lam_bar) - X_bar*dlam.  All inputs are real PDE quantities from the same 100 V coupled solve."
+  },
+  "spatial_attribution": {
+    "band1_retained_S1_W": 203.06545954171736,
+    "band1_retained_best_W": 231.38172460400702,
+    "retained_delta_W": 28.31626506228966,
+    "band1_on_added_best_facets_W": 2.1512124610033654,
+    "band1_on_removed_S1_facets_W": 1.116485585507465,
+    "added_area_cm2": 0.40924776840256527,
+    "removed_area_cm2": 0.2389390647294931,
+    "added_mean_facet_T_K": 1448.0032836354746,
+    "retained_mean_facet_T_S1_K": 1482.275322363184,
+    "retained_mean_facet_T_best_K": 1464.5697750232498,
+    "check_closure_W": 29.35099193778555,
+    "note": "three disjoint coarse cell sets: retained / added / removed. P(best)-P(S1) = delta(retained) + added - removed, exactly.",
+    "added_region_cells": 308,
+    "added_region_joule_fraction": 0.0010849889574194198,
+    "added_region_T_mean_K": 1445.633196943181
+  },
+  "verification": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE; re-solved from best_shape.npy, not from training memory"
+}

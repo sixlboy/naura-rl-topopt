@@ -1,0 +1,1101 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "study_version": "phase6_objective_study_v1",
+  "objectives": {
+    "J_target_rmse": "RMSE(T_eval - target_T), phase-1..5 objective",
+    "J_uniformity": "std(T_eval), temperature uniformity",
+    "J_excess": "mean(T_eval) - T_sink, heat-dissipation / thermal resistance"
+  },
+  "target_T_K": 320.0,
+  "sink_T_K": 300.0,
+  "volume_cap": 0.45,
+  "cases": {
+    "v1_41x29": {
+      "grid": {
+        "nx": 41,
+        "ny": 29
+      },
+      "volume_sweep": [
+        {
+          "mean_K": 322.91389772653395,
+          "std_K": 6.443728127250104,
+          "range_K": 13.0726766097128,
+          "max_K": 329.48843558124605,
+          "min_K": 316.41575897153325,
+          "excess_K": 22.913897726533946,
+          "T_max_field_K": 366.5031391486797,
+          "std_T_field_K": 17.005998727878755,
+          "design_fill": 0.0,
+          "full_field_vf": 0.10597140454163162
+        },
+        {
+          "mean_K": 322.9195144842094,
+          "std_K": 6.4453087794854635,
+          "range_K": 13.074756207698385,
+          "max_K": 329.4948952002928,
+          "min_K": 316.4201389925944,
+          "excess_K": 22.9195144842094,
+          "T_max_field_K": 365.5120924623191,
+          "std_T_field_K": 16.905506029715607,
+          "design_fill": 0.05,
+          "full_field_vf": 0.125946173254836
+        },
+        {
+          "mean_K": 322.9580839563162,
+          "std_K": 6.45616376483462,
+          "range_K": 13.089050864835599,
+          "max_K": 329.5392622316845,
+          "min_K": 316.4502113668489,
+          "excess_K": 22.958083956316216,
+          "T_max_field_K": 361.83782995847906,
+          "std_T_field_K": 16.552659721696227,
+          "design_fill": 0.1,
+          "full_field_vf": 0.14592094196804037
+        },
+        {
+          "mean_K": 323.0565810891847,
+          "std_K": 6.483891561239514,
+          "range_K": 13.125673873186827,
+          "max_K": 329.65264499861684,
+          "min_K": 316.52697112543,
+          "excess_K": 23.056581089184704,
+          "T_max_field_K": 359.00541769089733,
+          "std_T_field_K": 16.30843245081909,
+          "design_fill": 0.15,
+          "full_field_vf": 0.16589571068124476
+        },
+        {
+          "mean_K": 323.2258577480631,
+          "std_K": 6.531566203647862,
+          "range_K": 13.209652360516941,
+          "max_K": 329.8493488525194,
+          "min_K": 316.6396964920025,
+          "excess_K": 23.225857748063106,
+          "T_max_field_K": 357.57840660116864,
+          "std_T_field_K": 16.206759568063635,
+          "design_fill": 0.2,
+          "full_field_vf": 0.18587047939444912
+        },
+        {
+          "mean_K": 323.71228021070755,
+          "std_K": 6.668695575732686,
+          "range_K": 13.496170229912877,
+          "max_K": 330.4358211359388,
+          "min_K": 316.9396509060259,
+          "excess_K": 23.712280210707547,
+          "T_max_field_K": 356.19063656654134,
+          "std_T_field_K": 16.158126415775428,
+          "design_fill": 0.3,
+          "full_field_vf": 0.22582001682085787
+        },
+        {
+          "mean_K": 324.20103368847737,
+          "std_K": 6.806629250716345,
+          "range_K": 13.795819632462155,
+          "max_K": 331.0411507127682,
+          "min_K": 317.245331080306,
+          "excess_K": 24.201033688477366,
+          "T_max_field_K": 355.37127135271254,
+          "std_T_field_K": 16.170514141508278,
+          "design_fill": 0.4,
+          "full_field_vf": 0.2657695542472666
+        },
+        {
+          "mean_K": 324.56044488841127,
+          "std_K": 6.908093357952491,
+          "range_K": 14.030383617517543,
+          "max_K": 331.50529223154575,
+          "min_K": 317.4749086140282,
+          "excess_K": 24.56044488841127,
+          "T_max_field_K": 354.84344035929286,
+          "std_T_field_K": 16.194071058328287,
+          "design_fill": 0.5,
+          "full_field_vf": 0.30571909167367534
+        },
+        {
+          "mean_K": 324.87407665778454,
+          "std_K": 6.996582141639852,
+          "range_K": 14.240600537336206,
+          "max_K": 331.92243453176,
+          "min_K": 317.6818339944238,
+          "excess_K": 24.874076657784542,
+          "T_max_field_K": 354.38686812133506,
+          "std_T_field_K": 16.221883609959317,
+          "design_fill": 0.65,
+          "full_field_vf": 0.3656433978132885
+        },
+        {
+          "mean_K": 325.0306225744854,
+          "std_K": 7.04068942068128,
+          "range_K": 14.33613831790501,
+          "max_K": 332.1258503034773,
+          "min_K": 317.7897119855723,
+          "excess_K": 25.030622574485392,
+          "T_max_field_K": 354.139573836162,
+          "std_T_field_K": 16.23769306084558,
+          "design_fill": 0.8,
+          "full_field_vf": 0.4255677039529016
+        },
+        {
+          "mean_K": 325.1305665718103,
+          "std_K": 7.068802364094377,
+          "range_K": 14.390650303334269,
+          "max_K": 332.2523253654598,
+          "min_K": 317.8616750621255,
+          "excess_K": 25.130566571810277,
+          "T_max_field_K": 353.9663363790018,
+          "std_T_field_K": 16.248040334924564,
+          "design_fill": 1.0,
+          "full_field_vf": 0.5054667788057191
+        }
+      ],
+      "target_response": [
+        {
+          "target_K": 300.0,
+          "best_design_fill": 0.0,
+          "best_rmse_K": 23.802696090988764,
+          "rmse_at_empty_K": 23.802696090988764,
+          "rmse_at_full_K": 26.105810523383763,
+          "argmin_is_empty": true,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 305.0,
+          "best_design_fill": 0.0,
+          "best_rmse_K": 19.037577680330873,
+          "rmse_at_empty_K": 19.037577680330873,
+          "rmse_at_full_K": 21.335596484858623,
+          "argmin_is_empty": true,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 310.0,
+          "best_design_fill": 0.0,
+          "best_rmse_K": 14.432268936979131,
+          "rmse_at_empty_K": 14.432268936979131,
+          "rmse_at_full_K": 16.700359626265804,
+          "argmin_is_empty": true,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 315.0,
+          "best_design_fill": 0.0,
+          "best_rmse_K": 10.20545978405448,
+          "rmse_at_empty_K": 10.20545978405448,
+          "rmse_at_full_K": 12.35298935191422,
+          "argmin_is_empty": true,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 320.0,
+          "best_design_fill": 0.0,
+          "best_rmse_K": 7.071946842179587,
+          "rmse_at_empty_K": 7.071946842179587,
+          "rmse_at_full_K": 8.734453629758606,
+          "argmin_is_empty": true,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 330.0,
+          "best_design_fill": 1.0,
+          "best_rmse_K": 8.583667559627282,
+          "rmse_at_empty_K": 9.577811733790496,
+          "rmse_at_full_K": 8.583667559627282,
+          "argmin_is_empty": false,
+          "argmin_is_full": true
+        },
+        {
+          "target_K": 340.0,
+          "best_design_fill": 1.0,
+          "best_rmse_K": 16.464143383061028,
+          "rmse_at_empty_K": 18.260791961940093,
+          "rmse_at_full_K": 16.464143383061028,
+          "argmin_is_empty": false,
+          "argmin_is_full": true
+        },
+        {
+          "target_K": 350.0,
+          "best_design_fill": 1.0,
+          "best_rmse_K": 25.854529311163,
+          "rmse_at_empty_K": 27.842028815202696,
+          "rmse_at_full_K": 25.854529311163,
+          "argmin_is_empty": false,
+          "argmin_is_full": true
+        },
+        {
+          "target_K": 360.0,
+          "best_design_fill": 1.0,
+          "best_rmse_K": 35.57872052878773,
+          "rmse_at_empty_K": 37.64174031598297,
+          "rmse_at_full_K": 35.57872052878773,
+          "argmin_is_empty": false,
+          "argmin_is_full": true
+        },
+        {
+          "target_K": 380.0,
+          "best_design_fill": 1.0,
+          "best_rmse_K": 55.32289482296792,
+          "rmse_at_empty_K": 57.448626658559384,
+          "rmse_at_full_K": 55.32289482296792,
+          "argmin_is_empty": false,
+          "argmin_is_full": true
+        }
+      ],
+      "summary": {
+        "J_excess": {
+          "values_K": [
+            22.913897726533946,
+            22.9195144842094,
+            22.958083956316216,
+            23.056581089184704,
+            23.225857748063106,
+            23.712280210707547,
+            24.201033688477366,
+            24.56044488841127,
+            24.874076657784542,
+            25.030622574485392,
+            25.130566571810277
+          ],
+          "argmin_design_fill": 0.0,
+          "dynamic_range_K": 2.216668845276331,
+          "monotone_decreasing": false,
+          "well_posed_with_cap": false
+        },
+        "J_uniformity": {
+          "values_K": [
+            6.443728127250104,
+            6.4453087794854635,
+            6.45616376483462,
+            6.483891561239514,
+            6.531566203647862,
+            6.668695575732686,
+            6.806629250716345,
+            6.908093357952491,
+            6.996582141639852,
+            7.04068942068128,
+            7.068802364094377
+          ],
+          "argmin_design_fill": 0.0,
+          "dynamic_range_K": 0.6250742368442728,
+          "monotone": true,
+          "discriminates": true
+        },
+        "J_target_rmse": {
+          "values_at_first_target_K": [
+            23.802696090988764,
+            23.8085310226145,
+            23.848598900221113,
+            23.95092443518752,
+            24.126786466620413,
+            24.632168671737155,
+            25.14001259640742,
+            25.513471088012984,
+            25.83934695850604,
+            26.001987885252756,
+            26.105810523383763
+          ],
+          "argmin_design_fill": 0.0,
+          "dynamic_range_K": 2.303114432394999,
+          "argmin_is_empty": true
+        }
+      },
+      "gradient_sign_at_empty": [
+        {
+          "objective": "rmse",
+          "mean_dJ_drho": 1.9016241963355433e-13,
+          "frac_positive": 0.9557894736842105,
+          "min_dJ_drho": -4.3957201922556e-12,
+          "max_dJ_drho": 1.176854484381788e-12,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "std",
+          "mean_dJ_drho": 8.005727962414786e-14,
+          "frac_positive": 0.9557894736842105,
+          "min_dJ_drho": -1.8499305535572824e-12,
+          "max_dJ_drho": 4.952618895832555e-13,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "mean",
+          "mean_dJ_drho": 2.8448190579067717e-13,
+          "frac_positive": 0.9557894736842105,
+          "min_dJ_drho": -6.577392822262118e-12,
+          "max_dJ_drho": 1.7609812930427329e-12,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        }
+      ],
+      "gradient_sign_at_cap": [
+        {
+          "objective": "rmse",
+          "mean_dJ_drho": 0.005870599125664524,
+          "frac_positive": 1.0,
+          "min_dJ_drho": 0.002662155732433788,
+          "max_dJ_drho": 0.00963681617870911,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "std",
+          "mean_dJ_drho": 0.0021321475973592138,
+          "frac_positive": 1.0,
+          "min_dJ_drho": 0.0009581105201822404,
+          "max_dJ_drho": 0.0034912930930065967,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "mean",
+          "mean_dJ_drho": 0.007552386896078989,
+          "frac_positive": 1.0,
+          "min_dJ_drho": 0.0034384669295374534,
+          "max_dJ_drho": 0.012411124496071744,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        }
+      ],
+      "constraint_audit": {
+        "constraint_form": "g(V) = V - cap <= 0  (UPPER BOUND, not equality)",
+        "code_path": "topology/optimizer.py: g_vol = vol - s.volume_fraction; MMA satisfies g<=0; SolidSearch rejects any move that would exceed the cap",
+        "cap": 0.45,
+        "cap_active_at_unconstrained_optimum": false,
+        "cap_active_means": "cap_active=True => the objective keeps improving with material, so the optimum sits ON the cap (a normal, non-degenerate constrained optimum)",
+        "lower_bound_is_optimum": true,
+        "degradation_if_lower_bound_optimal": "deleting the design material improves J_excess by -2.22 K relative to a full design domain",
+        "eval_surface_editable": false,
+        "eval_surface_adjacent_to_design": false,
+        "eval_surface_adjacency_note": "v1: the eval line sits inside the void gap and is NOT adjacent to the design domain, so no design change can act on it directly. v2: it is the chip top face, i.e. the boundary of the design domain; material attached there changes it.",
+        "eval_surface_in_design": 0,
+        "volume_sweep_design_fill": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.65,
+          0.8,
+          1.0
+        ],
+        "volume_sweep_excess_K": [
+          22.913897726533946,
+          22.9195144842094,
+          22.958083956316216,
+          23.056581089184704,
+          23.225857748063106,
+          23.712280210707547,
+          24.201033688477366,
+          24.56044488841127,
+          24.874076657784542,
+          25.030622574485392,
+          25.130566571810277
+        ]
+      }
+    },
+    "v2_61x43": {
+      "grid": {
+        "nx": 61,
+        "ny": 43
+      },
+      "volume_sweep": [
+        {
+          "mean_K": 365.31358418913436,
+          "std_K": 0.011252431533740753,
+          "range_K": 0.03524504015956609,
+          "max_K": 365.32601835127275,
+          "min_K": 365.2907733111132,
+          "excess_K": 65.31358418913436,
+          "T_max_field_K": 365.33509980191366,
+          "std_T_field_K": 22.013458316787098,
+          "design_fill": 0.0,
+          "full_field_vf": 0.15974075486084635
+        },
+        {
+          "mean_K": 360.2638844624068,
+          "std_K": 0.011051039332815734,
+          "range_K": 0.034623341837857424,
+          "max_K": 360.2760769599271,
+          "min_K": 360.2414536180892,
+          "excess_K": 60.26388446240679,
+          "T_max_field_K": 360.2854361152157,
+          "std_T_field_K": 20.288592194672187,
+          "design_fill": 0.05,
+          "full_field_vf": 0.18105223027068243
+        },
+        {
+          "mean_K": 339.20875312251803,
+          "std_K": 0.010148954948195453,
+          "range_K": 0.03180540359545603,
+          "max_K": 339.2198768863678,
+          "min_K": 339.18807148277233,
+          "excess_K": 39.20875312251803,
+          "T_max_field_K": 339.2304575264548,
+          "std_T_field_K": 13.123417612694876,
+          "design_fill": 0.1,
+          "full_field_vf": 0.20236370568051848
+        },
+        {
+          "mean_K": 320.23079997154,
+          "std_K": 0.009199158110427801,
+          "range_K": 0.028771988204596255,
+          "max_K": 320.24082650351465,
+          "min_K": 320.21205451531006,
+          "excess_K": 20.230799971540023,
+          "T_max_field_K": 320.25265099556316,
+          "std_T_field_K": 6.719970738761912,
+          "design_fill": 0.15,
+          "full_field_vf": 0.22367518109035459
+        },
+        {
+          "mean_K": 310.44755660136684,
+          "std_K": 0.008603432026980561,
+          "range_K": 0.02683493460472164,
+          "max_K": 310.4569113250331,
+          "min_K": 310.4300763904284,
+          "excess_K": 10.447556601366841,
+          "T_max_field_K": 310.4694814229139,
+          "std_T_field_K": 3.4522009583764963,
+          "design_fill": 0.2,
+          "full_field_vf": 0.24498665650019064
+        },
+        {
+          "mean_K": 303.50853819251495,
+          "std_K": 0.007989121295936107,
+          "range_K": 0.024836733708070824,
+          "max_K": 303.5172131902107,
+          "min_K": 303.49237645650265,
+          "excess_K": 3.5085381925149477,
+          "T_max_field_K": 303.5304510721382,
+          "std_T_field_K": 1.1551586039573143,
+          "design_fill": 0.3,
+          "full_field_vf": 0.28760960731986274
+        },
+        {
+          "mean_K": 301.5340043796315,
+          "std_K": 0.00753256948293909,
+          "range_K": 0.02338703629544625,
+          "max_K": 301.5421797497744,
+          "min_K": 301.51879271347894,
+          "excess_K": 1.534004379631483,
+          "T_max_field_K": 301.55577428354957,
+          "std_T_field_K": 0.5055454895089246,
+          "design_fill": 0.4,
+          "full_field_vf": 0.3302325581395349
+        },
+        {
+          "mean_K": 300.798435972624,
+          "std_K": 0.007004593214267167,
+          "range_K": 0.021734619543792633,
+          "max_K": 300.806035021087,
+          "min_K": 300.7843004015432,
+          "excess_K": 0.79843597262402,
+          "T_max_field_K": 300.8199671915536,
+          "std_T_field_K": 0.26411313769559414,
+          "design_fill": 0.5,
+          "full_field_vf": 0.372855508959207
+        },
+        {
+          "mean_K": 300.36962611294,
+          "std_K": 0.006031448372246101,
+          "range_K": 0.018706249897149974,
+          "max_K": 300.376163870659,
+          "min_K": 300.35745762076186,
+          "excess_K": 0.36962611294001135,
+          "T_max_field_K": 300.390671965818,
+          "std_T_field_K": 0.12360484411150811,
+          "design_fill": 0.65,
+          "full_field_vf": 0.43678993518871523
+        },
+        {
+          "mean_K": 300.20163128108,
+          "std_K": 0.004961188446008104,
+          "range_K": 0.015384165460432087,
+          "max_K": 300.20700263450294,
+          "min_K": 300.1916184690425,
+          "excess_K": 0.20163128107998318,
+          "T_max_field_K": 300.2221282326062,
+          "std_T_field_K": 0.06870300318791984,
+          "design_fill": 0.8,
+          "full_field_vf": 0.5007243614182234
+        },
+        {
+          "mean_K": 300.1060803249277,
+          "std_K": 0.00365019654438697,
+          "range_K": 0.011321936325487059,
+          "max_K": 300.11002399291306,
+          "min_K": 300.09870205658757,
+          "excess_K": 0.10608032492768871,
+          "T_max_field_K": 300.1258993774147,
+          "std_T_field_K": 0.03763136679500883,
+          "design_fill": 1.0,
+          "full_field_vf": 0.5859702630575677
+        }
+      ],
+      "target_response": [
+        {
+          "target_K": 300.0,
+          "best_design_fill": 1.0,
+          "best_rmse_K": 0.10614310750857386,
+          "rmse_at_empty_K": 65.31358515843665,
+          "rmse_at_full_K": 0.10614310750857386,
+          "argmin_is_empty": false,
+          "argmin_is_full": true
+        },
+        {
+          "target_K": 305.0,
+          "best_design_fill": 0.3,
+          "best_rmse_K": 1.4914832044799098,
+          "rmse_at_empty_K": 60.31358523879188,
+          "rmse_at_full_K": 4.893921036346489,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 310.0,
+          "best_design_fill": 0.2,
+          "best_rmse_K": 0.44763928611068143,
+          "rmse_at_empty_K": 55.31358533367431,
+          "rmse_at_full_K": 9.893920348411836,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 315.0,
+          "best_design_fill": 0.2,
+          "best_rmse_K": 4.55245152822095,
+          "rmse_at_empty_K": 50.31358544741496,
+          "rmse_at_full_K": 14.89392012236674,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 320.0,
+          "best_design_fill": 0.15,
+          "best_rmse_K": 0.2309832274707755,
+          "rmse_at_empty_K": 45.31358558625639,
+          "rmse_at_full_K": 19.89392000994686,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 330.0,
+          "best_design_fill": 0.1,
+          "best_rmse_K": 9.208758715091419,
+          "rmse_at_empty_K": 35.3135859818894,
+          "rmse_at_full_K": 29.8939198979259,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 340.0,
+          "best_design_fill": 0.1,
+          "best_rmse_K": 0.7913119627627928,
+          "rmse_at_empty_K": 25.313586690107915,
+          "rmse_at_full_K": 39.893919842064356,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 350.0,
+          "best_design_fill": 0.05,
+          "best_rmse_K": 10.263890411686297,
+          "rmse_at_empty_K": 15.313588323280774,
+          "rmse_at_full_K": 49.893919808594944,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 360.0,
+          "best_design_fill": 0.05,
+          "best_rmse_K": 0.26411576054839575,
+          "rmse_at_empty_K": 5.313596103603856,
+          "rmse_at_full_K": 59.89391978630176,
+          "argmin_is_empty": false,
+          "argmin_is_full": false
+        },
+        {
+          "target_K": 380.0,
+          "best_design_fill": 0.0,
+          "best_rmse_K": 14.686420121556502,
+          "rmse_at_empty_K": 14.686420121556502,
+          "rmse_at_full_K": 79.89391975845747,
+          "argmin_is_empty": true,
+          "argmin_is_full": false
+        }
+      ],
+      "summary": {
+        "J_excess": {
+          "values_K": [
+            65.31358418913436,
+            60.26388446240679,
+            39.20875312251803,
+            20.230799971540023,
+            10.447556601366841,
+            3.5085381925149477,
+            1.534004379631483,
+            0.79843597262402,
+            0.36962611294001135,
+            0.20163128107998318,
+            0.10608032492768871
+          ],
+          "argmin_design_fill": 1.0,
+          "dynamic_range_K": 65.20750386420667,
+          "monotone_decreasing": true,
+          "well_posed_with_cap": true
+        },
+        "J_uniformity": {
+          "values_K": [
+            0.011252431533740753,
+            0.011051039332815734,
+            0.010148954948195453,
+            0.009199158110427801,
+            0.008603432026980561,
+            0.007989121295936107,
+            0.00753256948293909,
+            0.007004593214267167,
+            0.006031448372246101,
+            0.004961188446008104,
+            0.00365019654438697
+          ],
+          "argmin_design_fill": 1.0,
+          "dynamic_range_K": 0.007602234989353783,
+          "monotone": true,
+          "discriminates": false
+        },
+        "J_target_rmse": {
+          "values_at_first_target_K": [
+            65.31358515843665,
+            60.26388547566266,
+            39.20875443601663,
+            20.23080206301702,
+            10.447560143775508,
+            3.5085472883224957,
+            1.5340228734707924,
+            0.7984666973056309,
+            0.36967531935011444,
+            0.20169230749027586,
+            0.10614310750857386
+          ],
+          "argmin_design_fill": 1.0,
+          "dynamic_range_K": 65.20744205092808,
+          "argmin_is_empty": false
+        }
+      },
+      "gradient_sign_at_empty": [
+        {
+          "objective": "rmse",
+          "mean_dJ_drho": -1.1764838335381809e-10,
+          "frac_positive": 0.0,
+          "min_dJ_drho": -5.618896037808892e-10,
+          "max_dJ_drho": -4.6726910786976374e-11,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "std",
+          "mean_dJ_drho": -4.6378336798302174e-15,
+          "frac_positive": 0.5044722719141324,
+          "min_dJ_drho": -3.630312717962178e-13,
+          "max_dJ_drho": 1.000175718797889e-12,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "mean",
+          "mean_dJ_drho": -1.176483843007871e-10,
+          "frac_positive": 0.0,
+          "min_dJ_drho": -5.618897844331929e-10,
+          "max_dJ_drho": -4.6726912954345826e-11,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        }
+      ],
+      "gradient_sign_at_cap": [
+        {
+          "objective": "rmse",
+          "mean_dJ_drho": -0.0063290976960098675,
+          "frac_positive": 0.0,
+          "min_dJ_drho": -0.06601958483384908,
+          "max_dJ_drho": -7.869932297071088e-05,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "std",
+          "mean_dJ_drho": -4.715362757791386e-06,
+          "frac_positive": 0.5617173524150268,
+          "min_dJ_drho": -0.0011206588183910648,
+          "max_dJ_drho": 0.00509789222040615,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        },
+        {
+          "objective": "mean",
+          "mean_dJ_drho": -0.006329208007666384,
+          "frac_positive": 0.0,
+          "min_dJ_drho": -0.06605520038658627,
+          "max_dJ_drho": -7.871396879140626e-05,
+          "interpretation": "positive => adding material at the lower bound INCREASES J, so the optimiser is pushed to delete material"
+        }
+      ],
+      "constraint_audit": {
+        "constraint_form": "g(V) = V - cap <= 0  (UPPER BOUND, not equality)",
+        "code_path": "topology/optimizer.py: g_vol = vol - s.volume_fraction; MMA satisfies g<=0; SolidSearch rejects any move that would exceed the cap",
+        "cap": 0.45,
+        "cap_active_at_unconstrained_optimum": true,
+        "cap_active_means": "cap_active=True => the objective keeps improving with material, so the optimum sits ON the cap (a normal, non-degenerate constrained optimum)",
+        "lower_bound_is_optimum": false,
+        "degradation_if_lower_bound_optimal": null,
+        "eval_surface_editable": false,
+        "eval_surface_adjacent_to_design": true,
+        "eval_surface_adjacency_note": "v1: the eval line sits inside the void gap and is NOT adjacent to the design domain, so no design change can act on it directly. v2: it is the chip top face, i.e. the boundary of the design domain; material attached there changes it.",
+        "eval_surface_in_design": 0,
+        "volume_sweep_design_fill": [
+          0.0,
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.65,
+          0.8,
+          1.0
+        ],
+        "volume_sweep_excess_K": [
+          65.31358418913436,
+          60.26388446240679,
+          39.20875312251803,
+          20.230799971540023,
+          10.447556601366841,
+          3.5085381925149477,
+          1.534004379631483,
+          0.79843597262402,
+          0.36962611294001135,
+          0.20163128107998318,
+          0.10608032492768871
+        ]
+      }
+    }
+  },
+  "wall_time_s": 3.979328399989754,
+  "conclusion": {
+    "J_target_rmse": "Not a design objective. RMSE^2 = std^2 + (mean-target)^2, so the optimum is the design whose mean temperature happens to EQUAL the target. Changing target_T moves the optimum through every possible volume fraction: target above the as-built temperature rewards deleting material, target below it rewards filling the domain. The 'objective' therefore encodes a desired operating point, not an engineering preference, and its unconstrained optimum is degenerate (V=0).",
+    "J_uniformity": "Valid but weak as a primary objective: it measures spread only and is blind to the absolute temperature level (a uniformly hot part scores perfectly). Its dynamic range over the whole design space is the discriminator: use it as a SECONDARY metric.",
+    "J_excess": "Physically meaningful and monotone: it is the excess chip temperature = R_th * Q. Minimising it is equivalent to minimising thermal resistance. Alone it drives V to the upper bound, so it must be paired with a volume cap; that yields a normal constrained topology-optimisation problem.",
+    "case_v1_41x29": {
+      "J_target_argmin_fill": 0.0,
+      "J_target_argmin_is_empty": true,
+      "J_uniformity_argmin_fill": 0.0,
+      "J_uniformity_dynamic_range_K": 0.6250742368442728,
+      "J_excess_argmin_fill": 0.0,
+      "J_excess_dynamic_range_K": 2.216668845276331,
+      "cap_active": false,
+      "lower_bound_optimal": true,
+      "eval_surface_editable": false,
+      "eval_surface_adjacent_to_design": false
+    },
+    "case_v2_61x43": {
+      "J_target_argmin_fill": 1.0,
+      "J_target_argmin_is_empty": false,
+      "J_uniformity_argmin_fill": 1.0,
+      "J_uniformity_dynamic_range_K": 0.007602234989353783,
+      "J_excess_argmin_fill": 1.0,
+      "J_excess_dynamic_range_K": 65.20750386420667,
+      "cap_active": true,
+      "lower_bound_optimal": false,
+      "eval_surface_editable": false,
+      "eval_surface_adjacent_to_design": true
+    }
+  },
+  "v2_cap": 0.15,
+  "v1_cap": 0.45,
+  "headroom": {
+    "contrasts": {
+      "100": {
+        "k_solid_W_mK": 20.0,
+        "k_ratio": 100.0,
+        "rows": [
+          {
+            "design": "fins_1",
+            "mean_K": 324.15772765025145,
+            "std_K": 0.6040363346644755,
+            "range_K": 2.223625340884098,
+            "max_K": 324.68810369017814,
+            "min_K": 322.46447834929404,
+            "excess_K": 24.157727650251445,
+            "T_max_field_K": 324.72892536422376,
+            "std_T_field_K": 8.137307752577893,
+            "design_fill": 0.023255813953488372
+          },
+          {
+            "design": "fins_2",
+            "mean_K": 314.5402980214625,
+            "std_K": 0.2848452176557862,
+            "range_K": 0.9585165260188546,
+            "max_K": 314.80978317060095,
+            "min_K": 313.8512666445821,
+            "excess_K": 14.54029802146249,
+            "T_max_field_K": 314.83421222583706,
+            "std_T_field_K": 4.8898096940452245,
+            "design_fill": 0.046511627906976744
+          },
+          {
+            "design": "fins_3",
+            "mean_K": 310.3002924846774,
+            "std_K": 0.15609422070675552,
+            "range_K": 0.541856047411045,
+            "max_K": 310.4326159300609,
+            "min_K": 309.89075988264983,
+            "excess_K": 10.300292484677414,
+            "T_max_field_K": 310.50187736538635,
+            "std_T_field_K": 3.473058004518696,
+            "design_fill": 0.06976744186046512
+          },
+          {
+            "design": "fins_4",
+            "mean_K": 307.9844831832426,
+            "std_K": 0.1085291534049428,
+            "range_K": 0.41524292411997976,
+            "max_K": 308.11376228658963,
+            "min_K": 307.69851936246965,
+            "excess_K": 7.984483183242617,
+            "T_max_field_K": 308.1841052455253,
+            "std_T_field_K": 2.6985541441404695,
+            "design_fill": 0.09302325581395349
+          },
+          {
+            "design": "fins_6",
+            "mean_K": 305.50683067366475,
+            "std_K": 0.06146649397507919,
+            "range_K": 0.23022702875334744,
+            "max_K": 305.5732626133806,
+            "min_K": 305.3430355846273,
+            "excess_K": 5.506830673664751,
+            "T_max_field_K": 305.6865651306491,
+            "std_T_field_K": 1.8716692031184035,
+            "design_fill": 0.13953488372093023
+          },
+          {
+            "design": "empty",
+            "mean_K": 365.38055351192196,
+            "std_K": 0.09975224963284642,
+            "range_K": 0.31241636679845897,
+            "max_K": 365.4907659318543,
+            "min_K": 365.17834956505584,
+            "excess_K": 65.38055351192196,
+            "T_max_field_K": 365.5726548918839,
+            "std_T_field_K": 22.03575994099815,
+            "design_fill": 0.0
+          },
+          {
+            "design": "uniform_grey",
+            "mean_K": 352.371826669483,
+            "std_K": 0.09473889389490406,
+            "range_K": 0.2968737220916182,
+            "max_K": 352.47608129552737,
+            "min_K": 352.17920757343575,
+            "excess_K": 52.37182666948303,
+            "T_max_field_K": 352.5646832226025,
+            "std_T_field_K": 17.600154481744642,
+            "design_fill": 0.15
+          }
+        ],
+        "headroom_K": 18.650896976586694,
+        "best_fin_plan": "fins_6",
+        "empty_excess_K": 65.38055351192196,
+        "connectivity_gain_K": 59.87372283825721,
+        "max_abs_dJ_drho": 0.09447953152517699,
+        "median_abs_dJ_drho": 9.377922585768551e-14
+      },
+      "300": {
+        "k_solid_W_mK": 60.0,
+        "k_ratio": 300.0,
+        "rows": [
+          {
+            "design": "fins_1",
+            "mean_K": 310.6129340064974,
+            "std_K": 0.26658668477744374,
+            "range_K": 0.9844851699787682,
+            "max_K": 310.86297739522485,
+            "min_K": 309.8784922252461,
+            "excess_K": 10.612934006497426,
+            "T_max_field_K": 310.87090840579333,
+            "std_T_field_K": 3.5744615757186997,
+            "design_fill": 0.023255813953488372
+          },
+          {
+            "design": "fins_2",
+            "mean_K": 305.6463573782878,
+            "std_K": 0.10625798304615046,
+            "range_K": 0.3586116071147103,
+            "max_K": 305.7459728438154,
+            "min_K": 305.3873612367007,
+            "excess_K": 5.646357378287803,
+            "T_max_field_K": 305.7508921692501,
+            "std_T_field_K": 1.8983948357062534,
+            "design_fill": 0.046511627906976744
+          },
+          {
+            "design": "fins_3",
+            "mean_K": 303.8114867818135,
+            "std_K": 0.055223278830458036,
+            "range_K": 0.1921212053547947,
+            "max_K": 303.85839309275025,
+            "min_K": 303.66627188739545,
+            "excess_K": 3.811486781813528,
+            "T_max_field_K": 303.8792046050527,
+            "std_T_field_K": 1.2848531967908874,
+            "design_fill": 0.06976744186046512
+          },
+          {
+            "design": "fins_4",
+            "mean_K": 302.87951020266075,
+            "std_K": 0.03719997545395035,
+            "range_K": 0.14219192583317408,
+            "max_K": 302.92352172032616,
+            "min_K": 302.781329794493,
+            "excess_K": 2.8795102026607537,
+            "T_max_field_K": 302.9464321032199,
+            "std_T_field_K": 0.9729934434422448,
+            "design_fill": 0.09302325581395349
+          },
+          {
+            "design": "fins_6",
+            "mean_K": 301.93316863325185,
+            "std_K": 0.020299983187184942,
+            "range_K": 0.07615551121494946,
+            "max_K": 301.9552891168674,
+            "min_K": 301.87913360565244,
+            "excess_K": 1.933168633251853,
+            "T_max_field_K": 301.99290981230604,
+            "std_T_field_K": 0.6569767752572956,
+            "design_fill": 0.13953488372093023
+          },
+          {
+            "design": "empty",
+            "mean_K": 365.3304745689387,
+            "std_K": 0.03362924014765459,
+            "range_K": 0.10533152421152181,
+            "max_K": 365.36763422453004,
+            "min_K": 365.2623027003185,
+            "excess_K": 65.33047456893871,
+            "T_max_field_K": 365.39489181941997,
+            "std_T_field_K": 22.019049261352738,
+            "design_fill": 0.0
+          },
+          {
+            "design": "uniform_grey",
+            "mean_K": 337.40365165054044,
+            "std_K": 0.03000234974861452,
+            "range_K": 0.09401420554445394,
+            "max_K": 337.43651676500406,
+            "min_K": 337.3425025594596,
+            "excess_K": 37.40365165054044,
+            "T_max_field_K": 337.4686511024169,
+            "std_T_field_K": 12.513310051328409,
+            "design_fill": 0.15
+          }
+        ],
+        "headroom_K": 8.679765373245573,
+        "best_fin_plan": "fins_6",
+        "empty_excess_K": 65.33047456893871,
+        "connectivity_gain_K": 63.39730593568686,
+        "max_abs_dJ_drho": 0.03489853540665144,
+        "median_abs_dJ_drho": 3.478130009612612e-14
+      },
+      "900": {
+        "k_solid_W_mK": 180.0,
+        "k_ratio": 900.0,
+        "rows": [
+          {
+            "design": "fins_1",
+            "mean_K": 303.9576080930846,
+            "std_K": 0.09958302104523344,
+            "range_K": 0.36880973080207013,
+            "max_K": 304.0538209022769,
+            "min_K": 303.68501117147486,
+            "excess_K": 3.957608093084616,
+            "T_max_field_K": 304.0551925355264,
+            "std_T_field_K": 1.3328770927626206,
+            "design_fill": 0.023255813953488372
+          },
+          {
+            "design": "fins_2",
+            "mean_K": 301.99181009143354,
+            "std_K": 0.036948546919187614,
+            "range_K": 0.12482382209208254,
+            "max_K": 302.0263368447141,
+            "min_K": 301.901513022622,
+            "excess_K": 1.9918100914335355,
+            "T_max_field_K": 302.02755421013387,
+            "std_T_field_K": 0.6696234081866043,
+            "design_fill": 0.046511627906976744
+          },
+          {
+            "design": "fins_3",
+            "mean_K": 301.31899783323627,
+            "std_K": 0.01880938369878186,
+            "range_K": 0.06550289901991846,
+            "max_K": 301.33502681424613,
+            "min_K": 301.2695239152262,
+            "excess_K": 1.318997833236267,
+            "T_max_field_K": 301.3416296392072,
+            "std_T_field_K": 0.4445986702084313,
+            "design_fill": 0.06976744186046512
+          },
+          {
+            "design": "fins_4",
+            "mean_K": 300.9868381325827,
+            "std_K": 0.01252077318069728,
+            "range_K": 0.04781231818077458,
+            "max_K": 301.0016100460489,
+            "min_K": 300.9537977278681,
+            "excess_K": 0.9868381325827045,
+            "T_max_field_K": 301.00918166208413,
+            "std_T_field_K": 0.33343152360092765,
+            "design_fill": 0.09302325581395349
+          },
+          {
+            "design": "fins_6",
+            "mean_K": 300.6560387871754,
+            "std_K": 0.0067416654199658685,
+            "range_K": 0.025277791685255124,
+            "max_K": 300.66340246068444,
+            "min_K": 300.6381246689992,
+            "excess_K": 0.6560387871754187,
+            "T_max_field_K": 300.6759243750354,
+            "std_T_field_K": 0.2229441617806845,
+            "design_fill": 0.13953488372093023
+          },
+          {
+            "design": "empty",
+            "mean_K": 365.31358418913436,
+            "std_K": 0.011252431533740753,
+            "range_K": 0.03524504015956609,
+            "max_K": 365.32601835127275,
+            "min_K": 365.2907733111132,
+            "excess_K": 65.31358418913436,
+            "T_max_field_K": 365.33509980191366,
+            "std_T_field_K": 22.013458316787098,
+            "design_fill": 0.0
+          },
+          {
+            "design": "uniform_grey",
+            "mean_K": 320.23079997154,
+            "std_K": 0.009199158110427801,
+            "range_K": 0.028771988204596255,
+            "max_K": 320.24082650351465,
+            "min_K": 320.21205451531006,
+            "excess_K": 20.230799971540023,
+            "T_max_field_K": 320.25265099556316,
+            "std_T_field_K": 6.719970738761912,
+            "design_fill": 0.15
+          }
+        ],
+        "headroom_K": 3.3015693059091973,
+        "best_fin_plan": "fins_6",
+        "empty_excess_K": 65.31358418913436,
+        "connectivity_gain_K": 64.65754540195894,
+        "max_abs_dJ_drho": 0.012056226886084983,
+        "median_abs_dJ_drho": 1.2033396547226415e-14
+      }
+    },
+    "interpretation": "connectivity_gain = what you get by creating ANY path; headroom = what is left for layout optimisation afterwards. With a 900:1 contrast and a straight source-to-sink path the headroom collapses to a fraction of a kelvin, so the objective is a connectivity indicator, not a layout objective. Lower contrast (or lateral spreading) restores headroom."
+  }
+}

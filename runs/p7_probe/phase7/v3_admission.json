@@ -1,0 +1,132 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "admission_version": "phase7_v3_admission_v1",
+  "criteria_definitions": {
+    "C1": {
+      "name": "layout headroom far above evaluation noise",
+      "rule": "layout_gain_K > 5 x numerical_uncertainty_K",
+      "frozen": true
+    },
+    "C2": {
+      "name": "optimal structure is not a simple rule-generated layout",
+      "rule": "J_best_rule - J_best_optimiser > 5 K",
+      "frozen": true
+    },
+    "C3": {
+      "name": "objective has non-zero gradient on most design nodes",
+      "rule": "median|dJ/drho| / max|dJ/drho| > 1e-3",
+      "frozen": true
+    },
+    "C4": {
+      "name": "the optimal layout depends on the load case",
+      "rule": ">= 2 cases with materially different optimal layouts",
+      "frozen": true
+    },
+    "C5": {
+      "name": "one evaluation is expensive enough to amortise a policy",
+      "rule": "PDE time > 1 s AND PDE budget > 1e3",
+      "frozen": true
+    }
+  },
+  "criteria_results": {
+    "C1": {
+      "status": "PASS",
+      "value": {
+        "layout_gain_K": 0.38306411153928366,
+        "uncertainty_K": 0.009128214906739263,
+        "ratio": 41.964843669102436
+      },
+      "threshold": 5.0,
+      "evidence": "v3_layout.json / pair_uncertainty"
+    },
+    "C2": {
+      "status": "FAIL",
+      "value": {
+        "best_rule_K": 5.4426263759633,
+        "best_optimiser_K": 5.058396686500487,
+        "difference_K": 0.38422968946281344,
+        "difference_relative": 0.07059637441947463
+      },
+      "threshold_K": 5.0,
+      "scale_note": "the 5 K threshold was frozen on the v2 scale (J ~ 300 K); on v3 (J ~ 7-12 K) 5 K is almost the whole objective, so the relative value is reported alongside and is NOT used to pass C2",
+      "evidence": "v3_benchmark.json"
+    },
+    "C3": {
+      "status": "FAIL",
+      "value": {
+        "median_abs_sensitivity": 7.378291715783232e-14,
+        "max_abs_sensitivity": 0.1279546574896875,
+        "ratio": 5.766333059332275e-13,
+        "frac_below_1pct_of_max": 0.7877984084880637
+      },
+      "threshold": 0.001,
+      "evidence": "v3_conditions.json / sensitivity_profile"
+    },
+    "C4": {
+      "status": "FAIL",
+      "value": {
+        "max_cross_case_penalty_K": 0.04646664070190809,
+        "relative_penalty": 0.007778969135486124,
+        "statistically_distinct": true,
+        "practically_distinct": false,
+        "max_hamming_fraction": 0.015915119363395226
+      },
+      "rule": "cross-case penalty must be > 2 sigma AND > 2 % of J",
+      "evidence": "v3_conditions.json"
+    },
+    "C5": {
+      "status": "FAIL",
+      "value": {
+        "seconds_per_solve": 0.014224266711001595,
+        "grid_nodes": 9801,
+        "grid": "121x81",
+        "typical_pde_budget": 195.0
+      },
+      "threshold": {
+        "seconds": 1.0,
+        "budget": 1000.0
+      },
+      "evidence": "measured on the evaluation grid"
+    }
+  },
+  "n_pass": 1,
+  "n_fail": 4,
+  "passed": [
+    "C1"
+  ],
+  "failed": [
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "overall": "PARTIAL",
+  "sac_authorised": false,
+  "action_space": {
+    "cma_es_best_K": 5.058396686500487,
+    "best_overall_K": 5.058396686500487,
+    "gap_to_best_K": 0.0,
+    "dimension": 24,
+    "verdict": "PASS - the 24-D RBF action space reaches the best known design, so representational power is NOT the bottleneck"
+  },
+  "reward_source": {
+    "env_class": "SolidTopOptEnv",
+    "reward_from_final_binary": true,
+    "status": "PASS",
+    "note": "SolidTopOptEnv binarises, repairs connectivity and solves the PDE on the 0/1 field before computing the reward. TopOptEnv rewards the grey continuous field and would be an automatic FAIL."
+  },
+  "train_eval_consistency": {
+    "training_geometry": "build_geometry(cfg.geometry) -> v1 demo_2d",
+    "evaluation_geometry": "demo_2d_v3_dual_die",
+    "evaluation_model": "heat_fv_v3_dual_die+thermoelastic_cst_v1",
+    "status": "FAIL",
+    "note": "solver_from_config() still builds the v1 geometry, and the v3 case is not wired into any env; training and evaluation are therefore different physical problems. Wiring v3 into the env is a prerequisite for C1-C4 to even be measurable during training."
+  },
+  "what_would_change_the_verdict": [
+    "C1: a physical change that makes layout matter more (more independent heat sources, lower k_ratio between solid and void, a thicker/longer conductive path) — NOT a threshold relaxation",
+    "C3: a design domain that is thermally active everywhere; today ~80 % of design nodes have |dJ/drho| below 1 % of the maximum, so the discrete sensitivity is numerically flat and any policy has almost nothing to learn from",
+    "C4: load cases whose optimal layouts genuinely differ; the current 4x power-ratio sweep changes the optimum by 0.06 K (0.8 %)",
+    "C5: a 3-D or COMSOL-backed evaluation; the 2-D FV solve is ~10 ms"
+  ],
+  "note": "No training was started. This file is a gate, not a launch. DEMO / NOT OFFICIAL."
+}

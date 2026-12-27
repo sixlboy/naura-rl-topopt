@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最终结构 v9_sac_s2 — 交互式三维查看器</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --fg:#e6edf3; --dim:#8b949e; --acc:#f0883e; --acc2:#58a6ff; --acc3:#3fb950; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--fg); height:100vh; display:flex; flex-direction:column; overflow:hidden; }
+  header { padding:10px 16px; border-bottom:1px solid var(--border); background:var(--panel); display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  header h1 { font-size:15px; font-weight:600; }
+  header .sub { font-size:11px; color:var(--dim); }
+  .badge { padding:2px 10px; border-radius:20px; font-size:10px; font-weight:600; background:rgba(240,136,62,.15); color:var(--acc); border:1px solid rgba(240,136,62,.4); }
+  #wrap { flex:1; position:relative; }
+  canvas { display:block; }
+  .left { position:absolute; top:10px; left:10px; display:flex; flex-direction:column; gap:6px; z-index:10; width:200px; }
+  .left button { background:var(--panel); color:var(--fg); border:1px solid var(--border); border-radius:7px; padding:6px 10px; cursor:pointer; font-size:11px; text-align:left; }
+  .left button:hover { border-color:var(--acc); }
+  .left button.active { background:rgba(240,136,62,.15); border-color:var(--acc); color:var(--acc); }
+  .left label { font-size:10px; color:var(--dim); margin-top:6px; }
+  .left input[type=range] { width:100%; }
+  .info { position:absolute; bottom:10px; left:10px; background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:10px 14px; font-size:11px; line-height:1.6; color:var(--dim); z-index:10; max-width:320px; }
+  .info b { color:var(--fg); }
+  .hint { position:absolute; top:10px; right:10px; font-size:10px; color:var(--dim); z-index:10; text-align:right; }
+  .legend { position:absolute; bottom:10px; right:10px; background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:8px 12px; font-size:10px; color:var(--dim); z-index:10; line-height:1.7; }
+  .dot { display:inline-block; width:9px; height:9px; border-radius:2px; margin-right:5px; vertical-align:middle; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>最终结构 v9_sac_s2 · 交互式三维查看器</h1>
+    <span class="badge">TRANSIENT-SAFE</span>
+    <span class="sub">8×8×15 mm · 钨 · 100 V · band1 649.53 W · T_peak 3142.8 K</span>
+  </header>
+  <div id="wrap">
+    <div class="left">
+      <button id="btnSolid" class="active">实体渲染</button>
+      <button id="btnWire">线框</button>
+      <button id="btnTemp">温度场着色</button>
+      <button id="btnElec">显示电极</button>
+      <label>透明度</label>
+      <input type="range" id="opacity" min="0.1" max="1" step="0.05" value="1">
+      <label>剖切平面 X <span id="cutXv">off</span></label>
+      <input type="range" id="cutX" min="0" max="80" step="1" value="80">
+      <label>剖切平面 Y <span id="cutYv">off</span></label>
+      <input type="range" id="cutY" min="0" max="80" step="1" value="80">
+      <label>剖切平面 Z <span id="cutZv">off</span></label>
+      <input type="range" id="cutZ" min="0" max="150" step="1" value="150">
+      <button id="btnReset">重置视角</button>
+    </div>
+    <div class="hint">左键旋转 · 滚轮缩放 · 右键平移<br>剖切平面拖动到非端点即激活</div>
+    <div class="info" id="info">加载中…</div>
+    <div class="legend">
+      <div><span class="dot" style="background:#f0883e"></span>钨结构（实体）</div>
+      <div><span class="dot" style="background:#3fb950"></span>固定电极 (r=1 mm)</div>
+      <div><span class="dot" style="background:#58a6ff"></span>温度场（蓝→黄）</div>
+    </div>
+  </div>
+
+  <script type="importmap">
+  { "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    const wrap = document.getElementById('wrap');
+    const info = document.getElementById('info');
+    const data = await (await fetch('viewer_data.json')).json();
+    const [nx, ny, nz] = data.grid;
+    const n = data.x.length;
+    info.innerHTML = `表面体素 <b>${n.toLocaleString()}</b> · 网格 <b>${nx}×${ny}×${nz}</b><br>物理尺寸 <b>8 × 8 × 15 mm</b>（0.1 mm/体素）<br>材料 <b>纯钨</b> · 体积 <b>294.52 mm³</b>（等体积）`;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0d1117);
+    const camera = new THREE.PerspectiveCamera(50, wrap.clientWidth/wrap.clientHeight, 0.01, 100);
+    camera.position.set(1.6, 1.2, 2.2);
+    const renderer = new THREE.WebGLRenderer({ antialias:true });
+    renderer.setSize(wrap.clientWidth, wrap.clientHeight);
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    wrap.appendChild(renderer.domElement);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true; controls.target.set(0,0,0);
+
+    scene.add(new THREE.AmbientLight(0xffffff, 0.5));
+    const dl = new THREE.DirectionalLight(0xffffff, 1.6); dl.position.set(2,3,4); scene.add(dl);
+
+    const scale = 1/nz, cx = nx*scale/2, cy = ny*scale/2, cz = nz*scale/2;
+    const box = new THREE.BoxGeometry(1,1,1);
+    const M = new THREE.Matrix4();
+
+    // temperature colormap (blue->cyan->yellow->red)
+    function tempColor(tq) {  // tq in 0..255
+      const t = tq/255;
+      let r,g,b;
+      if (t < 0.5) { r=0; g=t*2; b=1; }
+      else { r=(t-0.5)*2; g=1; b=1-(t-0.5)*2; }
+      return new THREE.Color(r,g,b);
+    }
+
+    function makeMesh(colorMode, opacity) {
+      const mat = new THREE.MeshStandardMaterial({ color:0xf0883e, roughness:0.45, metalness:0.15, transparent:opacity<1, opacity });
+      const m = new THREE.InstancedMesh(box, mat, n);
+      const cols = [];
+      for (let i=0;i<n;i++) {
+        const x=data.x[i], y=data.y[i], z=data.z[i];
+        M.makeTranslation(x*scale-cx, y*scale-cy, z*scale-cz);
+        M.scale(new THREE.Vector3(scale,scale,scale));
+        m.setMatrixAt(i, M);
+        if (colorMode==='temp') { cols.push(tempColor(data.Tq[i])); }
+        else { cols.push(new THREE.Color(0xf0883e)); }
+      }
+      if (colorMode==='temp') {
+        const cattr = new THREE.InstancedBufferAttribute(new Float32Array(n*3), 3);
+        cols.forEach((c,idx)=>{ cattr.setXYZ(idx, c.r, c.g, c.b); });
+        m.instanceColor = cattr;
+        mat.color.set(0xffffff);
+      }
+      m.instanceMatrix.needsUpdate = true;
+      return m;
+    }
+
+    let mesh = makeMesh('solid', 1.0);
+    scene.add(mesh);
+
+    // electrode mesh (green)
+    const elecCount = data.elec.reduce((a,b)=>a+b,0);
+    const emat = new THREE.MeshStandardMaterial({ color:0x3fb950, roughness:0.4, metalness:0.1 });
+    const emesh = new THREE.InstancedMesh(box, emat, elecCount);
+    let ei=0;
+    for (let i=0;i<n;i++) if (data.elec[i]) {
+      M.makeTranslation(data.x[i]*scale-cx, data.y[i]*scale-cy, data.z[i]*scale-cz);
+      M.scale(new THREE.Vector3(scale*1.01,scale*1.01,scale*1.01));
+      emesh.setMatrixAt(ei++, M);
+    }
+    emesh.instanceMatrix.needsUpdate = true;
+    emesh.visible = false;
+    scene.add(emesh);
+
+    // clipping planes
+    let clipPlanes = [];
+    function updateClip() {
+      clipPlanes = [];
+      const cxv = +document.getElementById('cutX').value;
+      const cyv = +document.getElementById('cutY').value;
+      const czv = +document.getElementById('cutZ').value;
+      if (cxv < nx) clipPlanes.push(new THREE.Plane(new THREE.Vector3(-1,0,0), cxv*scale));
+      if (cyv < ny) clipPlanes.push(new THREE.Plane(new THREE.Vector3(0,-1,0), cyv*scale));
+      if (czv < nz) clipPlanes.push(new THREE.Plane(new THREE.Vector3(0,0,-1), czv*scale));
+      renderer.clippingPlanes = clipPlanes;
+      renderer.localClippingEnabled = true;
+      document.getElementById('cutXv').textContent = cxv<nx ? (cxv*0.1).toFixed(1)+'mm' : 'off';
+      document.getElementById('cutYv').textContent = cyv<ny ? (cyv*0.1).toFixed(1)+'mm' : 'off';
+      document.getElementById('cutZv').textContent = czv<nz ? (czv*0.1).toFixed(1)+'mm' : 'off';
+    }
+
+    function setMode(mode) {
+      scene.remove(mesh);
+      mesh = makeMesh(mode==='temp'?'temp':'solid', +document.getElementById('opacity').value);
+      scene.add(mesh);
+    }
+
+    document.getElementById('btnSolid').onclick = ()=>{ setMode('solid'); setActive('btnSolid'); };
+    document.getElementById('btnTemp').onclick = ()=>{ setMode('temp'); setActive('btnTemp'); };
+    document.getElementById('btnWire').onclick = ()=>{ setActive('btnWire'); mesh.material.wireframe = !mesh.material.wireframe; };
+    document.getElementById('btnElec').onclick = ()=>{ emesh.visible = !emesh.visible; };
+    document.getElementById('btnReset').onclick = ()=>{ controls.reset(); };
+    document.getElementById('opacity').oninput = (e)=>{ mesh.material.opacity = +e.target.value; mesh.material.transparent = +e.target.value<1; };
+    ['cutX','cutY','cutZ'].forEach(id=> document.getElementById(id).oninput = updateClip);
+    function setActive(id){ document.querySelectorAll('.left button').forEach(b=>b.classList.remove('active')); document.getElementById(id).classList.add('active'); }
+
+    // axes + scale bar
+    const axes = new THREE.AxesHelper(1.2); scene.add(axes);
+
+    function animate(){ requestAnimationFrame(animate); controls.update(); renderer.render(scene,camera); }
+    animate();
+    addEventListener('resize', ()=>{ camera.aspect = wrap.clientWidth/wrap.clientHeight; camera.updateProjectionMatrix(); renderer.setSize(wrap.clientWidth, wrap.clientHeight); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+=== 0.1mm fine-mesh steady solve ===
+  R=14.346 P_in=697.1 T_max=3123.9 band1=623.25 (277.3s)
+=== 0.1mm fine-mesh cold-start transient ===
+  peak_T=2371.1 @t=0.096s (402.5s)
+=== real FE thermoelastic + gravity ===
+  max_disp=0.061mm max_stress=2.83GPa
+=== geometry features ===
+  min_wall=0.400mm min_gap=0.200mm bottom_neck=14 cells
+
+wrote .\reports\v11_engineering.json

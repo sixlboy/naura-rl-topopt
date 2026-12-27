@@ -1,0 +1,315 @@
+{
+  "schema": "naura.search3d/1",
+  "provenance": "ACTUAL_LOW_COST_SEARCH / not official training",
+  "spec": {
+    "voltage_V": 100.0,
+    "T_limit_C": 3000.0,
+    "solve_h_mm": 0.5,
+    "design_h_mm": 0.1,
+    "official_cells_design_lattice": 296400,
+    "seed": 3,
+    "n_steps": 2,
+    "proposals_per_step": 1,
+    "move_kinds": [
+      "swap",
+      "redistribute"
+    ],
+    "n_rays": 16,
+    "diagnostic_power_W": 300.0,
+    "run_id": "search3d-demo"
+  },
+  "acceptance_rule": "A proposal is accepted only if (a) the move is legal (electrodes fixed, one 6-connected body, volume-neutral for swap/redistribute), (b) its SCREEN_ONLY cold resistance strictly exceeds the current one, and (c) a full 100 V coupled re-solve of the shortlisted candidate does not report OPEN_CIRCUIT.  The formal reward stays None while radiation and lifetime are UNVERIFIED.",
+  "initial": {
+    "shape": [
+      16,
+      16,
+      30
+    ],
+    "h_mm": 0.5,
+    "n_cells": 2400,
+    "volume_mm3": 300.00000000000006,
+    "geometry_hash": "sha256:60587d464545d045486464b8ce1d6169",
+    "n_components": 1,
+    "electrode_per_face": [
+      80,
+      80
+    ]
+  },
+  "final": {
+    "shape": [
+      16,
+      16,
+      30
+    ],
+    "h_mm": 0.5,
+    "n_cells": 2400,
+    "volume_mm3": 300.00000000000006,
+    "geometry_hash": "sha256:a3e932f6e15b15b47b5ce077dbe690f3",
+    "n_components": 1,
+    "electrode_per_face": [
+      80,
+      80
+    ]
+  },
+  "best": {
+    "step": 1,
+    "geometry_hash": "sha256:a3e932f6e15b15b47b5ce077dbe690f3",
+    "R_cold_Ohm": 4.070558117476091e-05,
+    "basis": "SCREEN_ONLY / isothermal electric PDE",
+    "volume_mm3": 300.00000000000006,
+    "n_cells": 2400,
+    "is_official_initial_shape": false
+  },
+  "best_feasible": null,
+  "totals": {
+    "n_steps": 2,
+    "n_accepted": 2,
+    "n_rejected": 0,
+    "n_pde_calls": 9,
+    "cumulative_cost_s": 1.6739720998629928,
+    "wall_clock_s": 1.6837448999285698,
+    "n_feasible_found": 0
+  },
+  "steps": [
+    {
+      "index": 0,
+      "move": {
+        "kind": "swap",
+        "description": "swap: moved 1 cell(s) (one-for-one)",
+        "n_removed": 1,
+        "n_added": 1,
+        "removed": [
+          [
+            4,
+            6,
+            25
+          ]
+        ],
+        "added": [
+          [
+            3,
+            11,
+            17
+          ]
+        ],
+        "n_cells_before": 2400,
+        "n_cells_after": 2400,
+        "n_components_after": 1,
+        "volume_neutral": true
+      },
+      "accepted": true,
+      "reason": "accepted: legal move, higher SCREEN_ONLY R, real 100 V re-solve did not open the circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / isothermal 300 K electric PDE",
+        "R_cold_Ohm": 4.0644995363672716e-05,
+        "P_isothermal_W": 246032750.41674322,
+        "n_cells": 2400,
+        "n_components": 1,
+        "electrode_per_face": [
+          80,
+          80
+        ],
+        "connectivity_ok": true,
+        "electrode_ok": true,
+        "seconds": 0.009139700094237924
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.0005823819852957173,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2910.442139116353,
+        "diag_T_mean_K": 2901.4092236932574,
+        "diag_P_band1_W": 283.51238575813744,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294524311274.0431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 0.8781256000511348,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 23347641.79550172,
+          "solve": "peak temperature reached 23347642 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "phase-9b radiation audit: 0-3 um escape area not converged on curved voxel surfaces",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "geometry_hash": "sha256:fa4c4d3cf8d4574c5572572187013f06",
+      "geometry_before_hash": "sha256:60587d464545d045486464b8ce1d6169",
+      "n_cells": 2400,
+      "seconds": 0.8872653001453727,
+      "n_pde": 3,
+      "cumulative_cost_s": 0.9051541999597102
+    },
+    {
+      "index": 1,
+      "move": {
+        "kind": "redistribute",
+        "description": "redistribute: moved 2 cell(s) (one-for-one)",
+        "n_removed": 2,
+        "n_added": 2,
+        "removed": [
+          [
+            11,
+            10,
+            26
+          ],
+          [
+            11,
+            10,
+            25
+          ]
+        ],
+        "added": [
+          [
+            12,
+            10,
+            26
+          ],
+          [
+            12,
+            10,
+            25
+          ]
+        ],
+        "n_cells_before": 2400,
+        "n_cells_after": 2400,
+        "n_components_after": 1,
+        "volume_neutral": true
+      },
+      "accepted": true,
+      "reason": "accepted: legal move, higher SCREEN_ONLY R, real 100 V re-solve did not open the circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / isothermal 300 K electric PDE",
+        "R_cold_Ohm": 4.070558117476091e-05,
+        "P_isothermal_W": 245666557.5432331,
+        "n_cells": 2400,
+        "n_components": 1,
+        "electrode_per_face": [
+          80,
+          80
+        ],
+        "connectivity_ok": true,
+        "electrode_ok": true,
+        "seconds": 0.008329600095748901
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.000582110196427232,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2906.6327997597627,
+        "diag_T_mean_K": 2895.7813615605646,
+        "diag_P_band1_W": 283.43165796335626,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294524311274.0431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 0.7514882998075336,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 23246035.075324785,
+          "solve": "peak temperature reached 23246035 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "phase-9b radiation audit: 0-3 um escape area not converged on curved voxel surfaces",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "geometry_hash": "sha256:a3e932f6e15b15b47b5ce077dbe690f3",
+      "geometry_before_hash": "sha256:fa4c4d3cf8d4574c5572572187013f06",
+      "n_cells": 2400,
+      "seconds": 0.7598178999032825,
+      "n_pde": 3,
+      "cumulative_cost_s": 1.6739720998629928
+    }
+  ]
+}

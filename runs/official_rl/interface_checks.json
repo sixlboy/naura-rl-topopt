@@ -1,0 +1,40 @@
+{
+  "env_reset": {
+    "ok": true
+  },
+  "env_steps": {
+    "ok": true,
+    "rewards": [
+      -0.0,
+      -0.0
+    ]
+  },
+  "history_write": {
+    "ok": true,
+    "path": "runs\\official_rl\\history.json",
+    "schema": "naura.history/2"
+  },
+  "networks": {
+    "status": "BLOCKED_NO_TORCH",
+    "torch_available": false
+  },
+  "interface_probe": {
+    "label": "INTERFACE_PROBE_NOT_TRAINING",
+    "masked_task_loss_delta": -0.76293559,
+    "loss_decreased": true,
+    "zero_mask_gradient_norm": 0.0,
+    "zero_mask_no_gradient": true,
+    "finite_difference_max_error": 0.0,
+    "gradient_check_passed": true,
+    "seconds": 0.0,
+    "note": "proves masked supervision and backprop interfaces; this is NOT a training run and NOT an RL result"
+  },
+  "sac": {
+    "status": "BLOCKED_NO_TORCH",
+    "params": null
+  },
+  "checkpoint_roundtrip": {
+    "ok": true
+  },
+  "training_status": "UNTRAINED -- no training was launched"
+}

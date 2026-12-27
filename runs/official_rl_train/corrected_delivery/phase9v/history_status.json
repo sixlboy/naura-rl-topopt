@@ -1,0 +1,33 @@
+{
+  "status": "OK",
+  "reason": "67 structures actually produced by the searcher animated (every history step, accepted and rejected, is a real evaluated design; none is interpolated)",
+  "label": "ACTUAL SAC TRAINING HISTORY",
+  "n_frames": 67,
+  "n_accepted_frames": 8,
+  "n_design_improvements": 198,
+  "n_steps_total": 2000,
+  "history_sampling": {
+    "stride": 20,
+    "policy": "1 in 20 geometry-changing REAL steps; omitted steps are NOT interpolated and remain in telemetry.jsonl"
+  },
+  "history": "runs\\official_rl_train\\sac_physics_s0_2000\\history.json",
+  "generated_frames": 67,
+  "artefacts": {
+    "mp4": {
+      "status": "OK",
+      "path": "runs\\official_rl_train\\corrected_delivery\\phase9v\\history.mp4",
+      "fps": 6,
+      "bytes": 527114,
+      "encoder": "PyAV 17.1.0 / libx264"
+    },
+    "gif": {
+      "status": "OK",
+      "path": "runs\\official_rl_train\\corrected_delivery\\phase9v\\history.gif",
+      "fps": 6,
+      "bytes": 4145280,
+      "encoder": "Pillow"
+    },
+    "metrics_csv": "runs\\official_rl_train\\corrected_delivery\\phase9v\\history_metrics.csv"
+  },
+  "what_would_unblock": []
+}

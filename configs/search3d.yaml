@@ -1,0 +1,31 @@
+# Phase-9s — first REAL three-dimensional topology search.
+#
+# This is a SMALL, low-cost search intended to exercise the actual 3-D physics
+# and the real history chain.  It is NOT SAC training, NOT a production run and
+# NOT a feasibility certificate.  Large searches are launched by the user
+# manually in PowerShell, never by an agent.
+#
+# No target morphology appears here: no helix, no meander, no wire width, no
+# pitch.  The search starts from the official solid billet and is only allowed
+# the generic material moves in official3d/moves3d.py.
+
+search3d:
+  seed: 7
+  steps: 8                  # small: a few real coupled solves
+  proposals_per_step: 2     # isothermal electric screens per step
+  move_kinds: [swap, redistribute]
+  n_rays: 32                # radiation ray count (diagnostic only)
+  diagnostic_power_W: 300.0 # NOT the official 100 V; labelled DIAGNOSTIC
+  run_id: "search3d-demo"
+
+budget:
+  # Measured on this machine: cold electric ~9 ms, coupled 100 V ~0.4 s,
+  # 300 W diagnostic ~0.37 s.  The default run is well under a minute.
+  max_steps_allowed: 40
+  note: "Large sweeps and SAC training are launched by the user, never by the agent."
+
+honesty:
+  formal_voltage_V: 100.0
+  T_limit_C: 3000.0
+  reward: "None while radiation and lifetime are UNVERIFIED"
+  equal_volume: "integer equality on the 0.1 mm design lattice, never the coarse solve grid"

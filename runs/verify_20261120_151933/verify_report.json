@@ -1,0 +1,6 @@
+{
+  "backend": "null",
+  "provenance": "DEMO / NOT OFFICIAL",
+  "status": "BLOCKED",
+  "reason": "COMSOL installed but MPh Python package missing. Fix: python -m pip install MPh JPype1 (user action)."
+}

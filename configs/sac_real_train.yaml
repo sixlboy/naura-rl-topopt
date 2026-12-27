@@ -1,0 +1,45 @@
+# ============================================================================
+# 下一阶段真实 SAC 训练配置（用户手动启动；本工程未代跑训练）
+# Phase-3 proposed config for the USER to launch manually AFTER installing
+# torch(cu128)+SB3 AND passing scripts/verify_rl_readiness.py.
+#
+# 所有几何/材料/边界/评分仍为 DEMO / NOT OFFICIAL。
+# 未取得官方赛题输入前，训练结果仅供方法学验证，不得作为正式成绩。
+# ============================================================================
+rl:
+  n_basis: 24              # RBF 低维参数化维度（16-32）
+  basis_kind: gaussian_rbf
+  episode_length: 20       # 每回合步数：20 PDE 步/回合
+  action_scale: 0.15
+  z_min: -1.0
+  z_max: 1.0
+  # 奖励权重（DEMO 启发式，未与官方评分对齐）
+  w_improvement: 10.0
+  w_volume: 5.0
+  w_stress: 5.0
+  eval_cost: 0.01
+  terminal_bonus: 2.0
+  stress_limit: 200000000.0   # 200 MPa，DEMO 占位，未高保真确认
+  volume_tol: 0.02
+  # ---- 正式训练预算（用户可覆盖 --timesteps）----
+  total_timesteps: 50000   # 真实训练步数；Codex 不自动启动
+  batch_size: 256
+  learning_rate: 0.0003
+  buffer_size: 200000
+  train_freq: 1
+  gradient_steps: 1
+  eval_freq: 5000
+  device: cuda             # 用户按 readiness 结果改成 cpu/cuda
+  seed: 0
+  checkpoint_every: 5000
+  tensorboard: true
+
+geometry:
+  nx: 41
+  ny: 29
+
+# 训练完成后，用该 checkpoint 做公平基准（SAC 行不再 UNTRAINED）：
+#   python -m naura_topopt benchmark --config configs/benchmark.yaml `
+#     --methods Original SIMP-MMA CMA-ES "Random Search" SAC "SAC+MMA" `
+#     --resume runs\rl_<时间戳>\checkpoints\model_final.zip
+provenance: "DEMO / NOT OFFICIAL"

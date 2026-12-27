@@ -1,0 +1,254 @@
+[
+  {
+    "id": 7,
+    "z": [
+      0.7626143454753798,
+      0.021413011087290545,
+      -0.3114085380753495,
+      0.9898346963218356,
+      -0.3681129092645996,
+      -0.6345752421468751,
+      0.7601962426081394,
+      0.624670796222508,
+      0.33577881114270247,
+      0.9168272635559038,
+      0.8514291544288375,
+      0.49649700660350815,
+      0.7214028190953554,
+      -0.505706519355785,
+      -0.7175068861979368,
+      0.3401236986298719,
+      0.42923707330950545,
+      -0.6658941424354556,
+      -0.20888545379024803,
+      0.8205115324321095,
+      0.12280153510044589,
+      0.15667182985254535,
+      -0.6117404542184128,
+      0.05204449723575033
+    ],
+    "rl_checkpoint": "",
+    "screening": {
+      "temperature_mean_K": 314.3236146928183,
+      "temperature_std_K": 0.02276372156883164,
+      "temperature_range_K": 0.07373022526354589,
+      "temperature_rmse_K": 5.676430951100132,
+      "target_T_K": 320.0,
+      "heat_input_W": 1.457142857142857
+    },
+    "trace": {
+      "mma_config": {
+        "p_k": 3.0,
+        "p_e": 3.0,
+        "volume_fraction": 0.45,
+        "filter_radius": 2.0,
+        "projection_beta": 4.0,
+        "projection_eta": 0.5,
+        "continuation": true,
+        "penalty_steps": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "beta_steps": [
+          1.0,
+          2.0,
+          4.0
+        ],
+        "max_iter": 40,
+        "move_limit": 0.2,
+        "mma_asymptote": 0.6,
+        "objective": "rmse",
+        "min_feature_cells": 2
+      },
+      "objective_before": 5.676430951100132,
+      "objective_after": 11.020647343748967
+    },
+    "comsol_result": {
+      "temperature_mean": null,
+      "temperature_std": null,
+      "temperature_range": null,
+      "temperature_rmse": null,
+      "max_stress": null,
+      "max_displacement": null,
+      "volume_fraction": null,
+      "solver_status": "failed",
+      "elapsed_seconds": 0.0,
+      "source_backend": "null",
+      "model_version": "n/a",
+      "data_validity": "invalid",
+      "artifact_paths": {},
+      "provenance": "DEMO / NOT OFFICIAL",
+      "notes": "BLOCKED: . No result fabricated."
+    },
+    "feasible": false
+  },
+  {
+    "id": 5,
+    "z": [
+      -0.31138004239174966,
+      -0.1394025361043334,
+      0.9321241615681404,
+      0.12446368445691403,
+      -0.4822708136581355,
+      -0.5166485718113101,
+      0.7762366413183597,
+      -0.5482611431653512,
+      -0.750890588329433,
+      -0.4233384859848448,
+      0.1722461296254656,
+      0.10818100434653566,
+      0.6194215518255555,
+      0.12095190401237166,
+      -0.423157571137579,
+      -0.1742073146382146,
+      0.6362419419418208,
+      0.253012924839507,
+      0.9181552853948844,
+      -0.26119117781663825,
+      0.10522302104257442,
+      0.18784840322633656,
+      0.69658241655012,
+      -0.7090529236269365
+    ],
+    "rl_checkpoint": "",
+    "screening": {
+      "temperature_mean_K": 302.77795266328314,
+      "temperature_std_K": 0.003963929597822015,
+      "temperature_range_K": 0.015911816612970142,
+      "temperature_rmse_K": 17.222047792897747,
+      "target_T_K": 320.0,
+      "heat_input_W": 1.457142857142857
+    },
+    "trace": {
+      "mma_config": {
+        "p_k": 3.0,
+        "p_e": 3.0,
+        "volume_fraction": 0.45,
+        "filter_radius": 2.0,
+        "projection_beta": 4.0,
+        "projection_eta": 0.5,
+        "continuation": true,
+        "penalty_steps": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "beta_steps": [
+          1.0,
+          2.0,
+          4.0
+        ],
+        "max_iter": 40,
+        "move_limit": 0.2,
+        "mma_asymptote": 0.6,
+        "objective": "rmse",
+        "min_feature_cells": 2
+      },
+      "objective_before": 17.222047792897747,
+      "objective_after": 10.932658798682887
+    },
+    "comsol_result": {
+      "temperature_mean": null,
+      "temperature_std": null,
+      "temperature_range": null,
+      "temperature_rmse": null,
+      "max_stress": null,
+      "max_displacement": null,
+      "volume_fraction": null,
+      "solver_status": "failed",
+      "elapsed_seconds": 0.0,
+      "source_backend": "null",
+      "model_version": "n/a",
+      "data_validity": "invalid",
+      "artifact_paths": {},
+      "provenance": "DEMO / NOT OFFICIAL",
+      "notes": "BLOCKED: . No result fabricated."
+    },
+    "feasible": false
+  },
+  {
+    "id": 0,
+    "z": [
+      0.2739233746429086,
+      -0.4604265724722594,
+      -0.9180529521276106,
+      -0.9669447289429418,
+      0.6265404784005448,
+      0.8255111545554434,
+      0.21327155153435973,
+      0.4589931219679968,
+      0.08724998293084574,
+      0.8701448475755365,
+      0.6317071082430643,
+      -0.9945229996597038,
+      0.7148085531751387,
+      -0.9328288493890713,
+      0.45931089285988813,
+      -0.648688758794882,
+      0.7263578446997732,
+      0.08292244049818343,
+      -0.40057621892523043,
+      -0.1546255576046831,
+      -0.9433606577090741,
+      -0.7514334470008721,
+      0.34124882938726064,
+      0.2943790231485002
+    ],
+    "rl_checkpoint": "",
+    "screening": {
+      "temperature_mean_K": 301.85685954362185,
+      "temperature_std_K": 0.06878999739387251,
+      "temperature_range_K": 0.2561111928069977,
+      "temperature_rmse_K": 18.143270865078556,
+      "target_T_K": 320.0,
+      "heat_input_W": 1.457142857142857
+    },
+    "trace": {
+      "mma_config": {
+        "p_k": 3.0,
+        "p_e": 3.0,
+        "volume_fraction": 0.45,
+        "filter_radius": 2.0,
+        "projection_beta": 4.0,
+        "projection_eta": 0.5,
+        "continuation": true,
+        "penalty_steps": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "beta_steps": [
+          1.0,
+          2.0,
+          4.0
+        ],
+        "max_iter": 40,
+        "move_limit": 0.2,
+        "mma_asymptote": 0.6,
+        "objective": "rmse",
+        "min_feature_cells": 2
+      },
+      "objective_before": 18.143270865078556,
+      "objective_after": 10.993646921428878
+    },
+    "comsol_result": {
+      "temperature_mean": null,
+      "temperature_std": null,
+      "temperature_range": null,
+      "temperature_rmse": null,
+      "max_stress": null,
+      "max_displacement": null,
+      "volume_fraction": null,
+      "solver_status": "failed",
+      "elapsed_seconds": 0.0,
+      "source_backend": "null",
+      "model_version": "n/a",
+      "data_validity": "invalid",
+      "artifact_paths": {},
+      "provenance": "DEMO / NOT OFFICIAL",
+      "notes": "BLOCKED: . No result fabricated."
+    },
+    "feasible": false
+  }
+]

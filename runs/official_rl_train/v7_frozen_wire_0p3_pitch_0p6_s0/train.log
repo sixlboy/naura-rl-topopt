@@ -1,0 +1,4 @@
+[16:16:58] START method=sac_b2_v3 seed=0 total_steps=200 device=auto
+[16:16:58] PBRS version=pbrs-v1-af699ceb4e logR=[-4.391473966422799,0.9645168938979699]
+[16:16:59] [FROZEN POLICY] loaded .\runs\current\best_model.pt -> LOADED n_updates=54; deterministic=True
+[16:16:59] INIT strategy=feasible candidate=wire_0p3_pitch_0p6 grading=UNVERIFIED

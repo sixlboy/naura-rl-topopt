@@ -1,0 +1,28 @@
+{
+  "history": [
+    {
+      "iter": 0,
+      "objective": 53.93112883600597,
+      "best_objective": 53.93112883600597,
+      "volume_fraction": 0.1919232307077169,
+      "exchanges": 2,
+      "design_solid_nodes": 205,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.22744829999282956
+    },
+    {
+      "iter": 1,
+      "objective": 53.925842391286416,
+      "best_objective": 53.925842391286416,
+      "volume_fraction": 0.1919232307077169,
+      "exchanges": 2,
+      "design_solid_nodes": 205,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.45455150003544986
+    }
+  ],
+  "algorithm": "BESO-inspired Bidirectional Discrete Search (thermal adjoint sensitivity)",
+  "provenance": "DEMO / NOT OFFICIAL"
+}

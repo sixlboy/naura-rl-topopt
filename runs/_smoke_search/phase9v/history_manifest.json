@@ -1,0 +1,106 @@
+{
+  "label": "ACTUAL OPTIMIZATION HISTORY",
+  "is_demo_morph": false,
+  "distinction": "every frame is a structure actually produced by the searcher; DEMO MORPH is a separate, interpolated visualisation and is never used here",
+  "schema": "naura.history/2",
+  "is_true_optimization_trajectory": true,
+  "history": "runs\\_smoke_search\\search3d\\history.json",
+  "provenance": {
+    "optimiser": "SCREENED_3D_LOCAL_SEARCH",
+    "run_id": "search3d-demo",
+    "voltage_V": 100.0,
+    "note": "ACTUAL real search on the official 3-D physics; no RL, no target shape.  Formal reward is None while radiation and lifetime are UNVERIFIED.",
+    "written_by": "naura_topopt.visualization.history.DesignHistoryRecorder"
+  },
+  "h_mm": 0.5,
+  "n_frames": 2,
+  "n_accepted": 2,
+  "best_feasible": null,
+  "fps": 4,
+  "interpolation": "none -- one frame per accepted step, no in-between shapes are generated",
+  "frames": [
+    {
+      "step": 0,
+      "accepted": 1,
+      "name": "step_0000_swap",
+      "n_cells": 2400,
+      "volume_mm3": 300.00000000000006,
+      "R_Ohm": 4.0644995363672716e-05,
+      "P_W": 246032750.41674322,
+      "T_max_K": 2910.442139116353,
+      "status": "OK",
+      "solver_status": "ABORTED_OVER_TEMPERATURE",
+      "accepted_flag": true,
+      "reward": null,
+      "geometry_hash": "sha256:fe740fcf654dc7329092d8985f709210",
+      "geometry_before_hash": "sha256:ba4cc6639d6d16a31acc4f47e6ec720c",
+      "overall_feasibility": "INFEASIBLE",
+      "mask_source": "history_masks/step_0000.npy",
+      "action": "swap: moved 1 cell(s) (one-for-one)",
+      "n_pde": 3,
+      "cumulative_cost_s": 0.9051541999597102,
+      "equal_volume_status": "VIOLATED",
+      "transient_thermal_status": "UNVERIFIED"
+    },
+    {
+      "step": 1,
+      "accepted": 2,
+      "name": "step_0001_redistribute",
+      "n_cells": 2400,
+      "volume_mm3": 300.00000000000006,
+      "R_Ohm": 4.070558117476091e-05,
+      "P_W": 245666557.5432331,
+      "T_max_K": 2906.6327997597627,
+      "status": "OK",
+      "solver_status": "ABORTED_OVER_TEMPERATURE",
+      "accepted_flag": true,
+      "reward": null,
+      "geometry_hash": "sha256:1874a0287f5b4d6259d3dd760987c8d2",
+      "geometry_before_hash": "sha256:fe740fcf654dc7329092d8985f709210",
+      "overall_feasibility": "INFEASIBLE",
+      "mask_source": "history_masks/step_0001.npy",
+      "action": "redistribute: moved 2 cell(s) (one-for-one)",
+      "n_pde": 3,
+      "cumulative_cost_s": 1.6739720998629928,
+      "equal_volume_status": "VIOLATED",
+      "transient_thermal_status": "UNVERIFIED"
+    }
+  ],
+  "panels": [
+    {
+      "key": "history_frame",
+      "path": "runs\\_smoke_search\\phase9v\\history_frames\\step_0000.png",
+      "status": "OK",
+      "note": "step 0 / accepted 1",
+      "structure": "step_0000_swap",
+      "step": 0,
+      "accepted": 1
+    },
+    {
+      "key": "history_frame",
+      "path": "runs\\_smoke_search\\phase9v\\history_frames\\step_0001.png",
+      "status": "OK",
+      "note": "step 1 / accepted 2",
+      "structure": "step_0001_redistribute",
+      "step": 1,
+      "accepted": 2
+    }
+  ],
+  "outputs": {
+    "mp4": {
+      "status": "OK",
+      "path": "runs\\_smoke_search\\phase9v\\history.mp4",
+      "fps": 4,
+      "bytes": 55729,
+      "encoder": "PyAV 17.1.0 / libx264"
+    },
+    "gif": {
+      "status": "OK",
+      "path": "runs\\_smoke_search\\phase9v\\history.gif",
+      "fps": 4,
+      "bytes": 86471,
+      "encoder": "Pillow"
+    },
+    "metrics_csv": "runs\\_smoke_search\\phase9v\\history_metrics.csv"
+  }
+}

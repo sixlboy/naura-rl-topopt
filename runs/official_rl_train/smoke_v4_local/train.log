@@ -1,0 +1,45 @@
+[10:24:01] START method=local_search seed=0 total_steps=4 device=cpu
+[10:24:02] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:24:03] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:24:03] step 0/4 stage=A_geometry_capability reward=-1.001 bestR=None updates=0 critic=None dt=0.82s
+[10:24:03] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:24:03] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:24:03] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:24:04] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:24:04] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None
+[10:24:59] START method=local_search seed=0 total_steps=4 device=cpu
+[10:24:59] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:25:09] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:25:09] step 0/4 stage=A_geometry_capability reward=-1.001 bestR=None updates=0 critic=None dt=0.83s
+[10:25:09] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:25:09] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:25:09] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:25:18] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:25:18] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None
+[10:37:44] START method=local_search seed=0 total_steps=4 device=cpu
+[10:37:44] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:37:54] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:37:54] step 0/4 stage=A_geometry_capability reward=-1.001 bestR=None updates=0 critic=None dt=0.81s
+[10:37:54] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:37:54] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:37:54] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:38:04] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:38:04] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None
+[10:40:07] START method=local_search seed=0 total_steps=4 device=cpu
+[10:40:11] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:40:20] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:40:20] step 0/4 stage=A_geometry_capability reward=-1.001 bestR=None updates=0 critic=None dt=0.79s
+[10:40:20] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:40:20] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:40:21] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:40:30] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:40:30] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None
+[10:44:21] START method=local_search seed=0 total_steps=4 device=cpu
+[10:44:24] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:44:33] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:44:33] step 0/4 stage=A_geometry_capability reward=-1.001 bestR=None updates=0 critic=None dt=0.82s
+[10:44:33] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:44:33] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:44:33] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:44:42] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null, "P_rad_band1_W": null}
+[10:44:42] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None

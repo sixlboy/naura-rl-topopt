@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "naura-topopt"
+version = "0.1.0"
+description = "NAURA-RL-TopOpt: RL + multiphysics topology optimization for semiconductor thermal control parts (DEMO)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "NAURA-RL-TopOpt developers" }]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "PyYAML>=6.0",
+    "pydantic>=2.4",
+    "scikit-learn>=1.3",
+    "tqdm>=4.66",
+    "rich>=13.6",
+]
+
+[project.optional-dependencies]
+rl = [
+    "gymnasium>=0.29",
+    "stable-baselines3>=2.2",
+    "tensorboard>=2.14",
+]
+comsol = ["MPh>=1.1.1", "JPype1>=1.5"]
+geometry = ["trimesh>=4.0", "numpy-stl>=3.0"]
+test = ["pytest>=7.4"]
+all = ["naura-topopt[rl,comsol,geometry,test]"]
+
+[project.scripts]
+naura-topopt = "naura_topopt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q"
+filterwarnings = ["ignore::FutureWarning", "ignore::DeprecationWarning"]

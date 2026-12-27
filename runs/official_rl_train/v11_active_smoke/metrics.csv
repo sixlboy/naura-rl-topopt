@@ -1,0 +1,5 @@
+step,stage,reward,actor_loss,critic_loss,alpha,aux_loss,screen_R,best_screen_R,valid_action,pde_calls,wall_seconds,thermal_T_max_K
+0,C_thermal_constraint,0.110397,,,,,4.060000000000066e-05,,0,1,2.443,2914.03658613048
+1,C_thermal_constraint,0.110397,,,,,4.060000000000066e-05,,0,2,3.195,2914.03658613048
+2,C_thermal_constraint,0.110397,,,,,4.060000000000066e-05,,0,3,3.897,2914.03658613048
+3,C_thermal_constraint,0.110397,,,,,4.060000000000066e-05,,0,4,4.629,2914.03658613048

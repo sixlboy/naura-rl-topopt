@@ -1,0 +1,200 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "mesh_version": "phase7_v3_mesh_v1",
+  "physical_model": "heat_fv_v3_dual_die",
+  "design_lattice": {
+    "cells": [
+      30,
+      20
+    ],
+    "note": "designs are defined here; every grid below is an exact integer refinement"
+  },
+  "levels": {
+    "30": {
+      "nx": 31,
+      "ny": 21,
+      "h_mm": 4.0,
+      "nodes": 651
+    },
+    "60": {
+      "nx": 61,
+      "ny": 41,
+      "h_mm": 2.0,
+      "nodes": 2501
+    },
+    "120": {
+      "nx": 121,
+      "ny": 81,
+      "h_mm": 1.0,
+      "nodes": 9801
+    },
+    "240": {
+      "nx": 241,
+      "ny": 161,
+      "h_mm": 0.5,
+      "nodes": 38801
+    }
+  },
+  "objective": "hotspot rise K = max(T_working_surface) - T_cold",
+  "table_K": {
+    "Original": {
+      "30": 9.283011633309457,
+      "60": 9.0972578288455,
+      "120": 9.0132541355743,
+      "240": 8.974424714086126
+    },
+    "Full-Solid": {
+      "30": 2.679207327369795,
+      "60": 2.6699020831712232,
+      "120": 2.669706006915817,
+      "240": 2.6713679088305184
+    },
+    "heuristic:H8-stepped-slab": {
+      "30": 5.6436968280225415,
+      "60": 5.586409587612991,
+      "120": 5.564423040272345,
+      "240": 5.555561352890095
+    }
+  },
+  "balance": {
+    "Original": {
+      "30": 2.495781359357352e-13,
+      "60": 6.851704389039998e-12,
+      "120": 5.040264502061593e-12,
+      "240": 1.347218632948473e-12
+    },
+    "Full-Solid": {
+      "30": 3.1493326465200275e-12,
+      "60": 1.1660450383033092e-11,
+      "120": 1.315762313917427e-11,
+      "240": 1.229592723935487e-10
+    },
+    "heuristic:H8-stepped-slab": {
+      "30": 3.3573144264664734e-13,
+      "60": 5.522101294748911e-12,
+      "120": 1.622405913318895e-13,
+      "240": 1.889555178991031e-11
+    }
+  },
+  "convergence": {
+    "Original": {
+      "values_K": [
+        9.283011633309457,
+        9.0972578288455,
+        9.0132541355743,
+        8.974424714086126
+      ],
+      "T_inf_K": 8.942543193047802,
+      "order_q": 1.136521630407602,
+      "error_finest_K": 0.03188152103832387,
+      "error_working_pct": 0.7907251997560444,
+      "max_balance": 6.851704389039998e-12
+    },
+    "Full-Solid": {
+      "values_K": [
+        2.679207327369795,
+        2.6699020831712232,
+        2.669706006915817,
+        2.6713679088305184
+      ],
+      "T_inf_K": 2.670142344011648,
+      "order_q": 4.0,
+      "error_finest_K": 0.0012255648188705948,
+      "error_working_pct": -0.016341342131421747,
+      "max_balance": 1.229592723935487e-10
+    },
+    "heuristic:H8-stepped-slab": {
+      "values_K": [
+        5.6436968280225415,
+        5.586409587612991,
+        5.564423040272345,
+        5.555561352890095
+      ],
+      "T_inf_K": 5.550172139638605,
+      "order_q": 1.3646911727931983,
+      "error_finest_K": 0.005389213251490332,
+      "error_working_pct": 0.2567650205290481,
+      "max_balance": 1.889555178991031e-11
+    }
+  },
+  "difference_vs_original": {
+    "at_working_grid": {
+      "Full-Solid": 6.343548128658483,
+      "heuristic:H8-stepped-slab": 3.448831095301955
+    },
+    "at_finest_grid": {
+      "Full-Solid": 6.303056805255608,
+      "heuristic:H8-stepped-slab": 3.4188633611960313
+    },
+    "drift_K": {
+      "Full-Solid": -0.04049132340287542,
+      "heuristic:H8-stepped-slab": -0.029967734105923682
+    },
+    "max_abs_drift_K": 0.04049132340287542,
+    "detail": {
+      "Full-Solid": {
+        "series_K": [
+          6.603804305939661,
+          6.4273557456742765,
+          6.343548128658483,
+          6.303056805255608
+        ],
+        "T_inf_K": 6.266535673116989,
+        "order_q": 1.0673793448362092,
+        "error_at_working_grid_K": 0.07701245554149416,
+        "error_at_finest_grid_K": 0.03652113213861874,
+        "uncertainty_K": 0.07701245554149416
+      },
+      "heuristic:H8-stepped-slab": {
+        "series_K": [
+          3.639314805286915,
+          3.510848241232509,
+          3.448831095301955,
+          3.4188633611960313
+        ],
+        "T_inf_K": 3.390927490864353,
+        "order_q": 1.050587646911728,
+        "error_at_working_grid_K": 0.057903604437601786,
+        "error_at_finest_grid_K": 0.027935870331678103,
+        "uncertainty_K": 0.057903604437601786
+      }
+    },
+    "max_uncertainty_K": 0.07701245554149416
+  },
+  "ranking": {
+    "30": [
+      "Full-Solid",
+      "heuristic:H8-stepped-slab",
+      "Original"
+    ],
+    "60": [
+      "Full-Solid",
+      "heuristic:H8-stepped-slab",
+      "Original"
+    ],
+    "120": [
+      "Full-Solid",
+      "heuristic:H8-stepped-slab",
+      "Original"
+    ],
+    "240": [
+      "Full-Solid",
+      "heuristic:H8-stepped-slab",
+      "Original"
+    ]
+  },
+  "ranking_stable": {
+    "30": true,
+    "60": true,
+    "120": true,
+    "240": true
+  },
+  "resolved_differences": {
+    "criterion": "a design difference is RESOLVED only if |diff| > its own Richardson uncertainty",
+    "status": {
+      "Full-Solid": "RESOLVED",
+      "heuristic:H8-stepped-slab": "RESOLVED"
+    }
+  },
+  "note": "Absolute values carry a first-order discretisation bias that is common to all designs; differences drift far less but are NOT exact. Every claimed gain must be compared with difference_vs_original.max_uncertainty_K. DEMO / NOT OFFICIAL."
+}

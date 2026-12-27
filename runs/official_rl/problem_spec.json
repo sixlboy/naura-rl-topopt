@@ -1,0 +1,555 @@
+{
+  "config_version": "official_problem_spec/1",
+  "source_root": "research/official_problem",
+  "physics_hash": "afcea97219416c44",
+  "training_allowed": false,
+  "spec": {
+    "diameter_m": 0.005,
+    "height_m": 0.015,
+    "design_resolution_m": 0.0001,
+    "envelope_diameter_m": 0.008,
+    "electrode_radius_m": 0.0025,
+    "voltage_V": 100.0,
+    "T_limit_C": 3000.0,
+    "T_env_K": 300.0,
+    "material": "pure tungsten (W)",
+    "density_kg_m3": 19350.0,
+    "solve_resolution_m": 0.0005,
+    "convergence_resolutions_m": [
+      0.001,
+      0.0005,
+      0.0002
+    ],
+    "max_iterations": 500,
+    "T_limit_K": 3273.15,
+    "volume_m3": 2.945243112740431e-07,
+    "mass_kg": 0.005699045423152734,
+    "lateral_area_m2": 0.0002356194490192345,
+    "free_area_m2": 0.0002356194490192345,
+    "fingerprint": "afcea97219416c44",
+    "unverified": [
+      {
+        "key": "V100_CIRCUIT",
+        "question": "100 V 是否为器件端电压？是否有串联限流/母线条件？",
+        "impact": "按 D5×H15 实心钨棒读，100 V 对应 P = V^2/R 在 1e7 W 量级，而同温度全表面辐射容量只有约 5e2 W，差约 3e4 倍。任何在此条件下的温度/寿命/辐射数字都不可与官方口径比较。本条只给量级；精确值与所用发射率见 reports/phase9_electric_thermal.md §2。",
+        "handling": "按官方原文保留 100 V 不变；把它作为 OVER_TEMPERATURE 如实上报；另设 DIAGNOSTIC 低电压/给定功率工况做数值验证，绝不冒充官方工况。"
+      },
+      {
+        "key": "ENVELOPE",
+        "question": "优化后的外形允许扩展到多大空间范围？",
+        "impact": "官方只给初始坯料 D5xH15，未给外扩边界。若把设计域限制在初始圆柱内部，则只能减材，无法满足'体积严格相等'，也无法表达电阻重构。",
+        "handling": "默认设计包络取同心圆柱 D8xH15（外扩 1.5 mm），并显式标记 ENVELOPE_UNVERIFIED；同时提供 confined 变体（包络=初始圆柱，仅减材）做敏感性对照。"
+      },
+      {
+        "key": "EVAP_SIGN",
+        "question": "蒸发公式 B 的符号冲突：印刷为 B ~= -1.023e5，但只有 +1.023e5 能复现官方图 1。",
+        "impact": "符号决定蒸发率 1e30 倍量级差，直接决定寿命结论。",
+        "handling": "保留 official_literal 与 physical_sign 两种来源并列出数值差异；在官方确认前不宣布任何绝对寿命或寿命评分可信（见 evaporate.py）。"
+      },
+      {
+        "key": "SCORING_2026_07_02",
+        "question": "2026-07-02 对'性能达成度'的评分微调原文。",
+        "impact": "分值权重与阈值可能已变，影响方案排序而非物理。",
+        "handling": "评分表标 SCORING_VERSION_UNVERIFIED；本阶段报告不引用分值得出结论。"
+      },
+      {
+        "key": "LIFETIME_METHOD",
+        "question": "寿命的完整判定方法：特征尺度 L_i 如何选取、如何从有限时长外推到失效。",
+        "impact": "官方只给失效判据 [L_i(t)-L_i(0)]/L_i(0) >= 20 %，未给 L_i 的定义集合。",
+        "handling": "实现多个候选 L_i（直径、高度、最小截面、表面积当量直径）并给区间；标 LIFETIME_DEFINITION_AMBIGUOUS。"
+      },
+      {
+        "key": "ELECTRODE_AREA",
+        "question": "电极接触面积与接触热阻。",
+        "impact": "电极覆盖端面比例决定电流注入面与端面是否能辐射。",
+        "handling": "默认电极盘 r <= 2.5 mm、厚度 1 个设计体素，端面视为被电极覆盖（绝热、不辐射）；标 ELECTRODE_AREA_UNVERIFIED。"
+      },
+      {
+        "key": "UNIFORMITY_DEF",
+        "question": "'温度分布均匀性'的定义式（标准答案可能用 std/mean 或 (Tmax-Tmin)）。",
+        "impact": "进阶任务 1 的度量口径。",
+        "handling": "同时输出 std、std/mean、(Tmax-Tmin)、以及体积加权版本。"
+      },
+      {
+        "key": "ITERATION_DEF",
+        "question": "'迭代次数 <= 500 次'中'一次'的定义（一次 PDE 求解？一次动作？）。",
+        "impact": "直接决定 RL 与经典优化器的可行性边界。",
+        "handling": "不假设；在 readiness 报告里给出两种口径下的预算表。"
+      }
+    ],
+    "frozen_values": [
+      {
+        "key": "object",
+        "value": "圆柱形钨金属坯料",
+        "unit": "-",
+        "source": "给定一个初始的圆柱形钨金属坯料",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "diameter",
+        "value": 0.005,
+        "unit": "m",
+        "source": "初始圆柱坯料建议参数：直径 5 mm",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "height",
+        "value": 0.015,
+        "unit": "m",
+        "source": "初始圆柱坯料建议参数：...高度 15 mm",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "resolution",
+        "value": 0.0001,
+        "unit": "m",
+        "source": "固定体系/网格分辨率为 0.1mm",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "voltage",
+        "value": 100.0,
+        "unit": "V",
+        "source": "在施加规定直流电压 100V 的工况下",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "T_limit",
+        "value": 3000.0,
+        "unit": "degC",
+        "source": "材料稳态和瞬态温度均应小于 3000°C",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "volume_constraint",
+        "value": "equality",
+        "unit": "-",
+        "source": "优化后部件所用材料体积应与原材料体积严格相等",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "connectivity",
+        "value": "single_component",
+        "unit": "-",
+        "source": "结构保持整体性，避免生成无法制造的孤立碎片",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "electrode",
+        "value": "both end faces, fixed",
+        "unit": "-",
+        "source": "电极（与外部电路的连接点）的相对空间位置保持不变",
+        "status": "OFFICIAL"
+      },
+      {
+        "key": "volume",
+        "value": 2.94524e-07,
+        "unit": "m3",
+        "source": "derived from D5xH15",
+        "status": "DERIVED"
+      },
+      {
+        "key": "mass",
+        "value": 0.005699045,
+        "unit": "kg",
+        "source": "derived from volume and official density",
+        "status": "DERIVED"
+      },
+      {
+        "key": "envelope_diameter",
+        "value": 0.008,
+        "unit": "m",
+        "source": "no official statement on how far the shape may grow",
+        "status": "UNVERIFIED"
+      },
+      {
+        "key": "electrode_radius",
+        "value": 0.0025,
+        "unit": "m",
+        "source": "electrode contact area is not specified",
+        "status": "UNVERIFIED"
+      }
+    ]
+  },
+  "frozen_fields": [
+    {
+      "key": "object",
+      "value": "cylindrical pure-tungsten billet",
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "初始圆柱形钨金属坯料",
+      "locator": "part_003 y~2270-2700"
+    },
+    {
+      "key": "diameter_m",
+      "value": 0.005,
+      "unit": "m",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "直径 5 mm（原文'建议参数'）",
+      "locator": "part_007 y~6060-6250"
+    },
+    {
+      "key": "height_m",
+      "value": 0.015,
+      "unit": "m",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "高度 15 mm（原文'建议参数'）",
+      "locator": "part_007 y~6060-6250"
+    },
+    {
+      "key": "design_resolution_m",
+      "value": 0.0001,
+      "unit": "m",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "固定体系/网格分辨率为 0.1mm（官方'固定'）",
+      "locator": "part_007 y~6060-6250"
+    },
+    {
+      "key": "voltage_V",
+      "value": 100.0,
+      "unit": "V",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "规定直流电压 100V",
+      "locator": "part_008 y~6890-7780"
+    },
+    {
+      "key": "T_limit_C",
+      "value": 3000.0,
+      "unit": "degC",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "稳态和瞬态温度均应小于 3000°C（严格小于，双工况）",
+      "locator": "part_008"
+    },
+    {
+      "key": "T_env_K",
+      "value": 300.0,
+      "unit": "K",
+      "source": "OFFICIAL",
+      "status": "UNVERIFIED",
+      "note": "室温黑体环境，具体温度未给数值",
+      "locator": "part_006 y~4900-5120"
+    },
+    {
+      "key": "volume_constraint",
+      "value": "equality",
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "优化后材料体积应与原材料体积严格相等",
+      "locator": "part_008 约束a"
+    },
+    {
+      "key": "connectivity",
+      "value": "single_component",
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "结构保持整体性，避免孤立碎片",
+      "locator": "part_008 约束c"
+    },
+    {
+      "key": "electrode",
+      "value": "both end faces, relative position fixed",
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "电极（与外部电路连接点）相对空间位置保持不变",
+      "locator": "part_008 约束d"
+    },
+    {
+      "key": "density_kg_m3",
+      "value": 19350.0,
+      "unit": "kg/m3",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "密度为常数 19350 kg/m3",
+      "locator": "part_004 y~3200-3450"
+    },
+    {
+      "key": "emissivity_band1",
+      "value": 0.35,
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "0-3 微米波段发射率 ε≈0.35",
+      "locator": "part_004 y~3200-3450"
+    },
+    {
+      "key": "emissivity_band2",
+      "value": 0.15,
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "其余区间 ε≈0.15",
+      "locator": "part_004 y~3200-3450"
+    },
+    {
+      "key": "band_split_m",
+      "value": 3e-06,
+      "unit": "m",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "有效辐射波段 0-3 μm",
+      "locator": "part_008 目标"
+    },
+    {
+      "key": "radiation_target",
+      "value": "net power crossing the circumscribing sphere, 0-3 um band, self-occlusion considered",
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "器件表面发出并能够通过包围该器件外接球的 0-3 微米净辐射功率",
+      "locator": "part_008 目标 / 图4"
+    },
+    {
+      "key": "lifetime_failure",
+      "value": "[L_i(t)-L_i(0)]/L_i(0) >= 20%",
+      "unit": "-",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "任意特征尺度变化达 20% 判失效",
+      "locator": "part_008 目标"
+    },
+    {
+      "key": "lifetime_hard_floor",
+      "value": 0.3,
+      "unit": "fraction",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "优化后寿命最低不得低于初始形状寿命的 30%",
+      "locator": "四.1"
+    },
+    {
+      "key": "evaporation_A",
+      "value": 390000000.0,
+      "unit": "g/(cm2 s)",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "A ≈ 3.9×10^8",
+      "locator": "part_004 y~3550-3720"
+    },
+    {
+      "key": "evaporation_B_printed",
+      "value": -102300.0,
+      "unit": "K",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "B ≈ -1.023×10^5（印刷值，符号冲突未核准）",
+      "locator": "part_004 y~3550-3720"
+    },
+    {
+      "key": "surface_ripple_amplitude_m",
+      "value": 0.0002,
+      "unit": "m",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "进阶任务：初始起伏幅度 200 微米",
+      "locator": "part_009-010"
+    },
+    {
+      "key": "surface_ripple_period_m",
+      "value": 0.0005,
+      "unit": "m",
+      "source": "OFFICIAL",
+      "status": "OFFICIAL",
+      "note": "进阶任务：空间周期 500 微米",
+      "locator": "part_009-010"
+    },
+    {
+      "key": "analytic_volume_mm3",
+      "value": 294.524311,
+      "unit": "mm3",
+      "source": "DERIVED",
+      "status": "DERIVED",
+      "note": "πR²H from D5×H15",
+      "locator": "derived"
+    },
+    {
+      "key": "analytic_mass_g",
+      "value": 5.699045,
+      "unit": "g",
+      "source": "DERIVED",
+      "status": "DERIVED",
+      "note": "volume × density",
+      "locator": "derived"
+    },
+    {
+      "key": "analytic_lateral_area_mm2",
+      "value": 235.619449,
+      "unit": "mm2",
+      "source": "DERIVED",
+      "status": "DERIVED",
+      "note": "πDH",
+      "locator": "derived"
+    },
+    {
+      "key": "T_limit_K",
+      "value": 3273.15,
+      "unit": "K",
+      "source": "DERIVED",
+      "status": "DERIVED",
+      "note": "3000°C + 273.15",
+      "locator": "derived"
+    },
+    {
+      "key": "envelope_diameter_m",
+      "value": 0.008,
+      "unit": "m",
+      "source": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "D8×H15 design envelope; official gives no growth bound",
+      "locator": "ENVELOPE"
+    },
+    {
+      "key": "electrode_radius_m",
+      "value": 0.0025,
+      "unit": "m",
+      "source": "UNVERIFIED",
+      "status": "UNVERIFIED",
+      "note": "2.5 mm end-face pads, 0.1 mm thick; contact geometry unknown",
+      "locator": "ELECTRODE_AREA"
+    },
+    {
+      "key": "max_iterations",
+      "value": 500,
+      "unit": "count",
+      "source": "OFFICIAL",
+      "status": "UNVERIFIED",
+      "note": "≤500 次迭代 scoring tier, but 'one iteration' is undefined",
+      "locator": "part_014-016"
+    }
+  ],
+  "open_questions": [
+    {
+      "key": "V100_CIRCUIT",
+      "question": "100 V 电源是否带外部限流条件 / 是否为器件端电压？",
+      "impact": "D5×H15 实心钨棒在 100 V 下 P≈1.5e7 W，而 3000°C 全表面辐射约 6e2 W，量级差约 2.5e4；所有 100 V 温度/寿命/辐射数字须挂 OPERATING_POINT_UNVERIFIED。",
+      "handling": "保留官方 100 V 不变；如实上报 OVER_TEMPERATURE；诊断工况另标，不冒充官方。",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "ENVELOPE",
+      "question": "最终结构允许扩展的空间包络？",
+      "impact": "官方未给外扩边界；若限制在初始圆柱内则无法同时满足等体积与电阻重构。",
+      "handling": "默认 D8×H15 并标 ENVELOPE_UNVERIFIED；提供 confined 变体做敏感性。",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "EVAP_SIGN",
+      "question": "蒸发公式 B 的指数符号冲突（印刷 -1.023e5，仅 +1.023e5 能复现官方图1）。",
+      "impact": "决定蒸发率 1e30 倍量级差与寿命结论。",
+      "handling": "保留 official_literal / physical_sign 两套接口对照；寿命正式评分保持 UNVERIFIED。",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "LIFETIME_DEFINITION",
+      "question": "寿命定义及失效阈值的外推方法（官方只给 20% 判据）。",
+      "impact": "L_i 集合与积分方法未给，绝对寿命不可宣布可信。",
+      "handling": "多候选 L_i 给区间，标 LIFETIME_DEFINITION_AMBIGUOUS。",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "SCORING_2026_07_02",
+      "question": "2026-07-02 评分细则修订原文（钉钉群内，NOT OBTAINED）。",
+      "impact": "评分表可能是修订前版本；不得声称评分器是最终官方版本。",
+      "handling": "评分器版本化并标 SCORING_VERSION_UNVERIFIED；报告不引用分值得出物理结论。",
+      "status": "NOT_OBTAINED"
+    },
+    {
+      "key": "ITERATION_DEF",
+      "question": "优化迭代次数的统计口径（'≤500 次'中'一次'的定义）。",
+      "impact": "直接决定 RL 可行性与评分；不得把梯度更新或 PDE 调用等同于官方迭代。",
+      "handling": "独立预算模块输出全部计数口径，等待官方规则再计分。",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "ELECTRODE_CONTACT",
+      "question": "电极接触几何与热边界细节（接触面积/形状/热阻）。",
+      "impact": "影响电流注入面与端面是否辐射。",
+      "handling": "默认端面电极盘并标 ELECTRODE_AREA_UNVERIFIED。",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "UNIFORMITY_DEF",
+      "question": "温度均匀性指标精确定义（<5% 的分母）。",
+      "impact": "std/mean 与 (Tmax-Tmin)/... 口径不同，评分不同。",
+      "handling": "同时输出 std、std/mean、span、体积加权版本，不选定唯一口径。",
+      "status": "UNVERIFIED"
+    },
+    {
+      "key": "RADIATION_BASELINE",
+      "question": "有效辐射提升 30% 的基准是初始时刻还是生命周期平均？",
+      "impact": "分母口径未明确；初始 100 V 圆柱无有效稳态时基准必须 UNDEFINED_BASELINE。",
+      "handling": "两口径分别记录；无稳态基准不人为取 300 W 作官方分母。",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "scoring": {
+    "name": "public_table_pre_2026_07_02",
+    "source": "research/official_problem/scoring_analysis.md (transcribed public table)",
+    "status": "SCORING_VERSION_UNVERIFIED",
+    "total_points": 100,
+    "weights": {
+      "performance": 45,
+      "engineering": 20,
+      "physics_insight": 15,
+      "innovation": 10,
+      "presentation": 5,
+      "teamwork": 5
+    },
+    "performance_breakdown": {
+      "lifetime": {
+        "ge_50pct": 15,
+        "40_50pct": 10,
+        "30_40pct": 8
+      },
+      "radiation_gain": {
+        "ge_30pct": 15,
+        "15_30pct": 10,
+        "lt_15pct": 8
+      },
+      "iterations": {
+        "le_500": 10,
+        "500_1000": 8,
+        "ge_1000": 5
+      },
+      "uniformity": {
+        "lt_5pct": 5,
+        "5_10pct": 3,
+        "gt_10pct": 0
+      }
+    },
+    "note": "45 = 15+15+10+5. The 2026-07-02 revision was NOT obtained (DingTalk group). This evaluator is versioned, NOT the final official scorer."
+  },
+  "volume_ledger": {
+    "analytic_cylinder_mm3": 294.524311,
+    "design_lattice_cells": 296400,
+    "design_cell_mm3": 0.001,
+    "design_raster_mm3": 296.4,
+    "solve_lattice_cells": 2400,
+    "solve_cell_mm3": 0.125,
+    "solve_raster_mm3": 300.0,
+    "analytic_vs_design_pct": 0.6369,
+    "note": "CAD/analytic equality requires partial boundary voxels or an exact geometric intersection / CAD-volume compensation.  Integer-cell equality is only a DISCRETE design-lattice invariant, not the official analytic equality.",
+    "status": "THREE_BASIS_SEPARATED"
+  },
+  "deliverables": [
+    "final optimized topology STEP",
+    "final optimized topology STL",
+    "topology evolution animation (MP4, <=5 min, 1080p)",
+    "performance comparison report (initial vs optimized, same BCs)",
+    "reproducible RL training code + simulation driver code",
+    "key training logs + performance metric records",
+    "transient & steady temperature at 100 V",
+    "total emitted radiation",
+    "total device lifetime",
+    "effective-error estimation for arbitrary geometry"
+  ],
+  "config_hash": "sha256:9b9db87cbf906fabaae1b738"
+}

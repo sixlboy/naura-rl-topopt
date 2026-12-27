@@ -1,0 +1,1484 @@
+{
+  "schema": "naura.search3d_global/1",
+  "provenance": "ACTUAL_GLOBAL_SEARCH / not RL training",
+  "spec": {
+    "voltage_V": 100.0,
+    "solve_h_mm": 0.5,
+    "design_h_mm": 0.1,
+    "seed": 11,
+    "n_steps": 6,
+    "proposals_per_step": 2,
+    "global_moves": [
+      "region_redistribute",
+      "path_extend",
+      "multiscale_update"
+    ],
+    "continuous_spaces": [
+      "rbf",
+      "local"
+    ],
+    "n_rays": 32,
+    "run_id": "global-search-demo"
+  },
+  "acceptance_rule": "1) legal global move (pads fixed, one 6-connected body, exact integer cell count); 2) feasibility_screen runs electrode / connectivity / integer-volume gates BEFORE a real isothermal PDE ranks candidates by R and a geometry-derived thermal proxy; 3) only the top candidate per step gets the real 100 V coupled re-solve + 300 W diagnostic; 4) accept only when the geometry gates pass, the screen improves, and the full solve does not report OPEN_CIRCUIT.  Formal reward remains None while radiation and lifetime are UNVERIFIED.",
+  "caveat": "SCREEN_ONLY values are not official feasibility; the 0.5 mm solve lattice cannot adjudicate the 0.1 mm design-lattice volume, and no official 100 V feasible design was found.",
+  "initial": {
+    "shape": [
+      16,
+      16,
+      30
+    ],
+    "h_mm": 0.5,
+    "n_cells": 2400,
+    "volume_mm3": 300.00000000000006,
+    "geometry_hash": "sha256:60587d464545d045486464b8ce1d6169"
+  },
+  "current_candidate": {
+    "step": 10,
+    "geometry_hash": "sha256:21d011de1dfadec2416b250e533956ee",
+    "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+    "R_cold_Ohm": 6.630307297962872e-05,
+    "proxy_T_K": 2486.2599771454225
+  },
+  "accepted_current": {
+    "step": 10,
+    "geometry_hash": "sha256:21d011de1dfadec2416b250e533956ee",
+    "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+    "R_cold_Ohm": 6.630307297962872e-05,
+    "proxy_T_K": 2486.2599771454225
+  },
+  "best_screen_candidate": {
+    "step": 5,
+    "geometry_hash": "sha256:87f2187e8fd0955c6359acfdb804223c",
+    "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+    "R_cold_Ohm": 0.00014052425669474746,
+    "proxy_T_K": 2622.8793870673544,
+    "hash_after": "sha256:212a9d6cbfe26bea740365e406eebb2e"
+  },
+  "best_feasible": null,
+  "totals": {
+    "n_steps": 12,
+    "n_accepted": 6,
+    "n_rejected": 6,
+    "n_pde_calls": 31,
+    "cumulative_cost_s": 8.469379699788988,
+    "wall_clock_s": 17.009692300111055,
+    "n_feasible_found": 0,
+    "max_cells_moved_in_one_action": 1570,
+    "shortcuts_introduced": 1
+  },
+  "steps": [
+    {
+      "index": 0,
+      "kind": "path_extend",
+      "action": {
+        "kind": "path_extend",
+        "params": {
+          "length": 129,
+          "seed": [
+            5,
+            11,
+            21
+          ],
+          "endpoint": [
+            15,
+            7,
+            29
+          ],
+          "straightness": 0.18633899812498247
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 72,
+        "description": "path_extend: grew a 72-cell 3-D filament and removed 72 cells elsewhere",
+        "parallel_before": 80,
+        "parallel_after": 59
+      },
+      "accepted": true,
+      "reason": "accepted: legal global move, better SCREEN_ONLY proxy, real 100 V re-solve did not open circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 4.3858860733928867e-05,
+        "P_isothermal_W": 228004098.4344174,
+        "min_parallel_channels": 59,
+        "R_cold_from_full_solver": 4.3858860733928867e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2819.266139803328,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.0003126137889921665,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.0006063772576187554,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2818.824580323311,
+        "diag_T_mean_K": 2797.701141986781,
+        "diag_P_band1_W": 281.5335063694492,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294.5243112740431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 1.0179039998911321,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 20579094.04295991,
+          "solve": "peak temperature reached 20579094 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "radiation audit: 0-3 um escape area not converged",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "hash_before": "sha256:60587d464545d045486464b8ce1d6169",
+      "hash_after": "sha256:eef6f07600cf8d62f0ae523c46498a5c",
+      "n_cells": 2400,
+      "n_pde": 3,
+      "seconds": 1.0179039998911321,
+      "cumulative_cost_s": 1.0179039998911321
+    },
+    {
+      "index": 1,
+      "kind": "region_redistribute",
+      "action": {
+        "kind": "region_redistribute",
+        "params": {
+          "n_cells": 59,
+          "source_seed": [
+            9,
+            12,
+            20
+          ],
+          "destination_seed": [
+            4,
+            3,
+            26
+          ],
+          "centroid_shift_cells": 10.998746370286804
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 59,
+        "description": "region_redistribute: 59 cells (2.5% of solid) moved to a new connected domain",
+        "parallel_before": 80,
+        "parallel_after": 60
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY feasibility proxy",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 4.365270681961864e-05,
+        "P_isothermal_W": 229080868.71501613,
+        "min_parallel_channels": 60,
+        "R_cold_from_full_solver": 4.365270681961864e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2858.7740474117963,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.0002939050318673253,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": null,
+      "hash_before": "sha256:eef6f07600cf8d62f0ae523c46498a5c",
+      "hash_after": "sha256:16059a474be8e4d07ab4262967b4395b",
+      "n_cells": 2400,
+      "n_pde": 1,
+      "seconds": 0.01,
+      "cumulative_cost_s": 1.0179039998911321
+    },
+    {
+      "index": 2,
+      "kind": "path_extend",
+      "action": {
+        "kind": "path_extend",
+        "params": {
+          "length": 139,
+          "seed": [
+            4,
+            11,
+            16
+          ],
+          "endpoint": [
+            9,
+            1,
+            27
+          ],
+          "straightness": 0.11365497928520378
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 138,
+        "description": "path_extend: grew a 138-cell 3-D filament and removed 138 cells elsewhere",
+        "parallel_before": 59,
+        "parallel_after": 50
+      },
+      "accepted": true,
+      "reason": "accepted: legal global move, better SCREEN_ONLY proxy, real 100 V re-solve did not open circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 5.064075589259993e-05,
+        "P_isothermal_W": 197469406.2862805,
+        "min_parallel_channels": 50,
+        "R_cold_from_full_solver": 5.064075589259993e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2668.1640763183987,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.00042353966273367405,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.0006618269757081213,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2666.9826911856107,
+        "diag_T_mean_K": 2631.3079915433646,
+        "diag_P_band1_W": 277.8621764030106,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294.5243112740431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 1.2618465998675674,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 16910938.665281832,
+          "solve": "peak temperature reached 16910939 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "radiation audit: 0-3 um escape area not converged",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "hash_before": "sha256:eef6f07600cf8d62f0ae523c46498a5c",
+      "hash_after": "sha256:1147854b327cfa3134a69417e3fdec11",
+      "n_cells": 2400,
+      "n_pde": 3,
+      "seconds": 1.2618465998675674,
+      "cumulative_cost_s": 2.2797505997586995
+    },
+    {
+      "index": 3,
+      "kind": "multiscale_update",
+      "action": {
+        "kind": "multiscale_update",
+        "params": {
+          "coarse": {
+            "n_cells": 58,
+            "source_seed": [
+              9,
+              12,
+              14
+            ],
+            "destination_seed": [
+              7,
+              2,
+              28
+            ],
+            "centroid_shift_cells": 15.48472647044329
+          },
+          "fine": {
+            "kind": "swap",
+            "description": "swap: moved 1 cell(s) (one-for-one)",
+            "n_removed": 1,
+            "n_added": 1,
+            "removed": [
+              [
+                7,
+                5,
+                9
+              ]
+            ],
+            "added": [
+              [
+                3,
+                10,
+                15
+              ]
+            ],
+            "n_cells_before": 2400,
+            "n_cells_after": 2400,
+            "n_components_after": 1,
+            "volume_neutral": true
+          }
+        },
+        "shortcut_flag": "UNCHANGED",
+        "cells_moved": 59,
+        "description": "region_redistribute: 58 cells (2.4% of solid) moved to a new connected domain + one-cell swap",
+        "parallel_before": 59,
+        "parallel_after": 59
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY feasibility proxy",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 4.662918923061046e-05,
+        "P_isothermal_W": 214457942.86801597,
+        "min_parallel_channels": 59,
+        "R_cold_from_full_solver": 4.662918923061046e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2753.2255068498353,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.00034064697683788836,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": null,
+      "hash_before": "sha256:1147854b327cfa3134a69417e3fdec11",
+      "hash_after": "sha256:44dc8e3b246bfd301c89dce4187edea8",
+      "n_cells": 2400,
+      "n_pde": 1,
+      "seconds": 0.01,
+      "cumulative_cost_s": 2.2797505997586995
+    },
+    {
+      "index": 4,
+      "kind": "multiscale_update",
+      "action": {
+        "kind": "multiscale_update",
+        "params": {
+          "coarse": {
+            "n_cells": 74,
+            "source_seed": [
+              7,
+              7,
+              8
+            ],
+            "destination_seed": [
+              11,
+              13,
+              27
+            ],
+            "centroid_shift_cells": 19.562419996359136
+          },
+          "fine": {
+            "kind": "swap",
+            "description": "swap: moved 1 cell(s) (one-for-one)",
+            "n_removed": 1,
+            "n_added": 1,
+            "removed": [
+              [
+                8,
+                4,
+                10
+              ]
+            ],
+            "added": [
+              [
+                11,
+                5,
+                22
+              ]
+            ],
+            "n_cells_before": 2400,
+            "n_cells_after": 2400,
+            "n_components_after": 1,
+            "volume_neutral": true
+          }
+        },
+        "shortcut_flag": "UNCHANGED",
+        "cells_moved": 75,
+        "description": "region_redistribute: 74 cells (3.1% of solid) moved to a new connected domain + one-cell swap",
+        "parallel_before": 50,
+        "parallel_after": 50
+      },
+      "accepted": true,
+      "reason": "accepted: legal global move, better SCREEN_ONLY proxy, real 100 V re-solve did not open circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 5.580214503847485e-05,
+        "P_isothermal_W": 179204580.6322558,
+        "min_parallel_channels": 50,
+        "R_cold_from_full_solver": 5.580214503847485e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2622.8793870673544,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.000455790082924068,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.0007136874484463298,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2621.792645130542,
+        "diag_T_mean_K": 2580.0038088602564,
+        "diag_P_band1_W": 276.8356264520754,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294.5243112740431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 1.3953953001182526,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 13449308.413007116,
+          "solve": "peak temperature reached 13449308 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "radiation audit: 0-3 um escape area not converged",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "hash_before": "sha256:1147854b327cfa3134a69417e3fdec11",
+      "hash_after": "sha256:87f2187e8fd0955c6359acfdb804223c",
+      "n_cells": 2400,
+      "n_pde": 3,
+      "seconds": 1.3953953001182526,
+      "cumulative_cost_s": 3.675145899876952
+    },
+    {
+      "index": 5,
+      "kind": "continuous_field:local",
+      "action": {
+        "kind": "continuous_field:local",
+        "space": "local",
+        "action_vector": [
+          0.8788198350560494,
+          0.833086619680534,
+          0.13515558867559174,
+          0.572723585424999,
+          -0.4257089508707852,
+          -0.7690548634888537,
+          0.20845095209126008,
+          -0.8896182935581649,
+          -0.06500327744566126,
+          0.24004253070568438,
+          0.535150949642095,
+          0.7933160187496251,
+          -0.5918394986794178,
+          0.7309193877833717,
+          -0.0074239827901094735,
+          0.24556780471594508,
+          -0.0760069203400513,
+          0.6955718098572878,
+          -0.4000001416787615,
+          -0.9837486495624868,
+          0.6584151680319568,
+          0.32328710060623767,
+          0.43301237959749606,
+          -0.7516123204809395,
+          -0.5876695417393101,
+          0.25086720080002656,
+          0.49432926157211177,
+          0.32229890809881523,
+          0.1919902580099455,
+          0.3095793560061515,
+          -0.7043612046060219,
+          -0.09856797752383417,
+          -0.34098768336545127,
+          0.47238927321332147,
+          0.03481989203891289,
+          0.440110806793478
+        ],
+        "params": {
+          "space": "local",
+          "action": [
+            0.8788198350560494,
+            0.833086619680534,
+            0.13515558867559174,
+            0.572723585424999,
+            -0.4257089508707852,
+            -0.7690548634888537,
+            0.20845095209126008,
+            -0.8896182935581649,
+            -0.06500327744566126,
+            0.24004253070568438,
+            0.535150949642095,
+            0.7933160187496251,
+            -0.5918394986794178,
+            0.7309193877833717,
+            -0.0074239827901094735,
+            0.24556780471594508,
+            -0.0760069203400513,
+            0.6955718098572878,
+            -0.4000001416787615,
+            -0.9837486495624868,
+            0.6584151680319568,
+            0.32328710060623767,
+            0.43301237959749606,
+            -0.7516123204809395,
+            -0.5876695417393101,
+            0.25086720080002656,
+            0.49432926157211177,
+            0.32229890809881523,
+            0.1919902580099455,
+            0.3095793560061515,
+            -0.7043612046060219,
+            -0.09856797752383417,
+            -0.34098768336545127,
+            0.47238927321332147,
+            0.03481989203891289,
+            0.440110806793478
+          ]
+        },
+        "repair": {
+          "operations": [
+            {
+              "op": "merge_islands",
+              "cells": 33
+            }
+          ],
+          "cells_repaired": 33
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 1569,
+        "description": "implicit_field_update: threshold of a 3-D field (1569 out / 1569 in)"
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY feasibility proxy",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 0.00014052425669474746,
+        "P_isothermal_W": 71162091.40833756,
+        "min_parallel_channels": 31,
+        "R_cold_from_full_solver": 0.00014052425669474746,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2640.6255708471676,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.0004391832335386425,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": null,
+      "hash_before": "sha256:87f2187e8fd0955c6359acfdb804223c",
+      "hash_after": "sha256:212a9d6cbfe26bea740365e406eebb2e",
+      "n_cells": 2400,
+      "n_pde": 1,
+      "seconds": 0.01,
+      "cumulative_cost_s": 3.675145899876952
+    },
+    {
+      "index": 6,
+      "kind": "region_redistribute",
+      "action": {
+        "kind": "region_redistribute",
+        "params": {
+          "n_cells": 81,
+          "source_seed": [
+            6,
+            5,
+            24
+          ],
+          "destination_seed": [
+            11,
+            9,
+            4
+          ],
+          "centroid_shift_cells": 21.567056736842876
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 81,
+        "description": "region_redistribute: 81 cells (3.4% of solid) moved to a new connected domain",
+        "parallel_before": 50,
+        "parallel_after": 48
+      },
+      "accepted": true,
+      "reason": "accepted: legal global move, better SCREEN_ONLY proxy, real 100 V re-solve did not open circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 5.796092837606751e-05,
+        "P_isothermal_W": 172530017.723616,
+        "min_parallel_channels": 48,
+        "R_cold_from_full_solver": 5.796092837606751e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2566.855494558012,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.0004877717001363635,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.0007266903972798499,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2566.579875929758,
+        "diag_T_mean_K": 2529.729749673598,
+        "diag_P_band1_W": 275.79262037208287,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294.5243112740431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 1.5277432000730187,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 14322594.15970143,
+          "solve": "peak temperature reached 14322594 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "radiation audit: 0-3 um escape area not converged",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "hash_before": "sha256:87f2187e8fd0955c6359acfdb804223c",
+      "hash_after": "sha256:d93ad9be993d1660395cc33fec22d861",
+      "n_cells": 2400,
+      "n_pde": 3,
+      "seconds": 1.5277432000730187,
+      "cumulative_cost_s": 5.202889099949971
+    },
+    {
+      "index": 7,
+      "kind": "continuous_field:local",
+      "action": {
+        "kind": "continuous_field:local",
+        "space": "local",
+        "action_vector": [
+          -0.8537891307648375,
+          -0.7359126706483701,
+          -0.8448254718575827,
+          -0.17003873169640316,
+          0.6341338613492888,
+          -0.8826135057350775,
+          -0.1884908518650137,
+          -0.1983343899703116,
+          -0.20385739725869145,
+          0.05346521748852506,
+          0.07052670000932615,
+          -0.5918779086483381,
+          0.5888986304093133,
+          0.03406863699033291,
+          -0.29583610308605746,
+          0.928240420254334,
+          0.41167137779891605,
+          -0.6739480565657205,
+          0.9383069578041396,
+          0.15651463582211123,
+          -0.31944550979255104,
+          -0.525126921334464,
+          -0.8643134310088341,
+          -0.5121359589543697,
+          -0.4219591055862535,
+          -0.3117373769873526,
+          0.9759440185193331,
+          0.18489104771682485,
+          -0.6156592404918686,
+          -0.25882476332536863,
+          -0.13524319613928526,
+          -0.8337036752683706,
+          -0.06320788306488101,
+          0.016578550604080533,
+          0.819224827465362,
+          -0.13354525974828957
+        ],
+        "params": {
+          "space": "local",
+          "action": [
+            -0.8537891307648375,
+            -0.7359126706483701,
+            -0.8448254718575827,
+            -0.17003873169640316,
+            0.6341338613492888,
+            -0.8826135057350775,
+            -0.1884908518650137,
+            -0.1983343899703116,
+            -0.20385739725869145,
+            0.05346521748852506,
+            0.07052670000932615,
+            -0.5918779086483381,
+            0.5888986304093133,
+            0.03406863699033291,
+            -0.29583610308605746,
+            0.928240420254334,
+            0.41167137779891605,
+            -0.6739480565657205,
+            0.9383069578041396,
+            0.15651463582211123,
+            -0.31944550979255104,
+            -0.525126921334464,
+            -0.8643134310088341,
+            -0.5121359589543697,
+            -0.4219591055862535,
+            -0.3117373769873526,
+            0.9759440185193331,
+            0.18489104771682485,
+            -0.6156592404918686,
+            -0.25882476332536863,
+            -0.13524319613928526,
+            -0.8337036752683706,
+            -0.06320788306488101,
+            0.016578550604080533,
+            0.819224827465362,
+            -0.13354525974828957
+          ]
+        },
+        "repair": {
+          "operations": [
+            {
+              "op": "merge_islands",
+              "cells": 9
+            }
+          ],
+          "cells_repaired": 9
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 1290,
+        "description": "implicit_field_update: threshold of a 3-D field (1290 out / 1290 in)"
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY feasibility proxy",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 0.00012971394172337818,
+        "P_isothermal_W": 77092715.4563409,
+        "min_parallel_channels": 24,
+        "R_cold_from_full_solver": 0.00012971394172337818,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2667.371573321553,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.000406235340051353,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": null,
+      "hash_before": "sha256:d93ad9be993d1660395cc33fec22d861",
+      "hash_after": "sha256:655bb53cad3ff48fc106532fef6f409a",
+      "n_cells": 2400,
+      "n_pde": 1,
+      "seconds": 0.01,
+      "cumulative_cost_s": 5.202889099949971
+    },
+    {
+      "index": 8,
+      "kind": "region_redistribute",
+      "action": {
+        "kind": "region_redistribute",
+        "params": {
+          "n_cells": 84,
+          "source_seed": [
+            10,
+            8,
+            5
+          ],
+          "destination_seed": [
+            7,
+            2,
+            5
+          ],
+          "centroid_shift_cells": 6.128385963079647
+        },
+        "shortcut_flag": "UNCHANGED",
+        "cells_moved": 84,
+        "description": "region_redistribute: 84 cells (3.5% of solid) moved to a new connected domain",
+        "parallel_before": 48,
+        "parallel_after": 48
+      },
+      "accepted": true,
+      "reason": "accepted: legal global move, better SCREEN_ONLY proxy, real 100 V re-solve did not open circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 6.285003503991481e-05,
+        "P_isothermal_W": 159108900.9520734,
+        "min_parallel_channels": 48,
+        "R_cold_from_full_solver": 6.285003503991481e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2531.684218706596,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.0005204647313803434,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.0007783374267022044,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2530.4944475657026,
+        "diag_T_mean_K": 2496.6528744466655,
+        "diag_P_band1_W": 274.87083434008935,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294.5243112740431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 1.6290110000409186,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 12239441.697374184,
+          "solve": "peak temperature reached 12239442 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "radiation audit: 0-3 um escape area not converged",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "hash_before": "sha256:d93ad9be993d1660395cc33fec22d861",
+      "hash_after": "sha256:d5e3d72d81ad8e23e3c828737f3a245b",
+      "n_cells": 2400,
+      "n_pde": 3,
+      "seconds": 1.6290110000409186,
+      "cumulative_cost_s": 6.831900099990889
+    },
+    {
+      "index": 9,
+      "kind": "continuous_field:local",
+      "action": {
+        "kind": "continuous_field:local",
+        "space": "local",
+        "action_vector": [
+          0.8074249631886399,
+          0.14087895069214973,
+          0.5141686482717072,
+          -0.3082582724260894,
+          -0.24584722379178903,
+          0.7069002990471283,
+          0.23058885135573504,
+          0.8289404121902091,
+          -0.49518868469796185,
+          -0.770781194377697,
+          0.3544810091306756,
+          -0.749801139407805,
+          -0.8480341796371405,
+          -0.21916593842874632,
+          0.37299735840248016,
+          -0.2792783087787538,
+          0.5061320814297539,
+          -0.08941134817174823,
+          -0.4301741610862384,
+          0.0685577236810948,
+          0.20903107055985237,
+          -0.700120638810269,
+          0.183118581807461,
+          -0.662974964875962,
+          0.9363464520485094,
+          0.06306767316951767,
+          -0.5891255089149381,
+          -0.9149333404416782,
+          -0.5709252289718618,
+          -0.363395316837801,
+          0.14696108913369677,
+          0.3270756220771547,
+          0.4231810737063757,
+          -0.11778109853700847,
+          0.26039614265817357,
+          0.10711754998189704
+        ],
+        "params": {
+          "space": "local",
+          "action": [
+            0.8074249631886399,
+            0.14087895069214973,
+            0.5141686482717072,
+            -0.3082582724260894,
+            -0.24584722379178903,
+            0.7069002990471283,
+            0.23058885135573504,
+            0.8289404121902091,
+            -0.49518868469796185,
+            -0.770781194377697,
+            0.3544810091306756,
+            -0.749801139407805,
+            -0.8480341796371405,
+            -0.21916593842874632,
+            0.37299735840248016,
+            -0.2792783087787538,
+            0.5061320814297539,
+            -0.08941134817174823,
+            -0.4301741610862384,
+            0.0685577236810948,
+            0.20903107055985237,
+            -0.700120638810269,
+            0.183118581807461,
+            -0.662974964875962,
+            0.9363464520485094,
+            0.06306767316951767,
+            -0.5891255089149381,
+            -0.9149333404416782,
+            -0.5709252289718618,
+            -0.363395316837801,
+            0.14696108913369677,
+            0.3270756220771547,
+            0.4231810737063757,
+            -0.11778109853700847,
+            0.26039614265817357,
+            0.10711754998189704
+          ]
+        },
+        "repair": {
+          "operations": [],
+          "cells_repaired": 0
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 1570,
+        "description": "implicit_field_update: threshold of a 3-D field (1570 out / 1570 in)"
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY feasibility proxy",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 8.941113818018381e-05,
+        "P_isothermal_W": 111842888.96812777,
+        "min_parallel_channels": 47,
+        "R_cold_from_full_solver": 8.941113818018381e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2623.8944317475707,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.0004443347570486367,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": null,
+      "hash_before": "sha256:d5e3d72d81ad8e23e3c828737f3a245b",
+      "hash_after": "sha256:f1cfbd1f2c12ca1e7912b089167b0fd0",
+      "n_cells": 2400,
+      "n_pde": 1,
+      "seconds": 0.01,
+      "cumulative_cost_s": 6.831900099990889
+    },
+    {
+      "index": 10,
+      "kind": "region_redistribute",
+      "action": {
+        "kind": "region_redistribute",
+        "params": {
+          "n_cells": 101,
+          "source_seed": [
+            11,
+            9,
+            28
+          ],
+          "destination_seed": [
+            11,
+            3,
+            18
+          ],
+          "centroid_shift_cells": 11.15563935341197
+        },
+        "shortcut_flag": "SHORTCUT_INTRODUCED",
+        "cells_moved": 101,
+        "description": "region_redistribute: 101 cells (4.2% of solid) moved to a new connected domain",
+        "parallel_before": 48,
+        "parallel_after": 51
+      },
+      "accepted": true,
+      "reason": "accepted: legal global move, better SCREEN_ONLY proxy, real 100 V re-solve did not open circuit",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 6.630307297962872e-05,
+        "P_isothermal_W": 150822572.02577233,
+        "min_parallel_channels": 51,
+        "R_cold_from_full_solver": 6.630307297962872e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2486.2599771454225,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.00057294184807688,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": {
+        "solver_status": "ABORTED_OVER_TEMPERATURE",
+        "electrode_status": "PASS",
+        "connectivity_status": "PASS",
+        "equal_volume_status": "VIOLATED",
+        "steady_thermal_status": "VIOLATED",
+        "transient_thermal_status": "UNVERIFIED",
+        "radiation_validation_status": "UNVERIFIED",
+        "lifetime_status": "UNVERIFIED",
+        "overall_feasibility": "INFEASIBLE",
+        "official_status": "OVER_TEMPERATURE",
+        "official_R_Ohm": null,
+        "official_P_W": null,
+        "official_T_max_K": null,
+        "diag_status": "OK",
+        "diag_R_Ohm": 0.0007999109878283874,
+        "diag_P_W": 300.0,
+        "diag_T_max_K": 2485.4914567189135,
+        "diag_T_mean_K": 2440.0902240432397,
+        "diag_P_band1_W": 273.33233946614916,
+        "R_cold_Ohm": null,
+        "T_transient_max_K": null,
+        "n_cells": 2400,
+        "n_official_cells": 296400,
+        "volume_mm3": 300.00000000000006,
+        "official_volume_mm3": 294.5243112740431,
+        "n_components": 1,
+        "electrode_cells": [
+          80,
+          80
+        ],
+        "seconds": 1.6374795997980982,
+        "detail": {
+          "T_limit_K": 3273.15,
+          "T_steady_K": null,
+          "T_steady_margin_K": null,
+          "last_iterate_T_K": 11949658.581268523,
+          "solve": "peak temperature reached 11949659 K > abort limit 8000 K: no steady state exists in the physically meaningful range at this input power",
+          "volume_basis": "integer cell count; equality against the 0.1 mm design lattice is the official constraint",
+          "volume_design_cells": 2400,
+          "volume_allowed_cells": 296400,
+          "volume_relative_error": -0.9919028340080972,
+          "electrode": {
+            "cells": 160,
+            "per_face": [
+              80,
+              80
+            ],
+            "faces": [
+              0,
+              29
+            ]
+          },
+          "radiation_reason": "radiation audit: 0-3 um escape area not converged",
+          "gates": [
+            "solver_status",
+            "electrode_status",
+            "connectivity_status",
+            "equal_volume_status",
+            "steady_thermal_status"
+          ],
+          "official_voltage_V": 100.0,
+          "diag_label": "DIAGNOSTIC_NOT_OFFICIAL"
+        },
+        "reward": null
+      },
+      "hash_before": "sha256:d5e3d72d81ad8e23e3c828737f3a245b",
+      "hash_after": "sha256:21d011de1dfadec2416b250e533956ee",
+      "n_cells": 2400,
+      "n_pde": 3,
+      "seconds": 1.6374795997980982,
+      "cumulative_cost_s": 8.469379699788988
+    },
+    {
+      "index": 11,
+      "kind": "path_extend",
+      "action": {
+        "kind": "path_extend",
+        "params": {
+          "length": 285,
+          "seed": [
+            5,
+            15,
+            21
+          ],
+          "endpoint": [
+            2,
+            13,
+            26
+          ],
+          "straightness": 0.23709284626803753
+        },
+        "shortcut_flag": "SHORTCUT_REDUCED",
+        "cells_moved": 26,
+        "description": "path_extend: grew a 26-cell 3-D filament and removed 26 cells elsewhere",
+        "parallel_before": 48,
+        "parallel_after": 47
+      },
+      "accepted": false,
+      "reason": "rejected: worse SCREEN_ONLY feasibility proxy",
+      "screen": {
+        "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+        "checks": {
+          "electrode_status": "PASS",
+          "connectivity_status": "PASS",
+          "equal_volume_status": "VIOLATED",
+          "solver_status": "NOT_SOLVED",
+          "steady_thermal_status": "UNVERIFIED",
+          "transient_thermal_status": "UNVERIFIED",
+          "radiation_validation_status": "UNVERIFIED",
+          "lifetime_status": "UNVERIFIED"
+        },
+        "geometry_gate": "PASS",
+        "R_cold_Ohm": 6.5637510252108e-05,
+        "P_isothermal_W": 152351909.1688733,
+        "min_parallel_channels": 47,
+        "R_cold_from_full_solver": 6.5637510252108e-05,
+        "thermal_proxy": {
+          "basis": "SCREEN_ONLY / real isothermal electric PDE + real 300 W prescribed-power thermal diagnostic; NEVER an official 100 V feasibility verdict",
+          "proxy_T_max_K": 2512.898047530438,
+          "proxy_status": "OK",
+          "effective_area_m2": 0.0005444978596642613,
+          "power_W_in": 300.0,
+          "trust": "SCREEN_ONLY",
+          "note": "real PDE at 300 W, NOT the official 100 V point; never used as official steady/transient temperature or reward"
+        },
+        "overall_feasibility": "UNDETERMINED"
+      },
+      "evaluation": null,
+      "hash_before": "sha256:21d011de1dfadec2416b250e533956ee",
+      "hash_after": "sha256:2bc79da0dcdaa27d58caad0309dfdbba",
+      "n_cells": 2400,
+      "n_pde": 1,
+      "seconds": 0.01,
+      "cumulative_cost_s": 8.469379699788988
+    }
+  ]
+}

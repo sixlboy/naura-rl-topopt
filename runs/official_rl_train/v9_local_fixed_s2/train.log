@@ -1,0 +1,26 @@
+[12:52:06] START method=local_search seed=2 total_steps=900 device=auto
+[12:52:06] INIT strategy=feasible candidate=v6best_start grading=UNVERIFIED
+[12:53:06] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1674.4512477086841, "P_rad_band1_W": 240.92287991429546}
+[12:53:06] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[12:53:07] step 0/900 stage=A_geometry_capability reward=-0.000 bestR=None updates=0 critic=None dt=0.19s
+[12:53:33] step 50/900 stage=A_geometry_capability reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=1.46s
+[12:54:00] step 100/900 stage=A_geometry_capability reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.20s
+[12:54:28] step 150/900 stage=A_geometry_capability reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.19s
+[12:54:54] step 200/900 stage=A_geometry_capability reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=1.37s
+[12:55:07] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[12:55:20] step 250/900 stage=B_electric_topology reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.19s
+[12:55:51] step 300/900 stage=B_electric_topology reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=1.55s
+[12:56:25] step 350/900 stage=B_electric_topology reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.20s
+[12:56:55] step 400/900 stage=B_electric_topology reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.19s
+[12:57:28] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[12:57:28] step 450/900 stage=C_thermal_constraint reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.19s
+[12:58:04] step 500/900 stage=C_thermal_constraint reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=1.61s
+[12:58:34] step 550/900 stage=C_thermal_constraint reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=1.55s
+[12:59:47] step 600/900 stage=C_thermal_constraint reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.20s
+[13:00:21] step 650/900 stage=C_thermal_constraint reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=1.38s
+[13:00:32] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[13:00:47] step 700/900 stage=D_multi_physics reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.19s
+[13:01:20] step 750/900 stage=D_multi_physics reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.19s
+[13:01:56] step 800/900 stage=D_multi_physics reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=1.58s
+[13:02:34] step 850/900 stage=D_multi_physics reward=-0.000 bestR=4.011555721943382 updates=0 critic=None dt=0.19s
+[13:03:10] DONE status=TRAINED steps=900 stop_reason=None bestR=4.011555721943382 history=None

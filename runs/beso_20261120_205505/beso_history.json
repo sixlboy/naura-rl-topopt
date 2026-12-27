@@ -1,0 +1,72 @@
+{
+  "history": [
+    {
+      "iter": 0,
+      "objective": 43.134073090421886,
+      "best_objective": 43.134073090421886,
+      "volume_fraction": 0.2761904761904762,
+      "exchanges": 3,
+      "design_solid_nodes": 52,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.017612199997529387
+    },
+    {
+      "iter": 1,
+      "objective": 43.134073090421886,
+      "best_objective": 43.134073090421886,
+      "volume_fraction": 0.2761904761904762,
+      "exchanges": 0,
+      "design_solid_nodes": 52,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.028244900051504374
+    },
+    {
+      "iter": 2,
+      "objective": 43.134073090421886,
+      "best_objective": 43.134073090421886,
+      "volume_fraction": 0.2761904761904762,
+      "exchanges": 0,
+      "design_solid_nodes": 52,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.04960369993932545
+    },
+    {
+      "iter": 3,
+      "objective": 43.134073090421886,
+      "best_objective": 43.134073090421886,
+      "volume_fraction": 0.2761904761904762,
+      "exchanges": 0,
+      "design_solid_nodes": 52,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.059993499889969826
+    },
+    {
+      "iter": 4,
+      "objective": 43.134073090421886,
+      "best_objective": 43.134073090421886,
+      "volume_fraction": 0.2761904761904762,
+      "exchanges": 0,
+      "design_solid_nodes": 52,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.0740737000014633
+    },
+    {
+      "iter": 5,
+      "objective": 43.134073090421886,
+      "best_objective": 43.134073090421886,
+      "volume_fraction": 0.2761904761904762,
+      "exchanges": 0,
+      "design_solid_nodes": 52,
+      "volume_preserved": true,
+      "connected": true,
+      "elapsed_s": 0.08434409997425973
+    }
+  ],
+  "algorithm": "BESO-inspired Bidirectional Discrete Search (thermal adjoint sensitivity)",
+  "provenance": "DEMO / NOT OFFICIAL"
+}

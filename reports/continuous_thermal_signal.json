@@ -1,0 +1,124 @@
+{
+  "schema": "official_rl.continuous_thermal_signal/1",
+  "voltage_V": 100.0,
+  "T_limit_K": 3273.15,
+  "mesh_mm": 0.5,
+  "electric_reference": {
+    "R_Ohm": 4.060000000000066e-05,
+    "P_W": 246305418.71921182
+  },
+  "dt_refinement": [
+    {
+      "dt_s": 4e-06,
+      "t_hit_s": 1.2e-05,
+      "steps": 3,
+      "T_max_K": 4230.714011645324,
+      "T_std_within_material_K": 489.54910712378825,
+      "dTdt_max_K_per_s": 327559500.97044367,
+      "q_in_W_last": 246305418.71921182,
+      "q_out_W_last": 1373.0884978017443,
+      "energy_imbalance_at_hit": 0.9999944252606989,
+      "n_Tmax_samples": 3,
+      "seconds": 0.099
+    },
+    {
+      "dt_s": 2e-06,
+      "t_hit_s": 9.999999999999999e-06,
+      "steps": 5,
+      "T_max_K": 3575.5950097044374,
+      "T_std_within_material_K": 408.07881623115264,
+      "dTdt_max_K_per_s": 327559500.9704439,
+      "q_in_W_last": 246305418.71921182,
+      "q_out_W_last": 690.4527669382855,
+      "energy_imbalance_at_hit": 0.9999971967617662,
+      "n_Tmax_samples": 5,
+      "seconds": 0.136
+    },
+    {
+      "dt_s": 1e-06,
+      "t_hit_s": 1e-05,
+      "steps": 10,
+      "T_max_K": 3575.5950097044383,
+      "T_std_within_material_K": 408.11228653281484,
+      "dTdt_max_K_per_s": 327559500.9704439,
+      "q_in_W_last": 246305418.71921182,
+      "q_out_W_last": 690.4604245602343,
+      "energy_imbalance_at_hit": 0.9999971967306762,
+      "n_Tmax_samples": 10,
+      "seconds": 0.258
+    },
+    {
+      "dt_s": 5e-07,
+      "t_hit_s": 9.500000000000002e-06,
+      "steps": 19,
+      "T_max_K": 3411.8152592192164,
+      "T_std_within_material_K": 387.7377086059596,
+      "dTdt_max_K_per_s": 327559500.97044426,
+      "q_in_W_last": 246305418.71921182,
+      "q_out_W_last": 569.4325003586091,
+      "energy_imbalance_at_hit": 0.9999976881040485,
+      "n_Tmax_samples": 19,
+      "seconds": 0.492
+    },
+    {
+      "dt_s": 2.5e-07,
+      "t_hit_s": 9.249999999999998e-06,
+      "steps": 37,
+      "T_max_K": 3329.9253839766025,
+      "T_std_within_material_K": 377.54949979686063,
+      "dTdt_max_K_per_s": 327559500.9704443,
+      "q_in_W_last": 246305418.71921182,
+      "q_out_W_last": 515.2015293604504,
+      "energy_imbalance_at_hit": 0.9999979082817908,
+      "n_Tmax_samples": 37,
+      "seconds": 0.954
+    },
+    {
+      "dt_s": 1.25e-07,
+      "t_hit_s": 9.124999999999986e-06,
+      "steps": 73,
+      "T_max_K": 3288.980446355304,
+      "T_std_within_material_K": 372.4551538475646,
+      "dTdt_max_K_per_s": 327559500.9704448,
+      "q_in_W_last": 246305418.71921182,
+      "q_out_W_last": 489.5702953386923,
+      "energy_imbalance_at_hit": 0.999998012344601,
+      "n_Tmax_samples": 73,
+      "seconds": 1.854
+    }
+  ],
+  "convergence": {
+    "t_hit_fine_pair_s": [
+      9.249999999999998e-06,
+      9.124999999999986e-06
+    ],
+    "t_hit_fine_relative_change": 0.013698630136987583,
+    "t_hit_spread_all_dt_s": 2.875000000000014e-06,
+    "dTdt_spread_relative": 3.4573512518405224e-15,
+    "verdict": "CONVERGED_AT_DT_LE_2_5E-7"
+  },
+  "rl_wrapper_crosscheck": {
+    "state": "CONFIRMED_OVER_TEMPERATURE",
+    "t_hit_agrees": true,
+    "dTdt_agrees": true,
+    "T_std_agrees": true,
+    "wrapper_dt_s": 1e-06,
+    "wrapper_q_in_W": 246305418.71921182
+  },
+  "verdict": {
+    "T_max_trajectory": "VERIFIED_NUMERICALLY",
+    "first_hit_time": "VERIFIED_NUMERICALLY",
+    "pre_hit_heating_rate": "VERIFIED_NUMERICALLY",
+    "spatial_temperature_field": "VERIFIED_NUMERICALLY",
+    "energy_ledger": "INCOMPLETE_RADIATION_ONLY",
+    "steady_state": "NO_FIXED_POINT_AT_100V",
+    "usable_as_continuous_learning_signal": true,
+    "not_usable_as": "official score / evidence of safety / 300 W diagnostic substitute"
+  },
+  "caveats": [
+    "The rate is a backward-Euler difference quotient; it is only usable after the dt refinement shown here.",
+    "At first hit nearly all input power is still internal energy; q_in >> q_out is physical, not a conservation failure.",
+    "Electrode conduction is NOT modelled (adiabatic), which is conservative for peak temperature but makes the radiation-only ledger incomplete.",
+    "Every candidate is CONFIRMED_OVER_TEMPERATURE; t_hit/rate give continuous RANKING only, never a pass or a formal reward."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "image": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s1\\final_shape.png",
+  "mask": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s1\\best_feasible_mask.npy",
+  "geometry_hash_sha256": "3d9aaaa8c98224e4d0bb",
+  "shape": [
+    80,
+    80,
+    150
+  ],
+  "cells": 296400,
+  "camera": {
+    "elev": 35.264,
+    "azim": -45.0
+  },
+  "source": "sac_b2_v3 seed 1",
+  "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+  "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+}

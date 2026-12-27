@@ -1,0 +1,99 @@
+{
+  "page_url": "https://univ.ciciec.com/nd.jsp?id=1010",
+  "fetched_at_utc": "2026-11-23T02:17:41+00:00",
+  "page_http": {
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "content_encoding": "gzip",
+    "content_length": null,
+    "raw_bytes": 26035,
+    "decoded_bytes": 162317
+  },
+  "page_file": "research/official_problem/raw/nd_1010.html",
+  "page_sha256": "5de051f28512a225d53f7350f14504de2e3241cb1e05d5f941a3d1befe51bc74",
+  "image_urls": [
+    "https://14901018.s21i.faiusr.com/4/ABUIABAEGAAgyvHerAYovMfCygIwlAw4-wI.png.webp",
+    "https://14901018.s21i.faiusr.com/2/ABUIABACGAAgwqKZ0gYo2IHgrgEw2hE48Y8B.jpg",
+    "https://14901018.s21i.faiusr.com/4/ABUIABAEGAAgqt-MywYo4M7W7gYw4Bs45gs.png",
+    "https://14901018.s21i.faiusr.com/4/ABUIABAEGAAg0uDjsAYolIGy8AMwhgo4rgE.png.webp"
+  ],
+  "attachments": [],
+  "downloads": [
+    {
+      "url": "https://14901018.s21i.faiusr.com/4/ABUIABAEGAAgyvHerAYovMfCygIwlAw4-wI.png.webp",
+      "file": "research/official_problem/original/cdn_001.webp",
+      "bytes": 17606,
+      "sha256": "8dcfea75c5b68a76032e394d72fd4879266cc09ef71c474208512f5d38729a14",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_encoding": null,
+        "content_length": "17606",
+        "raw_bytes": 17606,
+        "decoded_bytes": 17606
+      },
+      "format": "WEBP",
+      "width": 1556,
+      "height": 383,
+      "mode": "RGBA",
+      "n_frames": 1
+    },
+    {
+      "url": "https://14901018.s21i.faiusr.com/2/ABUIABACGAAgwqKZ0gYo2IHgrgEw2hE48Y8B.jpg",
+      "file": "research/official_problem/original/cdn_002.jpg",
+      "bytes": 3605675,
+      "sha256": "23dcf541b2f02e61f10c0af9fe81d634f2d406cc81e87601ada61b63b6962d9e",
+      "http": {
+        "status": 200,
+        "content_type": "image/jpeg",
+        "content_encoding": null,
+        "content_length": "3605675",
+        "raw_bytes": 3605675,
+        "decoded_bytes": 3605675
+      },
+      "format": "JPEG",
+      "width": 2266,
+      "height": 18417,
+      "mode": "RGB",
+      "n_frames": 1
+    },
+    {
+      "url": "https://14901018.s21i.faiusr.com/4/ABUIABAEGAAgqt-MywYo4M7W7gYw4Bs45gs.png",
+      "file": "research/official_problem/original/cdn_003.png",
+      "bytes": 2547371,
+      "sha256": "94a3cb0e43ad4e0b80427aa60f14ce951a02bd6fdd336afb5d7f3903e7081c2e",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_encoding": null,
+        "content_length": "2547371",
+        "raw_bytes": 2547371,
+        "decoded_bytes": 2547371
+      },
+      "format": "PNG",
+      "width": 3552,
+      "height": 1510,
+      "mode": "RGBA",
+      "n_frames": 1
+    },
+    {
+      "url": "https://14901018.s21i.faiusr.com/4/ABUIABAEGAAg0uDjsAYolIGy8AMwhgo4rgE.png.webp",
+      "file": "research/official_problem/original/cdn_004.webp",
+      "bytes": 9516,
+      "sha256": "dfc29771eb8c8f179acf65e2658b0099499b7db4b27573e3ad8d0e429327296c",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_encoding": null,
+        "content_length": "9516",
+        "raw_bytes": 9516,
+        "decoded_bytes": 9516
+      },
+      "format": "WEBP",
+      "width": 1286,
+      "height": 174,
+      "mode": "RGBA",
+      "n_frames": 1
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "train": [
+    {
+      "name": "train_center_0.8",
+      "heat_factor": 0.8,
+      "ambient_T": 300.0,
+      "target_T": 320.0,
+      "convection_factor": 1.0,
+      "signature": "25e3fa769152"
+    },
+    {
+      "name": "train_center_1.0",
+      "heat_factor": 1.0,
+      "ambient_T": 300.0,
+      "target_T": 320.0,
+      "convection_factor": 1.0,
+      "signature": "930dedfd8090"
+    },
+    {
+      "name": "train_center_1.2",
+      "heat_factor": 1.2,
+      "ambient_T": 300.0,
+      "target_T": 320.0,
+      "convection_factor": 1.0,
+      "signature": "a3281071ed27"
+    },
+    {
+      "name": "train_cool_1.0",
+      "heat_factor": 1.0,
+      "ambient_T": 295.0,
+      "target_T": 315.0,
+      "convection_factor": 1.1,
+      "signature": "fcfe14a212db"
+    }
+  ],
+  "validation": [
+    {
+      "name": "val_mid_0.9",
+      "heat_factor": 0.9,
+      "ambient_T": 300.0,
+      "target_T": 320.0,
+      "convection_factor": 1.0,
+      "signature": "af208422ee33"
+    },
+    {
+      "name": "val_mid_1.1",
+      "heat_factor": 1.1,
+      "ambient_T": 302.0,
+      "target_T": 320.0,
+      "convection_factor": 0.95,
+      "signature": "174eea5367ac"
+    }
+  ],
+  "unseen": [
+    {
+      "name": "unseen_high_1.4",
+      "heat_factor": 1.4,
+      "ambient_T": 300.0,
+      "target_T": 320.0,
+      "convection_factor": 1.0,
+      "signature": "d8d6bbf096e1"
+    },
+    {
+      "name": "unseen_hotamb_1.0",
+      "heat_factor": 1.0,
+      "ambient_T": 310.0,
+      "target_T": 325.0,
+      "convection_factor": 0.85,
+      "signature": "731d2fa3d034"
+    }
+  ],
+  "provenance": "DEMO / NOT OFFICIAL",
+  "case_set_used": "train"
+}

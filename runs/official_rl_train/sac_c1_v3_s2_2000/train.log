@@ -1,0 +1,76 @@
+[23:48:26] START method=sac_c1_v3 seed=2 total_steps=2000 device=cuda
+[23:48:26] PBRS version=pbrs-v1-23e52d8dbc logR=[-2.695046,-2.094859]
+[23:48:27] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[23:48:31] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:48:36] EVENT INDEPENDENT_EVAL: {"reward_mean": -0.6504561613516424, "success_rate": 0.0625, "physics_feasible_rate": 1.0}
+[23:48:36] step 0/2000 stage=A_geometry_capability reward=1.268 bestR=8.188692357322904e-05 updates=0 critic=None dt=2.77s
+[23:49:04] step 50/2000 stage=A_geometry_capability reward=1.313 bestR=0.0008867088544107416 updates=4 critic=8.749302864074707 dt=0.64s
+[23:49:45] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:49:45] step 100/2000 stage=A_geometry_capability reward=0.864 bestR=0.0011797268836793284 updates=54 critic=2.599262237548828 dt=5.85s
+[23:50:21] step 150/2000 stage=A_geometry_capability reward=1.289 bestR=0.001197921115846704 updates=104 critic=1.8165826797485352 dt=1.09s
+[23:51:04] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:51:04] step 200/2000 stage=A_geometry_capability reward=1.333 bestR=0.0012054443603433935 updates=154 critic=1.785705327987671 dt=4.03s
+[23:51:45] EVENT CHECKPOINT: {}
+[23:51:45] step 250/2000 stage=A_geometry_capability reward=1.330 bestR=0.0012328893501661114 updates=204 critic=1.3300195932388306 dt=0.61s
+[23:52:30] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:52:30] step 300/2000 stage=A_geometry_capability reward=-1.200 bestR=0.003625377595887605 updates=254 critic=1.4735386371612549 dt=7.13s
+[23:53:11] step 350/2000 stage=A_geometry_capability reward=1.303 bestR=0.003700754627372202 updates=304 critic=2.0395941734313965 dt=0.75s
+[23:54:01] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:54:01] step 400/2000 stage=A_geometry_capability reward=1.330 bestR=0.003710213018407439 updates=354 critic=1.933868408203125 dt=8.18s
+[23:54:38] step 450/2000 stage=A_geometry_capability reward=1.293 bestR=0.0037260925521278325 updates=404 critic=1.734130859375 dt=0.65s
+[23:55:13] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[23:55:23] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:55:23] EVENT CHECKPOINT: {}
+[23:55:23] step 500/2000 stage=B_electric_topology reward=-0.800 bestR=0.003726964719962081 updates=454 critic=1.8283123970031738 dt=6.78s
+[23:55:57] step 550/2000 stage=B_electric_topology reward=0.661 bestR=0.0038293606013697066 updates=504 critic=1.5237399339675903 dt=0.64s
+[23:56:42] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:56:42] step 600/2000 stage=B_electric_topology reward=-0.800 bestR=0.0039439359983755185 updates=554 critic=2.011606454849243 dt=6.85s
+[23:57:17] step 650/2000 stage=B_electric_topology reward=0.631 bestR=0.0039601022253053265 updates=604 critic=1.7985585927963257 dt=0.66s
+[23:57:59] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:57:59] step 700/2000 stage=B_electric_topology reward=0.721 bestR=0.003977885778594918 updates=654 critic=1.3874799013137817 dt=7.41s
+[23:58:34] EVENT CHECKPOINT: {}
+[23:58:34] step 750/2000 stage=B_electric_topology reward=0.563 bestR=0.003995386648139671 updates=704 critic=2.025631904602051 dt=0.62s
+[23:59:16] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[23:59:16] step 800/2000 stage=B_electric_topology reward=-0.641 bestR=0.004085305246871457 updates=754 critic=1.6483129262924194 dt=6.47s
+[23:59:49] step 850/2000 stage=B_electric_topology reward=0.606 bestR=0.00410664794371876 updates=804 critic=1.476324439048767 dt=0.65s
+[00:00:32] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:00:32] step 900/2000 stage=B_electric_topology reward=-0.800 bestR=0.0041070382996519625 updates=854 critic=1.751159906387329 dt=7.09s
+[00:01:07] step 950/2000 stage=B_electric_topology reward=-0.800 bestR=0.004107076807846815 updates=904 critic=1.6152307987213135 dt=1.05s
+[00:01:40] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[00:01:53] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:01:53] EVENT CHECKPOINT: {}
+[00:01:53] step 1000/2000 stage=C_thermal_constraint reward=-0.649 bestR=0.0041078949241695325 updates=954 critic=1.253429651260376 dt=7.03s
+[00:02:34] step 1050/2000 stage=C_thermal_constraint reward=-0.649 bestR=0.00417078819859674 updates=1004 critic=1.450703501701355 dt=1.04s
+[00:03:28] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:03:28] step 1100/2000 stage=C_thermal_constraint reward=0.349 bestR=0.004181368069795168 updates=1054 critic=1.4864563941955566 dt=7.15s
+[00:04:10] step 1150/2000 stage=C_thermal_constraint reward=0.397 bestR=0.00419279775772488 updates=1104 critic=1.401546835899353 dt=0.62s
+[00:05:00] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:05:00] step 1200/2000 stage=C_thermal_constraint reward=-0.633 bestR=0.004240686614741516 updates=1154 critic=1.0748993158340454 dt=9.71s
+[00:05:43] EVENT CHECKPOINT: {}
+[00:05:43] step 1250/2000 stage=C_thermal_constraint reward=0.327 bestR=0.004626865774391815 updates=1204 critic=1.2514145374298096 dt=0.91s
+[00:06:43] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:06:43] step 1300/2000 stage=C_thermal_constraint reward=-0.663 bestR=0.004626865774391815 updates=1254 critic=1.2181832790374756 dt=7.73s
+[00:07:27] step 1350/2000 stage=C_thermal_constraint reward=0.338 bestR=0.004627744997181201 updates=1304 critic=1.2394849061965942 dt=1.05s
+[00:08:29] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:08:29] step 1400/2000 stage=C_thermal_constraint reward=0.337 bestR=0.004698285750467335 updates=1354 critic=1.509878396987915 dt=9.07s
+[00:09:16] step 1450/2000 stage=C_thermal_constraint reward=0.337 bestR=0.004698285750467335 updates=1404 critic=0.9469201564788818 dt=0.98s
+[00:10:13] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[00:10:27] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:10:27] EVENT CHECKPOINT: {}
+[00:10:27] step 1500/2000 stage=D_multi_physics reward=0.324 bestR=0.004698289590271996 updates=1454 critic=1.398775577545166 dt=7.29s
+[00:11:13] step 1550/2000 stage=D_multi_physics reward=-0.547 bestR=0.004698714251838781 updates=1504 critic=0.9481311440467834 dt=0.26s
+[00:12:22] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:12:22] step 1600/2000 stage=D_multi_physics reward=0.452 bestR=0.004701317156118307 updates=1554 critic=1.0261428356170654 dt=9.49s
+[00:13:06] step 1650/2000 stage=D_multi_physics reward=0.305 bestR=0.004702858293190468 updates=1604 critic=1.1794524192810059 dt=0.93s
+[00:14:15] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:14:16] step 1700/2000 stage=D_multi_physics reward=-0.546 bestR=0.004706145028692521 updates=1654 critic=0.9638656377792358 dt=12.41s
+[00:15:05] EVENT CHECKPOINT: {}
+[00:15:05] step 1750/2000 stage=D_multi_physics reward=0.304 bestR=0.004706145028692521 updates=1704 critic=1.337393045425415 dt=1.32s
+[00:16:20] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:16:20] step 1800/2000 stage=D_multi_physics reward=-0.548 bestR=0.004706175960927502 updates=1754 critic=1.174939751625061 dt=7.06s
+[00:17:02] step 1850/2000 stage=D_multi_physics reward=-0.428 bestR=0.004706175960927502 updates=1804 critic=1.0457942485809326 dt=0.97s
+[00:18:09] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:18:09] step 1900/2000 stage=D_multi_physics reward=-0.428 bestR=0.004706175960927502 updates=1854 critic=1.1756342649459839 dt=11.71s
+[00:18:52] step 1950/2000 stage=D_multi_physics reward=0.381 bestR=0.0047062222346048056 updates=1904 critic=1.0239759683609009 dt=0.73s
+[00:19:56] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[00:19:56] DONE status=TRAINED steps=2000 stop_reason=None bestR=0.004706454922483246 history=None

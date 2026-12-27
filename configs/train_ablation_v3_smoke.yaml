@@ -1,0 +1,70 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/_ablation_v3_smoke
+
+compute:
+  root: runs
+  device: cpu
+  lr: 0.0003
+  batch_size: 32
+  updates_per_step: 1
+  warmup_steps: 8
+  tau: 0.005
+  gamma: 0.99
+  aux_weight: 0.05
+  checkpoint_every: 8
+  thermal_period: 4
+  official_eval_period: 8
+  official_eval_n_rays: 8
+  curriculum_mode: fractional
+  monitor_enabled: false
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: false
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 8
+
+runs:
+  - name: smoke_c1
+    method: sac_c1_v3
+    seed: 0
+    total_steps: 8
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: true
+    use_physics_aux: false
+    transient_period: 4
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 4
+  - name: smoke_c2
+    method: sac_c2_v3
+    seed: 0
+    total_steps: 8
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration.json
+    use_constraint_critic: false
+    use_physics_aux: true
+    transient_period: 4
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 4
+  - name: smoke_b2
+    method: sac_b2_v3
+    seed: 0
+    total_steps: 8
+    record_history: false
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+    transient_period: 4
+    transient_t_end_s: 2.0e-4
+    transient_dt_s: 2.0e-6
+    transient_n_rays: 4

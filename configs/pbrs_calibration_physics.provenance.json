@@ -1,0 +1,14 @@
+{
+  "source": "existing v2 telemetry + frozen official spec + analytic wire feasibility identity",
+  "n_real_resistance_samples": 19999,
+  "min_observed_R_Ohm": 4.060000000000066e-05,
+  "median_observed_t_hit_s": 1.3999999999999998e-05,
+  "theory_wire_m": 0.0004,
+  "theory_path_length_m": 1.8407769454627694,
+  "eta_escape_measured": 0.916,
+  "fold_factor_measured": 0.889,
+  "theory_target_R_Ohm": 9.21545735832915,
+  "why_ramp": "v1 interval calibration made Phi_R exactly zero on 87-95% of visited states (reports/v2_attribution_audit.json); a bounded monotone potential is required to restore the electric signal",
+  "integrity": "mode=ramp is still potential-based shaping with gamma=0.99 and term_clip=1; no official voltage, temperature limit, material property, volume rule or formal reward is changed; the theory endpoint is NOT an official feasibility claim",
+  "reward_version": "pbrs-v1-af699ceb4e"
+}

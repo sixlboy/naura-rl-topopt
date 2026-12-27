@@ -1,0 +1,24 @@
+[2026-11-25 14:57:31] START sac_pbrs_v2_s0_2000 method=sac_pbrs_v2 seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 15:22:25] DONE sac_pbrs_v2_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.004609644747797696 official_evals=21 official_feasible=0 wall=1493.2s
+[2026-11-25 15:22:25] START sac_pbrs_v2_s1_2000 method=sac_pbrs_v2 seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 15:47:34] DONE sac_pbrs_v2_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.005775035121324713 official_evals=21 official_feasible=0 wall=1509.4s
+[2026-11-25 15:47:34] START sac_pbrs_v2_s2_2000 method=sac_pbrs_v2 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 15:57:51] SKIP sac_pbrs_v2_s0_2000 (existing sac_pbrs_v2_s0_2000.json)
+[2026-11-25 15:57:51] SKIP sac_pbrs_v2_s1_2000 (existing sac_pbrs_v2_s1_2000.json)
+[2026-11-25 15:57:51] START sac_pbrs_v2_s2_2000 method=sac_pbrs_v2 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 16:14:28] DONE sac_pbrs_v2_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.00695321874656334 official_evals=21 official_feasible=0 wall=1614.1s
+[2026-11-25 16:14:28] START sac_physics_v2_s0_2000 method=sac_physics_v2 seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 16:25:26] DONE sac_pbrs_v2_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.00695321874656334 official_evals=21 official_feasible=0 wall=1654.8s
+[2026-11-25 16:25:26] START sac_physics_v2_s0_2000 method=sac_physics_v2 seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 16:42:41] DONE sac_physics_v2_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.004175542200468804 official_evals=21 official_feasible=0 wall=1693.1s
+[2026-11-25 16:42:42] START sac_physics_v2_s1_2000 method=sac_physics_v2 seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 16:53:35] DONE sac_physics_v2_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.004175542200468804 official_evals=21 official_feasible=0 wall=1688.9s
+[2026-11-25 16:53:35] START sac_physics_v2_s1_2000 method=sac_physics_v2 seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 17:09:56] DONE sac_physics_v2_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.004188714094968825 official_evals=21 official_feasible=0 wall=1634.6s
+[2026-11-25 17:09:56] START sac_physics_v2_s2_2000 method=sac_physics_v2 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 17:20:16] DONE sac_physics_v2_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.004188714094968825 official_evals=21 official_feasible=0 wall=1601.6s
+[2026-11-25 17:20:16] START sac_physics_v2_s2_2000 method=sac_physics_v2 seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-25 17:36:03] DONE sac_physics_v2_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.004706454922483246 official_evals=21 official_feasible=0 wall=1566.7s
+[2026-11-25 17:36:03] COMPARISON written for 6 runs (equal budget 2000)
+[2026-11-25 17:45:45] DONE sac_physics_v2_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.004706454922483246 official_evals=21 official_feasible=0 wall=1528.8s
+[2026-11-25 17:45:45] COMPARISON written for 6 runs (equal budget 2000)

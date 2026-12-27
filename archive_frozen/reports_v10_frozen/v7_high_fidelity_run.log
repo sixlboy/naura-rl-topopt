@@ -1,0 +1,20 @@
+[16:16:34] solving baseline 100 V fields for S1 and v6_best (cached)
+[16:17:22]   S1: T_max=1654.6 K
+[16:18:32]   v6_best: T_max=1775.3 K
+[16:18:32] A) electrode conduction sweep on converged fields
+[16:20:12]   h_c=       0: gain= 14.37%  S1=204.17W best=233.52W Q_el(S1/best)=0.0/0.0W
+[16:21:53]   h_c=    1000: gain= 14.37%  S1=204.04W best=233.37W Q_el(S1/best)=0.1/0.2W
+[16:23:33]   h_c=   10000: gain= 14.37%  S1=203.38W best=232.60W Q_el(S1/best)=0.9/1.0W
+[16:25:14]   h_c=   50000: gain= 14.33%  S1=202.82W best=231.89W Q_el(S1/best)=1.6/1.9W
+[16:26:55]   h_c=  200000: gain= 14.31%  S1=202.63W best=231.63W Q_el(S1/best)=1.9/2.2W
+[16:28:34]   h_c= 1000000: gain= 14.30%  S1=202.57W best=231.55W Q_el(S1/best)=1.9/2.3W
+[16:28:34] C) radiation mesh/ray convergence on the SAME converged fields
+[16:28:35]   n_rays=2 ff=4: gain= 14.23%  S1=199.27W best=227.62W
+[16:30:12]   n_rays=4 ff=4: gain= 14.37%  S1=204.18W best=233.53W
+[16:43:24]   n_rays=8 ff=4: gain= 14.43%  S1=206.16W best=235.91W
+[16:43:28]   n_rays=4 ff=3: gain= 14.39%  S1=219.91W best=251.55W
+[16:50:47]   n_rays=4 ff=6: gain= 14.43%  S1=190.07W best=217.50W
+[16:50:47] B) full temperature-dependent coupled transient (rho_e/k/cp live)
+[16:52:01]   S1: T_peak=2137.3K T_steady=1654.7K R=35.580Ω band1=204.22W steady=False
+[16:53:55]   v6_best: T_peak=2453.7K T_steady=1775.4K R=32.313Ω band1=233.58W steady=False
+[16:53:55] -> .\reports\v7_high_fidelity.json

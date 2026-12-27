@@ -1,0 +1,9 @@
+[2026-11-27 09:26:34] START v5_sac_topology_s0 method=sac_b2_v3 seed=0 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:26:34] START v5_sac_topology_s2 method=sac_b2_v3 seed=2 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:26:34] START v5_sac_topology_s1 method=sac_b2_v3 seed=1 steps=400 stages={'A_geometry_capability': 100, 'B_electric_topology': 100, 'C_thermal_constraint': 100, 'D_multi_physics': 100}
+[2026-11-27 09:37:57] DONE v5_sac_topology_s2 status=TRAINED stop=None steps=400 bestR=5.155269208770136 official_evals=5 official_feasible=1 wall=683.1s
+[2026-11-27 09:37:57] COMPARISON written for 1 runs (equal budget 400)
+[2026-11-27 09:38:13] DONE v5_sac_topology_s0 status=TRAINED stop=None steps=400 bestR=5.157999210098005 official_evals=5 official_feasible=1 wall=699.1s
+[2026-11-27 09:38:13] COMPARISON written for 2 runs (equal budget 400)
+[2026-11-27 09:38:31] DONE v5_sac_topology_s1 status=TRAINED stop=None steps=400 bestR=5.15421920843778 official_evals=5 official_feasible=1 wall=717.1s
+[2026-11-27 09:38:31] COMPARISON written for 3 runs (equal budget 400)

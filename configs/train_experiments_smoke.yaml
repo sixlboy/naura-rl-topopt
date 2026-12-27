@@ -1,0 +1,49 @@
+﻿# Smoke config for scripts/run_rl_experiments.py (plumbing only, NOT evidence).
+schema: official_rl.experiments/1
+
+compute:
+  root: runs/_probe_train3
+  device: cuda
+  lr: 0.0003
+  batch_size: 8
+  updates_per_step: 1
+  warmup_steps: 4
+  checkpoint_every: 8
+  thermal_period: 4
+  official_eval_period: 12
+  official_eval_n_rays: 8
+  curriculum_mode: fractional
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+
+equal_budget_steps: 24
+
+runs:
+  - name: smoke_sac_full
+    method: sac_full
+    seed: 0
+    total_steps: 24
+    history_stride: 4
+    record_history: true
+  - name: smoke_random
+    method: random
+    seed: 0
+    total_steps: 24
+    history_stride: 1
+    record_history: false
+  - name: smoke_global
+    method: global_search
+    seed: 0
+    total_steps: 24
+    history_stride: 1
+    record_history: false
+  - name: smoke_sac_standard
+    method: sac_standard
+    seed: 0
+    total_steps: 24
+    history_stride: 1
+    record_history: false

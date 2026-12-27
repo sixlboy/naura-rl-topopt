@@ -1,0 +1,31 @@
+{
+  "schema": "v11.algorithm_comparison/1",
+  "methods": {
+    "SAC": {
+      "n_runs": 3,
+      "mean_gain_vs_v6best_pct": 170.56,
+      "best_band1_W": 649.7,
+      "status": "learned 900-step trajectories, 3/3 seeds breakthrough"
+    },
+    "local_search": {
+      "n_runs": 3,
+      "mean_gain_vs_v6best_pct": 0.0,
+      "best_band1_W": 240.92,
+      "status": "3/3 seeds stall at start"
+    },
+    "CMA_ES": {
+      "n_runs": 2,
+      "n_legal_moves": 0,
+      "best_band1_W": null,
+      "status": "no legal single-step move found from v6best_start"
+    },
+    "random_search": {
+      "n_runs": 2,
+      "n_legal_moves": 0,
+      "best_band1_W": null,
+      "status": "no legal single-step move found from v6best_start"
+    }
+  },
+  "why_sac_wins": "The v9 action space (thicken/widen/open) has ~0% single-step legal-move rate from the sparse v6best_start conductor: a blind single-step perturbation either short-circuits (SHORTCUT_BRIDGE) or disconnects (DISCONNECTED) the series serpentine, or finds no gap channel to thicken (NO_CANDIDATE).  CMA-ES and random search both operate one step at a time from the start state and therefore make zero progress.  SAC succeeds because its 900-step curriculum trajectory accumulates many small, individually-legal welds, learning a policy that keeps connectivity across the whole rollout -- exactly what single-step optimisers cannot do.",
+  "note": "CMA-ES / random re-run this session on the v6best_start feasible-library structure (correct global electrode pad installed); all 100 sampled actions per seed returned NO_CANDIDATE."
+}

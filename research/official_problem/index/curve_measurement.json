@@ -1,0 +1,51 @@
+{
+  "fig2": {
+    "region": "fig2",
+    "box_in_source": [
+      760,
+      5330,
+      1580,
+      5630
+    ],
+    "curve_x_span_px": [
+      135,
+      687
+    ],
+    "curve_y_centre_px": 110.0,
+    "amplitude_px": 18.5,
+    "n_half_periods": 24,
+    "n_periods": 12.0,
+    "period_px": 46.0,
+    "amplitude_over_period": 0.402,
+    "period_over_length": 0.083,
+    "implied_period_mm_if_length_15mm": 1.25,
+    "official_amplitude_over_period": 0.4
+  },
+  "fig3": {
+    "region": "fig3",
+    "box_in_source": [
+      760,
+      5640,
+      1580,
+      5960
+    ],
+    "curve_x_span_px": [
+      137,
+      687
+    ],
+    "curve_y_centre_px": 136.5,
+    "amplitude_px": 18.8,
+    "n_half_periods": 22,
+    "n_periods": 11.0,
+    "period_px": 50.0,
+    "amplitude_over_period": 0.375,
+    "period_over_length": 0.091,
+    "implied_period_mm_if_length_15mm": 1.36,
+    "official_amplitude_over_period": 0.4
+  },
+  "official_text_values": {
+    "period_um": 500.0,
+    "amplitude_um": 200.0,
+    "note": "from optional task 2; the figure is a schematic, not to scale"
+  }
+}

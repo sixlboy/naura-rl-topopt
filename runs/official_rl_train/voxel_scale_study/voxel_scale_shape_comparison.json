@@ -1,0 +1,95 @@
+{
+  "report": ".\\runs\\official_rl_train\\voxel_scale_study\\voxel_scale_report.json",
+  "design_resolution_mm": 0.1,
+  "camera": {
+    "elev": 35.264,
+    "azim": -45.0
+  },
+  "projection": "Binary occupancy of changed voxel centers projected along X or Y",
+  "bridge_definition": "Added full 2×2×2 block with two opposite full blocks retained",
+  "selected_pair_differences": [
+    {
+      "seed": 0,
+      "added_cells": 96,
+      "removed_cells": 96,
+      "added_blocks": 12,
+      "bridge_blocks_union": 12,
+      "bridge_blocks_xyz": [
+        0,
+        5,
+        7
+      ],
+      "removed_exposed_cells": 96,
+      "changed_contact_cells": 0,
+      "selected_masks": [
+        ".\\runs\\official_rl_train\\voxel_edit_01_s0\\best_feasible_mask.npy",
+        ".\\runs\\official_rl_train\\voxel_edit_02_s0\\best_feasible_mask.npy"
+      ],
+      "retained_masks": [
+        ".\\runs\\official_rl_train\\voxel_edit_01_s0\\best_design.npy",
+        ".\\runs\\official_rl_train\\voxel_edit_02_s0\\best_design.npy"
+      ]
+    },
+    {
+      "seed": 1,
+      "added_cells": 376,
+      "removed_cells": 376,
+      "added_blocks": 47,
+      "bridge_blocks_union": 47,
+      "bridge_blocks_xyz": [
+        0,
+        16,
+        31
+      ],
+      "removed_exposed_cells": 376,
+      "changed_contact_cells": 0,
+      "selected_masks": [
+        ".\\runs\\official_rl_train\\voxel_edit_01_s1\\best_feasible_mask.npy",
+        ".\\runs\\official_rl_train\\voxel_edit_02_s1\\best_feasible_mask.npy"
+      ],
+      "retained_masks": [
+        ".\\runs\\official_rl_train\\voxel_edit_01_s1\\best_design.npy",
+        ".\\runs\\official_rl_train\\voxel_edit_02_s1\\best_design.npy"
+      ]
+    },
+    {
+      "seed": 2,
+      "added_cells": 192,
+      "removed_cells": 192,
+      "added_blocks": 24,
+      "bridge_blocks_union": 24,
+      "bridge_blocks_xyz": [
+        0,
+        11,
+        13
+      ],
+      "removed_exposed_cells": 192,
+      "changed_contact_cells": 0,
+      "selected_masks": [
+        ".\\runs\\official_rl_train\\voxel_edit_01_s2\\best_feasible_mask.npy",
+        ".\\runs\\official_rl_train\\voxel_edit_02_s2\\best_feasible_mask.npy"
+      ],
+      "retained_masks": [
+        ".\\runs\\official_rl_train\\voxel_edit_01_s2\\best_design.npy",
+        ".\\runs\\official_rl_train\\voxel_edit_02_s2\\best_design.npy"
+      ]
+    }
+  ],
+  "bridge_cut": {
+    "seed": 1,
+    "design_y_index": 28,
+    "roi_x_cell_bounds": [
+      29,
+      53
+    ],
+    "roi_z_cell_bounds": [
+      61,
+      81
+    ],
+    "marked_block_origin_design_idx": [
+      40,
+      28,
+      70
+    ]
+  }
+}

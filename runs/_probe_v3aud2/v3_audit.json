@@ -1,0 +1,497 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "audit_version": "phase7_v3_audit_v1",
+  "physics_model": "heat_fv_v3_dual_die",
+  "geometry_hash": "09f88b776f9696ad",
+  "geometry": {
+    "version": "demo_2d_v3_dual_die",
+    "grid": {
+      "nx": 31,
+      "ny": 21,
+      "hx_mm": 4.0,
+      "hy_mm": 4.0,
+      "thickness_mm": 5.0,
+      "nodes": 651,
+      "refine_ratio": [
+        1.0,
+        1.0
+      ]
+    },
+    "counts": {
+      "design": 377,
+      "free_design": 377,
+      "fixed_solid": 169,
+      "fixed_void": 105,
+      "source": 24,
+      "cold": 63,
+      "eval": 12
+    },
+    "areas_mm2": {
+      "domain": 9600.0,
+      "design": 6032.0,
+      "cold_wall": 1008.0,
+      "source_total": 384.0
+    },
+    "heat": {
+      "power_die1_W": 0.75,
+      "power_die2_W": 0.7500000000000001,
+      "power_total_W": 1.5,
+      "die_flux_W_cm2": [
+        0.9375,
+        0.9375
+      ],
+      "power_ratio_die2_over_die1": 1.0,
+      "power_scale": 1.0
+    },
+    "checks": {
+      "source_in_design": 0,
+      "source_in_void": 0,
+      "eval_subset_of_source": true,
+      "eval_adjacent_to_design": true,
+      "eval_row_y_mm": 12.0,
+      "eval_row_is_single_plane": true,
+      "each_die_connected_to_sink": [
+        true,
+        true
+      ],
+      "all_dies_connected": true,
+      "base_plate_touches_cold_wall": true,
+      "design_nodes_reachable_from_sink": 377,
+      "design_nodes_total": 377,
+      "solid_components": 1,
+      "min_feature_design_cells": 1.0,
+      "min_feature_grid_cells": 1.0,
+      "cold_wall_at_right_edge": true,
+      "cold_wall_x_range_mm": [
+        112.0,
+        120.0
+      ]
+    },
+    "geometry_hash": "09f88b776f9696ad"
+  },
+  "grids": {
+    "30": {
+      "nx": 31,
+      "ny": 21,
+      "nodes": 651,
+      "h_mm": 4.0
+    },
+    "60": {
+      "nx": 61,
+      "ny": 41,
+      "nodes": 2501,
+      "h_mm": 2.0
+    },
+    "120": {
+      "nx": 121,
+      "ny": 81,
+      "nodes": 9801,
+      "h_mm": 1.0
+    },
+    "240": {
+      "nx": 241,
+      "ny": 161,
+      "nodes": 38801,
+      "h_mm": 0.5
+    }
+  },
+  "power_by_grid": {
+    "31x21": 1.5,
+    "61x41": 1.5,
+    "121x81": 1.5,
+    "241x161": 1.5
+  },
+  "power_by_condition": {
+    "r0.25_s0.5": {
+      "die1_W": 0.375,
+      "die2_W": 0.09375000000000001,
+      "total_W": 0.46875,
+      "ratio_die2_over_die1": 0.25000000000000006,
+      "matches_ratio": true,
+      "expected_total_W": 0.46875,
+      "scale_ok": true
+    },
+    "r0.25_s1": {
+      "die1_W": 0.75,
+      "die2_W": 0.18750000000000003,
+      "total_W": 0.9375,
+      "ratio_die2_over_die1": 0.25000000000000006,
+      "matches_ratio": true,
+      "expected_total_W": 0.9375,
+      "scale_ok": true
+    },
+    "r0.25_s2": {
+      "die1_W": 1.5,
+      "die2_W": 0.37500000000000006,
+      "total_W": 1.875,
+      "ratio_die2_over_die1": 0.25000000000000006,
+      "matches_ratio": true,
+      "expected_total_W": 1.875,
+      "scale_ok": true
+    },
+    "r0.5_s0.5": {
+      "die1_W": 0.375,
+      "die2_W": 0.18750000000000003,
+      "total_W": 0.5625,
+      "ratio_die2_over_die1": 0.5000000000000001,
+      "matches_ratio": true,
+      "expected_total_W": 0.5625,
+      "scale_ok": true
+    },
+    "r0.5_s1": {
+      "die1_W": 0.75,
+      "die2_W": 0.37500000000000006,
+      "total_W": 1.125,
+      "ratio_die2_over_die1": 0.5000000000000001,
+      "matches_ratio": true,
+      "expected_total_W": 1.125,
+      "scale_ok": true
+    },
+    "r0.5_s2": {
+      "die1_W": 1.5,
+      "die2_W": 0.7500000000000001,
+      "total_W": 2.25,
+      "ratio_die2_over_die1": 0.5000000000000001,
+      "matches_ratio": true,
+      "expected_total_W": 2.25,
+      "scale_ok": true
+    },
+    "r1_s0.5": {
+      "die1_W": 0.375,
+      "die2_W": 0.37500000000000006,
+      "total_W": 0.75,
+      "ratio_die2_over_die1": 1.0000000000000002,
+      "matches_ratio": true,
+      "expected_total_W": 0.75,
+      "scale_ok": true
+    },
+    "r1_s1": {
+      "die1_W": 0.75,
+      "die2_W": 0.7500000000000001,
+      "total_W": 1.5,
+      "ratio_die2_over_die1": 1.0000000000000002,
+      "matches_ratio": true,
+      "expected_total_W": 1.5,
+      "scale_ok": true
+    },
+    "r1_s2": {
+      "die1_W": 1.5,
+      "die2_W": 1.5000000000000002,
+      "total_W": 3.0,
+      "ratio_die2_over_die1": 1.0000000000000002,
+      "matches_ratio": true,
+      "expected_total_W": 3.0,
+      "scale_ok": true
+    },
+    "r2_s0.5": {
+      "die1_W": 0.375,
+      "die2_W": 0.7500000000000001,
+      "total_W": 1.125,
+      "ratio_die2_over_die1": 2.0000000000000004,
+      "matches_ratio": true,
+      "expected_total_W": 1.125,
+      "scale_ok": true
+    },
+    "r2_s1": {
+      "die1_W": 0.75,
+      "die2_W": 1.5000000000000002,
+      "total_W": 2.25,
+      "ratio_die2_over_die1": 2.0000000000000004,
+      "matches_ratio": true,
+      "expected_total_W": 2.25,
+      "scale_ok": true
+    },
+    "r2_s2": {
+      "die1_W": 1.5,
+      "die2_W": 3.0000000000000004,
+      "total_W": 4.5,
+      "ratio_die2_over_die1": 2.0000000000000004,
+      "matches_ratio": true,
+      "expected_total_W": 4.5,
+      "scale_ok": true
+    },
+    "r4_s0.5": {
+      "die1_W": 0.375,
+      "die2_W": 1.5000000000000002,
+      "total_W": 1.8750000000000002,
+      "ratio_die2_over_die1": 4.000000000000001,
+      "matches_ratio": true,
+      "expected_total_W": 1.8750000000000002,
+      "scale_ok": true
+    },
+    "r4_s1": {
+      "die1_W": 0.75,
+      "die2_W": 3.0000000000000004,
+      "total_W": 3.7500000000000004,
+      "ratio_die2_over_die1": 4.000000000000001,
+      "matches_ratio": true,
+      "expected_total_W": 3.7500000000000004,
+      "scale_ok": true
+    },
+    "r4_s2": {
+      "die1_W": 1.5,
+      "die2_W": 6.000000000000001,
+      "total_W": 7.500000000000001,
+      "ratio_die2_over_die1": 4.000000000000001,
+      "matches_ratio": true,
+      "expected_total_W": 7.500000000000001,
+      "scale_ok": true
+    }
+  },
+  "checks_v2_suite": [
+    {
+      "id": "P1",
+      "name": "convection boundary location",
+      "status": "PASS",
+      "detail": {
+        "convection_enabled": false,
+        "n_conv_nodes": 0,
+        "all_on_top_row": false,
+        "nodes_shared_with_dirichlet": 0,
+        "T_cold_K": 300.0,
+        "T_ambient_K": 300.0,
+        "convection_flux_W_at_dirichlet": 0.0,
+        "physically_active": false,
+        "finding": "convection is either absent or genuinely active"
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: heat solver conv_idx"
+    },
+    {
+      "id": "P2",
+      "name": "heat-source area allocation (power conservation)",
+      "status": "PASS",
+      "detail": {
+        "source_nodes": 24,
+        "cell_area_m2": 8e-08,
+        "heat_in_W": 1.5,
+        "expected_W": 1.5,
+        "relative_error": 0.0
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: source_q"
+    },
+    {
+      "id": "P3",
+      "name": "power conservation across the nested grid family",
+      "status": "PASS",
+      "detail": {
+        "power_by_grid": {
+          "31x21": 1.5,
+          "61x41": 1.5,
+          "121x81": 1.5,
+          "241x161": 1.5
+        },
+        "relative_spread": 0.0,
+        "finding": "injected power is identical on every grid of the family"
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: per-node source weights"
+    },
+    {
+      "id": "P4",
+      "name": "conduction-path continuity (source -> sink)",
+      "status": "PASS",
+      "detail": {
+        "source_nodes": 24,
+        "reached_source_nodes": 24,
+        "sink_nodes": 63,
+        "design": "full-solid (a void design may legitimately disconnect)"
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: graph connectivity"
+    },
+    {
+      "id": "P5",
+      "name": "fixed-solid / void / design mapping",
+      "status": "PASS",
+      "detail": {
+        "fixed_solid": 169,
+        "fixed_void": 105,
+        "design": 377,
+        "nodes": 651,
+        "solid_void_overlap": 0,
+        "design_overlap": 0,
+        "covered_nodes": 651
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: masks"
+    },
+    {
+      "id": "P6",
+      "name": "working-surface position",
+      "status": "PASS",
+      "detail": {
+        "eval_nodes": 12,
+        "eval_rows": [
+          3
+        ],
+        "source_top_row": 3,
+        "design_rows": [
+          4,
+          19
+        ],
+        "adjacent_to_design": true,
+        "on_source_top_face": true,
+        "eval_nodes_inside_design_domain": 0,
+        "eval_surface_role": null
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: eval_surface"
+    },
+    {
+      "id": "P7",
+      "name": "thermal-resistance reference temperature",
+      "status": "PASS",
+      "detail": {
+        "T_ref_definition": "maximum-temperature node",
+        "T_cold_K": 300.0,
+        "T_max_K": 302.6792073273698,
+        "Q_total_W": 1.5,
+        "R_from_definition": 1.7861382182465302,
+        "R_reported": 1.7861382182465302,
+        "R_mean_reported": 1.515330798124296,
+        "note": "max and mean definitions are reported separately, never mixed"
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: metrics"
+    },
+    {
+      "id": "P8",
+      "name": "material-interface discretisation (harmonic mean)",
+      "status": "PASS",
+      "detail": {
+        "k_solid": 180.0,
+        "k_void": 0.2,
+        "k_ratio": 900.0,
+        "interface_k_harmonic": 0.3995560488346282,
+        "interface_k_arithmetic": 90.1,
+        "arithmetic_over_harmonic": 225.50027777777777,
+        "monotone_in_rho": true,
+        "correct_endpoints": true,
+        "note": "series resistance => harmonic mean is the correct average"
+      },
+      "evidence": "v3 demo_2d_v3_dual_die: edge conductance"
+    }
+  ],
+  "checks_v3_specific": [
+    {
+      "id": "V1",
+      "name": "each die has a conduction path to the sink",
+      "status": "PASS",
+      "detail": {
+        "each_die_connected_to_sink": [
+          true,
+          true
+        ]
+      },
+      "evidence": "describe_v3"
+    },
+    {
+      "id": "V2",
+      "name": "grids are exact integer refinements of the design lattice",
+      "status": "PASS",
+      "detail": {
+        "refinement": {
+          "30": {
+            "sx": 1.0,
+            "sy": 1.0,
+            "integer": true
+          },
+          "60": {
+            "sx": 2.0,
+            "sy": 2.0,
+            "integer": true
+          },
+          "120": {
+            "sx": 4.0,
+            "sy": 4.0,
+            "integer": true
+          },
+          "240": {
+            "sx": 8.0,
+            "sy": 8.0,
+            "integer": true
+          }
+        },
+        "note": "no interpolation and no thresholding is used to move a design between grids"
+      },
+      "evidence": "physics/model_v3.make_case"
+    },
+    {
+      "id": "V3",
+      "name": "declared die power ratios are realised",
+      "status": "PASS",
+      "detail": {
+        "cases": 15,
+        "all_ratios_realised": true
+      },
+      "evidence": "geometry/demo_2d_v3.build_geometry_v3"
+    },
+    {
+      "id": "V4",
+      "name": "power scale factor is realised exactly",
+      "status": "PASS",
+      "detail": {
+        "all_scales_realised": true
+      },
+      "evidence": "geometry/demo_2d_v3.build_geometry_v3"
+    },
+    {
+      "id": "V6",
+      "name": "every grid copies the lattice masks exactly",
+      "status": "PASS",
+      "detail": {
+        "per_grid": {
+          "30": {
+            "mismatched_masks": [],
+            "identical": true,
+            "scale": 1.0
+          },
+          "60": {
+            "mismatched_masks": [],
+            "identical": true,
+            "scale": 2.0
+          },
+          "120": {
+            "mismatched_masks": [],
+            "identical": true,
+            "scale": 4.0
+          },
+          "240": {
+            "mismatched_masks": [],
+            "identical": true,
+            "scale": 8.0
+          }
+        },
+        "note": "masks are replicated, never re-derived from coordinates, so the solid node set is identical"
+      },
+      "evidence": "geometry/demo_2d_v3._replicate_masks"
+    },
+    {
+      "id": "V7",
+      "name": "discrete solid area converges (O(h) perimeter bias disclosed, not hidden)",
+      "status": "PASS",
+      "detail": {
+        "discrete_area_mm2_by_grid": {
+          "30": 8736.0,
+          "60": 8548.0,
+          "120": 8457.000000000002,
+          "240": 8412.25
+        },
+        "linear_limit_estimate_mm2": 8434.625,
+        "coarsest_over_estimate_pct": 3.573069342146213,
+        "note": "a node-centred scheme gives a node-defined region the volume n*hx*hy, which exceeds the true area by an O(h) perimeter term; the NODE SET is exact (V6), the discrete volume is not. This is a property of the discretisation, reported rather than corrected."
+      },
+      "evidence": "geometry/demo_2d_v3.scaled_geometry"
+    },
+    {
+      "id": "V5",
+      "name": "design domain holds no heat source",
+      "status": "PASS",
+      "detail": {
+        "source_in_design": 0
+      },
+      "evidence": "describe_v3"
+    }
+  ],
+  "n_checks": 15,
+  "n_pass": 15,
+  "n_fail": 0,
+  "failed": [],
+  "verdict": "PHYSICALLY SOUND for the 13 audited invariants",
+  "note": "Same ruler as v2. DEMO / NOT OFFICIAL."
+}

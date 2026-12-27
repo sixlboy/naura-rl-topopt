@@ -1,0 +1,39 @@
+{
+  "schema": "official_rl.monitor_config/1",
+  "run_id": "v7_frozen_s1_series_box_s5",
+  "method": "sac_b2_v3",
+  "seed": 5,
+  "algorithm": "NONE",
+  "monitor": {
+    "enabled": true,
+    "terminal": false,
+    "terminal_refresh_s": 1.0,
+    "tensorboard": false,
+    "log_every_env_steps": 50,
+    "window": 100,
+    "eval_period": 5000,
+    "eval_steps": 16,
+    "eval_stage": "B_electric_topology",
+    "eval_seed_offset": 10000,
+    "eval_deterministic": true,
+    "record_best_solution": true
+  },
+  "x_axis_by_group": {
+    "rollout": "environment step (env_step)",
+    "eval": "environment step at which the independent evaluation ran (env_step)",
+    "train": "gradient update count (gradient_update)",
+    "exploration": "gradient update count (gradient_update); per-action means use env_step",
+    "physics": "environment step (env_step)",
+    "system": "environment step (env_step)"
+  },
+  "definitions": {
+    "success_rate": "action_status==OK and coarse_guard rankable (L1 SCREEN_ONLY); NOT official feasibility",
+    "physics_feasible_rate": "no hard constraint VIOLATED and rankable L1 SCREEN_ONLY coarse solve; NOT the official 100 V steady-state verdict",
+    "official_feasible_rate": "independent evaluation performs no official 100 V coupled solve; official_feasible_rate is None rather than 0",
+    "best_screen_R_Ohm": "L1 SCREEN_ONLY isothermal 0.5 mm coarse PDE; NOT official",
+    "formal_reward": "None while radiation/lifetime UNVERIFIED"
+  },
+  "total_steps": 200,
+  "resume_from_step": 0,
+  "written_at": "2026-11-30 16:56:53"
+}

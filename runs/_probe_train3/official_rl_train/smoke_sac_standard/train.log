@@ -1,0 +1,12 @@
+[08:27:44] START method=sac_standard seed=0 total_steps=24 device=cuda
+[08:27:44] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[08:27:46] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[08:27:46] step 0/24 stage=A_geometry_capability reward=-0.730 bestR=None updates=0 critic=None dt=0.81s
+[08:27:49] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[08:27:50] EVENT CHECKPOINT: {}
+[08:27:52] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[08:27:54] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[08:27:57] EVENT CHECKPOINT: {}
+[08:27:57] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[08:28:02] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[08:28:02] DONE status=TRAINED steps=24 stop_reason=None bestR=0.00024213000923237126 history=None

@@ -1,0 +1,52 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/_v4_smoke
+
+compute:
+  root: runs
+  device: cpu
+  lr: 0.0003
+  batch_size: 16
+  updates_per_step: 1
+  warmup_steps: 4
+  tau: 0.005
+  gamma: 0.99
+  checkpoint_every: 4
+  thermal_period: 4
+  official_eval_period: 4
+  official_eval_n_rays: 8
+  official_eval_coarsen: 2
+  official_eval_n_outer: 10
+  official_eval_tol_K: 0.5
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: false
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: false
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 4
+
+runs:
+  - name: smoke_v4_feasible
+    method: sac_b2_v3
+    seed: 1
+    total_steps: 4
+    record_history: false
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+  - name: smoke_v4_local
+    method: local_search
+    seed: 0
+    total_steps: 4
+    record_history: false

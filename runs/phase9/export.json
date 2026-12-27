@@ -1,0 +1,26 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "stl": {
+    "path": "runs\\phase9\\geometry\\initial_billet.stl",
+    "triangles": 2720,
+    "bytes": 136084,
+    "status": "STL_OK",
+    "note": "binary STL from the solved facet set; triangles are not vertex-welded (each triangle carries its own vertices), which every slicer accepts"
+  },
+  "step": {
+    "path": "runs\\phase9\\geometry\\initial_billet.step",
+    "status": "STEP_BLOCKED",
+    "note": "STEP export needs a B-rep kernel. Fix (any one):\n  1) conda install -c conda-forge pythonocc-core   (recommended)\n  2) pip install cadquery  (bundles OCP)\n  3) open the exported STL in FreeCAD and use 'Part -> Convert to solid' then 'File -> Export -> STEP'.\nRefusing to write a renamed STL as .step: that would be a corrupt file presented as a deliverable."
+  },
+  "surface": {
+    "n_triangles": 2720,
+    "area_m2": 0.00034000000000000035,
+    "bbox_m": [
+      0.008,
+      0.008,
+      0.015
+    ]
+  },
+  "mesh_resolution_m": 0.0005,
+  "note": "The STL is generated at the solver resolution. A manufacturing STL must be produced from the 0.1 mm design voxels; use --resolution 0.0001 for that."
+}

@@ -1,0 +1,20 @@
+{
+  "k_solid_W_mK": 180.0,
+  "k_void_W_mK": 0.2,
+  "k_ratio": 900.0,
+  "volumetric_heat_W_m3": 500000.0,
+  "dirichlet_T_K": 300.0,
+  "ambient_T_K": 300.0,
+  "convection_enabled": true,
+  "convection_h": 250.0,
+  "E_solid_Pa": 200000000000.0,
+  "poisson": 0.3,
+  "alpha_per_K": 1.2e-05,
+  "rho_solid_kg_m3": null,
+  "T_min_K": 300.0,
+  "T_max_operating_K": 360.0,
+  "heat_in_W": 1.8214285714285714,
+  "cell_area_m2": 4.285714285714286e-08,
+  "p_k": 3.0,
+  "note": "material + load + BC snapshot; DEMO / NOT OFFICIAL"
+}

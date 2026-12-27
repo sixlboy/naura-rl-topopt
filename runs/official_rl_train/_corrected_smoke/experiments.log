@@ -1,0 +1,5 @@
+[2026-11-25 10:36:53] START _smoke_model_b method=sac_pbrs seed=0 steps=8 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 2, 'D_multi_physics': 2}
+[2026-11-25 10:37:07] DONE _smoke_model_b status=TRAINED stop=None steps=8 bestR=0.00020161173406267754 official_evals=2 official_feasible=0 wall=14.1s
+[2026-11-25 10:37:07] START _smoke_model_c method=sac_physics seed=0 steps=8 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 2, 'D_multi_physics': 2}
+[2026-11-25 10:37:18] DONE _smoke_model_c status=TRAINED stop=None steps=8 bestR=0.00020161173406267754 official_evals=2 official_feasible=0 wall=11.4s
+[2026-11-25 10:37:18] COMPARISON written for 2 runs (equal budget 8)

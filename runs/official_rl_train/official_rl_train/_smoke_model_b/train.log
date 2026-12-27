@@ -1,0 +1,11 @@
+[10:36:53] START method=sac_pbrs seed=0 total_steps=8 device=cuda
+[10:36:53] PBRS version=pbrs-v1-23e52d8dbc logR=[-2.695046,-2.094859]
+[10:36:55] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[10:36:57] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[10:36:57] step 0/8 stage=A_geometry_capability reward=-1.200 bestR=None updates=0 critic=None dt=1.91s
+[10:36:57] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[10:37:00] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[10:37:02] EVENT CHECKPOINT: {}
+[10:37:03] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[10:37:07] EVENT OFFICIAL_100V_RECHECK: {"status": "OVER_TEMPERATURE", "feasible": false, "T_max_K": null}
+[10:37:07] DONE status=TRAINED steps=8 stop_reason=None bestR=0.00020161173406267754 history=None

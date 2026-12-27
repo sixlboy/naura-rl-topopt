@@ -1,0 +1,12 @@
+[15:05:21] START method=cmaes seed=2 total_steps=180 device=auto
+[15:05:21] INIT strategy=feasible candidate=v6best_start grading=UNVERIFIED
+[15:06:24] EVENT OFFICIAL_100V_RECHECK: {"status": "OK", "feasible": true, "T_max_K": 1657.7302479761113, "P_rad_band1_W": 229.7984923801424}
+[15:06:24] EVENT STAGE_CHANGE: {"stage": "A_geometry_capability"}
+[15:06:25] step 0/180 stage=A_geometry_capability reward=-0.000 bestR=None updates=0 critic=None dt=1.11s
+[15:07:19] EVENT STAGE_CHANGE: {"stage": "B_electric_topology"}
+[15:07:26] step 50/180 stage=B_electric_topology reward=-0.000 bestR=4.154714272833465 updates=0 critic=None dt=1.27s
+[15:08:15] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[15:09:18] step 100/180 stage=C_thermal_constraint reward=-0.000 bestR=4.154714272833465 updates=0 critic=None dt=1.24s
+[15:10:46] EVENT STAGE_CHANGE: {"stage": "D_multi_physics"}
+[15:11:52] step 150/180 stage=D_multi_physics reward=-0.000 bestR=4.154714272833465 updates=0 critic=None dt=1.30s
+[15:12:31] DONE status=TRAINED steps=180 stop_reason=None bestR=4.154714272833465 history=None

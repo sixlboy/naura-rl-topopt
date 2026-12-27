@@ -1,0 +1,24 @@
+{
+  "schema": "official_rl.library_evidence_merge/1",
+  "root": ".\\data\\feasible_library",
+  "dry_run": false,
+  "groups_with_duplicate_hash": {
+    "6da96cdebb6f3aa4910f": [
+      "s1_base",
+      "s1_series_box"
+    ]
+  },
+  "actions": [
+    {
+      "candidate_id": "s1_series_box",
+      "donor": "s1_base",
+      "geometry_hash": "6da96cdebb6f3aa4910f",
+      "grading_from": "UNVERIFIED",
+      "grading_to": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+      "steady_inherited": true,
+      "T_max_K": 1654.709548070526,
+      "R_Ohm": 35.57803053217854,
+      "P_rad_band1_W": 204.2299222217036
+    }
+  ]
+}

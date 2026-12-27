@@ -1,0 +1,12 @@
+scope: DIAGNOSTIC_UNVERIFIED_MOUNT
+# The project axis runs through its fixed electrode pads.
+# The dimensions below are screening scenarios, not measured product dimensions.
+bore_mm: 8.0
+radial_clearance_mm: 0.0
+sensitivity_radial_clearances_mm: [0.0, 0.1, 0.25]
+baseline:
+  in_use_part: null
+  measured_bore_mm: null
+  contact_drawing: null
+  manufacturing_process: null
+  thermal_acceptance_metric: null

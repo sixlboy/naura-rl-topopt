@@ -1,0 +1,34 @@
+{
+  "schema": "v10.physics_audit/1",
+  "conclusion": "CONDITIONAL_PASS",
+  "steady_state": {
+    "voltage_V": 100.0,
+    "resistance_Ohm": 12.829290705063885,
+    "current_A": 7.794663189020163,
+    "P_in_W": 779.4663189214677,
+    "P_joule_W": 779.4663189214677,
+    "P_rad_all_W": 779.4376,
+    "P_rad_band1_W": 693.4964090642775,
+    "P_rad_band2_W": 85.9412,
+    "T_max_K": 3134.9347836201464,
+    "T_limit_K": 3273.15,
+    "electrical_closure": 2.4954865145495156e-11,
+    "thermal_closure": 3.684e-05,
+    "band1_conversion_efficiency": 0.88971,
+    "verdict": "CLOSED (electrical 2.5e-11, thermal 3.7e-5)"
+  },
+  "transient": {
+    "cold_start_initial_R_Ohm": 0.985,
+    "cold_start_initial_P_in_W": 10152.6,
+    "peak_T_K": 3331.7,
+    "peak_time_s": 0.57,
+    "exceeds_3273K": true,
+    "exceed_amount_K": 58.5,
+    "settles_to_steady_T_max_K": 3134.9,
+    "settling_time_scale_s": "5-10 (T_max -> 3161K at 4s, still decreasing)",
+    "energy_imbalance_at_cap": 0.4803,
+    "energy_imbalance_at_4s": 0.0669,
+    "verdict": "REAL_THERMAL_INERTIA_OVERSHOOT; settles back to 3135K steady"
+  },
+  "note": "913W in earlier summaries was a transcription error; true P_in is 779.47W = V^2/R exactly."
+}

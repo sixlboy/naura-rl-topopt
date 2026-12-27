@@ -1,0 +1,13 @@
+{
+  "source_run": "runs\\official_rl_train\\v6_sac_rad_fb_s1 (geometry-normalized v7)",
+  "design_geometry_hash": "sha256:ecbd7da0928aa321635f",
+  "source_step": 100,
+  "rendered_mask_sha256_20": "3d9aaaa8c98224e4d0bb",
+  "best_model.pt": ".\\runs\\current\\best_model.pt",
+  "best_model.zip": ".\\runs\\current\\best_model.zip",
+  "best_shape.npy": ".\\runs\\current\\best_shape.npy",
+  "final_shape.png": ".\\runs\\current\\final_shape.png",
+  "metrics.csv": ".\\runs\\current\\metrics.csv",
+  "result.json": ".\\runs\\current\\result.json",
+  "config.yaml": ".\\runs\\current\\config.yaml"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "reason": "3 structures actually produced by the searcher animated (every history step, accepted and rejected, is a real evaluated design; none is interpolated)",
+  "history": "runs\\_probe_train3\\official_rl_train\\smoke_sac_full\\history_render.json",
+  "generated_frames": 3,
+  "artefacts": {
+    "mp4": {
+      "status": "OK",
+      "path": "runs\\_probe_train3\\delivery\\phase9v\\history.mp4",
+      "fps": 4,
+      "bytes": 86657,
+      "encoder": "PyAV 17.1.0 / libx264"
+    },
+    "gif": {
+      "status": "OK",
+      "path": "runs\\_probe_train3\\delivery\\phase9v\\history.gif",
+      "fps": 4,
+      "bytes": 149597,
+      "encoder": "Pillow"
+    },
+    "metrics_csv": "runs\\_probe_train3\\delivery\\phase9v\\history_metrics.csv"
+  },
+  "what_would_unblock": []
+}

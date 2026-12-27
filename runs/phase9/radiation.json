@@ -1,0 +1,98 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "view_factor_benchmarks": [
+    {
+      "label": "a=4 d=4 mm",
+      "F_numeric": 0.21751022338867188,
+      "F_analytic": 0.19982489569838746,
+      "F_env_mean": 0.9033287896050347
+    },
+    {
+      "label": "a=4 d=8 mm",
+      "F_numeric": 0.0722503662109375,
+      "F_analytic": 0.0685895888185526,
+      "F_env_mean": 0.9678887261284722
+    },
+    {
+      "label": "shielded",
+      "F_numeric": 0.0,
+      "F_analytic": 0.0,
+      "F_env_mean": 0.8158230251736112
+    },
+    {
+      "label": "unshielded",
+      "F_numeric": 0.1182098388671875,
+      "F_analytic": NaN,
+      "F_env_mean": 0.9474622938368056
+    }
+  ],
+  "shielded_over_unshielded": 0.0,
+  "cylinder_occlusion": [
+    {
+      "h_m": 0.0005,
+      "facets": 1200,
+      "self_view_mean": 0.010533422122841727,
+      "occlusion_loss_W": 0.8796049261625285,
+      "occlusion_loss_fraction": 0.003600194619589761,
+      "P_band1_W": 243.44188852208853,
+      "P_total_W": 258.88853775622204,
+      "area_m2": 0.00022990783327259123
+    },
+    {
+      "h_m": 0.00025,
+      "facets": 4800,
+      "self_view_mean": 0.012247425272726318,
+      "occlusion_loss_W": 1.0256186856976512,
+      "occlusion_loss_fraction": 0.00415720390511999,
+      "P_band1_W": 245.6831569975217,
+      "P_total_W": 261.27698663577365,
+      "area_m2": 0.00023215427063405514
+    }
+  ],
+  "band_table": [
+    {
+      "T_K": 500.0,
+      "F_0_3um": 0.012850079892513572,
+      "eps_total": 0.15257001597850273,
+      "eps_if_flat_035": 0.35,
+      "overprediction_if_flat": 2.294028730057388
+    },
+    {
+      "T_K": 1000.0,
+      "F_0_3um": 0.27322926019498256,
+      "eps_total": 0.2046458520389965,
+      "eps_if_flat_035": 0.35,
+      "overprediction_if_flat": 1.710271654728215
+    },
+    {
+      "T_K": 1500.0,
+      "F_0_3um": 0.564303396190001,
+      "eps_total": 0.2628606792380002,
+      "eps_if_flat_035": 0.35,
+      "overprediction_if_flat": 1.3315038255801728
+    },
+    {
+      "T_K": 2000.0,
+      "F_0_3um": 0.7377894181972413,
+      "eps_total": 0.29755788363944824,
+      "eps_if_flat_035": 0.35,
+      "overprediction_if_flat": 1.1762417305807162
+    },
+    {
+      "T_K": 2500.0,
+      "F_0_3um": 0.8343665879506956,
+      "eps_total": 0.31687331759013915,
+      "eps_if_flat_035": 0.35,
+      "overprediction_if_flat": 1.1045423535872108
+    },
+    {
+      "T_K": 3000.0,
+      "F_0_3um": 0.8899893833639086,
+      "eps_total": 0.32799787667278174,
+      "eps_if_flat_035": 0.35,
+      "overprediction_if_flat": 1.0670800785371184
+    }
+  ],
+  "near_field_cutoff_cells": 2.0,
+  "note": "The near-field cutoff removes mutual view between facets that are less than two voxels apart, which is a staircase artefact and does not converge under refinement. It is verified not to change the 4 mm plate view factor and not to weaken the shield test."
+}

@@ -1,0 +1,1262 @@
+{
+  "schema": "official_rl.v6_fair_comparison/1",
+  "common_start": "s1_series_box",
+  "budget": {
+    "steps": 400,
+    "official_100v_rechecks_per_run": 5,
+    "solve_resolution_m": 0.0002,
+    "official_eval_period": 100
+  },
+  "noise_floor_band1_pct": 0.024060133158707645,
+  "arms": {
+    "local_random": {
+      "description": "v5 普通局部随机扰动",
+      "reused_from_v5": true,
+      "prefix": "v5_local_random",
+      "dirs": [
+        "v5_experiments"
+      ],
+      "n_runs": 3,
+      "seeds": [
+        "0",
+        "1",
+        "2"
+      ],
+      "n_evals_total": 15,
+      "n_feasible_total": 15,
+      "n_new_feasible_total": 12,
+      "runs_with_new_feasible": 3,
+      "best_band1_mean_W": 208.43911465348924,
+      "best_band1_std_W": 0.05752069114303303,
+      "best_band1_gain_mean_pct": 2.0849882312619834,
+      "best_band1_gain_max_pct": 2.105679137156222,
+      "best_new_gain_max_pct": 2.105679137156222,
+      "best_T_max_max_K": 1674.701263789795,
+      "best_eta_max": 0.7300820837654575,
+      "n_rejected_total": 0,
+      "official_solve_seconds_total": 1053.952,
+      "wall_seconds_mean": 720.8633333333333,
+      "rejection_totals": {},
+      "runs": [
+        {
+          "run": "v5_local_random_s0",
+          "file": "v5_local_random_s0.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "3a109c449185a610cf7d",
+            "63fc96257c8a541c748c",
+            "83b441f4138953344c34",
+            "d33ead75e0d98c32b3c9"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 208.48136174760856,
+          "best_band1_gain_pct": 2.105679137156222,
+          "best_band1_step": 399,
+          "best_T_max_K": 1674.701263789795,
+          "best_R_Ohm": 35.019057701295516,
+          "best_P_in_W": 285.55879726886195,
+          "best_eta_band1": 0.7300820837654575,
+          "best_new_band1_W": 208.48136174760856,
+          "best_new_gain_pct": 2.105679137156222,
+          "best_new_is_step0": false,
+          "rejections": {},
+          "n_rejected": 0,
+          "official_solve_seconds": 345.398,
+          "wall_seconds": 711.51,
+          "action_mode": "original",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_local_random_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_local_random_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "16606f6d4b5c8a42ad37",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.99,
+          "n_distinct_structures": 396
+        },
+        {
+          "run": "v5_local_random_s1",
+          "file": "v5_local_random_s1.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "13a1088e4966e3673a95",
+            "3eff29ba2f2faa8ac497",
+            "5e82abbb1211b145258e",
+            "77d926d9589b8d91ae32"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 208.3736062307575,
+          "best_band1_gain_pct": 2.0529048740920146,
+          "best_band1_step": 300,
+          "best_T_max_K": 1670.6614883633424,
+          "best_R_Ohm": 35.031264513526246,
+          "best_P_in_W": 285.45929295047165,
+          "best_eta_band1": 0.7299590918096724,
+          "best_new_band1_W": 208.3736062307575,
+          "best_new_gain_pct": 2.0529048740920146,
+          "best_new_is_step0": false,
+          "rejections": {},
+          "n_rejected": 0,
+          "official_solve_seconds": 343.553,
+          "wall_seconds": 708.66,
+          "action_mode": "original",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_local_random_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_local_random_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "35d1529c783adcdb70fb",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.9875,
+          "n_distinct_structures": 395
+        },
+        {
+          "run": "v5_local_random_s2",
+          "file": "v5_local_random_s2.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "42c56542446b638cce39",
+            "76d9b488c6a835d96828",
+            "a7613da15a5f1cc49d18",
+            "d84d82b54df871c4f085"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 208.46237598210172,
+          "best_band1_gain_pct": 2.0963806825377143,
+          "best_band1_step": 399,
+          "best_T_max_K": 1673.2345174678915,
+          "best_R_Ohm": 35.02021409120132,
+          "best_P_in_W": 285.5493679316148,
+          "best_eta_band1": 0.7300397037895935,
+          "best_new_band1_W": 208.46237598210172,
+          "best_new_gain_pct": 2.0963806825377143,
+          "best_new_is_step0": false,
+          "rejections": {},
+          "n_rejected": 0,
+          "official_solve_seconds": 365.001,
+          "wall_seconds": 742.42,
+          "action_mode": "original",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_local_random_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_local_random_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "b10a81378fe4cbe2606c",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.99,
+          "n_distinct_structures": 396
+        }
+      ]
+    },
+    "sac_original": {
+      "description": "v5 原始 SAC 动作（膨胀修复）",
+      "reused_from_v5": true,
+      "prefix": "v5_sac_original",
+      "dirs": [
+        "v5_experiments_original_full"
+      ],
+      "n_runs": 3,
+      "seeds": [
+        "0",
+        "1",
+        "2"
+      ],
+      "n_evals_total": 15,
+      "n_feasible_total": 2,
+      "n_new_feasible_total": 0,
+      "runs_with_new_feasible": 0,
+      "best_band1_mean_W": 204.18194512722482,
+      "best_band1_std_W": 0.0,
+      "best_band1_gain_mean_pct": 0.0,
+      "best_band1_gain_max_pct": 0.0,
+      "best_new_gain_max_pct": null,
+      "best_T_max_max_K": 1654.5768136297559,
+      "best_eta_max": 0.7266307183591205,
+      "n_rejected_total": 0,
+      "official_solve_seconds_total": 133.8,
+      "wall_seconds_mean": 638.3233333333334,
+      "rejection_totals": {},
+      "runs": [
+        {
+          "run": "v5_sac_original_s0",
+          "file": "v5_sac_original_s0.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 1,
+          "n_feasible_guarded": 1,
+          "n_new_feasible": 0,
+          "new_hashes": [],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 204.18194512722482,
+          "best_band1_gain_pct": 0.0,
+          "best_band1_step": 0,
+          "best_T_max_K": 1654.5768136297559,
+          "best_R_Ohm": 35.58741288010053,
+          "best_P_in_W": 280.9982291807165,
+          "best_eta_band1": 0.7266307183591205,
+          "best_new_band1_W": null,
+          "best_new_gain_pct": null,
+          "best_new_is_step0": false,
+          "rejections": {},
+          "n_rejected": 0,
+          "official_solve_seconds": 64.107,
+          "wall_seconds": 539.18,
+          "action_mode": "original",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_original_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_original_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "b96941681bf10b15126a",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.575,
+          "n_distinct_structures": 230
+        },
+        {
+          "run": "v5_sac_original_s1",
+          "file": "v5_sac_original_s1.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 0,
+          "n_feasible_guarded": 0,
+          "n_new_feasible": 0,
+          "new_hashes": [],
+          "start_band1_W": null,
+          "best_band1_W": null,
+          "best_band1_gain_pct": null,
+          "best_band1_step": null,
+          "best_T_max_K": null,
+          "best_R_Ohm": null,
+          "best_P_in_W": null,
+          "best_eta_band1": null,
+          "best_new_band1_W": null,
+          "best_new_gain_pct": null,
+          "best_new_is_step0": false,
+          "rejections": {},
+          "n_rejected": 0,
+          "official_solve_seconds": 5.856,
+          "wall_seconds": 250.86,
+          "action_mode": "original",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_original_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_original_s1\\best_screen_mask.npy",
+            "geometry_hash_sha256": "4c92fb930614720c7374",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.7,
+          "n_distinct_structures": 280
+        },
+        {
+          "run": "v5_sac_original_s2",
+          "file": "v5_sac_original_s2.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 1,
+          "n_feasible_guarded": 1,
+          "n_new_feasible": 0,
+          "new_hashes": [],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 204.18194512722482,
+          "best_band1_gain_pct": 0.0,
+          "best_band1_step": 0,
+          "best_T_max_K": 1654.5768136297559,
+          "best_R_Ohm": 35.58741288010053,
+          "best_P_in_W": 280.9982291807165,
+          "best_eta_band1": 0.7266307183591205,
+          "best_new_band1_W": null,
+          "best_new_gain_pct": null,
+          "best_new_is_step0": false,
+          "rejections": {},
+          "n_rejected": 0,
+          "official_solve_seconds": 63.837,
+          "wall_seconds": 1124.93,
+          "action_mode": "original",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_original_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_original_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.6425,
+          "n_distinct_structures": 257
+        }
+      ]
+    },
+    "sac_topology": {
+      "description": "v5 拓扑保护 SAC 动作",
+      "reused_from_v5": true,
+      "prefix": "v5_sac_topology",
+      "dirs": [
+        "v5_experiments_topology_fixed"
+      ],
+      "n_runs": 3,
+      "seeds": [
+        "0",
+        "1",
+        "2"
+      ],
+      "n_evals_total": 15,
+      "n_feasible_total": 3,
+      "n_new_feasible_total": 0,
+      "runs_with_new_feasible": 0,
+      "best_band1_mean_W": 204.1738371915051,
+      "best_band1_std_W": 0.014043356611043114,
+      "best_band1_gain_mean_pct": 0.0,
+      "best_band1_gain_max_pct": 0.0,
+      "best_new_gain_max_pct": null,
+      "best_T_max_max_K": 1655.6636116427185,
+      "best_eta_max": 0.726633607464112,
+      "n_rejected_total": 752,
+      "official_solve_seconds_total": 937.0219999999999,
+      "wall_seconds_mean": 697.3833333333333,
+      "rejection_totals": {
+        "DISCONNECTED": 525,
+        "MIN_GAP": 82,
+        "SHORTCUT_BRIDGE": 145
+      },
+      "runs": [
+        {
+          "run": "v5_sac_topology_s0",
+          "file": "v5_sac_topology_s0.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 1,
+          "n_feasible_guarded": 1,
+          "n_new_feasible": 0,
+          "new_hashes": [],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 204.18194512722482,
+          "best_band1_gain_pct": 0.0,
+          "best_band1_step": 0,
+          "best_T_max_K": 1654.5768136297559,
+          "best_R_Ohm": 35.58741288010053,
+          "best_P_in_W": 280.9982291807165,
+          "best_eta_band1": 0.7266307183591205,
+          "best_new_band1_W": null,
+          "best_new_gain_pct": null,
+          "best_new_is_step0": false,
+          "rejections": {
+            "SHORTCUT_BRIDGE": 47,
+            "DISCONNECTED": 180,
+            "MIN_GAP": 23
+          },
+          "n_rejected": 250,
+          "official_solve_seconds": 311.579,
+          "wall_seconds": 696.7,
+          "action_mode": "topology_safe",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_topology_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_topology_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "47e572c024e446985db5",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.375,
+          "n_distinct_structures": 150
+        },
+        {
+          "run": "v5_sac_topology_s1",
+          "file": "v5_sac_topology_s1.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 1,
+          "n_feasible_guarded": 1,
+          "n_new_feasible": 0,
+          "new_hashes": [],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 204.18194512722482,
+          "best_band1_gain_pct": 0.0,
+          "best_band1_step": 0,
+          "best_T_max_K": 1654.5768136297559,
+          "best_R_Ohm": 35.58741288010053,
+          "best_P_in_W": 280.9982291807165,
+          "best_eta_band1": 0.7266307183591205,
+          "best_new_band1_W": null,
+          "best_new_gain_pct": null,
+          "best_new_is_step0": false,
+          "rejections": {
+            "DISCONNECTED": 163,
+            "SHORTCUT_BRIDGE": 50,
+            "MIN_GAP": 40
+          },
+          "n_rejected": 253,
+          "official_solve_seconds": 320.143,
+          "wall_seconds": 714.72,
+          "action_mode": "topology_safe",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_topology_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_topology_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "d881f95e86d24b2f11f3",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.3675,
+          "n_distinct_structures": 147
+        },
+        {
+          "run": "v5_sac_topology_s2",
+          "file": "v5_sac_topology_s2.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 1,
+          "n_feasible_guarded": 1,
+          "n_new_feasible": 0,
+          "new_hashes": [],
+          "start_band1_W": 204.1576213200657,
+          "best_band1_W": 204.1576213200657,
+          "best_band1_gain_pct": 0.0,
+          "best_band1_step": 0,
+          "best_T_max_K": 1655.6636116427185,
+          "best_R_Ohm": 35.591794352899335,
+          "best_P_in_W": 280.96363727595536,
+          "best_eta_band1": 0.726633607464112,
+          "best_new_band1_W": null,
+          "best_new_gain_pct": null,
+          "best_new_is_step0": false,
+          "rejections": {
+            "DISCONNECTED": 182,
+            "SHORTCUT_BRIDGE": 48,
+            "MIN_GAP": 19
+          },
+          "n_rejected": 249,
+          "official_solve_seconds": 305.3,
+          "wall_seconds": 680.73,
+          "action_mode": "topology_safe",
+          "objective": "v5",
+          "margin_guard_blocks": null,
+          "direction_shaping_uses": null,
+          "heat_prior_updates": null,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v5_sac_topology_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v5_sac_topology_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "8206c0bb27ad748ca8d7",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.3775,
+          "n_distinct_structures": 151
+        }
+      ]
+    },
+    "sac_radiation": {
+      "description": "v6 辐射敏感 SAC（真实 band1 反馈进入 reward）",
+      "reused_from_v5": false,
+      "prefix": "v6_sac_rad_fb_s",
+      "dirs": [
+        "v6_experiments"
+      ],
+      "n_runs": 3,
+      "seeds": [
+        "0",
+        "1",
+        "2"
+      ],
+      "n_evals_total": 15,
+      "n_feasible_total": 15,
+      "n_new_feasible_total": 12,
+      "runs_with_new_feasible": 3,
+      "best_band1_mean_W": 229.77501109220054,
+      "best_band1_std_W": 5.823278033443573,
+      "best_band1_gain_mean_pct": 12.534441254846897,
+      "best_band1_gain_max_pct": 14.374920328776922,
+      "best_new_gain_max_pct": 14.374920328776922,
+      "best_T_max_max_K": 1775.3193962992332,
+      "best_eta_max": 0.7548116119655791,
+      "n_rejected_total": 974,
+      "official_solve_seconds_total": 814.72,
+      "wall_seconds_mean": 559.96,
+      "rejection_totals": {
+        "DISCONNECTED": 430,
+        "NO_CANDIDATE": 6,
+        "SHORTCUT_BRIDGE": 538
+      },
+      "runs": [
+        {
+          "run": "v6_sac_rad_fb_s0",
+          "file": "v6_sac_rad_fb_s0.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "6c62ac6695b49d63280d",
+            "b371c752c2b90aba9aad",
+            "bf9d27c0f7dcd2752b30",
+            "f2f8cf2332ac0ca7b9b2"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 232.72502950376634,
+          "best_band1_gain_pct": 13.979240112908343,
+          "best_band1_step": 399,
+          "best_T_max_K": 1772.556534745129,
+          "best_R_Ohm": 32.34359635026429,
+          "best_P_in_W": 309.1802127342429,
+          "best_eta_band1": 0.752716441474882,
+          "best_new_band1_W": 232.72502950376634,
+          "best_new_gain_pct": 13.979240112908343,
+          "best_new_is_step0": false,
+          "rejections": {
+            "NO_CANDIDATE": 1,
+            "SHORTCUT_BRIDGE": 198,
+            "DISCONNECTED": 138
+          },
+          "n_rejected": 337,
+          "official_solve_seconds": 291.227,
+          "wall_seconds": 586.6,
+          "action_mode": "radiation_sensitive",
+          "objective": "v6",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 5,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "de624bd015c3cfd09555",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.1575,
+          "n_distinct_structures": 63
+        },
+        {
+          "run": "v6_sac_rad_fb_s1",
+          "file": "v6_sac_rad_fb_s1.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "16111883f443db4ff273",
+            "4decbb69faf406751bea",
+            "7128ee57029dc4a41226",
+            "98aaa721a28590f4cc3b"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 233.5329370650104,
+          "best_band1_gain_pct": 14.374920328776922,
+          "best_band1_step": 100,
+          "best_T_max_K": 1775.3193962992332,
+          "best_R_Ohm": 32.32141990300153,
+          "best_P_in_W": 309.3923481872189,
+          "best_eta_band1": 0.7548116119655791,
+          "best_new_band1_W": 233.5329370650104,
+          "best_new_gain_pct": 14.374920328776922,
+          "best_new_is_step0": false,
+          "rejections": {
+            "DISCONNECTED": 146,
+            "SHORTCUT_BRIDGE": 172
+          },
+          "n_rejected": 318,
+          "official_solve_seconds": 270.627,
+          "wall_seconds": 559.16,
+          "action_mode": "radiation_sensitive",
+          "objective": "v6",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 5,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "3d9aaaa8c98224e4d0bb",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.205,
+          "n_distinct_structures": 82
+        },
+        {
+          "run": "v6_sac_rad_fb_s2",
+          "file": "v6_sac_rad_fb_s2.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "0f22656144f6913ee2e7",
+            "12e152e7dcbfd320dea6",
+            "776c4d8b42ef25167f4e",
+            "9d25e6baa8dd548e034f"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 223.0670667078249,
+          "best_band1_gain_pct": 9.249163322855427,
+          "best_band1_step": 200,
+          "best_T_max_K": 1731.1903294179506,
+          "best_R_Ohm": 33.41693814807369,
+          "best_P_in_W": 299.2494392012087,
+          "best_eta_band1": 0.7454218370576111,
+          "best_new_band1_W": 223.0670667078249,
+          "best_new_gain_pct": 9.249163322855427,
+          "best_new_is_step0": false,
+          "rejections": {
+            "NO_CANDIDATE": 5,
+            "SHORTCUT_BRIDGE": 168,
+            "DISCONNECTED": 146
+          },
+          "n_rejected": 319,
+          "official_solve_seconds": 252.866,
+          "wall_seconds": 534.12,
+          "action_mode": "radiation_sensitive",
+          "objective": "v6",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 5,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_fb_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "8890e400c8231c84eb82",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.2025,
+          "n_distinct_structures": 81
+        }
+      ]
+    },
+    "sac_radiation_no_fb": {
+      "description": "v6 动作 + 旧反馈时机（复评晚于 reward，band1 未进入学习）",
+      "reused_from_v5": false,
+      "prefix": "v6_sac_rad_s",
+      "dirs": [
+        "v6_experiments"
+      ],
+      "n_runs": 3,
+      "seeds": [
+        "0",
+        "1",
+        "2"
+      ],
+      "n_evals_total": 15,
+      "n_feasible_total": 15,
+      "n_new_feasible_total": 12,
+      "runs_with_new_feasible": 3,
+      "best_band1_mean_W": 229.75960222543588,
+      "best_band1_std_W": 5.811618538095924,
+      "best_band1_gain_mean_pct": 12.526894619538353,
+      "best_band1_gain_max_pct": 14.374920328776922,
+      "best_new_gain_max_pct": 14.374920328776922,
+      "best_T_max_max_K": 1775.3193962992332,
+      "best_eta_max": 0.7548116119655791,
+      "n_rejected_total": 976,
+      "official_solve_seconds_total": 815.686,
+      "wall_seconds_mean": 560.4333333333333,
+      "rejection_totals": {
+        "DISCONNECTED": 426,
+        "NO_CANDIDATE": 6,
+        "SHORTCUT_BRIDGE": 544
+      },
+      "runs": [
+        {
+          "run": "v6_sac_rad_s0",
+          "file": "v6_sac_rad_s0.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "5f3822578b6ee05ba32e",
+            "6c62ac6695b49d63280d",
+            "e52c2b36cc6b6bd14700",
+            "f2f8cf2332ac0ca7b9b2"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 232.67880290347242,
+          "best_band1_gain_pct": 13.956600206982715,
+          "best_band1_step": 200,
+          "best_T_max_K": 1773.2834435005384,
+          "best_R_Ohm": 32.347574991363295,
+          "best_P_in_W": 309.1421845782293,
+          "best_eta_band1": 0.7526595026845726,
+          "best_new_band1_W": 232.67880290347242,
+          "best_new_gain_pct": 13.956600206982715,
+          "best_new_is_step0": false,
+          "rejections": {
+            "NO_CANDIDATE": 1,
+            "SHORTCUT_BRIDGE": 204,
+            "DISCONNECTED": 134
+          },
+          "n_rejected": 339,
+          "official_solve_seconds": 286.798,
+          "wall_seconds": 583.18,
+          "action_mode": "radiation_sensitive",
+          "objective": "v6",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 5,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "1a0b9787733bf3422a56",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.1525,
+          "n_distinct_structures": 61
+        },
+        {
+          "run": "v6_sac_rad_s1",
+          "file": "v6_sac_rad_s1.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "16111883f443db4ff273",
+            "4decbb69faf406751bea",
+            "7128ee57029dc4a41226",
+            "98aaa721a28590f4cc3b"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 233.5329370650104,
+          "best_band1_gain_pct": 14.374920328776922,
+          "best_band1_step": 100,
+          "best_T_max_K": 1775.3193962992332,
+          "best_R_Ohm": 32.32141990300153,
+          "best_P_in_W": 309.3923481872189,
+          "best_eta_band1": 0.7548116119655791,
+          "best_new_band1_W": 233.5329370650104,
+          "best_new_gain_pct": 14.374920328776922,
+          "best_new_is_step0": false,
+          "rejections": {
+            "DISCONNECTED": 146,
+            "SHORTCUT_BRIDGE": 172
+          },
+          "n_rejected": 318,
+          "official_solve_seconds": 274.024,
+          "wall_seconds": 562.58,
+          "action_mode": "radiation_sensitive",
+          "objective": "v6",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 5,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "3d9aaaa8c98224e4d0bb",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.205,
+          "n_distinct_structures": 82
+        },
+        {
+          "run": "v6_sac_rad_s2",
+          "file": "v6_sac_rad_s2.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "0f22656144f6913ee2e7",
+            "12e152e7dcbfd320dea6",
+            "776c4d8b42ef25167f4e",
+            "9d25e6baa8dd548e034f"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 223.0670667078249,
+          "best_band1_gain_pct": 9.249163322855427,
+          "best_band1_step": 200,
+          "best_T_max_K": 1731.1903294179506,
+          "best_R_Ohm": 33.41693814807369,
+          "best_P_in_W": 299.2494392012087,
+          "best_eta_band1": 0.7454218370576111,
+          "best_new_band1_W": 223.0670667078249,
+          "best_new_gain_pct": 9.249163322855427,
+          "best_new_is_step0": false,
+          "rejections": {
+            "NO_CANDIDATE": 5,
+            "SHORTCUT_BRIDGE": 168,
+            "DISCONNECTED": 146
+          },
+          "n_rejected": 319,
+          "official_solve_seconds": 254.864,
+          "wall_seconds": 535.54,
+          "action_mode": "radiation_sensitive",
+          "objective": "v6",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 5,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "8890e400c8231c84eb82",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.2025,
+          "n_distinct_structures": 81
+        }
+      ]
+    },
+    "sac_rad_v5obj": {
+      "description": "v6 辐射敏感动作 + v5 目标（消融）",
+      "reused_from_v5": false,
+      "prefix": "v6_sac_rad_v5obj_s",
+      "dirs": [
+        "v6_experiments"
+      ],
+      "n_runs": 3,
+      "seeds": [
+        "0",
+        "1",
+        "2"
+      ],
+      "n_evals_total": 15,
+      "n_feasible_total": 15,
+      "n_new_feasible_total": 12,
+      "runs_with_new_feasible": 3,
+      "best_band1_mean_W": 229.75960222543588,
+      "best_band1_std_W": 5.811618538095924,
+      "best_band1_gain_mean_pct": 12.526894619538353,
+      "best_band1_gain_max_pct": 14.374920328776922,
+      "best_new_gain_max_pct": 14.374920328776922,
+      "best_T_max_max_K": 1775.3193962992332,
+      "best_eta_max": 0.7548116119655791,
+      "n_rejected_total": 976,
+      "official_solve_seconds_total": 874.2829999999999,
+      "wall_seconds_mean": 589.73,
+      "rejection_totals": {
+        "DISCONNECTED": 426,
+        "NO_CANDIDATE": 6,
+        "SHORTCUT_BRIDGE": 544
+      },
+      "runs": [
+        {
+          "run": "v6_sac_rad_v5obj_s0",
+          "file": "v6_sac_rad_v5obj_s0.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "5f3822578b6ee05ba32e",
+            "6c62ac6695b49d63280d",
+            "e52c2b36cc6b6bd14700",
+            "f2f8cf2332ac0ca7b9b2"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 232.67880290347242,
+          "best_band1_gain_pct": 13.956600206982715,
+          "best_band1_step": 200,
+          "best_T_max_K": 1773.2834435005384,
+          "best_R_Ohm": 32.347574991363295,
+          "best_P_in_W": 309.1421845782293,
+          "best_eta_band1": 0.7526595026845726,
+          "best_new_band1_W": 232.67880290347242,
+          "best_new_gain_pct": 13.956600206982715,
+          "best_new_is_step0": false,
+          "rejections": {
+            "NO_CANDIDATE": 1,
+            "SHORTCUT_BRIDGE": 204,
+            "DISCONNECTED": 134
+          },
+          "n_rejected": 339,
+          "official_solve_seconds": 303.082,
+          "wall_seconds": 608.06,
+          "action_mode": "radiation_sensitive",
+          "objective": "v5",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 0,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_v5obj_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_v5obj_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "1a0b9787733bf3422a56",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.1525,
+          "n_distinct_structures": 61
+        },
+        {
+          "run": "v6_sac_rad_v5obj_s1",
+          "file": "v6_sac_rad_v5obj_s1.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "16111883f443db4ff273",
+            "4decbb69faf406751bea",
+            "7128ee57029dc4a41226",
+            "98aaa721a28590f4cc3b"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 233.5329370650104,
+          "best_band1_gain_pct": 14.374920328776922,
+          "best_band1_step": 100,
+          "best_T_max_K": 1775.3193962992332,
+          "best_R_Ohm": 32.32141990300153,
+          "best_P_in_W": 309.3923481872189,
+          "best_eta_band1": 0.7548116119655791,
+          "best_new_band1_W": 233.5329370650104,
+          "best_new_gain_pct": 14.374920328776922,
+          "best_new_is_step0": false,
+          "rejections": {
+            "DISCONNECTED": 146,
+            "SHORTCUT_BRIDGE": 172
+          },
+          "n_rejected": 318,
+          "official_solve_seconds": 294.436,
+          "wall_seconds": 592.31,
+          "action_mode": "radiation_sensitive",
+          "objective": "v5",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 0,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_v5obj_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_v5obj_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "3d9aaaa8c98224e4d0bb",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.205,
+          "n_distinct_structures": 82
+        },
+        {
+          "run": "v6_sac_rad_v5obj_s2",
+          "file": "v6_sac_rad_v5obj_s2.json",
+          "status": "TRAINED",
+          "stop_reason": null,
+          "steps": 400,
+          "n_evals": 5,
+          "n_feasible": 5,
+          "n_feasible_guarded": 5,
+          "n_new_feasible": 4,
+          "new_hashes": [
+            "0f22656144f6913ee2e7",
+            "12e152e7dcbfd320dea6",
+            "776c4d8b42ef25167f4e",
+            "9d25e6baa8dd548e034f"
+          ],
+          "start_band1_W": 204.18194512722482,
+          "best_band1_W": 223.0670667078249,
+          "best_band1_gain_pct": 9.249163322855427,
+          "best_band1_step": 200,
+          "best_T_max_K": 1731.1903294179506,
+          "best_R_Ohm": 33.41693814807369,
+          "best_P_in_W": 299.2494392012087,
+          "best_eta_band1": 0.7454218370576111,
+          "best_new_band1_W": 223.0670667078249,
+          "best_new_gain_pct": 9.249163322855427,
+          "best_new_is_step0": false,
+          "rejections": {
+            "NO_CANDIDATE": 5,
+            "SHORTCUT_BRIDGE": 168,
+            "DISCONNECTED": 146
+          },
+          "n_rejected": 319,
+          "official_solve_seconds": 276.765,
+          "wall_seconds": 568.82,
+          "action_mode": "radiation_sensitive",
+          "objective": "v5",
+          "margin_guard_blocks": 0,
+          "direction_shaping_uses": 0,
+          "heat_prior_updates": 0,
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v6_sac_rad_v5obj_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v6_sac_rad_v5obj_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "8890e400c8231c84eb82",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          },
+          "valid_action_ratio": 0.2025,
+          "n_distinct_structures": 81
+        }
+      ]
+    }
+  },
+  "prior_disclosure": {
+    "s1_start_band1_W": 204.18,
+    "branch_stubs_prior_band1_W": 221.43,
+    "branch_stubs_prior_gain_pct": 8.45,
+    "note": "branch_stubs is a STRUCTURED PHYSICAL PERTURBATION from v4, not an RL discovery, and it is not a starting point for any arm here. Its acquisition cost is one 100 V evaluation per variant."
+  }
+}

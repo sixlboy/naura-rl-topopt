@@ -1,0 +1,11 @@
+family,volume_mm3,n_components,volume_error_pct,R_cold_Ohm,P_isothermal_W,verdict
+solid_cylinder,296.4,1,0.64,4.060000000000066e-05,246305418.71921182,THERMAL_RUNAWAY (R too low)
+single_helix,27.57,3,-90.64,,,DISCONNECTED
+double_helix,51.93,2,-82.37,,,DISCONNECTED
+multi_layer_helix,114.12,3,-61.25,,,DISCONNECTED
+helical_ribbon,292.13,2,-0.81,7.733333333333298e-05,129310344.8275862,DISCONNECTED
+wavy_conductor,12.97,1,-95.6,,,VOLUME_UNDERSIZED
+cylindrical_serpentine,22.04,3,-92.52,,,DISCONNECTED
+slotted_tube,206.99,3,-29.72,5.587469735837407e-05,178971886.61016154,DISCONNECTED
+freeform_curve,8.21,1,-97.21,,,VOLUME_UNDERSIZED
+v9_sac_s2 (final),294.52,1,0.0,13.63,733.6,TRANSIENT-SAFE_ENGINEERING_PICK

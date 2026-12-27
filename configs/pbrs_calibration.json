@@ -1,0 +1,15 @@
+{
+  "gamma": 0.99,
+  "w_R": 1.0,
+  "w_H": 0.6,
+  "w_G": 0.4,
+  "logR_low": -2.695046,
+  "logR_high": -2.094859,
+  "voltage_V": 100.0,
+  "p_floor_W": 1244111.207,
+  "p_ceil_W": 11017909.831,
+  "uniformity_ref": 0.055604,
+  "t_hit_ref_s": 0.001,
+  "term_clip": 1.0,
+  "reward_version": "pbrs-v1-23e52d8dbc"
+}

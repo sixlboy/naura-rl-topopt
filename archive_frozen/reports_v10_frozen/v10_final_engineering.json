@@ -1,0 +1,353 @@
+{
+  "schema": "v10.final_engineering/1",
+  "T_limit_K": 3273.15,
+  "safety_margin_K": 40.0,
+  "candidates": [
+    {
+      "candidate": "v9_sac_s1",
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_RADIATION",
+      "electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "radius_m": 0.001,
+        "pad_cells_per_face": 316,
+        "pad_area_per_face_mm2": 3.16,
+        "dirichlet_cells_A": 158,
+        "dirichlet_cells_B": 158,
+        "contact_cells_A": 158,
+        "contact_cells_B": 158,
+        "contact_fraction_A": 0.5,
+        "contact_fraction_B": 0.5,
+        "contact_centroid_A_mm": [
+          1.2648110407122036e-17,
+          0.018354430379746847
+        ],
+        "fixed_preserved": true,
+        "coordinate_frame": "V8_GLOBAL_FIXED_ELECTRODE_CANONICAL_AXIS"
+      },
+      "geometry": {
+        "n_cells": 296400,
+        "official_integer_cells": 296400,
+        "volume_equal": true,
+        "single_component": true,
+        "n_components_6conn": 1,
+        "envelope": "D8_BOX_PROJECT_ASSUMPTION"
+      },
+      "physics": {
+        "status": "OK",
+        "R_Ohm": 12.829290705063885,
+        "I_A": 7.794663189020163,
+        "i_in_A": 7.794663188913488,
+        "i_out_A": 7.794663189126838,
+        "current_imbalance": 2.7371206814141587e-11,
+        "power_imbalance": 2.4954865145495156e-11,
+        "P_in_W": 779.4663189214677,
+        "T_max_K": 3134.9347836201464,
+        "T_limit_K": 3273.15,
+        "temperature_ok": true,
+        "P_rad_band1_W": 693.4964090642775,
+        "n_solve_cells": 37251,
+        "solve_h_m": 0.0002
+      },
+      "wall_seconds": 52.88,
+      "transient": {
+        "peak_T_K": 3331.7213212646675,
+        "t_at_peak_s": 0.5680000000000004,
+        "final_T_max_K": 3180.8503510619,
+        "final_t_s": 2.999999999999891,
+        "steady_reached": false,
+        "energy_imbalance_all_bands": 0.09919714594168305,
+        "dUdt_W": 80.72253184616241,
+        "P_in_W": 793.7167482511595,
+        "P_rad_all_W": 714.9823121385311,
+        "P_electrode_W": 0.0,
+        "residual_with_dUdt": 0.0025047924689941604,
+        "wall_seconds": 703.3
+      },
+      "transient_pass": false,
+      "safety_margin_K": 40.0,
+      "transient_verdict": "FAIL (peak+margin >= limit)"
+    },
+    {
+      "candidate": "v9_sac_s2",
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_RADIATION",
+      "electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "radius_m": 0.001,
+        "pad_cells_per_face": 316,
+        "pad_area_per_face_mm2": 3.16,
+        "dirichlet_cells_A": 158,
+        "dirichlet_cells_B": 158,
+        "contact_cells_A": 158,
+        "contact_cells_B": 158,
+        "contact_fraction_A": 0.5,
+        "contact_fraction_B": 0.5,
+        "contact_centroid_A_mm": [
+          1.2648110407122036e-17,
+          0.018354430379746847
+        ],
+        "fixed_preserved": true,
+        "coordinate_frame": "V8_GLOBAL_FIXED_ELECTRODE_CANONICAL_AXIS"
+      },
+      "geometry": {
+        "n_cells": 296400,
+        "official_integer_cells": 296400,
+        "volume_equal": true,
+        "single_component": true,
+        "n_components_6conn": 1,
+        "envelope": "D8_BOX_PROJECT_ASSUMPTION"
+      },
+      "physics": {
+        "status": "OK",
+        "R_Ohm": 13.62762057131356,
+        "I_A": 7.338038175974916,
+        "i_in_A": 7.338038175508659,
+        "i_out_A": 7.338038176441171,
+        "current_imbalance": 1.270791760818707e-10,
+        "power_imbalance": 1.2079372818970422e-10,
+        "P_in_W": 733.8038176861305,
+        "T_max_K": 2987.019301591949,
+        "T_limit_K": 3273.15,
+        "temperature_ok": true,
+        "P_rad_band1_W": 649.6953535199418,
+        "n_solve_cells": 37252,
+        "solve_h_m": 0.0002
+      },
+      "wall_seconds": 56.1,
+      "transient": {
+        "peak_T_K": 3142.7881977435045,
+        "t_at_peak_s": 0.6960000000000005,
+        "final_T_max_K": 3040.2615210278195,
+        "final_t_s": 2.999999999999891,
+        "steady_reached": false,
+        "energy_imbalance_all_bands": 0.09719349018064247,
+        "dUdt_W": 74.68530155359304,
+        "P_in_W": 750.6112099820136,
+        "P_rad_all_W": 677.6566867151466,
+        "P_electrode_W": 0.0,
+        "residual_with_dUdt": 0.0023058252577489607,
+        "wall_seconds": 743.8
+      },
+      "transient_pass": true,
+      "safety_margin_K": 40.0,
+      "transient_verdict": "PASS"
+    },
+    {
+      "candidate": "v9_sac_s0",
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_RADIATION",
+      "electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "radius_m": 0.001,
+        "pad_cells_per_face": 316,
+        "pad_area_per_face_mm2": 3.16,
+        "dirichlet_cells_A": 158,
+        "dirichlet_cells_B": 158,
+        "contact_cells_A": 158,
+        "contact_cells_B": 158,
+        "contact_fraction_A": 0.5,
+        "contact_fraction_B": 0.5,
+        "contact_centroid_A_mm": [
+          1.2648110407122036e-17,
+          0.018354430379746847
+        ],
+        "fixed_preserved": true,
+        "coordinate_frame": "V8_GLOBAL_FIXED_ELECTRODE_CANONICAL_AXIS"
+      },
+      "geometry": {
+        "n_cells": 296400,
+        "official_integer_cells": 296400,
+        "volume_equal": true,
+        "single_component": true,
+        "n_components_6conn": 1,
+        "envelope": "D8_BOX_PROJECT_ASSUMPTION"
+      },
+      "physics": {
+        "status": "OK",
+        "R_Ohm": 14.336782505762386,
+        "I_A": 6.9750657066749095,
+        "i_in_A": 6.975065706339053,
+        "i_out_A": 6.975065707010765,
+        "current_imbalance": 9.630195494131044e-11,
+        "power_imbalance": 7.783669198894189e-11,
+        "P_in_W": 697.5065707217825,
+        "T_max_K": 2883.5533616627563,
+        "T_limit_K": 3273.15,
+        "temperature_ok": true,
+        "P_rad_band1_W": 612.3517909334907,
+        "n_solve_cells": 37250,
+        "solve_h_m": 0.0002
+      },
+      "wall_seconds": 58.24,
+      "transient": {
+        "peak_T_K": 3066.181362048672,
+        "t_at_peak_s": 0.7200000000000005,
+        "final_T_max_K": 2947.8982361315775,
+        "final_t_s": 2.999999999999891,
+        "steady_reached": false,
+        "energy_imbalance_all_bands": 0.11368403596474083,
+        "dUdt_W": 83.79604027811676,
+        "P_in_W": 717.397727762481,
+        "P_rad_all_W": 635.8410586785078,
+        "P_electrode_W": 0.0,
+        "residual_with_dUdt": 0.0031215197755476245,
+        "wall_seconds": 742.9
+      },
+      "transient_pass": true,
+      "safety_margin_K": 40.0,
+      "transient_verdict": "PASS"
+    },
+    {
+      "candidate": "v9_probe",
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_RADIATION",
+      "electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "radius_m": 0.001,
+        "pad_cells_per_face": 316,
+        "pad_area_per_face_mm2": 3.16,
+        "dirichlet_cells_A": 158,
+        "dirichlet_cells_B": 158,
+        "contact_cells_A": 158,
+        "contact_cells_B": 158,
+        "contact_fraction_A": 0.5,
+        "contact_fraction_B": 0.5,
+        "contact_centroid_A_mm": [
+          1.2648110407122036e-17,
+          0.018354430379746847
+        ],
+        "fixed_preserved": true,
+        "coordinate_frame": "V8_GLOBAL_FIXED_ELECTRODE_CANONICAL_AXIS"
+      },
+      "geometry": {
+        "n_cells": 296400,
+        "official_integer_cells": 296400,
+        "volume_equal": true,
+        "single_component": true,
+        "n_components_6conn": 1,
+        "envelope": "D8_BOX_PROJECT_ASSUMPTION"
+      },
+      "physics": {
+        "status": "OK",
+        "R_Ohm": 15.725436128330063,
+        "I_A": 6.3591241084783405,
+        "i_in_A": 6.359124107570677,
+        "i_out_A": 6.359124109386005,
+        "current_imbalance": 2.854681576731656e-10,
+        "power_imbalance": 6.336733104961166e-11,
+        "P_in_W": 635.912410807538,
+        "T_max_K": 2714.5996695842787,
+        "T_limit_K": 3273.15,
+        "temperature_ok": true,
+        "P_rad_band1_W": 553.3150256404185,
+        "n_solve_cells": 37252,
+        "solve_h_m": 0.0002
+      },
+      "wall_seconds": 58.7,
+      "transient": {
+        "peak_T_K": 2824.768284230408,
+        "t_at_peak_s": 0.9200000000000007,
+        "final_T_max_K": 2753.9835442514213,
+        "final_t_s": 2.999999999999891,
+        "steady_reached": false,
+        "energy_imbalance_all_bands": 0.10794178957307926,
+        "dUdt_W": 72.26599482969779,
+        "P_in_W": 647.8144312356974,
+        "P_rad_all_W": 577.8881822168497,
+        "P_electrode_W": 0.0,
+        "residual_with_dUdt": 0.0036117531472509563,
+        "wall_seconds": 723.7
+      },
+      "transient_pass": true,
+      "safety_margin_K": 40.0,
+      "transient_verdict": "PASS"
+    },
+    {
+      "candidate": "v6best",
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_RADIATION",
+      "electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "radius_m": 0.001,
+        "pad_cells_per_face": 316,
+        "pad_area_per_face_mm2": 3.16,
+        "dirichlet_cells_A": 158,
+        "dirichlet_cells_B": 158,
+        "contact_cells_A": 158,
+        "contact_cells_B": 158,
+        "contact_fraction_A": 0.5,
+        "contact_fraction_B": 0.5,
+        "contact_centroid_A_mm": [
+          1.2648110407122036e-17,
+          0.018354430379746847
+        ],
+        "fixed_preserved": true,
+        "coordinate_frame": "V8_GLOBAL_FIXED_ELECTRODE_CANONICAL_AXIS"
+      },
+      "geometry": {
+        "n_cells": 296400,
+        "official_integer_cells": 296400,
+        "volume_equal": true,
+        "single_component": true,
+        "n_components_6conn": 1,
+        "envelope": "D8_BOX_PROJECT_ASSUMPTION"
+      },
+      "physics": {
+        "status": "OK",
+        "R_Ohm": 31.53131346255984,
+        "I_A": 3.171450504868426,
+        "i_in_A": 3.171450505369396,
+        "i_out_A": 3.1714505043674555,
+        "current_imbalance": 3.1592507935756487e-10,
+        "power_imbalance": 1.5545533098506383e-10,
+        "P_in_W": 317.1450504375407,
+        "T_max_K": 1674.4512477086841,
+        "T_limit_K": 3273.15,
+        "temperature_ok": true,
+        "P_rad_band1_W": 240.92287991429546,
+        "n_solve_cells": 37249,
+        "solve_h_m": 0.0002
+      },
+      "wall_seconds": 60.29,
+      "transient": {
+        "peak_T_K": 1656.3172670798083,
+        "t_at_peak_s": 2.999999999999891,
+        "final_T_max_K": 1656.3172670798083,
+        "final_t_s": 2.999999999999891,
+        "steady_reached": false,
+        "energy_imbalance_all_bands": 0.08462530095218344,
+        "dUdt_W": 27.73151285809629,
+        "P_in_W": 322.5408606097044,
+        "P_rad_all_W": 295.2457432112319,
+        "P_electrode_W": 0.0,
+        "residual_with_dUdt": 0.0013529927922895754,
+        "wall_seconds": 629.9
+      },
+      "transient_pass": true,
+      "safety_margin_K": 40.0,
+      "transient_verdict": "PASS"
+    }
+  ],
+  "selection": "v9_sac_s2",
+  "selection_summary": {
+    "candidate": "v9_sac_s2",
+    "band1_W": 649.6953535199418,
+    "R_Ohm": 13.62762057131356,
+    "P_in_W": 733.8038176861305,
+    "T_max_K": 2987.019301591949,
+    "transient_peak_T_K": 3142.7881977435045
+  },
+  "selection_fine_mesh": {
+    "solve_h_m": 0.0001,
+    "n_solve_cells": 296400,
+    "R_Ohm": 14.349330354120298,
+    "P_in_W": 696.8966322224521,
+    "T_max_K": 3123.7769479471444,
+    "band1_W": 623.1401475780137,
+    "P_rad_all_W": 696.9253748542457,
+    "status": "OK",
+    "outer_iterations": 8,
+    "wall_seconds": 230.6
+  }
+}

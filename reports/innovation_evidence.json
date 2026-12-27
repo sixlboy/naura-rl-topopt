@@ -1,0 +1,1619 @@
+{
+  "archive": {
+    "raw_records": 87,
+    "records_per_source": {
+      "voxel_lifetime_0[12]_s*/result.json": 42,
+      "voxel_lifetime_w4_02_s*/result.json": 21,
+      "topology_policy_pilot_*_s*/result.json": 24
+    },
+    "unique_masks": 56,
+    "hotspot_counts": [
+      {
+        "cell": [
+          20,
+          2,
+          2
+        ],
+        "count": 42
+      },
+      {
+        "cell": [
+          22,
+          2,
+          2
+        ],
+        "count": 3
+      },
+      {
+        "cell": [
+          20,
+          2,
+          72
+        ],
+        "count": 3
+      },
+      {
+        "cell": [
+          21,
+          2,
+          2
+        ],
+        "count": 1
+      },
+      {
+        "cell": [
+          19,
+          4,
+          70
+        ],
+        "count": 1
+      },
+      {
+        "cell": [
+          18,
+          28,
+          30
+        ],
+        "count": 1
+      },
+      {
+        "cell": [
+          18,
+          34,
+          50
+        ],
+        "count": 1
+      },
+      {
+        "cell": [
+          20,
+          8,
+          28
+        ],
+        "count": 1
+      },
+      {
+        "cell": [
+          19,
+          18,
+          46
+        ],
+        "count": 1
+      },
+      {
+        "cell": [
+          18,
+          18,
+          46
+        ],
+        "count": 1
+      },
+      {
+        "cell": [
+          18,
+          36,
+          2
+        ],
+        "count": 1
+      }
+    ],
+    "chord_width_m_counts": {
+      "0.0002": 56
+    },
+    "candidates": {
+      "sha256:16111883f443db4ff273b77337256562": {
+        "metrics": {
+          "power_W": 317.1450504375407,
+          "band1_W": 240.92287991429546,
+          "steady_peak_K": 1674.4512477086841,
+          "risk": 4.798057786219101e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json",
+        "step": 0
+      },
+      "sha256:5c65a8ba29b835d81bc94be5adff4968": {
+        "metrics": {
+          "power_W": 317.1450504375407,
+          "band1_W": 240.92287991429546,
+          "steady_peak_K": 1674.4512477086841,
+          "risk": 4.798057786219101e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json",
+        "step": 30
+      },
+      "sha256:d91e72c3b2ee3534b4c45d8d2c9a410a": {
+        "metrics": {
+          "power_W": 317.1450504375407,
+          "band1_W": 240.92287991429546,
+          "steady_peak_K": 1674.4512477086841,
+          "risk": 4.798057786219101e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json",
+        "step": 60
+      },
+      "sha256:02f8d7f46c7916df9959195b6307b720": {
+        "metrics": {
+          "power_W": 317.1213000063027,
+          "band1_W": 240.9088055244452,
+          "steady_peak_K": 1673.9312210741898,
+          "risk": 4.7078568550130565e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:6fb701a7413a0c7d7eb836d9b1f2f686",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json",
+        "step": 90
+      },
+      "sha256:90de23ae4a6f54147e37e361f31110bc": {
+        "metrics": {
+          "power_W": 317.0593385820745,
+          "band1_W": 240.85601679934805,
+          "steady_peak_K": 1674.3170138636276,
+          "risk": 4.774615570318418e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:baccefbbc36af750442655091e3ea97e",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json",
+        "step": 120
+      },
+      "sha256:66b58baf9c27b6298f25d8f08619806c": {
+        "metrics": {
+          "power_W": 317.0593385820745,
+          "band1_W": 240.85601679934805,
+          "steady_peak_K": 1674.3170138636276,
+          "risk": 4.774615570318418e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:baccefbbc36af750442655091e3ea97e",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json",
+        "step": 150
+      },
+      "sha256:d89c784fb92449ee969882ccd52e3337": {
+        "metrics": {
+          "power_W": 317.0593385820745,
+          "band1_W": 240.85601679934805,
+          "steady_peak_K": 1674.3170138636276,
+          "risk": 4.774615570318418e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:baccefbbc36af750442655091e3ea97e",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s0\\result.json",
+        "step": 179
+      },
+      "sha256:ba425a51a818dff138ddeed66e677d92": {
+        "metrics": {
+          "power_W": 317.0684514410395,
+          "band1_W": 240.8629432988634,
+          "steady_peak_K": 1674.053961692553,
+          "risk": 4.728997716436308e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:73eeec58f15441691445ca6f16396fef",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s1\\result.json",
+        "step": 30
+      },
+      "sha256:3c29ad20c805c9d411453074eda34113": {
+        "metrics": {
+          "power_W": 317.05051916280075,
+          "band1_W": 240.84599479578887,
+          "steady_peak_K": 1674.0496266758212,
+          "risk": 4.72824949082439e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:5e34047a42a8133cc3415158725e12a2",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s1\\result.json",
+        "step": 60
+      },
+      "sha256:ff36684f6cd1ae6030f1d86b6f41b3d9": {
+        "metrics": {
+          "power_W": 316.97423221027555,
+          "band1_W": 240.79449538035493,
+          "steady_peak_K": 1673.2189271062805,
+          "risk": 4.586963958703257e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:053467ac6122cf2078c5d5d909f7cbb6",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s1\\result.json",
+        "step": 90
+      },
+      "sha256:bf0245b57ae7bb250a5fd4a664f9b59d": {
+        "metrics": {
+          "power_W": 316.97423221027555,
+          "band1_W": 240.79449538035493,
+          "steady_peak_K": 1673.2189271062805,
+          "risk": 4.586963958703257e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:053467ac6122cf2078c5d5d909f7cbb6",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s1\\result.json",
+        "step": 120
+      },
+      "sha256:3b6d3b350917f61e24a369b73aa7a26f": {
+        "metrics": {
+          "power_W": 316.9299509250108,
+          "band1_W": 240.7421981238257,
+          "steady_peak_K": 1670.8246715794533,
+          "risk": 4.202217465066407e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:eb3d95d1bd1ca5dde5b185e9f3d6a944",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s1\\result.json",
+        "step": 150
+      },
+      "sha256:dfbd1a8557ad4923d57849538dd15fe0": {
+        "metrics": {
+          "power_W": 316.90617774182635,
+          "band1_W": 240.7321225440054,
+          "steady_peak_K": 1671.3306157254024,
+          "risk": 4.280825432373323e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:632a6d70bf3218cf4f34d963d0caa818",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s1\\result.json",
+        "step": 179
+      },
+      "sha256:ceebef0f01fbbe12f52b3da80b29a706": {
+        "metrics": {
+          "power_W": 317.1450504375407,
+          "band1_W": 240.92287991429546,
+          "steady_peak_K": 1674.4512477086841,
+          "risk": 4.798057786219101e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s2\\result.json",
+        "step": 30
+      },
+      "sha256:2a15a165889b64fed92af64ab5e22bbd": {
+        "metrics": {
+          "power_W": 317.12185919035977,
+          "band1_W": 240.90860879694324,
+          "steady_peak_K": 1673.9333346190774,
+          "risk": 4.708220117603047e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:3949cf044deb13982b821ab92ccf8383",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s2\\result.json",
+        "step": 60
+      },
+      "sha256:8bc91bbbb3d279172ae8e9faea7f0016": {
+        "metrics": {
+          "power_W": 317.05663150001857,
+          "band1_W": 240.83792537158982,
+          "steady_peak_K": 1688.892642244178,
+          "risk": 8.089527377612488e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:8d0bc9c1db11680b8d5286f4e1e32bf4",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              21,
+              2,
+              2
+            ],
+            "high_cell": [
+              21,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s2\\result.json",
+        "step": 90
+      },
+      "sha256:5a96c514fea5d68a648d926248b60029": {
+        "metrics": {
+          "power_W": 316.88044366627645,
+          "band1_W": 240.69989997535706,
+          "steady_peak_K": 1686.043898780648,
+          "risk": 7.302663423423126e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:f157adb2467f1bff27c69e5c2961458d",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              22,
+              2,
+              2
+            ],
+            "high_cell": [
+              22,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s2\\result.json",
+        "step": 120
+      },
+      "sha256:4163109a7bddba15ba1f26b1d4546f55": {
+        "metrics": {
+          "power_W": 316.88044366627645,
+          "band1_W": 240.69989997535706,
+          "steady_peak_K": 1686.043898780648,
+          "risk": 7.302663423423126e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:f157adb2467f1bff27c69e5c2961458d",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              22,
+              2,
+              2
+            ],
+            "high_cell": [
+              22,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s2\\result.json",
+        "step": 150
+      },
+      "sha256:2c3de0e4afb977286354f5c0bb117d56": {
+        "metrics": {
+          "power_W": 316.88044366627645,
+          "band1_W": 240.69989997535706,
+          "steady_peak_K": 1686.043898780648,
+          "risk": 7.302663423423126e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:f157adb2467f1bff27c69e5c2961458d",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              22,
+              2,
+              2
+            ],
+            "high_cell": [
+              22,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_01_s2\\result.json",
+        "step": 179
+      },
+      "sha256:34cfac02b326d48ba36a4f65e614b728": {
+        "metrics": {
+          "power_W": 317.29786962388965,
+          "band1_W": 241.11096730974202,
+          "steady_peak_K": 1673.8998548779487,
+          "risk": 4.702469018920331e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:bc3cfd235731cb0671ed5d8557532179",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\result.json",
+        "step": 30
+      },
+      "sha256:cf6342eab20d0e8ba1be3380c97fd1ff": {
+        "metrics": {
+          "power_W": 321.325229074574,
+          "band1_W": 245.09388154373812,
+          "steady_peak_K": 1687.111842000005,
+          "risk": 7.58856040556531e-05,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:044096667c0337146567891865314a02",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\result.json",
+        "step": 60
+      },
+      "sha256:376d3c61dd4731461da3ad1efadd15bc": {
+        "metrics": {
+          "power_W": 336.6104489652787,
+          "band1_W": 260.1594559140939,
+          "steady_peak_K": 1741.5775865290868,
+          "risk": 0.0005051755973469803,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:30d454c31722b130e6274d3ffca6a342",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\result.json",
+        "step": 90
+      },
+      "sha256:2eb64579122d0c6ef5d10d54ad68eb52": {
+        "metrics": {
+          "power_W": 338.4681274378886,
+          "band1_W": 261.90651489364734,
+          "steady_peak_K": 1747.6668798184564,
+          "risk": 0.0006198006034664349,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:59a29352ff774500199786bdfa3fc302",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\result.json",
+        "step": 120
+      },
+      "sha256:c4bc6cb07c9594b37a3f617ecf9b0bda": {
+        "metrics": {
+          "power_W": 338.94396607049504,
+          "band1_W": 262.36630937872286,
+          "steady_peak_K": 1749.1968901618222,
+          "risk": 0.0006523291721501151,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:9b20dac37f145e64e2442cbfe3d8c5ad",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\result.json",
+        "step": 150
+      },
+      "sha256:8bc4a17ffe26c219fdbc8fb3250ddf9f": {
+        "metrics": {
+          "power_W": 348.21411362943104,
+          "band1_W": 271.33079973393114,
+          "steady_peak_K": 1782.3645404891122,
+          "risk": 0.0019332170355320674,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:bc4d3d8d75d7820c3571c4ae65c06b13",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s0\\result.json",
+        "step": 179
+      },
+      "sha256:ac702af2cdcb87cc0809f8e83a97e803": {
+        "metrics": {
+          "power_W": 398.9490801273021,
+          "band1_W": 319.61189465345706,
+          "steady_peak_K": 1960.0658150093768,
+          "risk": 0.23201327622396345,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:f2d8698163d1c76030cd25352c1c530f",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s1\\result.json",
+        "step": 60
+      },
+      "sha256:31ddad8ed6ec10dd2badd20d125546cb": {
+        "metrics": {
+          "power_W": 438.85017601010736,
+          "band1_W": 358.17019015179983,
+          "steady_peak_K": 2091.1808916192326,
+          "risk": 0.69991387542594,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:eb4ad495dc5379a8b042bfd46dfcba4f",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s1\\result.json",
+        "step": 90
+      },
+      "sha256:530b75b38785bb10298f840af2570089": {
+        "metrics": {
+          "power_W": 479.49556329901714,
+          "band1_W": 397.52683100717246,
+          "steady_peak_K": 2209.106954962457,
+          "risk": 0.829046885242985,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:5ac067bdf119b22a3b19980a25ee0028",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s1\\result.json",
+        "step": 120
+      },
+      "sha256:2210addd1010db8fdafaf323176fdc76": {
+        "metrics": {
+          "power_W": 486.17089935237703,
+          "band1_W": 403.8149903210345,
+          "steady_peak_K": 2233.856281066123,
+          "risk": 0.8427541318041097,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:a960525ee60908d92767e4c6843994ae",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s1\\result.json",
+        "step": 150
+      },
+      "sha256:fc0c63f44b96f344228170ded950a7b2": {
+        "metrics": {
+          "power_W": 506.69170569055916,
+          "band1_W": 423.6898495302977,
+          "steady_peak_K": 2299.471645666429,
+          "risk": 0.8694993597240683,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:84f8bc8eda2e487e41c212e5eb2c7f85",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s1\\result.json",
+        "step": 179
+      },
+      "sha256:8aa593182c6e0267ae6167c26f17f9ee": {
+        "metrics": {
+          "power_W": 327.22676203990585,
+          "band1_W": 250.6931568493751,
+          "steady_peak_K": 1709.383698873312,
+          "risk": 0.0001671897167242953,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:bbe300332b62199acd2ce20301aa65cb",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\result.json",
+        "step": 30
+      },
+      "sha256:429f2fbfcdc5dec991c9cb5a5b6c8868": {
+        "metrics": {
+          "power_W": 355.4873020829001,
+          "band1_W": 278.66983248011024,
+          "steady_peak_K": 1805.792311299202,
+          "risk": 0.004057708491229893,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:602d48b6383b725f517f2ea97a6f6605",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\result.json",
+        "step": 60
+      },
+      "sha256:0ca57163b9d78e6e8d9f4cce50979789": {
+        "metrics": {
+          "power_W": 356.11959468602697,
+          "band1_W": 279.2798822822575,
+          "steady_peak_K": 1810.2787160244684,
+          "risk": 0.0046650558431711765,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:130d9e5ca57e181a8c17c6daa0dc9605",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\result.json",
+        "step": 90
+      },
+      "sha256:7e719b746580b256fa748df4035053bb": {
+        "metrics": {
+          "power_W": 362.7577169220574,
+          "band1_W": 285.52950009412217,
+          "steady_peak_K": 1835.543567366295,
+          "risk": 0.010071720731603093,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:0e4f1c9605910c09d37b3e42628f4bc2",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\result.json",
+        "step": 120
+      },
+      "sha256:258e56b1aa858c59ff32c917dc03d3a7": {
+        "metrics": {
+          "power_W": 375.0103994952405,
+          "band1_W": 297.5077443774676,
+          "steady_peak_K": 1871.633669810614,
+          "risk": 0.028666945073793394,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:a13daa59ff203ad71376d14e52ed0262",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\result.json",
+        "step": 150
+      },
+      "sha256:d994b1748ef9adc40f737bbd3d0f3244": {
+        "metrics": {
+          "power_W": 374.9643855254852,
+          "band1_W": 297.50485978419385,
+          "steady_peak_K": 1875.07139071514,
+          "risk": 0.03154601475013665,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:361811254ef99e8435fa467d740edff6",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_02_s2\\result.json",
+        "step": 179
+      },
+      "sha256:6e5ae380122e0a300e846288d51ee174": {
+        "metrics": {
+          "power_W": 487.7165324156307,
+          "band1_W": 405.4170923986447,
+          "steady_peak_K": 2237.1848866325727,
+          "risk": 0.8444135371125874,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:3bdb4ac76d4947d787a0a0b037da142c",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_w4_02_s1\\result.json",
+        "step": 150
+      },
+      "sha256:ef90f4e648a344305abff04d74ff847b": {
+        "metrics": {
+          "power_W": 487.7023957024803,
+          "band1_W": 405.4475139201037,
+          "steady_peak_K": 2237.2361458850046,
+          "risk": 0.8444387832776803,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:ebd9a35a505cb2a3e47194f825719d53",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\voxel_lifetime_w4_02_s1\\result.json",
+        "step": 179
+      },
+      "sha256:99196d49f66ea4f9a9b7fe4860f3ea90": {
+        "metrics": {
+          "power_W": 381.47893644471736,
+          "band1_W": 303.20793899850355,
+          "steady_peak_K": 1898.6231716458226,
+          "risk": 0.05936383843808502,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:55ff739b2037aaa3da04a82df85af4b0",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s0\\result.json",
+        "step": 1
+      },
+      "sha256:e147b76a472f7464cdeee21ed1e6d05b": {
+        "metrics": {
+          "power_W": 427.2542176947158,
+          "band1_W": 348.85544994150985,
+          "steady_peak_K": 2057.6519808990356,
+          "risk": 0.6222261807669018,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:044335d7beee93a06305f22597ac1cc7",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s0\\result.json",
+        "step": 2
+      },
+      "sha256:f2550d86ed1b72207e634ec5559da7c3": {
+        "metrics": {
+          "power_W": 435.2059026782857,
+          "band1_W": 356.180325557952,
+          "steady_peak_K": 2083.9829216351513,
+          "risk": 0.6856453457838508,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:025f0ccfd072f77e4edc71f87ffcd1cc",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s0\\result.json",
+        "step": 3
+      },
+      "sha256:e2e877a2bb8eef02d9cf8a6cf3093d4a": {
+        "metrics": {
+          "power_W": 357.4882567993708,
+          "band1_W": 279.86620782987893,
+          "steady_peak_K": 1776.7689982602308,
+          "risk": 0.0016143138616868606,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:f815692bb513e7196e75b9b240206183",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              19,
+              4,
+              70
+            ],
+            "high_cell": [
+              19,
+              4,
+              70
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s1\\result.json",
+        "step": 1
+      },
+      "sha256:f5775599d60f07e64348d697bdb83cf4": {
+        "metrics": {
+          "power_W": 427.68394827916757,
+          "band1_W": 349.31676258074265,
+          "steady_peak_K": 2002.7788507959076,
+          "risk": 0.4217185958011021,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:99c8628050804e106bab4fc97d58db21",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              18,
+              28,
+              30
+            ],
+            "high_cell": [
+              18,
+              28,
+              30
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s1\\result.json",
+        "step": 2
+      },
+      "sha256:981f622aeb43321c668383670c5e03c2": {
+        "metrics": {
+          "power_W": 526.3420721717105,
+          "band1_W": 446.6113142416979,
+          "steady_peak_K": 2318.700947439228,
+          "risk": 0.87548796897502,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:ad58d442eb926a9673d3642d65ce1a4e",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              18,
+              34,
+              50
+            ],
+            "high_cell": [
+              18,
+              34,
+              50
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s1\\result.json",
+        "step": 3
+      },
+      "sha256:c65f0d127084b504999f5fe9bfdb718b": {
+        "metrics": {
+          "power_W": 369.0621798958348,
+          "band1_W": 291.5228425057469,
+          "steady_peak_K": 1853.767195521888,
+          "risk": 0.017230355668961472,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:b674461b85bbd61cbec8365fd18a1bb5",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s2\\result.json",
+        "step": 1
+      },
+      "sha256:83e64edc928e67b5c5ac9572c2186780": {
+        "metrics": {
+          "power_W": 428.0605789160443,
+          "band1_W": 348.8665249831172,
+          "steady_peak_K": 2054.197832291671,
+          "risk": 0.6124244506761829,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:0dcf395d76bf785ff39afc89582bffd3",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s2\\result.json",
+        "step": 2
+      },
+      "sha256:ea937491e55689fc637c8571cc222e19": {
+        "metrics": {
+          "power_W": 445.59272759337193,
+          "band1_W": 365.66751219421803,
+          "steady_peak_K": 2110.831721178912,
+          "risk": 0.7334500509742587,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:f824dcccb8e819131ff8174eae9c83a3",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s2\\result.json",
+        "step": 3
+      },
+      "sha256:faad47b4ef893848311bf6a6dc75c596": {
+        "metrics": {
+          "power_W": 340.66548077687514,
+          "band1_W": 263.72006822091214,
+          "steady_peak_K": 1727.1812341815312,
+          "risk": 0.0003096964915522091,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:52ccfd6d0d4829c2701cc8a7a5074d1d",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              8,
+              28
+            ],
+            "high_cell": [
+              20,
+              8,
+              28
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s0\\result.json",
+        "step": 1
+      },
+      "sha256:b2b45b11e9165216650eade8c84ed5b4": {
+        "metrics": {
+          "power_W": 380.8939699681121,
+          "band1_W": 302.9147998925789,
+          "steady_peak_K": 1868.2349090738649,
+          "risk": 0.026059290980626294,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:cda11525ddc406a38bcca6b831d1d998",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              19,
+              18,
+              46
+            ],
+            "high_cell": [
+              19,
+              18,
+              46
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s0\\result.json",
+        "step": 2
+      },
+      "sha256:ff8a60d381e9eda9e643a1fa11e110f1": {
+        "metrics": {
+          "power_W": 438.81859078428573,
+          "band1_W": 358.91739759485745,
+          "steady_peak_K": 2060.05905729013,
+          "risk": 0.6288389831429709,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:70fb64cf70f0c0194fc8b07d67e95e8f",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              18,
+              18,
+              46
+            ],
+            "high_cell": [
+              18,
+              18,
+              46
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s0\\result.json",
+        "step": 3
+      },
+      "sha256:2bdfe1ddfbb8c28bb52af3cd89118101": {
+        "metrics": {
+          "power_W": 339.99716552720446,
+          "band1_W": 262.93773591080526,
+          "steady_peak_K": 1745.6051892043251,
+          "risk": 0.0005784345946592035,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:8506038e8c0aca9318cb81803628ca52",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\result.json",
+        "step": 1
+      },
+      "sha256:66e644e396e414d06bdf5518e46f2519": {
+        "metrics": {
+          "power_W": 358.85610315209976,
+          "band1_W": 281.7946152886751,
+          "steady_peak_K": 1812.5294170512445,
+          "risk": 0.0050016276402667734,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:c6d8d956019cc75c69abb1958545bc60",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              2
+            ],
+            "high_cell": [
+              20,
+              2,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\result.json",
+        "step": 2
+      },
+      "sha256:cdf6821f8fc2e670d244fedaff350111": {
+        "metrics": {
+          "power_W": 390.7129663791095,
+          "band1_W": 313.4726765098942,
+          "steady_peak_K": 1907.3600377709927,
+          "risk": 0.07414795116603373,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:2638d041894fc57d79604bcb79027fec",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              18,
+              36,
+              2
+            ],
+            "high_cell": [
+              18,
+              36,
+              2
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\result.json",
+        "step": 3
+      },
+      "sha256:ee5e334f2331e9c82b0dd9d84e8f8341": {
+        "metrics": {
+          "power_W": 349.70487250760004,
+          "band1_W": 272.8410398692486,
+          "steady_peak_K": 1768.2857637688232,
+          "risk": 0.0012254099404784466,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:fb39fdbe256389e715f9d98e114fbfa5",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              72
+            ],
+            "high_cell": [
+              20,
+              2,
+              72
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\result.json",
+        "step": 1
+      },
+      "sha256:1282539efe7507781f220f1fc263d3b7": {
+        "metrics": {
+          "power_W": 373.2470746235386,
+          "band1_W": 296.701412341366,
+          "steady_peak_K": 1851.9101045648501,
+          "risk": 0.016325415766856383,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:2f0b4148e6dc5771acc9b23201237f66",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              72
+            ],
+            "high_cell": [
+              20,
+              2,
+              72
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\result.json",
+        "step": 2
+      },
+      "sha256:9251c20742d8a1f3618e05e5c8b8cf92": {
+        "metrics": {
+          "power_W": 377.0970069455726,
+          "band1_W": 300.27317869161595,
+          "steady_peak_K": 1863.8468066320547,
+          "risk": 0.023015851244136482,
+          "physics_hash": "eb8136021d213f94",
+          "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+          "chord": {
+            "axis": 1,
+            "low_cell": [
+              20,
+              2,
+              72
+            ],
+            "high_cell": [
+              20,
+              2,
+              72
+            ],
+            "width_m": 0.0002
+          }
+        },
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\result.json",
+        "step": 3
+      }
+    }
+  },
+  "paired_probe": {
+    "candidates": {
+      "active_search": {
+        "hash": "sha256:99196d49f66ea4f9a9b7fe4860f3ea90",
+        "step": 1,
+        "band1_W": 303.20793899850355,
+        "electric_input_W": 381.47893644471736,
+        "steady_peak_K": 1898.6231716458226,
+        "risk": 0.05936383843808502,
+        "log10_relative_recession_s_1": -14.09590250767761,
+        "limiting_coarse_cell": [
+          20,
+          2,
+          2
+        ],
+        "band1_increment_from_electric_input_W": 50.00298905716702,
+        "band1_increment_from_conversion_fraction_W": 12.282070027041096,
+        "source": "runs\\official_rl_train\\topology_policy_pilot_active_search_s0\\result.json"
+      },
+      "hierarchical_rl": {
+        "hash": "sha256:b2b45b11e9165216650eade8c84ed5b4",
+        "step": 2,
+        "band1_W": 302.9147998925789,
+        "electric_input_W": 380.8939699681121,
+        "steady_peak_K": 1868.2349090738649,
+        "risk": 0.026059290980626294,
+        "log10_relative_recession_s_1": -14.476525970064532,
+        "limiting_coarse_cell": [
+          19,
+          18,
+          46
+        ],
+        "band1_increment_from_electric_input_W": 49.56270585484708,
+        "band1_increment_from_conversion_fraction_W": 12.42921412343636,
+        "source": "runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s0\\result.json"
+      }
+    },
+    "changed_design_cells": 368,
+    "nearest_geometric_change_to_original_limiting_cell_mm": 1.6874537030686207,
+    "band1_difference_W": -0.293139105924638,
+    "relative_recession_rate_ratio_b_over_a": 0.41627136547515414,
+    "cold_probe": {
+      "scope": "300 K ISOTHERMAL SCREEN_ONLY",
+      "solve_mm": 0.2,
+      "radius_mm": 0.6,
+      "local_fraction_of_total_joule_power": {
+        "active_search": {
+          "(20, 2, 2)": 0.0025744921840121617,
+          "(19, 18, 46)": 0.0025745092163094157
+        },
+        "hierarchical_rl": {
+          "(20, 2, 2)": 2.024632315039851e-23,
+          "(19, 18, 46)": 0.0035380156922170496
+        }
+      }
+    }
+  }
+}

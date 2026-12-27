@@ -1,0 +1,501 @@
+{
+  "segment_height": 1100,
+  "overlap": 120,
+  "note": "All crops keep native resolution in the retained axis. No upscaling was applied; a 2x nearest-neighbour zoom copy is written separately under crops/zoom2x/ purely for human reading.",
+  "parts": [
+    {
+      "part": "part_001.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        0,
+        2266,
+        1100
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_002.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        980,
+        2266,
+        2080
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_003.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        1960,
+        2266,
+        3060
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_004.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        2940,
+        2266,
+        4040
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_005.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        3920,
+        2266,
+        5020
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_006.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        4900,
+        2266,
+        6000
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_007.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        5880,
+        2266,
+        6980
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_008.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        6860,
+        2266,
+        7960
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_009.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        7840,
+        2266,
+        8940
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_010.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        8820,
+        2266,
+        9920
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_011.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        9800,
+        2266,
+        10900
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_012.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        10780,
+        2266,
+        11880
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_013.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        11760,
+        2266,
+        12860
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_014.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        12740,
+        2266,
+        13840
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_015.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        13720,
+        2266,
+        14820
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_016.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        14700,
+        2266,
+        15800
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_017.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        15680,
+        2266,
+        16780
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_018.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        16660,
+        2266,
+        17760
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        1100
+      ]
+    },
+    {
+      "part": "part_019.png",
+      "source": "cdn_002.jpg",
+      "source_size": [
+        2266,
+        18417
+      ],
+      "box": [
+        0,
+        17640,
+        2266,
+        18417
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        2266,
+        777
+      ]
+    },
+    {
+      "part": "part_020.png",
+      "source": "cdn_003.png",
+      "source_size": [
+        3552,
+        1510
+      ],
+      "box": [
+        0,
+        0,
+        3552,
+        1100
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        3552,
+        1100
+      ]
+    },
+    {
+      "part": "part_021.png",
+      "source": "cdn_003.png",
+      "source_size": [
+        3552,
+        1510
+      ],
+      "box": [
+        0,
+        980,
+        3552,
+        1510
+      ],
+      "kind": "vertical_segment",
+      "size": [
+        3552,
+        530
+      ]
+    },
+    {
+      "part": "part_022.png",
+      "source": "cdn_003.png",
+      "source_size": [
+        3552,
+        1510
+      ],
+      "box": [
+        0,
+        0,
+        1300,
+        1510
+      ],
+      "kind": "horizontal_column",
+      "size": [
+        1300,
+        1510
+      ]
+    },
+    {
+      "part": "part_023.png",
+      "source": "cdn_003.png",
+      "source_size": [
+        3552,
+        1510
+      ],
+      "box": [
+        1180,
+        0,
+        2480,
+        1510
+      ],
+      "kind": "horizontal_column",
+      "size": [
+        1300,
+        1510
+      ]
+    },
+    {
+      "part": "part_024.png",
+      "source": "cdn_003.png",
+      "source_size": [
+        3552,
+        1510
+      ],
+      "box": [
+        2360,
+        0,
+        3552,
+        1510
+      ],
+      "kind": "horizontal_column",
+      "size": [
+        1192,
+        1510
+      ]
+    },
+    {
+      "part": "part_025.png",
+      "source": "cdn_001.webp",
+      "source_size": [
+        1556,
+        383
+      ],
+      "box": [
+        0,
+        0,
+        1556,
+        383
+      ],
+      "kind": "whole",
+      "size": [
+        1556,
+        383
+      ]
+    },
+    {
+      "part": "part_026.png",
+      "source": "cdn_004.webp",
+      "source_size": [
+        1286,
+        174
+      ],
+      "box": [
+        0,
+        0,
+        1286,
+        174
+      ],
+      "kind": "whole",
+      "size": [
+        1286,
+        174
+      ]
+    }
+  ]
+}

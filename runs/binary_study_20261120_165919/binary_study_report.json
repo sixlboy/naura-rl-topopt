@@ -1,0 +1,767 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "physical_model_version": "heat_fv_v1+thermoelastic_cst_v1",
+  "fixed_parameters": {
+    "p_eval": 3.0,
+    "beta_eval": 4.0,
+    "volume_fraction_design_domain": 0.15861822364807746,
+    "volume_preserving_threshold": 0.44599557712389026,
+    "objective": "rmse"
+  },
+  "intermediate_density": {
+    "definition": {
+      "broad_band": [
+        0.1,
+        0.9
+      ],
+      "core_band": [
+        0.2,
+        0.8
+      ],
+      "scope": "free design nodes only"
+    },
+    "n_design_nodes": 1073,
+    "intermediate_fraction_broad": 0.16123019571295433,
+    "intermediate_fraction_core": 0.10065237651444547,
+    "n_intermediate_core": 108,
+    "density_histogram": {
+      "counts": [
+        814,
+        40,
+        18,
+        6,
+        50,
+        6,
+        12,
+        16,
+        25,
+        86
+      ],
+      "bin_edges": [
+        0.0,
+        0.1,
+        0.2,
+        0.30000000000000004,
+        0.4,
+        0.5,
+        0.6000000000000001,
+        0.7000000000000001,
+        0.8,
+        0.9,
+        1.0
+      ]
+    },
+    "row_profile_core_fraction": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.13114754098360656,
+      0.19672131147540983,
+      0.22950819672131148,
+      0.13114754098360656,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.03278688524590164,
+      0.06557377049180328,
+      0.09836065573770492,
+      0.09836065573770492,
+      0.06557377049180328,
+      0.09836065573770492,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "column_profile_core_fraction": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5609756097560976,
+      0.04878048780487805,
+      0.024390243902439025,
+      0.024390243902439025,
+      0.024390243902439025,
+      0.04878048780487805,
+      0.024390243902439025,
+      0.07317073170731707,
+      0.07317073170731707,
+      0.0975609756097561,
+      0.07317073170731707,
+      0.07317073170731707,
+      0.04878048780487805,
+      0.04878048780487805,
+      0.04878048780487805,
+      0.024390243902439025,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.024390243902439025,
+      0.04878048780487805,
+      0.04878048780487805,
+      0.04878048780487805,
+      0.07317073170731707,
+      0.07317073170731707,
+      0.0975609756097561,
+      0.07317073170731707,
+      0.07317073170731707,
+      0.024390243902439025,
+      0.04878048780487805,
+      0.024390243902439025,
+      0.024390243902439025,
+      0.024390243902439025,
+      0.04878048780487805,
+      0.5609756097560976,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "distance_to_source": {
+      "near": {
+        "n_nodes": 335,
+        "core_fraction": 0.10149253731343283
+      },
+      "mid": {
+        "n_nodes": 676,
+        "core_fraction": 0.10059171597633136
+      },
+      "far": {
+        "n_nodes": 62,
+        "core_fraction": 0.0967741935483871
+      }
+    },
+    "provenance": "DEMO / NOT OFFICIAL"
+  },
+  "projection_sensitivity": [
+    {
+      "beta": 1.0,
+      "threshold": 0.3715941498045122,
+      "design_domain_solid_fraction": 0.18452935694315004,
+      "intermediate_fraction_core": 0.15284249767008387,
+      "unified_objective_K": 13.013322647900583,
+      "binary": {
+        "temperature_rmse_K": 54.02509990230874,
+        "temperature_std_K": 0.005561094518264629,
+        "temperature_mean_K": 374.02509961609206,
+        "temperature_range_K": 0.025968422265634672,
+        "max_von_mises_stress_Pa": 6034165.18273835,
+        "max_displacement_m": 0.0001083861484486182,
+        "volume_fraction": 0.18912435025989605,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "beta": 2.0,
+      "threshold": 0.3463370176212951,
+      "design_domain_solid_fraction": 0.17893755824790308,
+      "intermediate_fraction_core": 0.14538676607642126,
+      "unified_objective_K": 15.436463841169834,
+      "binary": {
+        "temperature_rmse_K": 53.99903505907668,
+        "temperature_std_K": 0.005570951760315146,
+        "temperature_mean_K": 373.9990347717058,
+        "temperature_range_K": 0.026007543168702796,
+        "max_von_mises_stress_Pa": 6042242.231746918,
+        "max_displacement_m": 0.00010834443352189615,
+        "volume_fraction": 0.18672530987604957,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "beta": 4.0,
+      "threshold": 0.30816810306923215,
+      "design_domain_solid_fraction": 0.15191053122087605,
+      "intermediate_fraction_core": 0.05032618825722274,
+      "unified_objective_K": 31.206040660900317,
+      "binary": {
+        "temperature_rmse_K": 53.99889949306076,
+        "temperature_std_K": 0.0055984523905218,
+        "temperature_mean_K": 373.9988992028448,
+        "temperature_range_K": 0.026107976882656203,
+        "max_von_mises_stress_Pa": 6042248.907588714,
+        "max_displacement_m": 0.00010831515912683989,
+        "volume_fraction": 0.17512994802079168,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "beta": 8.0,
+      "threshold": 0.523314238254829,
+      "design_domain_solid_fraction": 0.14631873252562907,
+      "intermediate_fraction_core": 0.035414725069897485,
+      "unified_objective_K": 53.672262861717485,
+      "binary": {
+        "temperature_rmse_K": 54.02435280265232,
+        "temperature_std_K": 0.005501244520427097,
+        "temperature_mean_K": 374.0243525225593,
+        "temperature_range_K": 0.025700776147630222,
+        "max_von_mises_stress_Pa": 6057683.241012811,
+        "max_displacement_m": 0.000108327547206949,
+        "volume_fraction": 0.1719312275089964,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "beta": 16.0,
+      "threshold": 0.6199947965939756,
+      "design_domain_solid_fraction": 0.14165890027958994,
+      "intermediate_fraction_core": 0.02050326188257223,
+      "unified_objective_K": 53.995379125242856,
+      "binary": {
+        "temperature_rmse_K": 54.032956928855654,
+        "temperature_std_K": 0.005519636156672853,
+        "temperature_mean_K": 374.0329566469316,
+        "temperature_range_K": 0.02578050471839788,
+        "max_von_mises_stress_Pa": 6051254.968070934,
+        "max_displacement_m": 0.0001083364685560718,
+        "volume_fraction": 0.16993202718912434,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    }
+  ],
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.35,
+      "volume_preserving": false,
+      "design_domain_solid_fraction": 0.18732525629077354,
+      "binary": {
+        "temperature_rmse_K": 54.273133894605145,
+        "temperature_std_K": 0.005520096411197404,
+        "temperature_mean_K": 374.2731336138819,
+        "temperature_range_K": 0.02579926131920729,
+        "max_von_mises_stress_Pa": 6095434.033790259,
+        "max_displacement_m": 0.00010887960532704687,
+        "volume_fraction": 0.19032387045181928,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "threshold": 0.45,
+      "volume_preserving": false,
+      "design_domain_solid_fraction": 0.14259086672879775,
+      "binary": {
+        "temperature_rmse_K": 54.143874379104105,
+        "temperature_std_K": 0.005616316901380024,
+        "temperature_mean_K": 374.1438740878153,
+        "temperature_range_K": 0.02618531795809531,
+        "max_von_mises_stress_Pa": 6054151.451199074,
+        "max_displacement_m": 0.00010851794881520772,
+        "volume_fraction": 0.17033186725309876,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "threshold": 0.5,
+      "volume_preserving": false,
+      "design_domain_solid_fraction": 0.13513513513513514,
+      "binary": {
+        "temperature_rmse_K": 54.14063889046586,
+        "temperature_std_K": 0.005739372012489014,
+        "temperature_mean_K": 374.14063858625445,
+        "temperature_range_K": 0.02671261862559504,
+        "max_von_mises_stress_Pa": 6055122.680450245,
+        "max_displacement_m": 0.00010846485216691011,
+        "volume_fraction": 0.16713314674130347,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "threshold": 0.55,
+      "volume_preserving": false,
+      "design_domain_solid_fraction": 0.13327120223671948,
+      "binary": {
+        "temperature_rmse_K": 54.140620564653446,
+        "temperature_std_K": 0.005753766941775165,
+        "temperature_mean_K": 374.14062025891405,
+        "temperature_range_K": 0.026763788905839192,
+        "max_von_mises_stress_Pa": 6055134.432319835,
+        "max_displacement_m": 0.00010845929274534278,
+        "volume_fraction": 0.16633346661335466,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "threshold": 0.65,
+      "volume_preserving": false,
+      "design_domain_solid_fraction": 0.12022367194780988,
+      "binary": {
+        "temperature_rmse_K": 54.186396099115115,
+        "temperature_std_K": 0.006323316380739842,
+        "temperature_mean_K": 374.1863957301634,
+        "temperature_range_K": 0.029024638122962187,
+        "max_von_mises_stress_Pa": 6042293.819834502,
+        "max_displacement_m": 0.00010852230809213662,
+        "volume_fraction": 0.16073570571771292,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    },
+    {
+      "threshold": 0.44599557712389026,
+      "volume_preserving": true,
+      "design_domain_solid_fraction": 0.17054986020503263,
+      "binary": {
+        "temperature_rmse_K": 54.159423054893914,
+        "temperature_std_K": 0.0055828191113502035,
+        "temperature_mean_K": 374.1594227671521,
+        "temperature_range_K": 0.026052343965375258,
+        "max_von_mises_stress_Pa": 6054143.772829622,
+        "max_displacement_m": 0.00010867652636747795,
+        "volume_fraction": 0.18232706917233107,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      }
+    }
+  ],
+  "continuation_sensitivity": [
+    {
+      "strategy": "fixed_p3_beta4",
+      "p_steps": [
+        3.0
+      ],
+      "beta_steps": [
+        4.0
+      ],
+      "unified_objective_K": 31.206040660900317,
+      "binary": {
+        "temperature_rmse_K": 53.99889949306076,
+        "temperature_std_K": 0.0055984523905218,
+        "temperature_mean_K": 373.9988992028448,
+        "temperature_range_K": 0.026107976882656203,
+        "max_von_mises_stress_Pa": 6042248.907588714,
+        "max_displacement_m": 0.00010831515912683989,
+        "volume_fraction": 0.17512994802079168,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      },
+      "intermediate_fraction_core": 0.05032618825722274,
+      "design_domain_solid_fraction": 0.15191053122087605
+    },
+    {
+      "strategy": "cascade_p123_beta124",
+      "p_steps": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "beta_steps": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "unified_objective_K": 31.235892826854947,
+      "binary": {
+        "temperature_rmse_K": 54.03996813187991,
+        "temperature_std_K": 0.005569382471714043,
+        "temperature_mean_K": 374.0399678448884,
+        "temperature_range_K": 0.025996480283936307,
+        "max_von_mises_stress_Pa": 6033376.497807322,
+        "max_displacement_m": 0.00010838292451779464,
+        "volume_fraction": 0.18112754898040784,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      },
+      "intermediate_fraction_core": 0.07921714818266543,
+      "design_domain_solid_fraction": 0.16589002795899346
+    },
+    {
+      "strategy": "cascade_p1.5_2.5_3_beta2_4_8",
+      "p_steps": [
+        1.5,
+        2.5,
+        3.0
+      ],
+      "beta_steps": [
+        2.0,
+        4.0,
+        8.0
+      ],
+      "unified_objective_K": 53.60215945262402,
+      "binary": {
+        "temperature_rmse_K": 53.92620139394741,
+        "temperature_std_K": 0.005604438173746492,
+        "temperature_mean_K": 373.92620110271855,
+        "temperature_range_K": 0.026138310465569248,
+        "max_von_mises_stress_Pa": 6020928.4515972305,
+        "max_displacement_m": 0.00010821817327713873,
+        "volume_fraction": 0.17273090763694524,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      },
+      "intermediate_fraction_core": 0.033550792171481825,
+      "design_domain_solid_fraction": 0.14818266542404473
+    },
+    {
+      "strategy": "delayed_projection_p123_beta1_1_8",
+      "p_steps": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "beta_steps": [
+        1.0,
+        1.0,
+        8.0
+      ],
+      "unified_objective_K": 53.654907085469254,
+      "binary": {
+        "temperature_rmse_K": 53.97742059565815,
+        "temperature_std_K": 0.005663344329360672,
+        "temperature_mean_K": 373.9774202985574,
+        "temperature_range_K": 0.02638318314063781,
+        "max_von_mises_stress_Pa": 6023695.256265229,
+        "max_displacement_m": 0.00010830110450333642,
+        "volume_fraction": 0.17512994802079168,
+        "thermal_valid": "PASS",
+        "mechanical_valid": "PASS",
+        "manufacturing_valid": "PASS",
+        "final_feasible": "PASS",
+        "notes": [
+          "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+          "binarised at threshold=0.5; full PDE re-solve"
+        ]
+      },
+      "intermediate_fraction_core": 0.04287045666356011,
+      "design_domain_solid_fraction": 0.15377446411929171
+    }
+  ],
+  "repair": {
+    "threshold_before": 0.44599557712389026,
+    "threshold_after_reoptimisation": 0.19143754255283796,
+    "vote_flip_pairs": [
+      2
+    ],
+    "islands_removed": 0,
+    "design_solid_nodes_before": 183,
+    "design_solid_nodes_after_heal": 183,
+    "volume_preserved_by_heal": true,
+    "discrete_swap_trials": 48,
+    "discrete_swaps_accepted": 0,
+    "design_domain_solid_fraction": 0.157502329916123,
+    "intermediate_fraction_core": 0.048462255358807084,
+    "base_binary": {
+      "temperature_rmse_K": 54.159423054893914,
+      "temperature_std_K": 0.0055828191113502035,
+      "temperature_mean_K": 374.1594227671521,
+      "temperature_range_K": 0.026052343965375258,
+      "max_von_mises_stress_Pa": 6054143.772829622,
+      "max_displacement_m": 0.00010867652636747795,
+      "volume_fraction": 0.18232706917233107,
+      "thermal_valid": "PASS",
+      "mechanical_valid": "PASS",
+      "manufacturing_valid": "PASS",
+      "final_feasible": "PASS",
+      "notes": [
+        "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+        "binarised at threshold=0.5; full PDE re-solve"
+      ]
+    },
+    "repaired_binary": {
+      "temperature_rmse_K": 54.095376439643516,
+      "temperature_std_K": 0.005494331531997998,
+      "temperature_mean_K": 374.09537616062073,
+      "temperature_range_K": 0.025679609943665582,
+      "max_von_mises_stress_Pa": 6081106.771263992,
+      "max_displacement_m": 0.00010845371100860484,
+      "volume_fraction": 0.17752898840463815,
+      "thermal_valid": "PASS",
+      "mechanical_valid": "PASS",
+      "manufacturing_valid": "PASS",
+      "final_feasible": "PASS",
+      "notes": [
+        "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+        "binarised at threshold=0.5; full PDE re-solve"
+      ]
+    }
+  },
+  "comparison": {
+    "designs": {
+      "Original": {
+        "continuous": {
+          "temperature_rmse_K": 55.181491138935414,
+          "temperature_std_K": 0.020118193097276495,
+          "temperature_mean_K": 375.1814874715671,
+          "temperature_range_K": 0.07505698260666804,
+          "max_von_mises_stress_Pa": 6087835.249811089,
+          "max_displacement_m": 0.00011082115201611622,
+          "volume_fraction": 0.302219112355058,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible"
+          ]
+        },
+        "binary": {
+          "temperature_rmse_K": 54.698726760612495,
+          "temperature_std_K": 0.028210867735861483,
+          "temperature_mean_K": 374.69871948573456,
+          "temperature_range_K": 0.10158939677711487,
+          "max_von_mises_stress_Pa": 6073835.7129122745,
+          "max_displacement_m": 0.00010919130148730683,
+          "volume_fraction": 0.10915633746501399,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+            "binarised at threshold=0.5; full PDE re-solve"
+          ]
+        }
+      },
+      "Continuous": {
+        "continuous": {
+          "temperature_rmse_K": 31.345489879662903,
+          "temperature_std_K": 0.002115950773325936,
+          "temperature_mean_K": 351.34548980824513,
+          "temperature_range_K": 0.010352497029884944,
+          "max_von_mises_stress_Pa": 3992334.1945372005,
+          "max_displacement_m": 7.524768715154886e-05,
+          "volume_fraction": 0.18397519618853225,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible"
+          ]
+        },
+        "binary": {
+          "temperature_rmse_K": 54.14063889046586,
+          "temperature_std_K": 0.005739372012489014,
+          "temperature_mean_K": 374.14063858625445,
+          "temperature_range_K": 0.02671261862559504,
+          "max_von_mises_stress_Pa": 6055122.680450245,
+          "max_displacement_m": 0.00010846485216691011,
+          "volume_fraction": 0.16713314674130347,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+            "binarised at threshold=0.5; full PDE re-solve"
+          ]
+        }
+      },
+      "Binary": {
+        "continuous": {
+          "temperature_rmse_K": 54.159423054893914,
+          "temperature_std_K": 0.0055828191113502035,
+          "temperature_mean_K": 374.1594227671521,
+          "temperature_range_K": 0.026052343965375258,
+          "max_von_mises_stress_Pa": 6054143.772829622,
+          "max_displacement_m": 0.00010867652636747795,
+          "volume_fraction": 0.18232706917233107,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible"
+          ]
+        },
+        "binary": {
+          "temperature_rmse_K": 54.159423054893914,
+          "temperature_std_K": 0.0055828191113502035,
+          "temperature_mean_K": 374.1594227671521,
+          "temperature_range_K": 0.026052343965375258,
+          "max_von_mises_stress_Pa": 6054143.772829622,
+          "max_displacement_m": 0.00010867652636747795,
+          "volume_fraction": 0.18232706917233107,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+            "binarised at threshold=0.5; full PDE re-solve"
+          ]
+        }
+      },
+      "Repaired": {
+        "continuous": {
+          "temperature_rmse_K": 54.095376439643516,
+          "temperature_std_K": 0.005494331531997998,
+          "temperature_mean_K": 374.09537616062073,
+          "temperature_range_K": 0.025679609943665582,
+          "max_von_mises_stress_Pa": 6081106.771263992,
+          "max_displacement_m": 0.00010845371100860484,
+          "volume_fraction": 0.17752898840463815,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible"
+          ]
+        },
+        "binary": {
+          "temperature_rmse_K": 54.095376439643516,
+          "temperature_std_K": 0.005494331531997998,
+          "temperature_mean_K": 374.09537616062073,
+          "temperature_range_K": 0.025679609943665582,
+          "max_von_mises_stress_Pa": 6081106.771263992,
+          "max_displacement_m": 0.00010845371100860484,
+          "volume_fraction": 0.17752898840463815,
+          "thermal_valid": "PASS",
+          "mechanical_valid": "PASS",
+          "manufacturing_valid": "PASS",
+          "final_feasible": "PASS",
+          "notes": [
+            "stress from DEMO thermo-elastic FEM with unverified material constants; high-fidelity COMSOL confirmation REQUIRED before treating as engineering-feasible",
+            "binarised at threshold=0.5; full PDE re-solve"
+          ]
+        }
+      }
+    },
+    "continuous_to_binary_loss_K": 22.81393317523101,
+    "binary_to_repaired_change_K": 0.06404661525039756,
+    "loss_attribution": [
+      "二值化使评价面 RMSE 由 31.345 K 升至 54.159 K（+22.814 K）。",
+      "固定 eta 阈值使同一连续场的全场材料体积分数变化 -0.0168，传热通道的可用截面随之改变；体积保持阈值已在本研究中消除该混杂因素。",
+      "二值化后最大 von Mises 应力上升 51.6%（灰区承载被移除导致局部应力集中；DEMO 材料未高保真确认）。",
+      "SIMP 导热 k=rho^p：中间密度单元以 rho^3 提供弱桥接，硬阈值直接删除该桥接，故连续场 RMSE 不可作为可制造实体的收益。",
+      "局部修复把二值 RMSE 改变 +0.064 K（正号表示改善）；以修复后实体的统一评价为最终候选。"
+    ],
+    "decision": "最终可制造候选=Rpaired 二值实体；连续密度仅作诊断，不得作为优化收益报告",
+    "provenance": "DEMO / NOT OFFICIAL"
+  },
+  "note": "All metrics from real fast-FV heat re-solves and DEMO thermo-elastic FEM. High-fidelity COMSOL confirmation is BLOCKED; no official scoring input available."
+}

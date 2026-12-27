@@ -1,0 +1,38 @@
+[2026-11-24 08:30:04] START sac_full_s0_6000 method=sac_full seed=0 steps=6000 stages={'A_geometry_capability': 1500, 'B_electric_topology': 1500, 'C_thermal_constraint': 1500, 'D_multi_physics': 1500}
+[2026-11-24 09:38:18] DONE sac_full_s0_6000 status=TRAINED stop=None steps=6000 bestR=0.007577260263985964 official_evals=61 official_feasible=0 wall=4093.9s
+[2026-11-24 09:38:18] START sac_full_s1_2000 method=sac_full seed=1 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-24 09:56:13] START random_s0_2000 method=random seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-24 09:56:13] START sac_full_s0_2000 method=sac_full seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-24 10:04:26] DONE sac_full_s1_2000 status=TRAINED stop=None steps=2000 bestR=0.0057056731964115585 official_evals=21 official_feasible=0 wall=1567.5s
+[2026-11-24 10:04:26] START sac_full_s2_2000 method=sac_full seed=2 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-24 10:20:27] DONE random_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.005659879546068343 official_evals=21 official_feasible=0 wall=1454.1s
+[2026-11-24 10:20:27] COMPARISON written for 3 runs (equal budget 2000)
+[2026-11-24 10:22:50] DONE sac_full_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.004094045107676301 official_evals=21 official_feasible=0 wall=1596.5s
+[2026-11-24 10:22:50] COMPARISON written for 4 runs (equal budget 2000)
+[2026-11-24 10:30:26] DONE sac_full_s2_2000 status=TRAINED stop=None steps=2000 bestR=0.00677643764796929 official_evals=21 official_feasible=0 wall=1560.4s
+[2026-11-24 10:30:26] SKIP random_s0_2000 (existing random_s0_2000.json)
+[2026-11-24 10:30:26] START global_search_s0_2000 method=global_search seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-24 10:34:17] START sac_standard_s0_2000 method=sac_standard seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-24 10:59:52] DONE sac_standard_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.005085307990586982 official_evals=21 official_feasible=0 wall=1535.5s
+[2026-11-24 10:59:52] COMPARISON written for 6 runs (equal budget 2000)
+[2026-11-24 11:00:08] START random_s0_6000 method=random seed=0 steps=6000 stages={'A_geometry_capability': 1500, 'B_electric_topology': 1500, 'C_thermal_constraint': 1500, 'D_multi_physics': 1500}
+[2026-11-24 11:28:37] DONE global_search_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.007483538936009378 official_evals=21 official_feasible=0 wall=3490.6s
+[2026-11-24 11:28:37] SKIP sac_standard_s0_2000 (existing sac_standard_s0_2000.json)
+[2026-11-24 11:28:37] COMPARISON written for 6 runs (equal budget 2000)
+[2026-11-24 11:30:28] START global_search_s0_2000 method=global_search seed=0 steps=2000 stages={'A_geometry_capability': 500, 'B_electric_topology': 500, 'C_thermal_constraint': 500, 'D_multi_physics': 500}
+[2026-11-24 12:08:35] DONE random_s0_6000 status=TRAINED stop=None steps=6000 bestR=0.006753335492962441 official_evals=61 official_feasible=0 wall=4107.1s
+[2026-11-24 12:08:36] COMPARISON written for 8 runs (equal budget 2000)
+[2026-11-24 12:28:39] DONE global_search_s0_2000 status=TRAINED stop=None steps=2000 bestR=0.007483538936009378 official_evals=21 official_feasible=0 wall=3490.9s
+[2026-11-24 12:28:39] COMPARISON written for 8 runs (equal budget 2000)
+[2026-11-24 17:39:12] COMPARISON rebuilt from 8 existing runs (equal budget 2000); no experiment executed
+[2026-11-24 20:08:28] START sac_full_s0_20000_resume method=sac_full seed=0 steps=20000 stages={'A_geometry_capability': 1667, 'B_electric_topology': 1667, 'C_thermal_constraint': 1666, 'D_multi_physics': 15000}
+[2026-11-24 20:09:31] DONE sac_full_s0_20000_resume status=AUTO_STOPPED stop=ANOMALY_PDE_ERROR_RATE steps=5860 bestR=0.007577260263985927 official_evals=59 official_feasible=0 wall=63.0s
+[2026-11-24 20:09:32] COMPARISON written for 9 runs (equal budget 20000)
+[2026-11-24 21:52:48] START random_s0_20000 method=random seed=0 steps=20000 stages={'A_geometry_capability': 1667, 'B_electric_topology': 1667, 'C_thermal_constraint': 1666, 'D_multi_physics': 15000}
+[2026-11-25 01:38:48] DONE random_s0_20000 status=TRAINED stop=None steps=20000 bestR=0.00940158275396651 official_evals=201 official_feasible=0 wall=13559.1s
+[2026-11-25 01:38:49] COMPARISON written for 10 runs (equal budget 20000)
+[2026-11-25 06:56:15] COMPARISON rebuilt from 10 existing runs (equal budget 20000); no experiment executed
+[2026-11-25 07:00:18] START sac_full_s0_20000_resume method=sac_full seed=0 steps=20000 stages={'A_geometry_capability': 1667, 'B_electric_topology': 1667, 'C_thermal_constraint': 1666, 'D_multi_physics': 15000}
+[2026-11-25 09:40:52] DONE sac_full_s0_20000_resume status=TRAINED stop=None steps=20002 bestR=0.008037866666714688 official_evals=201 official_feasible=0 wall=9633.2s
+[2026-11-25 09:40:52] COMPARISON written for 10 runs (equal budget 20000)
+[2026-11-25 09:49:30] COMPARISON rebuilt from 10 existing runs (equal budget 20000); no experiment executed

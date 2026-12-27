@@ -1,0 +1,47 @@
+schema: official_rl.experiments/1
+# v9 smoke: verify the v9 multiscale action end-to-end from the v6-best start.
+experiments_dir: runs/official_rl_train/v9_probe
+compute:
+  root: runs
+  device: auto
+  batch_size: 32
+  lr: 0.0003
+  warmup_steps: 8
+  checkpoint_every: 100
+  official_eval_period: 100
+  official_eval_n_rays: 8
+  official_eval_n_outer: 8
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: false
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: true
+  max_pde_error_rate: 1.0
+  output_level: standard
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 500
+runs:
+- name: v9_probe_sac
+  method: sac_b2_v3
+  seed: 0
+  total_steps: 500
+  init_strategy: feasible
+  init_candidate_ids: [v6best_start]
+  feasible_library: data/feasible_library
+  objective_mode: constraint_first
+  band1_objective_verified: true
+  action_mode: v9
+  allow_topology_change: true
+  bridge_thresh: 400
+  v6_objective: true
+  w_v6_band1: 3.0
+  v6_margin_guard_K: 250
+  v6_use_heat_prior: true
+  v6_band1_scale_pct: 3.0
+  fixed_electrode: true

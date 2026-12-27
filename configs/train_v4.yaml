@@ -1,0 +1,178 @@
+schema: official_rl.experiments/1
+experiments_dir: runs/official_rl_train/v4_experiments
+
+compute:
+  root: runs
+  device: auto
+  lr: 0.0003
+  batch_size: 64
+  updates_per_step: 1
+  warmup_steps: 48
+  tau: 0.005
+  gamma: 0.99
+  aux_weight: 0.05
+  checkpoint_every: 100
+  thermal_period: 200
+  official_eval_period: 100
+  official_eval_n_rays: 16
+  official_eval_n_outer: 10
+  official_eval_tol_K: 0.5
+  # 0.2 mm action/screen/re-check lattice: k=5 destroys 2-cell wires and
+  # reports a false OPEN_CIRCUIT.  Disclosed as a v4 resolution upgrade.
+  official_eval_coarsen: 2
+  solve_resolution_m: 0.0002
+  curriculum_mode: fractional
+  monitor_enabled: true
+  terminal_monitor: false
+  tensorboard: false
+  record_best_solution: true
+
+stage_weights:
+  A_geometry_capability: 1
+  B_electric_topology: 1
+  C_thermal_constraint: 1
+  D_multi_physics: 1
+equal_budget_steps: 600
+
+# v4: B2's SAC is unchanged. Only the STARTING GEOMETRY and the RANKING of
+# verified feasible designs change. Every arm gets the same action space,
+# the same L1 screen, the same 100 V re-check period and the same 600 steps.
+runs:
+  # ---- B2 from the official solid cylinder (prior-free reference) -------
+  - name: v4_b2_cylinder_s0
+    method: sac_b2_v3
+    seed: 0
+    total_steps: 600
+    init_strategy: cylinder
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+  - name: v4_b2_cylinder_s1
+    method: sac_b2_v3
+    seed: 1
+    total_steps: 600
+    init_strategy: cylinder
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+  - name: v4_b2_cylinder_s2
+    method: sac_b2_v3
+    seed: 2
+    total_steps: 600
+    init_strategy: cylinder
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+
+  # ---- B2 from the physically verified S1 candidate --------------------
+  - name: v4_b2_feasible_s0
+    method: sac_b2_v3
+    seed: 0
+    total_steps: 600
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+  - name: v4_b2_feasible_s1
+    method: sac_b2_v3
+    seed: 1
+    total_steps: 600
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+  - name: v4_b2_feasible_s2
+    method: sac_b2_v3
+    seed: 2
+    total_steps: 600
+    init_strategy: feasible
+    init_candidate_ids: [s1_series_box]
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+
+  # ---- B2 mixed prior: seed0 cylinder, seed1 S1, seed2 branch stubs ----
+  - name: v4_b2_mixed_s0
+    method: sac_b2_v3
+    seed: 0
+    total_steps: 600
+    init_strategy: mixed
+    init_candidate_ids: [s1_series_box, branch_stubs]
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+  - name: v4_b2_mixed_s1
+    method: sac_b2_v3
+    seed: 1
+    total_steps: 600
+    init_strategy: mixed
+    init_candidate_ids: [s1_series_box, branch_stubs]
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+  - name: v4_b2_mixed_s2
+    method: sac_b2_v3
+    seed: 2
+    total_steps: 600
+    init_strategy: mixed
+    init_candidate_ids: [s1_series_box, branch_stubs]
+    objective_mode: constraint_first
+    band1_objective_verified: true
+    use_pbrs: true
+    pbrs_config: configs/pbrs_calibration_physics.json
+    use_constraint_critic: false
+    use_physics_aux: false
+
+  # ---- random search control -------------------------------------------
+  - name: v4_random_s0
+    method: random
+    seed: 0
+    total_steps: 600
+  - name: v4_random_s1
+    method: random
+    seed: 1
+    total_steps: 600
+  - name: v4_random_s2
+    method: random
+    seed: 2
+    total_steps: 600
+
+  # ---- traditional local-optimisation baseline -------------------------
+  - name: v4_local_s0
+    method: local_search
+    seed: 0
+    total_steps: 600
+  - name: v4_local_s1
+    method: local_search
+    seed: 1
+    total_steps: 600
+  - name: v4_local_s2
+    method: local_search
+    seed: 2
+    total_steps: 600

@@ -1,0 +1,473 @@
+{
+  "scope": "STEADY_RESEARCH_PILOT",
+  "pairs": [
+    {
+      "seed": 0,
+      "active_search": {
+        "method": "active_search",
+        "seed": 0,
+        "initial_hash": "sha256:16111883f443db4ff273b77337256562",
+        "initial_W": 240.92287991429546,
+        "best_hash": "sha256:99196d49f66ea4f9a9b7fe4860f3ea90",
+        "best_step": 1,
+        "best_W": 303.20793899850355,
+        "T_max_K": 1898.6231716458226,
+        "risk": 0.05936383843808502,
+        "risk_passes": 2,
+        "new_passes": 1,
+        "measured_new_hashes": [
+          "sha256:99196d49f66ea4f9a9b7fe4860f3ea90",
+          "sha256:e147b76a472f7464cdeee21ed1e6d05b",
+          "sha256:f2550d86ed1b72207e634ec5559da7c3"
+        ],
+        "candidate_attempts": 432,
+        "coupled_evaluations": 4,
+        "screened_isothermal": 113,
+        "best_measured_W_by_risk_cap": {
+          "0.05": 240.92287991429546,
+          "0.20": 303.20793899850355,
+          "0.50": 303.20793899850355
+        },
+        "policy": {
+          "observations": 3,
+          "precision": [
+            [
+              4.0,
+              5.356486956779939,
+              1.9449485778901479,
+              -1.105772739467327,
+              3.0
+            ],
+            [
+              5.356486956779939,
+              11.010618345681744,
+              3.5194267477748187,
+              -1.8199622086668987,
+              5.356486956779939
+            ],
+            [
+              1.9449485778901479,
+              3.5194267477748187,
+              2.2658825425316813,
+              -0.701261950308383,
+              1.9449485778901479
+            ],
+            [
+              -1.105772739467327,
+              -1.8199622086668987,
+              -0.701261950308383,
+              1.4662669333028209,
+              -1.105772739467327
+            ],
+            [
+              3.0,
+              5.356486956779939,
+              1.9449485778901479,
+              -1.105772739467327,
+              4.0
+            ]
+          ],
+          "rhs": [
+            [
+              1.1849230544505873,
+              1.3672353649888378
+            ],
+            [
+              2.2282419388467134,
+              2.766996613447552
+            ],
+            [
+              0.7799514328922609,
+              0.9205249234609314
+            ],
+            [
+              -0.3975280940808871,
+              -0.39169906687344686
+            ],
+            [
+              1.1849230544505873,
+              1.3672353649888378
+            ]
+          ]
+        },
+        "seconds": 422.68139389995486,
+        "image": ".\\runs\\official_rl_train\\topology_policy_pilot_active_search_s0\\final_shape.png",
+        "result": ".\\runs\\official_rl_train\\topology_policy_pilot_active_search_s0\\result.json"
+      },
+      "hierarchical_rl": {
+        "method": "hierarchical_rl",
+        "seed": 0,
+        "initial_hash": "sha256:16111883f443db4ff273b77337256562",
+        "initial_W": 240.92287991429546,
+        "best_hash": "sha256:b2b45b11e9165216650eade8c84ed5b4",
+        "best_step": 2,
+        "best_W": 302.9147998925789,
+        "T_max_K": 1868.2349090738649,
+        "risk": 0.026059290980626294,
+        "risk_passes": 3,
+        "new_passes": 2,
+        "measured_new_hashes": [
+          "sha256:faad47b4ef893848311bf6a6dc75c596",
+          "sha256:b2b45b11e9165216650eade8c84ed5b4",
+          "sha256:ff8a60d381e9eda9e643a1fa11e110f1"
+        ],
+        "candidate_attempts": 432,
+        "coupled_evaluations": 4,
+        "screened_isothermal": 98,
+        "best_measured_W_by_risk_cap": {
+          "0.05": 302.9147998925789,
+          "0.20": 302.9147998925789,
+          "0.50": 302.9147998925789
+        },
+        "policy": {
+          "group_weights": [
+            0.0,
+            0.0,
+            -0.012115773836520377,
+            0.012115773836520377,
+            0.0,
+            0.011696354425949452,
+            0.003554247292077327,
+            -0.008192770388068087,
+            0.0
+          ],
+          "move_weights": [
+            0.0,
+            -0.030097617172058902,
+            0.0,
+            0.0153572377691572,
+            -1.3156531836357072e-17
+          ],
+          "baseline": 0.04999266479016333,
+          "updates": 3,
+          "rng": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 325115863347516500475679070535785655313,
+              "inc": 87136372517582989555478159403783844777
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        },
+        "seconds": 417.989922599867,
+        "image": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s0\\final_shape.png",
+        "result": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s0\\result.json"
+      },
+      "delta_net_W": -0.293139105924638,
+      "delta_risk": -0.03330454745745873
+    },
+    {
+      "seed": 1,
+      "active_search": {
+        "method": "active_search",
+        "seed": 1,
+        "initial_hash": "sha256:16111883f443db4ff273b77337256562",
+        "initial_W": 240.92287991429546,
+        "best_hash": "sha256:f5775599d60f07e64348d697bdb83cf4",
+        "best_step": 2,
+        "best_W": 349.31676258074265,
+        "T_max_K": 2002.7788507959076,
+        "risk": 0.4217185958011021,
+        "risk_passes": 3,
+        "new_passes": 2,
+        "measured_new_hashes": [
+          "sha256:e2e877a2bb8eef02d9cf8a6cf3093d4a",
+          "sha256:f5775599d60f07e64348d697bdb83cf4",
+          "sha256:981f622aeb43321c668383670c5e03c2"
+        ],
+        "candidate_attempts": 432,
+        "coupled_evaluations": 4,
+        "screened_isothermal": 106,
+        "best_measured_W_by_risk_cap": {
+          "0.05": 279.86620782987893,
+          "0.20": 279.86620782987893,
+          "0.50": 349.31676258074265
+        },
+        "policy": {
+          "observations": 3,
+          "precision": [
+            [
+              4.0,
+              6.016484521939692,
+              2.01206835424499,
+              -0.9432305683798226,
+              3.0
+            ],
+            [
+              6.016484521939692,
+              16.1733565107239,
+              4.204599373425749,
+              -2.0222380264830195,
+              6.016484521939692
+            ],
+            [
+              2.01206835424499,
+              4.204599373425749,
+              2.3595907234475755,
+              -0.647441515818108,
+              2.01206835424499
+            ],
+            [
+              -0.9432305683798226,
+              -2.0222380264830195,
+              -0.647441515818108,
+              1.369399848967598,
+              -0.9432305683798226
+            ],
+            [
+              3.0,
+              6.016484521939692,
+              2.01206835424499,
+              -0.9432305683798226,
+              4.0
+            ]
+          ],
+          "rhs": [
+            [
+              1.4653055991818478,
+              1.298820878637809
+            ],
+            [
+              3.802609272170847,
+              3.6942794263640955
+            ],
+            [
+              1.0287056704445763,
+              0.9303990807701473
+            ],
+            [
+              -0.48687656923880107,
+              -0.45324058258294425
+            ],
+            [
+              1.4653055991818478,
+              1.298820878637809
+            ]
+          ]
+        },
+        "seconds": 426.5270628002472,
+        "image": ".\\runs\\official_rl_train\\topology_policy_pilot_active_search_s1\\final_shape.png",
+        "result": ".\\runs\\official_rl_train\\topology_policy_pilot_active_search_s1\\result.json"
+      },
+      "hierarchical_rl": {
+        "method": "hierarchical_rl",
+        "seed": 1,
+        "initial_hash": "sha256:16111883f443db4ff273b77337256562",
+        "initial_W": 240.92287991429546,
+        "best_hash": "sha256:cdf6821f8fc2e670d244fedaff350111",
+        "best_step": 3,
+        "best_W": 313.4726765098942,
+        "T_max_K": 1907.3600377709927,
+        "risk": 0.07414795116603373,
+        "risk_passes": 4,
+        "new_passes": 3,
+        "measured_new_hashes": [
+          "sha256:2bdfe1ddfbb8c28bb52af3cd89118101",
+          "sha256:66e644e396e414d06bdf5518e46f2519",
+          "sha256:cdf6821f8fc2e670d244fedaff350111"
+        ],
+        "candidate_attempts": 432,
+        "coupled_evaluations": 4,
+        "screened_isothermal": 96,
+        "best_measured_W_by_risk_cap": {
+          "0.05": 281.7946152886751,
+          "0.20": 313.4726765098942,
+          "0.50": 313.4726765098942
+        },
+        "policy": {
+          "group_weights": [
+            0.0,
+            0.0,
+            0.04797110970966104,
+            -0.04797110970966104,
+            5.02307291980459e-18,
+            0.0006231189838854382,
+            0.0009819498385417419,
+            -0.0012291955011673955,
+            5.02307291980459e-18
+          ],
+          "move_weights": [
+            0.0,
+            0.017305903142326887,
+            -3.0943300768323256e-18,
+            -0.018070180189683916,
+            -1.9511289513685917e-17
+          ],
+          "baseline": 0.19841534356340662,
+          "updates": 3,
+          "rng": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 75323732018799452443450413771536071488,
+              "inc": 194290289479364712180083596243593368443
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        },
+        "seconds": 418.5624910001643,
+        "image": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\final_shape.png",
+        "result": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s1\\result.json"
+      },
+      "delta_net_W": -35.84408607084845,
+      "delta_risk": -0.34757064463506837
+    },
+    {
+      "seed": 2,
+      "active_search": {
+        "method": "active_search",
+        "seed": 2,
+        "initial_hash": "sha256:16111883f443db4ff273b77337256562",
+        "initial_W": 240.92287991429546,
+        "best_hash": "sha256:c65f0d127084b504999f5fe9bfdb718b",
+        "best_step": 1,
+        "best_W": 291.5228425057469,
+        "T_max_K": 1853.767195521888,
+        "risk": 0.017230355668961472,
+        "risk_passes": 2,
+        "new_passes": 1,
+        "measured_new_hashes": [
+          "sha256:c65f0d127084b504999f5fe9bfdb718b",
+          "sha256:83e64edc928e67b5c5ac9572c2186780",
+          "sha256:ea937491e55689fc637c8571cc222e19"
+        ],
+        "candidate_attempts": 432,
+        "coupled_evaluations": 4,
+        "screened_isothermal": 92,
+        "best_measured_W_by_risk_cap": {
+          "0.05": 291.5228425057469,
+          "0.20": 291.5228425057469,
+          "0.50": 291.5228425057469
+        },
+        "policy": {
+          "observations": 3,
+          "precision": [
+            [
+              4.0,
+              5.313140238661955,
+              1.9257723012277057,
+              -0.9599064637787653,
+              3.0
+            ],
+            [
+              5.313140238661955,
+              11.276450262160932,
+              3.4701219576713704,
+              -1.5999623089130024,
+              5.313140238661955
+            ],
+            [
+              1.9257723012277057,
+              3.4701219576713704,
+              2.240285112182257,
+              -0.6093333764129708,
+              1.9257723012277057
+            ],
+            [
+              -0.9599064637787653,
+              -1.5999623089130024,
+              -0.6093333764129708,
+              1.3188334831821513,
+              -0.9599064637787653
+            ],
+            [
+              3.0,
+              5.313140238661955,
+              1.9257723012277057,
+              -0.9599064637787653,
+              4.0
+            ]
+          ],
+          "rhs": [
+            [
+              1.1758461464555423,
+              1.3631048573194031
+            ],
+            [
+              2.2948487412592495,
+              2.9185635641097907
+            ],
+            [
+              0.7693899092481895,
+              0.9096117296998846
+            ],
+            [
+              -0.3517778132431576,
+              -0.37768451596480074
+            ],
+            [
+              1.1758461464555423,
+              1.3631048573194031
+            ]
+          ]
+        },
+        "seconds": 423.061717600096,
+        "image": ".\\runs\\official_rl_train\\topology_policy_pilot_active_search_s2\\final_shape.png",
+        "result": ".\\runs\\official_rl_train\\topology_policy_pilot_active_search_s2\\result.json"
+      },
+      "hierarchical_rl": {
+        "method": "hierarchical_rl",
+        "seed": 2,
+        "initial_hash": "sha256:16111883f443db4ff273b77337256562",
+        "initial_W": 240.92287991429546,
+        "best_hash": "sha256:9251c20742d8a1f3618e05e5c8b8cf92",
+        "best_step": 3,
+        "best_W": 300.27317869161595,
+        "T_max_K": 1863.8468066320547,
+        "risk": 0.023015851244136482,
+        "risk_passes": 4,
+        "new_passes": 3,
+        "measured_new_hashes": [
+          "sha256:ee5e334f2331e9c82b0dd9d84e8f8341",
+          "sha256:1282539efe7507781f220f1fc263d3b7",
+          "sha256:9251c20742d8a1f3618e05e5c8b8cf92"
+        ],
+        "candidate_attempts": 432,
+        "coupled_evaluations": 4,
+        "screened_isothermal": 85,
+        "best_measured_W_by_risk_cap": {
+          "0.05": 300.27317869161595,
+          "0.20": 300.27317869161595,
+          "0.50": 300.27317869161595
+        },
+        "policy": {
+          "group_weights": [
+            0.0,
+            0.0,
+            -0.01897590981043655,
+            0.01897590981043655,
+            0.0,
+            0.009795486585710673,
+            -0.0006055886031546187,
+            -0.009120197121800445,
+            0.0
+          ],
+          "move_weights": [
+            3.710235316114356e-18,
+            0.009955750981615878,
+            -6.445515708656102e-18,
+            -0.010530330477114706,
+            1.0570415301906132e-17
+          ],
+          "baseline": 0.14209924983947464,
+          "updates": 3,
+          "rng": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 38975491405198708690852113955702450134,
+              "inc": 121863417007658695389390353187995180015
+            },
+            "has_uint32": 0,
+            "uinteger": 0
+          }
+        },
+        "seconds": 383.1953369001858,
+        "image": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\final_shape.png",
+        "result": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\result.json"
+      },
+      "delta_net_W": 8.75033618586906,
+      "delta_risk": 0.00578549557517501
+    }
+  ]
+}

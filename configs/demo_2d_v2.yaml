@@ -1,0 +1,70 @@
+# Phase-6 model v2 — corrected DEMO heat-spreader problem.  DEMO / NOT OFFICIAL.
+#
+# Differences vs configs/demo_2d.yaml (each one is justified in
+# reports/phase6_thermal_mechanism.md and measured in
+# reports/phase6_mesh_convergence.md):
+#   * source is ALWAYS solid and never inside the design domain
+#   * design domain is adjacent to the chip face and to the cold plate
+#   * cold plate = TOP Dirichlet band (300 K); convection OFF
+#   * evaluation surface = chip top face (attached to the design domain)
+#   * target_T = sink temperature, so RMSE becomes an EXCESS-temperature norm
+#   * source power is area-weighted  -> grid-independent 1.44 W
+geometry:
+  kind: rectangle
+  length: 0.12
+  width: 0.08
+  nx: 61
+  ny: 43
+  thickness: 0.005
+  # unused by the v2 builder (kept for schema compatibility / documentation)
+  design_window: [0.15, 0.85, 0.25, 0.95]
+  fixed_solid_border: 0.0
+  eval_window: [0.30, 0.70, 0.24, 0.26]
+  source_window: [0.30, 0.70, 0.10, 0.25]
+  clamp_window: [0.0, 1.0, 0.95, 1.0]
+physics:
+  k_solid: 180.0
+  k_void: 0.2
+  volumetric_heat: 50000.0
+  dirichlet_T: 300.0
+  # unused when the geometry carries an explicit cold plate
+  dirichlet_window: [0.0, 1.0, 0.95, 1.0]
+  convection_h: 250.0
+  ambient_T: 300.0
+  convection_enabled: false
+  target_T: 300.0          # == sink temperature -> RMSE is excess temperature
+  solver: spsolve
+  rtol: 1.0e-10
+  max_iter: 5000
+  source_area_weighting: true
+simp:
+  p_k: 3.0
+  p_e: 3.0
+  volume_fraction: 0.15    # design-domain fill fraction, UPPER BOUND
+  filter_radius: 2.0
+  projection_beta: 4.0
+  projection_eta: 0.5
+  continuation: true
+  penalty_steps: [1.0, 2.0, 3.0]
+  beta_steps: [1.0, 2.0, 4.0]
+  max_iter: 40
+  move_limit: 0.20
+  mma_asymptote: 0.60
+  objective: mean   # excess chip temperature == thermal resistance
+  min_feature_cells: 2
+phase6:
+  volume_cap_design: 0.15
+  cold_band: 0.0057143
+  source_rect: [0.036, 0.084, 0.0114286, 0.0228571]
+  design_x: [0.018, 0.102]
+  eval_objective: excess
+  mesh_nx: [21, 41, 61, 81, 121, 161]
+  volume_sweep: [0.0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.65, 0.8, 1.0]
+  target_sweep: [300.0, 305.0, 310.0, 315.0, 320.0, 330.0, 340.0, 350.0, 360.0, 380.0]
+  insulation_factors: [1.0, 0.1, 0.01, 0.0001, 0.000001]
+  volume_matched_seeds: 3
+  n_iter: 8
+  per_iter: 4
+  simp_iter: 10
+  seed: 0
+provenance: "DEMO / NOT OFFICIAL"

@@ -1,0 +1,800 @@
+{
+  "schema": "v9.optimization/1",
+  "budget_steps": 900,
+  "noise_floor_pct": 0.024,
+  "fixed_electrode": "GLOBAL_ELECTRODE_PAD_1MM (shared by every run)",
+  "v6best_baseline_band1_W": 240.92287991429546,
+  "known_structure_hashes_excluded": [
+    "3d9aaaa8c98224e4d0bb",
+    "\\wb-zyk\\rl_M_jcs\\runs\\cu",
+    "ecbd7da0928aa321635f",
+    "runs\\official_rl_train\\v"
+  ],
+  "runs": [
+    {
+      "run": "v9_local_fixed_s0",
+      "method": "local_search",
+      "seed": 0,
+      "candidate_id": "v6best_start",
+      "n_evals": 1,
+      "n_feasible": 1,
+      "start_band1_W": 240.92287991429546,
+      "start_hash": "2b566bcc41ee339122ce",
+      "best_band1_W": 240.92287991429546,
+      "best_gain_pct": 0.0,
+      "n_new_structures": 0,
+      "n_rediscovery_of_v6best": 1,
+      "n_new_credible": 0,
+      "max_new_gain_pct": null,
+      "n_beats_v6best": 0,
+      "max_beats_v6best_pct": null,
+      "beats_v6best_records": [],
+      "new_discoveries": [],
+      "best_record": {
+        "step": 0,
+        "tag": "start_before_action",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "T_max_K": 1674.4512477086841,
+        "T_limit_K": 3273.15,
+        "R_Ohm": 31.53131346255984,
+        "P_W": 317.1450504375407,
+        "P_rad_all_W": 317.17008498023114,
+        "P_rad_band1_W": 240.92287991429546,
+        "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+        "energy_imbalance": -7.893720130866414e-05,
+        "safety_margin_K": 1598.698752291316,
+        "temperature_uniformity": 0.16975186618268123,
+        "coarse_mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+        "design_geometry_hash": "sha256:16111883f443db4ff273b77337256562",
+        "checks": {
+          "steady_converged": true,
+          "T_below_official_limit": true,
+          "equal_volume_design_lattice": true,
+          "single_connectivity": true,
+          "coarse_guard_rankable": true
+        },
+        "feasible": true,
+        "seconds": 59.7015
+      },
+      "fixed_electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "dirichlet_cells": 158,
+        "radius_m": 0.001,
+        "axis": "GLOBAL_CANONICAL_(0,0)"
+      },
+      "group": "local"
+    },
+    {
+      "run": "v9_local_fixed_s1",
+      "method": "local_search",
+      "seed": 1,
+      "candidate_id": "v6best_start",
+      "n_evals": 1,
+      "n_feasible": 1,
+      "start_band1_W": 240.92287991429546,
+      "start_hash": "2b566bcc41ee339122ce",
+      "best_band1_W": 240.92287991429546,
+      "best_gain_pct": 0.0,
+      "n_new_structures": 0,
+      "n_rediscovery_of_v6best": 1,
+      "n_new_credible": 0,
+      "max_new_gain_pct": null,
+      "n_beats_v6best": 0,
+      "max_beats_v6best_pct": null,
+      "beats_v6best_records": [],
+      "new_discoveries": [],
+      "best_record": {
+        "step": 0,
+        "tag": "start_before_action",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "T_max_K": 1674.4512477086841,
+        "T_limit_K": 3273.15,
+        "R_Ohm": 31.53131346255984,
+        "P_W": 317.1450504375407,
+        "P_rad_all_W": 317.17008498023114,
+        "P_rad_band1_W": 240.92287991429546,
+        "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+        "energy_imbalance": -7.893720130866414e-05,
+        "safety_margin_K": 1598.698752291316,
+        "temperature_uniformity": 0.16975186618268123,
+        "coarse_mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+        "design_geometry_hash": "sha256:16111883f443db4ff273b77337256562",
+        "checks": {
+          "steady_converged": true,
+          "T_below_official_limit": true,
+          "equal_volume_design_lattice": true,
+          "single_connectivity": true,
+          "coarse_guard_rankable": true
+        },
+        "feasible": true,
+        "seconds": 60.2861
+      },
+      "fixed_electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "dirichlet_cells": 158,
+        "radius_m": 0.001,
+        "axis": "GLOBAL_CANONICAL_(0,0)"
+      },
+      "group": "local"
+    },
+    {
+      "run": "v9_local_fixed_s2",
+      "method": "local_search",
+      "seed": 2,
+      "candidate_id": "v6best_start",
+      "n_evals": 1,
+      "n_feasible": 1,
+      "start_band1_W": 240.92287991429546,
+      "start_hash": "2b566bcc41ee339122ce",
+      "best_band1_W": 240.92287991429546,
+      "best_gain_pct": 0.0,
+      "n_new_structures": 0,
+      "n_rediscovery_of_v6best": 1,
+      "n_new_credible": 0,
+      "max_new_gain_pct": null,
+      "n_beats_v6best": 0,
+      "max_beats_v6best_pct": null,
+      "beats_v6best_records": [],
+      "new_discoveries": [],
+      "best_record": {
+        "step": 0,
+        "tag": "start_before_action",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "T_max_K": 1674.4512477086841,
+        "T_limit_K": 3273.15,
+        "R_Ohm": 31.53131346255984,
+        "P_W": 317.1450504375407,
+        "P_rad_all_W": 317.17008498023114,
+        "P_rad_band1_W": 240.92287991429546,
+        "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+        "energy_imbalance": -7.893720130866414e-05,
+        "safety_margin_K": 1598.698752291316,
+        "temperature_uniformity": 0.16975186618268123,
+        "coarse_mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+        "design_geometry_hash": "sha256:16111883f443db4ff273b77337256562",
+        "checks": {
+          "steady_converged": true,
+          "T_below_official_limit": true,
+          "equal_volume_design_lattice": true,
+          "single_connectivity": true,
+          "coarse_guard_rankable": true
+        },
+        "feasible": true,
+        "seconds": 59.7837
+      },
+      "fixed_electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "dirichlet_cells": 158,
+        "radius_m": 0.001,
+        "axis": "GLOBAL_CANONICAL_(0,0)"
+      },
+      "group": "local"
+    },
+    {
+      "run": "v9_sac_fixed_s0",
+      "method": "sac_b2_v3",
+      "seed": 0,
+      "candidate_id": "v6best_start",
+      "n_evals": 10,
+      "n_feasible": 7,
+      "start_band1_W": 240.92287991429546,
+      "start_hash": "2b566bcc41ee339122ce",
+      "best_band1_W": 612.3517909334907,
+      "best_gain_pct": 154.16921429435232,
+      "n_new_structures": 6,
+      "n_rediscovery_of_v6best": 1,
+      "n_new_credible": 6,
+      "max_new_gain_pct": 154.16921429435232,
+      "n_beats_v6best": 6,
+      "max_beats_v6best_pct": 154.16921429435232,
+      "beats_v6best_records": [
+        {
+          "gain_pct": 154.1692,
+          "hash": "feb9775c3ebc5193655a32d0",
+          "step": 600,
+          "band1_W": 612.3517909334907
+        },
+        {
+          "gain_pct": 93.6231,
+          "hash": "821ec8c1ee3f062b0cd1a913",
+          "step": 500,
+          "band1_W": 466.48224678956876
+        },
+        {
+          "gain_pct": 77.2519,
+          "hash": "2e95ead32ef207062c5d1f97",
+          "step": 400,
+          "band1_W": 427.0402663780612
+        },
+        {
+          "gain_pct": 58.1341,
+          "hash": "ccf0c000549c78b1a8a74de0",
+          "step": 300,
+          "band1_W": 380.9811987961569
+        },
+        {
+          "gain_pct": 20.8719,
+          "hash": "1b74fe3f558450a41ac87832",
+          "step": 200,
+          "band1_W": 291.208163506557
+        }
+      ],
+      "new_discoveries": [
+        {
+          "gain_pct": 154.1692,
+          "hash": "feb9775c3ebc5193655a32d0",
+          "step": 600,
+          "band1_W": 612.3517909334907,
+          "T_max_K": 2883.5533616627563,
+          "R_Ohm": 14.336782505762386,
+          "safety_margin_K": 389.5966383372438
+        },
+        {
+          "gain_pct": 93.6231,
+          "hash": "821ec8c1ee3f062b0cd1a913",
+          "step": 500,
+          "band1_W": 466.48224678956876,
+          "T_max_K": 2418.1128548811644,
+          "R_Ohm": 18.2264781600901,
+          "safety_margin_K": 855.0371451188357
+        },
+        {
+          "gain_pct": 77.2519,
+          "hash": "2e95ead32ef207062c5d1f97",
+          "step": 400,
+          "band1_W": 427.0402663780612,
+          "T_max_K": 2266.5505184775047,
+          "R_Ohm": 19.680736582545833,
+          "safety_margin_K": 1006.5994815224954
+        },
+        {
+          "gain_pct": 58.1341,
+          "hash": "ccf0c000549c78b1a8a74de0",
+          "step": 300,
+          "band1_W": 380.9811987961569,
+          "T_max_K": 2141.041496108524,
+          "R_Ohm": 21.68169153368583,
+          "safety_margin_K": 1132.1085038914762
+        },
+        {
+          "gain_pct": 20.8719,
+          "hash": "1b74fe3f558450a41ac87832",
+          "step": 200,
+          "band1_W": 291.208163506557,
+          "T_max_K": 1840.9969485399345,
+          "R_Ohm": 27.068613525767695,
+          "safety_margin_K": 1432.1530514600656
+        },
+        {
+          "gain_pct": 15.0002,
+          "hash": "25845862900a62ca3d174e99",
+          "step": 100,
+          "band1_W": 277.061792877828,
+          "T_max_K": 1805.295989353659,
+          "R_Ohm": 28.176209768255003,
+          "safety_margin_K": 1467.854010646341
+        }
+      ],
+      "best_record": {
+        "step": 600,
+        "tag": "step_00600",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "T_max_K": 2883.5533616627563,
+        "T_limit_K": 3273.15,
+        "R_Ohm": 14.336782505762386,
+        "P_W": 697.5065707217825,
+        "P_rad_all_W": 697.4825451068012,
+        "P_rad_band1_W": 612.3517909334907,
+        "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+        "energy_imbalance": 3.4445001652683544e-05,
+        "safety_margin_K": 389.5966383372438,
+        "temperature_uniformity": 0.20707139958389278,
+        "coarse_mesh_hash": "sha256:f473fe2b35e50827ffc9eda4c47ff7d8",
+        "design_geometry_hash": "sha256:feb9775c3ebc5193655a32d0a3d5de36",
+        "checks": {
+          "steady_converged": true,
+          "T_below_official_limit": true,
+          "equal_volume_design_lattice": true,
+          "single_connectivity": true,
+          "coarse_guard_rankable": true
+        },
+        "feasible": true,
+        "seconds": 65.3817
+      },
+      "fixed_electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "dirichlet_cells": 158,
+        "radius_m": 0.001,
+        "axis": "GLOBAL_CANONICAL_(0,0)"
+      },
+      "group": "sac"
+    },
+    {
+      "run": "v9_sac_fixed_s1",
+      "method": "sac_b2_v3",
+      "seed": 1,
+      "candidate_id": "v6best_start",
+      "n_evals": 10,
+      "n_feasible": 7,
+      "start_band1_W": 240.92287991429546,
+      "start_hash": "2b566bcc41ee339122ce",
+      "best_band1_W": 693.4964090642775,
+      "best_gain_pct": 187.8499581737434,
+      "n_new_structures": 6,
+      "n_rediscovery_of_v6best": 1,
+      "n_new_credible": 6,
+      "max_new_gain_pct": 187.8499581737434,
+      "n_beats_v6best": 6,
+      "max_beats_v6best_pct": 187.8499581737434,
+      "beats_v6best_records": [
+        {
+          "gain_pct": 187.85,
+          "hash": "b917002c7731842f74811a6a",
+          "step": 600,
+          "band1_W": 693.4964090642775
+        },
+        {
+          "gain_pct": 129.2456,
+          "hash": "5275a338e1151e415b5eb4ff",
+          "step": 400,
+          "band1_W": 552.3050703070277
+        },
+        {
+          "gain_pct": 128.9455,
+          "hash": "7390c8a50e2499942c6153af",
+          "step": 500,
+          "band1_W": 551.5820547275453
+        },
+        {
+          "gain_pct": 94.4487,
+          "hash": "9dee266614d635ffdc4d826d",
+          "step": 300,
+          "band1_W": 468.47129734480893
+        },
+        {
+          "gain_pct": 73.0538,
+          "hash": "114d2c852b9bc1e1481cee59",
+          "step": 200,
+          "band1_W": 416.9261493243805
+        }
+      ],
+      "new_discoveries": [
+        {
+          "gain_pct": 187.85,
+          "hash": "b917002c7731842f74811a6a",
+          "step": 600,
+          "band1_W": 693.4964090642775,
+          "T_max_K": 3134.9347836201464,
+          "R_Ohm": 12.829290705063885,
+          "safety_margin_K": 138.2152163798537
+        },
+        {
+          "gain_pct": 129.2456,
+          "hash": "5275a338e1151e415b5eb4ff",
+          "step": 400,
+          "band1_W": 552.3050703070277,
+          "T_max_K": 2683.1706597461703,
+          "R_Ohm": 15.702178570113386,
+          "safety_margin_K": 589.9793402538298
+        },
+        {
+          "gain_pct": 128.9455,
+          "hash": "7390c8a50e2499942c6153af",
+          "step": 500,
+          "band1_W": 551.5820547275453,
+          "T_max_K": 2677.8821256283945,
+          "R_Ohm": 15.717400172973145,
+          "safety_margin_K": 595.2678743716056
+        },
+        {
+          "gain_pct": 94.4487,
+          "hash": "9dee266614d635ffdc4d826d",
+          "step": 300,
+          "band1_W": 468.47129734480893,
+          "T_max_K": 2413.056639284114,
+          "R_Ohm": 18.186629048636053,
+          "safety_margin_K": 860.0933607158859
+        },
+        {
+          "gain_pct": 73.0538,
+          "hash": "114d2c852b9bc1e1481cee59",
+          "step": 200,
+          "band1_W": 416.9261493243805,
+          "T_max_K": 2266.5684349500893,
+          "R_Ohm": 20.015455287978508,
+          "safety_margin_K": 1006.5815650499108
+        },
+        {
+          "gain_pct": 13.1231,
+          "hash": "a4419ab502ffc91170d999f0",
+          "step": 100,
+          "band1_W": 272.53939939269276,
+          "T_max_K": 1791.9819685231785,
+          "R_Ohm": 28.551269796184744,
+          "safety_margin_K": 1481.1680314768216
+        }
+      ],
+      "best_record": {
+        "step": 600,
+        "tag": "step_00600",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "T_max_K": 3134.9347836201464,
+        "T_limit_K": 3273.15,
+        "R_Ohm": 12.829290705063885,
+        "P_W": 779.4663189214677,
+        "P_rad_all_W": 779.4376046594405,
+        "P_rad_band1_W": 693.4964090642775,
+        "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+        "energy_imbalance": 3.68383614920145e-05,
+        "safety_margin_K": 138.2152163798537,
+        "temperature_uniformity": 0.2019287696295713,
+        "coarse_mesh_hash": "sha256:7377cf078575cd7fe992a7aa7c9f288b",
+        "design_geometry_hash": "sha256:b917002c7731842f74811a6ad7b2413d",
+        "checks": {
+          "steady_converged": true,
+          "T_below_official_limit": true,
+          "equal_volume_design_lattice": true,
+          "single_connectivity": true,
+          "coarse_guard_rankable": true
+        },
+        "feasible": true,
+        "seconds": 52.7083
+      },
+      "fixed_electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "dirichlet_cells": 158,
+        "radius_m": 0.001,
+        "axis": "GLOBAL_CANONICAL_(0,0)"
+      },
+      "group": "sac"
+    },
+    {
+      "run": "v9_sac_fixed_s2",
+      "method": "sac_b2_v3",
+      "seed": 2,
+      "candidate_id": "v6best_start",
+      "n_evals": 10,
+      "n_feasible": 7,
+      "start_band1_W": 240.92287991429546,
+      "start_hash": "2b566bcc41ee339122ce",
+      "best_band1_W": 649.6953535199418,
+      "best_gain_pct": 169.6694285536769,
+      "n_new_structures": 6,
+      "n_rediscovery_of_v6best": 1,
+      "n_new_credible": 6,
+      "max_new_gain_pct": 169.6694285536769,
+      "n_beats_v6best": 6,
+      "max_beats_v6best_pct": 169.6694285536769,
+      "beats_v6best_records": [
+        {
+          "gain_pct": 169.6694,
+          "hash": "6a5aa40782fdf4330382e9a5",
+          "step": 600,
+          "band1_W": 649.6953535199418
+        },
+        {
+          "gain_pct": 138.9353,
+          "hash": "d75d3ddfd94aec3d808d7b1a",
+          "step": 500,
+          "band1_W": 575.6497578533238
+        },
+        {
+          "gain_pct": 60.1993,
+          "hash": "abfcd9876d3e22e10f449b12",
+          "step": 400,
+          "band1_W": 385.9566565318561
+        },
+        {
+          "gain_pct": 50.0585,
+          "hash": "1263bc373b8e2f3c80ad3074",
+          "step": 300,
+          "band1_W": 361.5252372281799
+        },
+        {
+          "gain_pct": 42.0075,
+          "hash": "4e828fb1eb229246c01fd229",
+          "step": 200,
+          "band1_W": 342.12850734770774
+        }
+      ],
+      "new_discoveries": [
+        {
+          "gain_pct": 169.6694,
+          "hash": "6a5aa40782fdf4330382e9a5",
+          "step": 600,
+          "band1_W": 649.6953535199418,
+          "T_max_K": 2987.019301591949,
+          "R_Ohm": 13.62762057131356,
+          "safety_margin_K": 286.1306984080511
+        },
+        {
+          "gain_pct": 138.9353,
+          "hash": "d75d3ddfd94aec3d808d7b1a",
+          "step": 500,
+          "band1_W": 575.6497578533238,
+          "T_max_K": 2761.36931123351,
+          "R_Ohm": 15.137944653103048,
+          "safety_margin_K": 511.78068876649013
+        },
+        {
+          "gain_pct": 60.1993,
+          "hash": "abfcd9876d3e22e10f449b12",
+          "step": 400,
+          "band1_W": 385.9566565318561,
+          "T_max_K": 2153.4692328324086,
+          "R_Ohm": 21.488705598506318,
+          "safety_margin_K": 1119.6807671675915
+        },
+        {
+          "gain_pct": 50.0585,
+          "hash": "1263bc373b8e2f3c80ad3074",
+          "step": 300,
+          "band1_W": 361.5252372281799,
+          "T_max_K": 2086.793986001069,
+          "R_Ohm": 22.673484318755452,
+          "safety_margin_K": 1186.3560139989313
+        },
+        {
+          "gain_pct": 42.0075,
+          "hash": "4e828fb1eb229246c01fd229",
+          "step": 200,
+          "band1_W": 342.12850734770774,
+          "T_max_K": 2011.412851935561,
+          "R_Ohm": 23.766853195017113,
+          "safety_margin_K": 1261.737148064439
+        },
+        {
+          "gain_pct": 24.3165,
+          "hash": "acdbe8c80ca742b72e26b815",
+          "step": 100,
+          "band1_W": 299.506870573063,
+          "T_max_K": 1876.1740726952828,
+          "R_Ohm": 26.532190108688358,
+          "safety_margin_K": 1396.9759273047173
+        }
+      ],
+      "best_record": {
+        "step": 600,
+        "tag": "step_00600",
+        "voltage_V": 100.0,
+        "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+        "status": "OK",
+        "T_max_K": 2987.019301591949,
+        "T_limit_K": 3273.15,
+        "R_Ohm": 13.62762057131356,
+        "P_W": 733.8038176861305,
+        "P_rad_all_W": 733.7758733529225,
+        "P_rad_band1_W": 649.6953535199418,
+        "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+        "energy_imbalance": 3.8081477003075815e-05,
+        "safety_margin_K": 286.1306984080511,
+        "temperature_uniformity": 0.21192364220219584,
+        "coarse_mesh_hash": "sha256:a8d910ab9882bc26af816d4fe453895d",
+        "design_geometry_hash": "sha256:6a5aa40782fdf4330382e9a57a11fda9",
+        "checks": {
+          "steady_converged": true,
+          "T_below_official_limit": true,
+          "equal_volume_design_lattice": true,
+          "single_connectivity": true,
+          "coarse_guard_rankable": true
+        },
+        "feasible": true,
+        "seconds": 56.5675
+      },
+      "fixed_electrode": {
+        "source": "GLOBAL_ELECTRODE_PAD_1MM",
+        "pad_hash": "5a7000d397b4d36b",
+        "dirichlet_cells": 158,
+        "radius_m": 0.001,
+        "axis": "GLOBAL_CANONICAL_(0,0)"
+      },
+      "group": "sac"
+    }
+  ],
+  "summary": {
+    "sac": {
+      "method": "sac",
+      "n_runs": 3,
+      "best_gain_pct": [
+        154.16921429435232,
+        187.8499581737434,
+        169.6694285536769
+      ],
+      "best_gain_mean_pct": 170.56286700725755,
+      "n_runs_with_credible_discovery": 3,
+      "max_new_gain_pct": [
+        154.16921429435232,
+        187.8499581737434,
+        169.6694285536769
+      ],
+      "n_runs_beating_v6best": 3,
+      "max_beats_v6best_pct": [
+        154.16921429435232,
+        187.8499581737434,
+        169.6694285536769
+      ],
+      "max_band1_W": 693.4964090642775
+    },
+    "local_search": {
+      "method": "local",
+      "n_runs": 3,
+      "best_gain_pct": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "best_gain_mean_pct": 0.0,
+      "n_runs_with_credible_discovery": 0,
+      "max_new_gain_pct": [
+        null,
+        null,
+        null
+      ],
+      "n_runs_beating_v6best": 0,
+      "max_beats_v6best_pct": [
+        null,
+        null,
+        null
+      ],
+      "max_band1_W": 240.92287991429546
+    }
+  },
+  "global_best": {
+    "run": "v9_sac_fixed_s1",
+    "method": "sac_b2_v3",
+    "seed": 1,
+    "candidate_id": "v6best_start",
+    "n_evals": 10,
+    "n_feasible": 7,
+    "start_band1_W": 240.92287991429546,
+    "start_hash": "2b566bcc41ee339122ce",
+    "best_band1_W": 693.4964090642775,
+    "best_gain_pct": 187.8499581737434,
+    "n_new_structures": 6,
+    "n_rediscovery_of_v6best": 1,
+    "n_new_credible": 6,
+    "max_new_gain_pct": 187.8499581737434,
+    "n_beats_v6best": 6,
+    "max_beats_v6best_pct": 187.8499581737434,
+    "beats_v6best_records": [
+      {
+        "gain_pct": 187.85,
+        "hash": "b917002c7731842f74811a6a",
+        "step": 600,
+        "band1_W": 693.4964090642775
+      },
+      {
+        "gain_pct": 129.2456,
+        "hash": "5275a338e1151e415b5eb4ff",
+        "step": 400,
+        "band1_W": 552.3050703070277
+      },
+      {
+        "gain_pct": 128.9455,
+        "hash": "7390c8a50e2499942c6153af",
+        "step": 500,
+        "band1_W": 551.5820547275453
+      },
+      {
+        "gain_pct": 94.4487,
+        "hash": "9dee266614d635ffdc4d826d",
+        "step": 300,
+        "band1_W": 468.47129734480893
+      },
+      {
+        "gain_pct": 73.0538,
+        "hash": "114d2c852b9bc1e1481cee59",
+        "step": 200,
+        "band1_W": 416.9261493243805
+      }
+    ],
+    "new_discoveries": [
+      {
+        "gain_pct": 187.85,
+        "hash": "b917002c7731842f74811a6a",
+        "step": 600,
+        "band1_W": 693.4964090642775,
+        "T_max_K": 3134.9347836201464,
+        "R_Ohm": 12.829290705063885,
+        "safety_margin_K": 138.2152163798537
+      },
+      {
+        "gain_pct": 129.2456,
+        "hash": "5275a338e1151e415b5eb4ff",
+        "step": 400,
+        "band1_W": 552.3050703070277,
+        "T_max_K": 2683.1706597461703,
+        "R_Ohm": 15.702178570113386,
+        "safety_margin_K": 589.9793402538298
+      },
+      {
+        "gain_pct": 128.9455,
+        "hash": "7390c8a50e2499942c6153af",
+        "step": 500,
+        "band1_W": 551.5820547275453,
+        "T_max_K": 2677.8821256283945,
+        "R_Ohm": 15.717400172973145,
+        "safety_margin_K": 595.2678743716056
+      },
+      {
+        "gain_pct": 94.4487,
+        "hash": "9dee266614d635ffdc4d826d",
+        "step": 300,
+        "band1_W": 468.47129734480893,
+        "T_max_K": 2413.056639284114,
+        "R_Ohm": 18.186629048636053,
+        "safety_margin_K": 860.0933607158859
+      },
+      {
+        "gain_pct": 73.0538,
+        "hash": "114d2c852b9bc1e1481cee59",
+        "step": 200,
+        "band1_W": 416.9261493243805,
+        "T_max_K": 2266.5684349500893,
+        "R_Ohm": 20.015455287978508,
+        "safety_margin_K": 1006.5815650499108
+      },
+      {
+        "gain_pct": 13.1231,
+        "hash": "a4419ab502ffc91170d999f0",
+        "step": 100,
+        "band1_W": 272.53939939269276,
+        "T_max_K": 1791.9819685231785,
+        "R_Ohm": 28.551269796184744,
+        "safety_margin_K": 1481.1680314768216
+      }
+    ],
+    "best_record": {
+      "step": 600,
+      "tag": "step_00600",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "status": "OK",
+      "T_max_K": 3134.9347836201464,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 12.829290705063885,
+      "P_W": 779.4663189214677,
+      "P_rad_all_W": 779.4376046594405,
+      "P_rad_band1_W": 693.4964090642775,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": 3.68383614920145e-05,
+      "safety_margin_K": 138.2152163798537,
+      "temperature_uniformity": 0.2019287696295713,
+      "coarse_mesh_hash": "sha256:7377cf078575cd7fe992a7aa7c9f288b",
+      "design_geometry_hash": "sha256:b917002c7731842f74811a6ad7b2413d",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 52.7083
+    },
+    "fixed_electrode": {
+      "source": "GLOBAL_ELECTRODE_PAD_1MM",
+      "pad_hash": "5a7000d397b4d36b",
+      "dirichlet_cells": 158,
+      "radius_m": 0.001,
+      "axis": "GLOBAL_CANONICAL_(0,0)"
+    },
+    "group": "sac"
+  },
+  "note": "Discoveries exclude start and every known library/previous-best structure; only NEW hashes with band1 > start + 0.024% count. Global best is independently re-solved before publication."
+}

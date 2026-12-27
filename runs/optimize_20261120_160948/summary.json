@@ -1,0 +1,61 @@
+{
+  "best_objective": 31.20486172509403,
+  "best_feasible_objective": 31.20486172509403,
+  "n_iterations": 12,
+  "feasible": true,
+  "provenance": "DEMO / NOT OFFICIAL",
+  "note": "best_objective is the UNIFIED fixed-parameter objective (p_eval=p_k, beta_eval=projection_beta), comparable with benchmark/re-evaluation; continuation-stage J values are kept in history for diagnostics only.",
+  "unified_continuous": {
+    "density_state": "continuous",
+    "thermal_objective": 31.20486172509403,
+    "temperature_mean": 351.20486164705824,
+    "temperature_std": 0.002206851184393562,
+    "temperature_rmse": 31.20486172509403,
+    "temperature_range": 0.010714658702625002,
+    "max_von_mises_stress": null,
+    "max_displacement": null,
+    "mechanical_residual": null,
+    "volume_fraction": 0.18859516742461696,
+    "thermal_valid": "PASS",
+    "mechanical_valid": "UNKNOWN",
+    "manufacturing_valid": "PASS",
+    "final_feasible": "UNKNOWN",
+    "constraint_violation": 0.0,
+    "evaluation_backend": "fast_fv_python",
+    "physical_model_version": "heat_fv_v1+THERMAL_ONLY",
+    "p_eval": 3.0,
+    "beta_eval": 4.0,
+    "evaluation_domain": "eval_surface",
+    "provenance": "DEMO / NOT OFFICIAL",
+    "notes": [
+      "mechanical metrics UNKNOWN (no validated solver or T)"
+    ]
+  },
+  "unified_binary": {
+    "density_state": "binary",
+    "thermal_objective": 53.946776457272726,
+    "temperature_mean": 373.9467761622992,
+    "temperature_std": 0.005641429980990721,
+    "temperature_rmse": 53.946776457272726,
+    "temperature_range": 0.026292794072844572,
+    "max_von_mises_stress": null,
+    "max_displacement": null,
+    "mechanical_residual": null,
+    "volume_fraction": 0.17832866853258697,
+    "thermal_valid": "PASS",
+    "mechanical_valid": "UNKNOWN",
+    "manufacturing_valid": "PASS",
+    "final_feasible": "UNKNOWN",
+    "constraint_violation": 0.0,
+    "evaluation_backend": "fast_fv_python",
+    "physical_model_version": "heat_fv_v1+THERMAL_ONLY",
+    "p_eval": 3.0,
+    "beta_eval": 4.0,
+    "evaluation_domain": "eval_surface",
+    "provenance": "DEMO / NOT OFFICIAL",
+    "notes": [
+      "mechanical metrics UNKNOWN (no validated solver or T)",
+      "binarised at threshold=0.5; full PDE re-solve"
+    ]
+  }
+}

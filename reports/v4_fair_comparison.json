@@ -1,0 +1,1563 @@
+{
+  "schema": "official_rl.v4_fair_comparison/1",
+  "budget_steps": 600,
+  "arms": {
+    "b2_cylinder": {
+      "n_runs": 3,
+      "n_with_feasible": 0,
+      "temperature_pass_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "best_band1_W": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "best_band1_P_W": {
+        "mean": null,
+        "std": 0.0
+      },
+      "best_band1_T_max_K": {
+        "mean": null,
+        "std": 0.0
+      },
+      "temperature_uniformity": {
+        "mean": null,
+        "std": 0.0
+      },
+      "first_feasible_total_pde": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "first_feasible_step": {
+        "mean": null,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "init_band1_W": {
+        "mean": null,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "gain_vs_init_W": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "n_feasible_after_step0": {
+        "mean": 0.0,
+        "total": 0
+      },
+      "distinct_geometries": {
+        "mean": 457.6666666666667,
+        "std": 29.169999809545576
+      },
+      "total_pde": {
+        "mean": 608.0,
+        "std": 0.0
+      },
+      "wall_seconds": {
+        "mean": 3201.15
+      },
+      "gradings": [
+        "SCREEN_ONLY"
+      ],
+      "runs": [
+        {
+          "run": "v4_b2_cylinder_s0",
+          "seed": 0,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 430,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 4030.93,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0005,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_cylinder_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_cylinder_s0\\best_screen_mask.npy",
+            "geometry_hash_sha256": "4502a5a6220a3853486f",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_b2_cylinder_s1",
+          "seed": 1,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 445,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 3161.42,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_cylinder_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_cylinder_s1\\best_screen_mask.npy",
+            "geometry_hash_sha256": "2a609ca256a1240b4693",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_b2_cylinder_s2",
+          "seed": 2,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 498,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 2411.1,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_cylinder_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_cylinder_s2\\best_screen_mask.npy",
+            "geometry_hash_sha256": "cf0151085924885d8cba",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ]
+    },
+    "b2_feasible": {
+      "n_runs": 3,
+      "n_with_feasible": 3,
+      "temperature_pass_rate": {
+        "mean": 0.1429,
+        "std": 0.0
+      },
+      "best_band1_W": {
+        "mean": 204.18194512722482,
+        "std": 0.0,
+        "values": [
+          204.18194512722482,
+          204.18194512722482,
+          204.18194512722482
+        ]
+      },
+      "best_band1_P_W": {
+        "mean": 280.9982291807165,
+        "std": 0.0
+      },
+      "best_band1_T_max_K": {
+        "mean": 1654.5768136297559,
+        "std": 0.0
+      },
+      "temperature_uniformity": {
+        "mean": 0.009813320826946251,
+        "std": 0.0
+      },
+      "first_feasible_total_pde": {
+        "mean": 2.0,
+        "std": 0.0,
+        "values": [
+          2,
+          2,
+          2
+        ]
+      },
+      "first_feasible_step": {
+        "mean": 0.0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "init_band1_W": {
+        "mean": 204.18194512722482,
+        "values": [
+          204.18194512722482,
+          204.18194512722482,
+          204.18194512722482
+        ]
+      },
+      "gain_vs_init_W": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "n_feasible_after_step0": {
+        "mean": 0.0,
+        "total": 0
+      },
+      "distinct_geometries": {
+        "mean": 420.0,
+        "std": 29.017236257093817
+      },
+      "total_pde": {
+        "mean": 608.0,
+        "std": 0.0
+      },
+      "wall_seconds": {
+        "mean": 3463.286666666667
+      },
+      "gradings": [
+        "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS"
+      ],
+      "runs": [
+        {
+          "run": "v4_b2_feasible_s0",
+          "seed": 0,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "feasible",
+          "init_candidate": "s1_series_box",
+          "init_applied": true,
+          "n_official_rechecks": 7,
+          "n_feasible": 1,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": 204.18194512722482,
+          "gain_vs_init_W": 0.0,
+          "temperature_pass_rate": 0.1429,
+          "first_feasible": {
+            "step": 0,
+            "screen_l1_solves": 1,
+            "official_100v_solves": 1,
+            "total_pde_solves": 2,
+            "official_100v_seconds": 57.5403
+          },
+          "best_band1_W": 204.18194512722482,
+          "best_band1_P_W": 280.9982291807165,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_R_Ohm": 35.58741288010053,
+          "best_band1_safety_margin_K": 1618.5731863702442,
+          "best_band1_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+          "temperature_uniformity": 0.009813320826946251,
+          "best_band1_step": 0,
+          "reported_best_step": 0,
+          "reported_best_P_rad_band1_W": 204.18194512722482,
+          "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+          "cross_section_P_rad_band1_W": 204.18194512722482,
+          "final_grading": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+          "n_distinct_geometry_candidates": 379,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 4793.82,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0005,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_feasible_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_feasible_s0\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_b2_feasible_s1",
+          "seed": 1,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "feasible",
+          "init_candidate": "s1_series_box",
+          "init_applied": true,
+          "n_official_rechecks": 7,
+          "n_feasible": 1,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": 204.18194512722482,
+          "gain_vs_init_W": 0.0,
+          "temperature_pass_rate": 0.1429,
+          "first_feasible": {
+            "step": 0,
+            "screen_l1_solves": 1,
+            "official_100v_solves": 1,
+            "total_pde_solves": 2,
+            "official_100v_seconds": 50.9417
+          },
+          "best_band1_W": 204.18194512722482,
+          "best_band1_P_W": 280.9982291807165,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_R_Ohm": 35.58741288010053,
+          "best_band1_safety_margin_K": 1618.5731863702442,
+          "best_band1_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+          "temperature_uniformity": 0.009813320826946251,
+          "best_band1_step": 0,
+          "reported_best_step": 0,
+          "reported_best_P_rad_band1_W": 204.18194512722482,
+          "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+          "cross_section_P_rad_band1_W": 204.18194512722482,
+          "final_grading": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+          "n_distinct_geometry_candidates": 442,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 2752.28,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_feasible_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_feasible_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_b2_feasible_s2",
+          "seed": 2,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "feasible",
+          "init_candidate": "s1_series_box",
+          "init_applied": true,
+          "n_official_rechecks": 7,
+          "n_feasible": 1,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": 204.18194512722482,
+          "gain_vs_init_W": 0.0,
+          "temperature_pass_rate": 0.1429,
+          "first_feasible": {
+            "step": 0,
+            "screen_l1_solves": 1,
+            "official_100v_solves": 1,
+            "total_pde_solves": 2,
+            "official_100v_seconds": 45.932
+          },
+          "best_band1_W": 204.18194512722482,
+          "best_band1_P_W": 280.9982291807165,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_R_Ohm": 35.58741288010053,
+          "best_band1_safety_margin_K": 1618.5731863702442,
+          "best_band1_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+          "temperature_uniformity": 0.009813320826946251,
+          "best_band1_step": 0,
+          "reported_best_step": 0,
+          "reported_best_P_rad_band1_W": 204.18194512722482,
+          "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+          "cross_section_P_rad_band1_W": 204.18194512722482,
+          "final_grading": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+          "n_distinct_geometry_candidates": 439,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 2843.76,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_feasible_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_feasible_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ]
+    },
+    "b2_mixed": {
+      "n_runs": 3,
+      "n_with_feasible": 2,
+      "temperature_pass_rate": {
+        "mean": 0.09526666666666667,
+        "std": 0.06736370602103843
+      },
+      "best_band1_W": {
+        "mean": 212.80504947823138,
+        "std": 8.62310435100656,
+        "values": [
+          null,
+          204.18194512722482,
+          221.42815382923794
+        ]
+      },
+      "best_band1_P_W": {
+        "mean": 288.44807610978177,
+        "std": 7.449846929065245
+      },
+      "best_band1_T_max_K": {
+        "mean": 1695.1858199571222,
+        "std": 40.60900632736639
+      },
+      "temperature_uniformity": {
+        "mean": 0.05702497199373764,
+        "std": 0.047211651166791394
+      },
+      "first_feasible_total_pde": {
+        "mean": 2.0,
+        "std": 0.0,
+        "values": [
+          null,
+          2,
+          2
+        ]
+      },
+      "first_feasible_step": {
+        "mean": 0.0,
+        "values": [
+          null,
+          0,
+          0
+        ]
+      },
+      "init_band1_W": {
+        "mean": 212.80504947823138,
+        "values": [
+          null,
+          204.18194512722482,
+          221.42815382923794
+        ]
+      },
+      "gain_vs_init_W": {
+        "mean": 0.0,
+        "std": 0.0,
+        "values": [
+          null,
+          0.0,
+          0.0
+        ]
+      },
+      "n_feasible_after_step0": {
+        "mean": 0.0,
+        "total": 0
+      },
+      "distinct_geometries": {
+        "mean": 428.6666666666667,
+        "std": 11.469767022723502
+      },
+      "total_pde": {
+        "mean": 608.0,
+        "std": 0.0
+      },
+      "wall_seconds": {
+        "mean": 3241.5933333333337
+      },
+      "gradings": [
+        "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+        "SCREEN_ONLY"
+      ],
+      "runs": [
+        {
+          "run": "v4_b2_mixed_s0",
+          "seed": 0,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "mixed",
+          "init_candidate": "cylinder",
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 430,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 4031.58,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0005,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_mixed_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_mixed_s0\\best_screen_mask.npy",
+            "geometry_hash_sha256": "4502a5a6220a3853486f",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 0",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_b2_mixed_s1",
+          "seed": 1,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "mixed",
+          "init_candidate": "s1_series_box",
+          "init_applied": true,
+          "n_official_rechecks": 7,
+          "n_feasible": 1,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": 204.18194512722482,
+          "gain_vs_init_W": 0.0,
+          "temperature_pass_rate": 0.1429,
+          "first_feasible": {
+            "step": 0,
+            "screen_l1_solves": 1,
+            "official_100v_solves": 1,
+            "total_pde_solves": 2,
+            "official_100v_seconds": 67.7448
+          },
+          "best_band1_W": 204.18194512722482,
+          "best_band1_P_W": 280.9982291807165,
+          "best_band1_T_max_K": 1654.5768136297559,
+          "best_band1_R_Ohm": 35.58741288010053,
+          "best_band1_safety_margin_K": 1618.5731863702442,
+          "best_band1_geometry_hash": "sha256:9e4b54faff3668f211738f0f67264b3c",
+          "temperature_uniformity": 0.009813320826946251,
+          "best_band1_step": 0,
+          "reported_best_step": 0,
+          "reported_best_P_rad_band1_W": 204.18194512722482,
+          "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+          "cross_section_P_rad_band1_W": 204.18194512722482,
+          "final_grading": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+          "n_distinct_geometry_candidates": 442,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 2978.07,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_mixed_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_mixed_s1\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "82a5f8fadd8a552c8d45",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 1",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_b2_mixed_s2",
+          "seed": 2,
+          "method": "sac_b2_v3",
+          "status": "TRAINED",
+          "init_strategy": "mixed",
+          "init_candidate": "branch_stubs",
+          "init_applied": true,
+          "n_official_rechecks": 7,
+          "n_feasible": 1,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": 221.42815382923794,
+          "gain_vs_init_W": 0.0,
+          "temperature_pass_rate": 0.1429,
+          "first_feasible": {
+            "step": 0,
+            "screen_l1_solves": 1,
+            "official_100v_solves": 1,
+            "total_pde_solves": 2,
+            "official_100v_seconds": 12.5867
+          },
+          "best_band1_W": 221.42815382923794,
+          "best_band1_P_W": 295.897923038847,
+          "best_band1_T_max_K": 1735.7948262844886,
+          "best_band1_R_Ohm": 33.79543829033807,
+          "best_band1_safety_margin_K": 1537.3551737155115,
+          "best_band1_geometry_hash": "sha256:2b5bacb2257ca001c0173b9cf92f1a8a",
+          "temperature_uniformity": 0.10423662316052903,
+          "best_band1_step": 0,
+          "reported_best_step": 0,
+          "reported_best_P_rad_band1_W": 221.42815382923794,
+          "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+          "cross_section_P_rad_band1_W": 221.42815382923794,
+          "final_grading": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+          "n_distinct_geometry_candidates": 414,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 2715.13,
+          "objective": {
+            "mode": "constraint_first",
+            "band1_objective_verified": true,
+            "ranking_basis": "VERIFIED_BAND1_NET_POWER",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_b2_mixed_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_b2_mixed_s2\\best_feasible_mask.npy",
+            "geometry_hash_sha256": "ec2790fefa5ce65bec4d",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "sac_b2_v3 seed 2",
+            "feasibility": "PHYSICALLY_FEASIBLE_UNDER_UNVERIFIED_ASSUMPTIONS",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ]
+    },
+    "random": {
+      "n_runs": 3,
+      "n_with_feasible": 0,
+      "temperature_pass_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "best_band1_W": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "best_band1_P_W": {
+        "mean": null,
+        "std": 0.0
+      },
+      "best_band1_T_max_K": {
+        "mean": null,
+        "std": 0.0
+      },
+      "temperature_uniformity": {
+        "mean": null,
+        "std": 0.0
+      },
+      "first_feasible_total_pde": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "first_feasible_step": {
+        "mean": null,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "init_band1_W": {
+        "mean": null,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "gain_vs_init_W": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "n_feasible_after_step0": {
+        "mean": 0.0,
+        "total": 0
+      },
+      "distinct_geometries": {
+        "mean": 267.6666666666667,
+        "std": 15.326085243430198
+      },
+      "total_pde": {
+        "mean": 608.0,
+        "std": 0.0
+      },
+      "wall_seconds": {
+        "mean": 6576.4766666666665
+      },
+      "gradings": [
+        "SCREEN_ONLY"
+      ],
+      "runs": [
+        {
+          "run": "v4_random_s0",
+          "seed": 0,
+          "method": "random",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 264,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 6733.01,
+          "objective": {
+            "mode": "screen_r",
+            "band1_objective_verified": false,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "RESEARCH_PROXY_UNVALIDATED"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0005,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_random_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_random_s0\\best_screen_mask.npy",
+            "geometry_hash_sha256": "a1a2402bf54987801f66",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "random seed 0",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_random_s1",
+          "seed": 1,
+          "method": "random",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 251,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 5552.68,
+          "objective": {
+            "mode": "screen_r",
+            "band1_objective_verified": false,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "RESEARCH_PROXY_UNVALIDATED"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_random_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_random_s1\\best_screen_mask.npy",
+            "geometry_hash_sha256": "0242a9895f851343f152",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "random seed 1",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_random_s2",
+          "seed": 2,
+          "method": "random",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 288,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 7443.74,
+          "objective": {
+            "mode": "screen_r",
+            "band1_objective_verified": false,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "RESEARCH_PROXY_UNVALIDATED"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_random_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_random_s2\\best_screen_mask.npy",
+            "geometry_hash_sha256": "305042915b0c7f2de5ae",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "random seed 2",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ]
+    },
+    "local": {
+      "n_runs": 3,
+      "n_with_feasible": 0,
+      "temperature_pass_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "best_band1_W": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "best_band1_P_W": {
+        "mean": null,
+        "std": 0.0
+      },
+      "best_band1_T_max_K": {
+        "mean": null,
+        "std": 0.0
+      },
+      "temperature_uniformity": {
+        "mean": null,
+        "std": 0.0
+      },
+      "first_feasible_total_pde": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "first_feasible_step": {
+        "mean": null,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "init_band1_W": {
+        "mean": null,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "gain_vs_init_W": {
+        "mean": null,
+        "std": 0.0,
+        "values": [
+          null,
+          null,
+          null
+        ]
+      },
+      "n_feasible_after_step0": {
+        "mean": 0.0,
+        "total": 0
+      },
+      "distinct_geometries": {
+        "mean": 491.0,
+        "std": 15.513435037626795
+      },
+      "total_pde": {
+        "mean": 608.0,
+        "std": 0.0
+      },
+      "wall_seconds": {
+        "mean": 2062.3866666666668
+      },
+      "gradings": [
+        "SCREEN_ONLY"
+      ],
+      "runs": [
+        {
+          "run": "v4_local_s0",
+          "seed": 0,
+          "method": "local_search",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 470,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 2016.6,
+          "objective": {
+            "mode": "screen_r",
+            "band1_objective_verified": false,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "RESEARCH_PROXY_UNVALIDATED"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0005,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_local_s0\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_local_s0\\best_screen_mask.npy",
+            "geometry_hash_sha256": "b3c784345e1d25e5a03f",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 0",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_local_s1",
+          "seed": 1,
+          "method": "local_search",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 507,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 2418.58,
+          "objective": {
+            "mode": "screen_r",
+            "band1_objective_verified": false,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "RESEARCH_PROXY_UNVALIDATED"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_local_s1\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_local_s1\\best_screen_mask.npy",
+            "geometry_hash_sha256": "ce2f7b95799a6ee92619",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 1",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        },
+        {
+          "run": "v4_local_s2",
+          "seed": 2,
+          "method": "local_search",
+          "status": "TRAINED",
+          "init_strategy": "cylinder",
+          "init_candidate": null,
+          "init_applied": false,
+          "n_official_rechecks": 7,
+          "n_feasible": 0,
+          "n_feasible_after_step0": 0,
+          "init_band1_W": null,
+          "gain_vs_init_W": null,
+          "temperature_pass_rate": 0.0,
+          "first_feasible": null,
+          "best_band1_W": null,
+          "best_band1_P_W": null,
+          "best_band1_T_max_K": null,
+          "best_band1_R_Ohm": null,
+          "best_band1_safety_margin_K": null,
+          "best_band1_geometry_hash": null,
+          "temperature_uniformity": null,
+          "best_band1_step": null,
+          "reported_best_step": null,
+          "reported_best_P_rad_band1_W": null,
+          "ranking_basis": null,
+          "cross_section_P_rad_band1_W": null,
+          "final_grading": "SCREEN_ONLY",
+          "n_distinct_geometry_candidates": 496,
+          "total_pde": {
+            "screen_l1_solves": 600,
+            "official_100v_solves": 7,
+            "diagnostic_300w_solves": 1,
+            "total": 608
+          },
+          "wall_seconds_to_budget": 1751.98,
+          "objective": {
+            "mode": "screen_r",
+            "band1_objective_verified": false,
+            "ranking_basis": "NO_FEASIBLE_CANDIDATE",
+            "screen_R_is_not_the_ranking_basis": true,
+            "formal_objective": null,
+            "radiation_trust": "RESEARCH_PROXY_UNVALIDATED"
+          },
+          "resolution": {
+            "solve_resolution_m_from": 0.0002,
+            "solve_resolution_m_to": 0.0002,
+            "coarsen_k": 2,
+            "reason": "legacy 0.5 mm lattice cannot represent 2-cell wires; v4 verifies at the resolution S1 was topology-checked on",
+            "disclosure": "v4 arms are compared to each other at this resolution; v1-v3 used 0.5 mm and are not directly comparable"
+          },
+          "final_shape": {
+            "image": ".\\runs\\official_rl_train\\v4_local_s2\\final_shape.png",
+            "mask": ".\\runs\\official_rl_train\\v4_local_s2\\best_screen_mask.npy",
+            "geometry_hash_sha256": "512618a6e82132bfef51",
+            "shape": [
+              80,
+              80,
+              150
+            ],
+            "cells": 296400,
+            "camera": {
+              "elev": 35.264,
+              "azim": -45.0
+            },
+            "source": "local_search seed 2",
+            "feasibility": "SCREEN_ONLY",
+            "renderer": "visualization/field_views.py::render_geometry (Phase 9v)"
+          }
+        }
+      ]
+    }
+  },
+  "comparisons_vs_random": {
+    "b2_cylinder": {
+      "arm": "b2_cylinder",
+      "arm_mean": null,
+      "arm_std": 0.0,
+      "random_mean": null,
+      "criterion": "arm_mean - arm_std > random_mean (only defined when BOTH arms produced a verified-band1 feasible design)",
+      "verdict": "NO_FEASIBLE_IN_EITHER_ARM",
+      "arm_gain_vs_init_W": null,
+      "arm_feasible_after_step0": 0
+    },
+    "b2_feasible": {
+      "arm": "b2_feasible",
+      "arm_mean": 204.18194512722482,
+      "arm_std": 0.0,
+      "random_mean": null,
+      "criterion": "arm_mean - arm_std > random_mean (only defined when BOTH arms produced a verified-band1 feasible design)",
+      "verdict": "ARM_FEASIBLE_RANDOM_NONE",
+      "interpretation": "random produced no verified 100 V feasible design at all; there is no random band1 value to compare against. Do not present this as a radiation-performance win.",
+      "arm_gain_vs_init_W": 0.0,
+      "arm_feasible_after_step0": 0
+    },
+    "b2_mixed": {
+      "arm": "b2_mixed",
+      "arm_mean": 212.80504947823138,
+      "arm_std": 8.62310435100656,
+      "random_mean": null,
+      "criterion": "arm_mean - arm_std > random_mean (only defined when BOTH arms produced a verified-band1 feasible design)",
+      "verdict": "ARM_FEASIBLE_RANDOM_NONE",
+      "interpretation": "random produced no verified 100 V feasible design at all; there is no random band1 value to compare against. Do not present this as a radiation-performance win.",
+      "arm_gain_vs_init_W": 0.0,
+      "arm_feasible_after_step0": 0
+    },
+    "local": {
+      "arm": "local",
+      "arm_mean": null,
+      "arm_std": 0.0,
+      "random_mean": null,
+      "criterion": "arm_mean - arm_std > random_mean (only defined when BOTH arms produced a verified-band1 feasible design)",
+      "verdict": "NO_FEASIBLE_IN_EITHER_ARM",
+      "arm_gain_vs_init_W": null,
+      "arm_feasible_after_step0": 0
+    }
+  },
+  "prior_cost_disclosure": {
+    "available": true,
+    "source": "reports/s1_response_surface.json",
+    "n_candidates_generated": 9,
+    "n_candidates_100v_solved": 3,
+    "wall_seconds": 102.6,
+    "note": "S1 was found by v3 physics work, not by the RL run. Any feasible-start advantage must be discounted by this cost."
+  },
+  "rules": {
+    "feasible_definition": "REAL 100 V coupled solve: status OK, T_max < 3273.15 K, exact 296400-cell design volume, single connectivity, rankable 0.2 mm coarse guard",
+    "performance_metric": "0-3 um net power from the 100 V coupled solution; sparse n_rays=4 far_field=4 at h=0.2 mm, relative ranking only",
+    "never_used": [
+      "screen cold resistance as a performance score",
+      "300 W diagnostic temperature as official",
+      "over-temperature iterate as a temperature"
+    ]
+  }
+}

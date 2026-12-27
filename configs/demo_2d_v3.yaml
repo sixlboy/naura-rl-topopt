@@ -1,0 +1,105 @@
+# Phase-7 model v3 — two-die power module on a side-cooled base plate.
+# DEMO / NOT OFFICIAL.  Every constant below is a documented placeholder; none
+# of it is an official competition value.  See
+# reports/phase7_physical_definition.md for the justification of each choice and
+# reports/phase7_mesh_convergence.md for the measured discretisation error.
+#
+# Differences vs configs/demo_2d_v2.yaml (phase 6, frozen):
+#   * TWO dies at different distances from the sink  -> volume allocation matters
+#   * side cooling wall (Dirichlet, right edge)      -> lateral conduction
+#   * clamping boss + cable duct (voids)             -> routing choice
+#   * housing base plate links dies to the wall      -> no degenerate empty design
+#   * die-attach flux 0.94 W/cm^2 (1.5 W per die)    -> metal conduction matters
+geometry:
+  kind: rectangle
+  length: 0.12
+  width: 0.08
+  nx: 61                 # working grid (2 mm cells -> 61 x 41)
+  ny: 41
+  thickness: 0.005       # out-of-plane thickness, m
+  # the v3 builder uses phase7 node ranges; these stay for schema compatibility
+  design_window: [0.03, 0.93, 0.15, 0.95]
+  fixed_solid_border: 0.0
+  eval_window: [0.05, 0.90, 0.10, 0.12]
+  source_window: [0.05, 0.60, 0.02, 0.12]
+  clamp_window: [0.0, 1.0, 0.0, 0.03]
+physics:
+  k_solid: 180.0         # W/(m K)  DEMO aluminium-like spreader
+  k_void: 0.2            # W/(m K)  still air at 1 atm (NOT vacuum; see report)
+  volumetric_heat: 1.875e6   # W/m^3  reference die density (phase7.q_source1)
+  dirichlet_T: 300.0     # K       coolant inlet temperature
+  dirichlet_window: [0.0, 1.0, 0.0, 0.0]   # unused: the wall is explicit
+  convection_h: 12.0     # W/(m^2 K) natural convection, DISABLED below
+  ambient_T: 300.0
+  convection_enabled: false
+  target_T: 300.0        # == sink temperature, so RMSE is a rise norm
+  solver: spsolve
+  rtol: 1.0e-10
+  max_iter: 5000
+  source_area_weighting: false   # per-node weights are computed by the builder
+simp:
+  p_k: 3.0
+  p_e: 3.0
+  volume_fraction: 0.15  # design-domain fill fraction, UPPER BOUND
+  filter_radius: 2.0
+  projection_beta: 4.0
+  projection_eta: 0.5
+  continuation: true
+  penalty_steps: [1.0, 2.0, 3.0]
+  beta_steps: [1.0, 2.0, 4.0]
+  max_iter: 40
+  move_limit: 0.20
+  mma_asymptote: 0.60
+  objective: hotspot     # max(T_working_surface) - T_cold   (phase-7 primary)
+  min_feature_cells: 2
+rl:
+  n_basis: 24
+  basis_kind: gaussian_rbf
+  episode_length: 20
+  action_scale: 0.15
+  stress_limit: 200.0e6
+  volume_tol: 0.01
+phase7:
+  lattice_cells: [30, 20]       # 4 mm design lattice -> 31 x 21 nodes
+  cold_i: [28, 30]
+  base_i: [0, 27]
+  base_j: [0, 1]
+  device_j: [2, 3]
+  device_i: [1, 25]
+  clearance_i: [26, 27]
+  side_i: [0, 0]
+  side_j: [2, 19]
+  source1_i: [2, 7]
+  source2_i: [12, 17]
+  trench_i: [8, 10]
+  barrier_i: [8, 10]
+  barrier_j: [4, 8]
+  design_i: [1, 27]
+  design_j: [4, 19]
+  boss_i: [17, 21]
+  boss_j: [8, 13]
+  duct_i: [24, 25]
+  duct_j: [15, 19]
+  eval_on_device_top: true
+  q_source1: 1.875e6            # W/m^3 -> 0.75 W per 20 x 4 mm die at 5 mm
+  q_source2: 1.875e6            # = 0.94 W/cm^2 die-attach flux
+  power_ratio_sweep: [0.25, 0.5, 1.0, 2.0, 4.0]
+  power_scale_sweep: [0.5, 1.0, 2.0]
+  objective: hotspot
+  uniformity_limit_K: 15.0
+  displacement_limit_m: 2.0e-4
+  volume_caps: [0.10, 0.15, 0.20, 0.30]
+  volume_cap_design: 0.15
+  fixed_volume_design: 0.15
+  mesh_cells: [30, 60, 120, 240]
+  working_cells: 60
+  verify_cells: 120
+  finest_cells: 240
+  n_iter: 10
+  per_iter: 5
+  simp_iter: 45
+  beso_iter: 30
+  cmaes_evals: 240
+  multistart_starts: 4
+  seed: 0
+provenance: "DEMO / NOT OFFICIAL"

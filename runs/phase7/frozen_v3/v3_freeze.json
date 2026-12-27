@@ -1,0 +1,124 @@
+{
+  "provenance": "DEMO / NOT OFFICIAL",
+  "version": "phase8_v3_freeze_v1",
+  "physical_model": "heat_fv_v3_dual_die",
+  "frozen_dir": "runs\\phase7\\frozen_v3",
+  "config_sha": "52cd96a877d17c90",
+  "config_text_present": true,
+  "geometry_hash": "09f88b776f9696ad",
+  "mask_digest": "7ebb7d477cc32523",
+  "grids": {
+    "30": {
+      "nx": 31,
+      "ny": 21,
+      "masks_identical": true
+    },
+    "60": {
+      "nx": 61,
+      "ny": 41,
+      "masks_identical": true
+    },
+    "120": {
+      "nx": 121,
+      "ny": 81,
+      "masks_identical": true
+    },
+    "240": {
+      "nx": 241,
+      "ny": 161,
+      "masks_identical": true
+    }
+  },
+  "physics_constants": {
+    "k_solid": 180.0,
+    "k_void": 0.2,
+    "convection_h": 12.0,
+    "convection_enabled": false,
+    "T_cold_K": 300.0,
+    "ambient_K": 300.0,
+    "thickness_m": 0.005,
+    "p_k": 3.0
+  },
+  "v3_volume_cap": 0.15,
+  "v3_power_ratios": [
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "v3_power_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "v3_mesh_cells": [
+    30,
+    60,
+    120,
+    240
+  ],
+  "reports": {
+    "phase7_physical_definition.md": "20ba3bee592999ae",
+    "phase7_mesh_convergence.md": "25dbe8464df69c67",
+    "phase7_baseline_comparison.md": "112464e1cf7a8b48",
+    "phase7_layout_opportunity.md": "ac4d96152273ba45",
+    "phase7_conditions.md": null,
+    "phase7_rl_admission.md": "5ba0faf7390a3708",
+    "phase7_delivery.md": "10c08171feed7e72"
+  },
+  "artifacts": {
+    "v3_audit.json": null,
+    "v3_mesh.json": null,
+    "v3_bench.json": null,
+    "v3_layout.json": null,
+    "v3_conditions.json": null,
+    "v3_admission.json": null
+  },
+  "audit_rerun": [
+    {
+      "id": "P1",
+      "status": "PASS",
+      "name": "convection boundary location"
+    },
+    {
+      "id": "P2",
+      "status": "PASS",
+      "name": "heat-source area allocation (power conservation)"
+    },
+    {
+      "id": "P3",
+      "status": "PASS",
+      "name": "power conservation across the nested grid family"
+    },
+    {
+      "id": "P4",
+      "status": "PASS",
+      "name": "conduction-path continuity (source -> sink)"
+    },
+    {
+      "id": "P5",
+      "status": "PASS",
+      "name": "fixed-solid / void / design mapping"
+    },
+    {
+      "id": "P6",
+      "status": "PASS",
+      "name": "working-surface position"
+    },
+    {
+      "id": "P7",
+      "status": "PASS",
+      "name": "thermal-resistance reference temperature"
+    },
+    {
+      "id": "P8",
+      "status": "PASS",
+      "name": "material-interface discretisation (harmonic mean)"
+    }
+  ],
+  "audit_rerun_all_pass": true,
+  "note": "v3 is not modified by phase 8. This snapshot records what v3 was so that a later edit is detectable: the config text, the six masks, the replication map on all four grids, the physics constants and the phase-7 reports/artifacts are all hashed. DEMO / NOT OFFICIAL.",
+  "reused": false,
+  "verdict": "v3 FROZEN (6/7 reports, 0/6 artifacts hashed, 4/4 grids replicate exactly)"
+}

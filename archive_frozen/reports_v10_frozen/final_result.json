@@ -1,0 +1,18 @@
+{
+  "schema": "v10.final_result/1",
+  "verdict": "CONDITIONAL_PASS",
+  "final_pick": "v9_sac_s2",
+  "band1_W": 649.6953535199418,
+  "band1_fine_0p1mm_W": 623.1401475780137,
+  "R_Ohm": 13.62762057131356,
+  "R_fine_0p1mm_Ohm": 14.349330354120298,
+  "P_in_W": 733.8038176861305,
+  "P_in_fine_0p1mm_W": 696.8966322224521,
+  "T_max_K": 2987.019301591949,
+  "T_max_fine_0p1mm_K": 3123.7769479471444,
+  "transient_peak_T_K": 3142.7881977435045,
+  "transient_pass": true,
+  "gain_vs_v6best_pct": 169.67265213346417,
+  "gain_vs_v6best_fine_pct": 158.6502355877527,
+  "note": "693.50 W (v9_sac_s1) is the historical max steady-state but fails the cold-start transient (3331.7 K peak). v9_sac_s2 is the highest band1 candidate that passes the transient temperature test."
+}

@@ -1,0 +1,3 @@
+[2026-11-30 07:56:46] START v6_smoke_rad method=sac_b2_v3 seed=0 steps=6 stages={'A_geometry_capability': 2, 'B_electric_topology': 2, 'C_thermal_constraint': 1, 'D_multi_physics': 1}
+[2026-11-30 07:58:20] DONE v6_smoke_rad status=TRAINED stop=None steps=6 bestR=5.1506211885766895 official_evals=2 official_feasible=2 wall=94.1s
+[2026-11-30 07:58:20] COMPARISON written for 2 runs (equal budget 6)

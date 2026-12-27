@@ -1,0 +1,262 @@
+{
+  "schema": "official_rl.v3_experiment_ledger/1",
+  "purpose": "correct the 'nine trainings' vs six methods accounting",
+  "accounting": {
+    "methods_in_v3_analysis": [
+      "A",
+      "B",
+      "B2",
+      "C1",
+      "C2",
+      "C3",
+      "GLOBAL",
+      "RANDOM",
+      "STANDARD"
+    ],
+    "n_methods": 9,
+    "n_new_v3_runs": 9,
+    "new_v3_methods": [
+      "C1",
+      "C2",
+      "B2"
+    ],
+    "n_inherited_reference_runs": 12,
+    "inherited_methods": [
+      "A",
+      "B",
+      "C3",
+      "RANDOM",
+      "STANDARD",
+      "GLOBAL"
+    ],
+    "n_total_runs_used": 21,
+    "correction": "The nine runs in runs/official_rl_train/ablation_v3 are ONLY C1/C2/B2 (3 seeds each). A/B/C3 are existing 3-seed v1/v2 results reused as references; they were NOT re-trained in v3.",
+    "all_steps_2000": true,
+    "seeds_per_method": {
+      "A": [
+        0,
+        1,
+        2
+      ],
+      "B": [
+        0,
+        1,
+        2
+      ],
+      "C3": [
+        0,
+        1,
+        2
+      ],
+      "C1": [
+        0,
+        1,
+        2
+      ],
+      "C2": [
+        0,
+        1,
+        2
+      ],
+      "B2": [
+        0,
+        1,
+        2
+      ],
+      "RANDOM": [
+        0
+      ],
+      "STANDARD": [
+        0
+      ],
+      "GLOBAL": [
+        0
+      ]
+    }
+  },
+  "groups": {
+    "A": {
+      "runs": [
+        "runs/official_rl_train/experiments/sac_full_s0_2000.json",
+        "runs/official_rl_train/experiments/sac_full_s1_2000.json",
+        "runs/official_rl_train/experiments/sac_full_s2_2000.json"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        2000,
+        2000,
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/experiments",
+        "runs/official_rl_train/experiments",
+        "runs/official_rl_train/experiments"
+      ],
+      "method": "sac_full"
+    },
+    "B": {
+      "runs": [
+        "runs/official_rl_train/corrected_experiments_v2/sac_pbrs_v2_s0_2000.json",
+        "runs/official_rl_train/corrected_experiments_v2/sac_pbrs_v2_s1_2000.json",
+        "runs/official_rl_train/corrected_experiments_v2/sac_pbrs_v2_s2_2000.json"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        2000,
+        2000,
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/corrected_experiments_v2",
+        "runs/official_rl_train/corrected_experiments_v2",
+        "runs/official_rl_train/corrected_experiments_v2"
+      ],
+      "method": "sac_pbrs_v2"
+    },
+    "B2": {
+      "runs": [
+        "runs/official_rl_train/ablation_v3/sac_b2_v3_s0_2000.json",
+        "runs/official_rl_train/ablation_v3/sac_b2_v3_s1_2000.json",
+        "runs/official_rl_train/ablation_v3/sac_b2_v3_s2_2000.json"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        2000,
+        2000,
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/ablation_v3",
+        "runs/official_rl_train/ablation_v3",
+        "runs/official_rl_train/ablation_v3"
+      ],
+      "method": "sac_b2_v3"
+    },
+    "C1": {
+      "runs": [
+        "runs/official_rl_train/ablation_v3/sac_c1_v3_s0_2000.json",
+        "runs/official_rl_train/ablation_v3/sac_c1_v3_s1_2000.json",
+        "runs/official_rl_train/ablation_v3/sac_c1_v3_s2_2000.json"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        2000,
+        2000,
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/ablation_v3",
+        "runs/official_rl_train/ablation_v3",
+        "runs/official_rl_train/ablation_v3"
+      ],
+      "method": "sac_c1_v3"
+    },
+    "C2": {
+      "runs": [
+        "runs/official_rl_train/ablation_v3/sac_c2_v3_s0_2000.json",
+        "runs/official_rl_train/ablation_v3/sac_c2_v3_s1_2000.json",
+        "runs/official_rl_train/ablation_v3/sac_c2_v3_s2_2000.json"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        2000,
+        2000,
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/ablation_v3",
+        "runs/official_rl_train/ablation_v3",
+        "runs/official_rl_train/ablation_v3"
+      ],
+      "method": "sac_c2_v3"
+    },
+    "C3": {
+      "runs": [
+        "runs/official_rl_train/corrected_experiments_v2/sac_physics_v2_s0_2000.json",
+        "runs/official_rl_train/corrected_experiments_v2/sac_physics_v2_s1_2000.json",
+        "runs/official_rl_train/corrected_experiments_v2/sac_physics_v2_s2_2000.json"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "steps": [
+        2000,
+        2000,
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/corrected_experiments_v2",
+        "runs/official_rl_train/corrected_experiments_v2",
+        "runs/official_rl_train/corrected_experiments_v2"
+      ],
+      "method": "sac_physics_v2"
+    },
+    "GLOBAL": {
+      "runs": [
+        "runs/official_rl_train/experiments/global_search_s0_2000.json"
+      ],
+      "seeds": [
+        0
+      ],
+      "steps": [
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/experiments"
+      ],
+      "method": "global_search"
+    },
+    "RANDOM": {
+      "runs": [
+        "runs/official_rl_train/experiments/random_s0_2000.json"
+      ],
+      "seeds": [
+        0
+      ],
+      "steps": [
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/experiments"
+      ],
+      "method": "random"
+    },
+    "STANDARD": {
+      "runs": [
+        "runs/official_rl_train/experiments/sac_standard_s0_2000.json"
+      ],
+      "seeds": [
+        0
+      ],
+      "steps": [
+        2000
+      ],
+      "dirs": [
+        "runs/official_rl_train/experiments"
+      ],
+      "method": "sac_standard"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "v10.electrode_hc_sensitivity/1",
+  "note": "Official contact geometry is UNKNOWN; this is a bounded sensitivity scan (h_c = 0 to 1e5 W/m2K, electrode held at ambient) to bound how much the steady T_max / transient overshoot margin depends on electrode conduction.",
+  "contact_area_m2": 6.32e-06,
+  "rows": {
+    "0.0": {
+      "h_c_W_m2K": 0.0,
+      "A_contact_m2": 6.32e-06,
+      "T_max_K": 3134.6941933023027,
+      "R_Ohm": 12.832964809617016,
+      "P_in_W": 779.2431560467005,
+      "band1_W": 693.3099696742307,
+      "P_electrode_sink_W": 0.0,
+      "energy_imbalance": -1.8418075384076398e-06,
+      "wall_seconds": 15.3
+    },
+    "1000.0": {
+      "h_c_W_m2K": 1000.0,
+      "A_contact_m2": 6.32e-06,
+      "T_max_K": 3135.44385329662,
+      "R_Ohm": 12.828958402273349,
+      "P_in_W": 779.4865090510016,
+      "band1_W": 691.6586928117545,
+      "P_electrode_sink_W": 2.3932563551847945,
+      "energy_imbalance": -1.8438233597004227e-06,
+      "wall_seconds": 14.8
+    },
+    "10000.0": {
+      "h_c_W_m2K": 10000.0,
+      "A_contact_m2": 6.32e-06,
+      "T_max_K": 3138.505010394519,
+      "R_Ohm": 12.812622217973075,
+      "P_in_W": 780.4803599830764,
+      "band1_W": 690.0244017053747,
+      "P_electrode_sink_W": 5.6287327959424704,
+      "energy_imbalance": -1.8167140862585998e-06,
+      "wall_seconds": 15.4
+    },
+    "100000.0": {
+      "h_c_W_m2K": 100000.0,
+      "A_contact_m2": 6.32e-06,
+      "T_max_K": 3141.536240745912,
+      "R_Ohm": 12.796465309257997,
+      "P_in_W": 781.4657999988408,
+      "band1_W": 690.1735374723113,
+      "P_electrode_sink_W": 6.606882548779524,
+      "energy_imbalance": -1.8169825244469628e-06,
+      "wall_seconds": 16.0
+    }
+  }
+}

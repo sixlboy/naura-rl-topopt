@@ -1,0 +1,135 @@
+{
+  "checks": [
+    {
+      "id": "P1",
+      "name": "convection boundary location",
+      "status": "FAIL",
+      "detail": {
+        "convection_enabled": true,
+        "n_conv_nodes": 41,
+        "all_on_top_row": true,
+        "nodes_shared_with_dirichlet": 41,
+        "T_cold_K": 300.0,
+        "T_ambient_K": 300.0,
+        "convection_flux_W_at_dirichlet": 0.0,
+        "physically_active": false,
+        "finding": "convection shares the Dirichlet cold plate and the plate is at ambient, so it transfers exactly zero heat"
+      },
+      "evidence": "v2 demo_2d_v2: heat solver conv_idx"
+    },
+    {
+      "id": "P2",
+      "name": "heat-source area allocation (power conservation)",
+      "status": "PASS",
+      "detail": {
+        "source_nodes": 85,
+        "cell_area_m2": 4.285714285714286e-08,
+        "heat_in_W": 1.8214285714285714,
+        "expected_W": 1.8214285714285714,
+        "relative_error": 0.0
+      },
+      "evidence": "v2 demo_2d_v2: source_q"
+    },
+    {
+      "id": "P3",
+      "name": "power conservation across the nested grid family",
+      "status": "FAIL",
+      "detail": {
+        "power_by_grid": {
+          "21x15": 2.3142857142857145,
+          "41x29": 1.8214285714285714,
+          "61x43": 1.6666666666666663,
+          "81x57": 1.591071428571429,
+          "121x85": 1.5166666666666666,
+          "161x113": 1.4799107142857144
+        },
+        "relative_spread": 0.3605324074074074,
+        "finding": "injected power is grid dependent: boundary source nodes are included/excluded by a centre-in-rect test, so the SAME declared flux injects different totals on different grids"
+      },
+      "evidence": "v2 demo_2d_v2: per-node source weights"
+    },
+    {
+      "id": "P4",
+      "name": "conduction-path continuity (source -> sink)",
+      "status": "PASS",
+      "detail": {
+        "source_nodes": 85,
+        "reached_source_nodes": 85,
+        "sink_nodes": 123,
+        "design": "full-solid (a void design may legitimately disconnect)"
+      },
+      "evidence": "v2 demo_2d_v2: graph connectivity"
+    },
+    {
+      "id": "P5",
+      "name": "fixed-solid / void / design mapping",
+      "status": "PASS",
+      "detail": {
+        "fixed_solid": 208,
+        "fixed_void": 488,
+        "design": 493,
+        "nodes": 1189,
+        "solid_void_overlap": 0,
+        "design_overlap": 0,
+        "covered_nodes": 1189
+      },
+      "evidence": "v2 demo_2d_v2: masks"
+    },
+    {
+      "id": "P6",
+      "name": "working-surface position",
+      "status": "PASS",
+      "detail": {
+        "eval_nodes": 17,
+        "eval_rows": [
+          8
+        ],
+        "source_top_row": 8,
+        "design_rows": [
+          9,
+          25
+        ],
+        "adjacent_to_design": true,
+        "on_source_top_face": true,
+        "eval_nodes_inside_design_domain": 0,
+        "eval_surface_role": "chip_top_face (attached to design domain)"
+      },
+      "evidence": "v2 demo_2d_v2: eval_surface"
+    },
+    {
+      "id": "P7",
+      "name": "thermal-resistance reference temperature",
+      "status": "PASS",
+      "detail": {
+        "T_ref_definition": "maximum-temperature node",
+        "T_cold_K": 300.0,
+        "T_max_K": 301.4421473500567,
+        "Q_total_W": 1.8214285714285714,
+        "R_from_definition": 0.7917671725801493,
+        "R_reported": 0.7917671725801493,
+        "R_mean_reported": 0.7686221090514967,
+        "note": "max and mean definitions are reported separately, never mixed"
+      },
+      "evidence": "v2 demo_2d_v2: metrics"
+    },
+    {
+      "id": "P8",
+      "name": "material-interface discretisation (harmonic mean)",
+      "status": "PASS",
+      "detail": {
+        "k_solid": 180.0,
+        "k_void": 0.2,
+        "k_ratio": 900.0,
+        "interface_k_harmonic": 0.3995560488346282,
+        "interface_k_arithmetic": 90.1,
+        "arithmetic_over_harmonic": 225.50027777777777,
+        "monotone_in_rho": true,
+        "correct_endpoints": true,
+        "note": "series resistance => harmonic mean is the correct average"
+      },
+      "evidence": "v2 demo_2d_v2: edge conductance"
+    }
+  ],
+  "n_pass": 6,
+  "n_fail": 2
+}

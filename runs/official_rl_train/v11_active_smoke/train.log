@@ -1,0 +1,4 @@
+[14:50:31] START method=sac_engineering seed=0 total_steps=4 device=auto
+[14:50:33] EVENT STAGE_CHANGE: {"stage": "C_thermal_constraint"}
+[14:50:33] step 0/4 stage=C_thermal_constraint reward=0.110 bestR=None updates=0 critic=None dt=0.20s
+[14:50:36] DONE status=TRAINED steps=4 stop_reason=None bestR=None history=None

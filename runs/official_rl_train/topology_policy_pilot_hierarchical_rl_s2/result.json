@@ -1,0 +1,641 @@
+{
+  "method": "hierarchical_rl",
+  "seed": 2,
+  "status": "COMPLETE_RESEARCH_PILOT",
+  "formal_reward": null,
+  "official_lifetime": "UNVERIFIED",
+  "best_feasible": {
+    "step": 3,
+    "tag": "candidate_round_003",
+    "voltage_V": 100.0,
+    "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+    "design_geometry_hash": "sha256:9251c20742d8a1f3618e05e5c8b8cf92",
+    "status": "OK",
+    "T_max_K": 1863.8468066320547,
+    "T_limit_K": 3273.15,
+    "R_Ohm": 26.518375419504753,
+    "P_W": 377.0970069455726,
+    "P_rad_all_W": 377.0861837493791,
+    "P_rad_band1_W": 300.27317869161595,
+    "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+    "energy_imbalance": 2.8701357990634493e-05,
+    "safety_margin_K": 1409.3031933679454,
+    "temperature_uniformity": 0.2239964146144704,
+    "coarse_mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+    "checks": {
+      "steady_converged": true,
+      "T_below_official_limit": true,
+      "equal_volume_design_lattice": true,
+      "single_connectivity": true,
+      "coarse_guard_rankable": true
+    },
+    "feasible": true,
+    "seconds": 58.2277,
+    "coupling_converged": true,
+    "coupling_delta_K": 0.16064581916680254,
+    "lifetime_risk": {
+      "basis": "100V_STEADY_LOCAL_RECESSION_SCREEN_V1",
+      "official_lifetime_h": {
+        "key": "lifetime_h",
+        "value": null,
+        "unit": "h",
+        "source": "DERIVED",
+        "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+        "converged": null,
+        "valid": false,
+        "status": "MASKED_UNVERIFIED",
+        "uncertainty": null,
+        "note": "EVAP_SIGN_UNRESOLVED / LIFETIME_DEFINITION_AMBIGUOUS / UNDEFINED_BASELINE",
+        "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+        "physics_hash": "eb8136021d213f94",
+        "fidelity_detail": ""
+      },
+      "official_lifetime_ratio": null,
+      "screen_pass": true,
+      "reference_temperature_K": 2000.0,
+      "reference_width_m": 0.0002,
+      "cost_budget": 0.5,
+      "solve_grid_m": 0.0002,
+      "limiting_chord": {
+        "axis": 1,
+        "low_cell": [
+          20,
+          2,
+          72
+        ],
+        "high_cell": [
+          20,
+          2,
+          72
+        ],
+        "width_m": 0.0002
+      },
+      "cost": {
+        "key": "local_recession_cost",
+        "value": 0.023015851244136482,
+        "unit": "1",
+        "source": "DERIVED",
+        "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+        "converged": true,
+        "valid": true,
+        "status": "VALID",
+        "uncertainty": null,
+        "note": "Uses Figure 1 sign; frozen-field engineering screen",
+        "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+        "physics_hash": "eb8136021d213f94",
+        "fidelity_detail": ""
+      },
+      "log10_fractional_loss_rate_by_variant": {
+        "physical_sign": {
+          "key": "log10_fractional_loss_rate",
+          "value": -14.532513976775627,
+          "unit": "log10(s^-1)",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": true,
+          "valid": true,
+          "status": "VALID",
+          "uncertainty": null,
+          "note": "physical_sign",
+          "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "official_literal": {
+          "key": "log10_fractional_loss_rate",
+          "value": 97.62833843657731,
+          "unit": "log10(s^-1)",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": true,
+          "valid": true,
+          "status": "VALID",
+          "uncertainty": null,
+          "note": "official_literal",
+          "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        }
+      }
+    },
+    "ranking_basis": "RESEARCH_LIFETIME_SCREEN_THEN_VERIFIED_BAND1_NET_POWER",
+    "formal_objective": null,
+    "n_feasible_rechecks": 4
+  },
+  "initial_band1_W": 240.92287991429546,
+  "isothermal_evaluations": 85,
+  "coupled_evaluations": 4,
+  "rechecks": [
+    {
+      "step": 0,
+      "tag": "candidate_round_000",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "design_geometry_hash": "sha256:16111883f443db4ff273b77337256562",
+      "status": "OK",
+      "T_max_K": 1674.4512477086841,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 31.53131346255984,
+      "P_W": 317.1450504375407,
+      "P_rad_all_W": 317.17008498023114,
+      "P_rad_band1_W": 240.92287991429546,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": -7.893720130866414e-05,
+      "safety_margin_K": 1598.698752291316,
+      "temperature_uniformity": 0.16975186618268123,
+      "coarse_mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 83.8655,
+      "coupling_converged": true,
+      "coupling_delta_K": 0.45831256276665044,
+      "lifetime_risk": {
+        "basis": "100V_STEADY_LOCAL_RECESSION_SCREEN_V1",
+        "official_lifetime_h": {
+          "key": "lifetime_h",
+          "value": null,
+          "unit": "h",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": null,
+          "valid": false,
+          "status": "MASKED_UNVERIFIED",
+          "uncertainty": null,
+          "note": "EVAP_SIGN_UNRESOLVED / LIFETIME_DEFINITION_AMBIGUOUS / UNDEFINED_BASELINE",
+          "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "official_lifetime_ratio": null,
+        "screen_pass": true,
+        "reference_temperature_K": 2000.0,
+        "reference_width_m": 0.0002,
+        "cost_budget": 0.5,
+        "solve_grid_m": 0.0002,
+        "limiting_chord": {
+          "axis": 1,
+          "low_cell": [
+            20,
+            2,
+            2
+          ],
+          "high_cell": [
+            20,
+            2,
+            2
+          ],
+          "width_m": 0.0002
+        },
+        "cost": {
+          "key": "local_recession_cost",
+          "value": 4.798057786219101e-05,
+          "unit": "1",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": true,
+          "valid": true,
+          "status": "VALID",
+          "uncertainty": null,
+          "note": "Uses Figure 1 sign; frozen-field engineering screen",
+          "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "log10_fractional_loss_rate_by_variant": {
+          "physical_sign": {
+            "key": "log10_fractional_loss_rate",
+            "value": -17.228682379925715,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "physical_sign",
+            "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          },
+          "official_literal": {
+            "key": "log10_fractional_loss_rate",
+            "value": 75.07884695845124,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "official_literal",
+            "mesh_hash": "sha256:7825a2c71da8dc1ee110d84fbd004177",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          }
+        }
+      }
+    },
+    {
+      "step": 1,
+      "tag": "candidate_round_001",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "design_geometry_hash": "sha256:ee5e334f2331e9c82b0dd9d84e8f8341",
+      "status": "OK",
+      "T_max_K": 1768.2857637688232,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 28.595540948319616,
+      "P_W": 349.70487250760004,
+      "P_rad_all_W": 349.6960295100388,
+      "P_rad_band1_W": 272.8410398692486,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": 2.5287029882798252e-05,
+      "safety_margin_K": 1504.8642362311768,
+      "temperature_uniformity": 0.19989832072393204,
+      "coarse_mesh_hash": "sha256:fb39fdbe256389e715f9d98e114fbfa5",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 67.2885,
+      "coupling_converged": true,
+      "coupling_delta_K": 0.1450458982624241,
+      "lifetime_risk": {
+        "basis": "100V_STEADY_LOCAL_RECESSION_SCREEN_V1",
+        "official_lifetime_h": {
+          "key": "lifetime_h",
+          "value": null,
+          "unit": "h",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": null,
+          "valid": false,
+          "status": "MASKED_UNVERIFIED",
+          "uncertainty": null,
+          "note": "EVAP_SIGN_UNRESOLVED / LIFETIME_DEFINITION_AMBIGUOUS / UNDEFINED_BASELINE",
+          "mesh_hash": "sha256:fb39fdbe256389e715f9d98e114fbfa5",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "official_lifetime_ratio": null,
+        "screen_pass": true,
+        "reference_temperature_K": 2000.0,
+        "reference_width_m": 0.0002,
+        "cost_budget": 0.5,
+        "solve_grid_m": 0.0002,
+        "limiting_chord": {
+          "axis": 1,
+          "low_cell": [
+            20,
+            2,
+            72
+          ],
+          "high_cell": [
+            20,
+            2,
+            72
+          ],
+          "width_m": 0.0002
+        },
+        "cost": {
+          "key": "local_recession_cost",
+          "value": 0.0012254099404784466,
+          "unit": "1",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": true,
+          "valid": true,
+          "status": "VALID",
+          "uncertainty": null,
+          "note": "Uses Figure 1 sign; frozen-field engineering screen",
+          "mesh_hash": "sha256:fb39fdbe256389e715f9d98e114fbfa5",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "log10_fractional_loss_rate_by_variant": {
+          "physical_sign": {
+            "key": "log10_fractional_loss_rate",
+            "value": -15.820698749470806,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "physical_sign",
+            "mesh_hash": "sha256:fb39fdbe256389e715f9d98e114fbfa5",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          },
+          "official_literal": {
+            "key": "log10_fractional_loss_rate",
+            "value": 82.64257463787553,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "official_literal",
+            "mesh_hash": "sha256:fb39fdbe256389e715f9d98e114fbfa5",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          }
+        }
+      }
+    },
+    {
+      "step": 2,
+      "tag": "candidate_round_002",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "design_geometry_hash": "sha256:1282539efe7507781f220f1fc263d3b7",
+      "status": "OK",
+      "T_max_K": 1851.9101045648501,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 26.791904558305543,
+      "P_W": 373.2470746235386,
+      "P_rad_all_W": 373.23677014547593,
+      "P_rad_band1_W": 296.701412341366,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": 2.760765927786005e-05,
+      "safety_margin_K": 1421.23989543515,
+      "temperature_uniformity": 0.22529794110543344,
+      "coarse_mesh_hash": "sha256:2f0b4148e6dc5771acc9b23201237f66",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 57.8886,
+      "coupling_converged": true,
+      "coupling_delta_K": 0.15724104642481507,
+      "lifetime_risk": {
+        "basis": "100V_STEADY_LOCAL_RECESSION_SCREEN_V1",
+        "official_lifetime_h": {
+          "key": "lifetime_h",
+          "value": null,
+          "unit": "h",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": null,
+          "valid": false,
+          "status": "MASKED_UNVERIFIED",
+          "uncertainty": null,
+          "note": "EVAP_SIGN_UNRESOLVED / LIFETIME_DEFINITION_AMBIGUOUS / UNDEFINED_BASELINE",
+          "mesh_hash": "sha256:2f0b4148e6dc5771acc9b23201237f66",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "official_lifetime_ratio": null,
+        "screen_pass": true,
+        "reference_temperature_K": 2000.0,
+        "reference_width_m": 0.0002,
+        "cost_budget": 0.5,
+        "solve_grid_m": 0.0002,
+        "limiting_chord": {
+          "axis": 1,
+          "low_cell": [
+            20,
+            2,
+            72
+          ],
+          "high_cell": [
+            20,
+            2,
+            72
+          ],
+          "width_m": 0.0002
+        },
+        "cost": {
+          "key": "local_recession_cost",
+          "value": 0.016325415766856383,
+          "unit": "1",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": true,
+          "valid": true,
+          "status": "VALID",
+          "uncertainty": null,
+          "note": "Uses Figure 1 sign; frozen-field engineering screen",
+          "mesh_hash": "sha256:2f0b4148e6dc5771acc9b23201237f66",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "log10_fractional_loss_rate_by_variant": {
+          "physical_sign": {
+            "key": "log10_fractional_loss_rate",
+            "value": -14.686157474010594,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "physical_sign",
+            "mesh_hash": "sha256:2f0b4148e6dc5771acc9b23201237f66",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          },
+          "official_literal": {
+            "key": "log10_fractional_loss_rate",
+            "value": 99.81735630930983,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "official_literal",
+            "mesh_hash": "sha256:2f0b4148e6dc5771acc9b23201237f66",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          }
+        }
+      }
+    },
+    {
+      "step": 3,
+      "tag": "candidate_round_003",
+      "voltage_V": 100.0,
+      "basis": "REAL_100V_COUPLED_ELECTRO_THERMAL_PDE",
+      "design_geometry_hash": "sha256:9251c20742d8a1f3618e05e5c8b8cf92",
+      "status": "OK",
+      "T_max_K": 1863.8468066320547,
+      "T_limit_K": 3273.15,
+      "R_Ohm": 26.518375419504753,
+      "P_W": 377.0970069455726,
+      "P_rad_all_W": 377.0861837493791,
+      "P_rad_band1_W": 300.27317869161595,
+      "radiation_grading": "NUMERICALLY_SOLVED_APPROXIMATE_RADIATION h<=0.2mm",
+      "energy_imbalance": 2.8701357990634493e-05,
+      "safety_margin_K": 1409.3031933679454,
+      "temperature_uniformity": 0.2239964146144704,
+      "coarse_mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+      "checks": {
+        "steady_converged": true,
+        "T_below_official_limit": true,
+        "equal_volume_design_lattice": true,
+        "single_connectivity": true,
+        "coarse_guard_rankable": true
+      },
+      "feasible": true,
+      "seconds": 58.2277,
+      "coupling_converged": true,
+      "coupling_delta_K": 0.16064581916680254,
+      "lifetime_risk": {
+        "basis": "100V_STEADY_LOCAL_RECESSION_SCREEN_V1",
+        "official_lifetime_h": {
+          "key": "lifetime_h",
+          "value": null,
+          "unit": "h",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": null,
+          "valid": false,
+          "status": "MASKED_UNVERIFIED",
+          "uncertainty": null,
+          "note": "EVAP_SIGN_UNRESOLVED / LIFETIME_DEFINITION_AMBIGUOUS / UNDEFINED_BASELINE",
+          "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "official_lifetime_ratio": null,
+        "screen_pass": true,
+        "reference_temperature_K": 2000.0,
+        "reference_width_m": 0.0002,
+        "cost_budget": 0.5,
+        "solve_grid_m": 0.0002,
+        "limiting_chord": {
+          "axis": 1,
+          "low_cell": [
+            20,
+            2,
+            72
+          ],
+          "high_cell": [
+            20,
+            2,
+            72
+          ],
+          "width_m": 0.0002
+        },
+        "cost": {
+          "key": "local_recession_cost",
+          "value": 0.023015851244136482,
+          "unit": "1",
+          "source": "DERIVED",
+          "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+          "converged": true,
+          "valid": true,
+          "status": "VALID",
+          "uncertainty": null,
+          "note": "Uses Figure 1 sign; frozen-field engineering screen",
+          "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+          "physics_hash": "eb8136021d213f94",
+          "fidelity_detail": ""
+        },
+        "log10_fractional_loss_rate_by_variant": {
+          "physical_sign": {
+            "key": "log10_fractional_loss_rate",
+            "value": -14.532513976775627,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "physical_sign",
+            "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          },
+          "official_literal": {
+            "key": "log10_fractional_loss_rate",
+            "value": 97.62833843657731,
+            "unit": "log10(s^-1)",
+            "source": "DERIVED",
+            "fidelity": "L3_OFFICIAL_100V_ELECTRO_THERMAL",
+            "converged": true,
+            "valid": true,
+            "status": "VALID",
+            "uncertainty": null,
+            "note": "official_literal",
+            "mesh_hash": "sha256:1053cb5d4a82b2e91eb437b6e7778cbd",
+            "physics_hash": "eb8136021d213f94",
+            "fidelity_detail": ""
+          }
+        }
+      }
+    }
+  ],
+  "policy": {
+    "group_weights": [
+      0.0,
+      0.0,
+      -0.01897590981043655,
+      0.01897590981043655,
+      0.0,
+      0.009795486585710673,
+      -0.0006055886031546187,
+      -0.009120197121800445,
+      0.0
+    ],
+    "move_weights": [
+      3.710235316114356e-18,
+      0.009955750981615878,
+      -6.445515708656102e-18,
+      -0.010530330477114706,
+      1.0570415301906132e-17
+    ],
+    "baseline": 0.14209924983947464,
+    "updates": 3,
+    "rng": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 38975491405198708690852113955702450134,
+        "inc": 121863417007658695389390353187995180015
+      },
+      "has_uint32": 0,
+      "uinteger": 0
+    }
+  },
+  "wall_seconds": 383.1953369001858,
+  "final_shape": {
+    "image": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\final_shape.png",
+    "mask": ".\\runs\\official_rl_train\\topology_policy_pilot_hierarchical_rl_s2\\best_feasible_mask.npy",
+    "geometry_hash_sha256": "6e6b892f5b1d8aba3f2e",
+    "shape": [
+      80,
+      80,
+      150
+    ],
+    "cells": 296400,
+    "camera": {
+      "elev": 35.264,
+      "azim": -45.0
+    },
+    "source": "hierarchical_rl seed 2 | 0.2 mm edit voxel",
+    "feasibility": "SCREEN_ONLY",
+    "renderer": "visualization/field_views.py::render_geometry (Phase 9v)",
+    "selection": "BEST_100V_LIFETIME_RISK_SCREEN"
+  }
+}

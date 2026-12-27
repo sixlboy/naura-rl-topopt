@@ -1,0 +1,8 @@
+{
+  "status": "SEARCH_COMPLETED_NO_FEASIBLE_CLAIM",
+  "reason": "small real search finished; every recorded frame is a structure actually produced and evaluated by the searcher",
+  "n_steps": 16,
+  "n_accepted": 8,
+  "n_pde_calls": 41,
+  "cumulative_cost_s": 6.864260799789802
+}
